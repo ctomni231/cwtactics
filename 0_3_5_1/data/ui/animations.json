@@ -1,0 +1,12 @@
+{
+  "type": "animations",
+  "note": "Timings are in ticks, 60 a second (docs/12-assets.md#sprite-sheets). From the tileset README",
+  "terrain": [16, 16, 16, 16],
+  "property": [16, 16, 16, 16],
+  "objects": {
+    "SEAS": [12, 15, 15, 12, 12, 15, 15, 12],
+    "RIVR": [14, 14, 14, 14, 14, 14, 14, 14]
+  },
+  "unitWait": { "frames": [0, 1, 2, 1], "ticks": [8, 17, 8, 17] },
+  "unitStep": 8
+}

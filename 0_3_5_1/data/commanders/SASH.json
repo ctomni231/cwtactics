@@ -1,0 +1,368 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BM",
+    "d2d": [
+      {
+        "id": "SASH_d2d_income",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "T",
+        "targetType": "property",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": "7.5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SASH_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "SASH_cop_drain",
+            "bucket": "SASH_cop",
+            "tags": [
+              "co",
+              "cop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_MORALE",
+            "operation": "add",
+            "amount": "0 - {tgt:+MORALE} * 0.1 * ({plr:_FUNDS} / 5000 |_)",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SASH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SASH_scop_bonds",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "{DMG_DEALT} * {def:d_COST} / 100",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "COLI",
+        "STARS": 3,
+        "value": 0
+      },
+      {
+        "co": "EDGE",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ALEX",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "ELITE_BASE": "ATNK",
+    "d2d": [
+      {
+        "id": "SASH_d2d_income",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "funds"],
+        "valueOwner": "O",
+        "targetType": "property",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SASH_medallion_bonds",
+        "bucket": "stat",
+        "tags": ["co", "medallion", "funds"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_FUNDS_FROM_DMG_DEALT",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SASH_medallion_enemy_charge",
+        "bucket": "stat",
+        "tags": ["co", "medallion", "morale"],
+        "valueOwner": "E",
+        "targetType": "player",
+        "valueEffect": "%CHARGE_RATE",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SASH_coz_bonds",
+        "bucket": "stat",
+        "tags": ["co", "coz", "funds"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_FUNDS_FROM_DMG_DEALT",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SASH_elite_atk",
+        "bucket": "stat",
+        "tags": ["co", "leader", "attack"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({plr:_MORALE} / {plr:_STAR_SIZE} |_) * 5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SASH_elite_morale_drain",
+        "bucket": "stat",
+        "tags": ["co", "leader", "morale"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MORALE_DRAIN",
+        "operation": "set",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SASH_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "SASH_cop_drain",
+            "bucket": "SASH_cop",
+            "tags": ["co", "cop", "morale"],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_MORALE",
+            "operation": "add",
+            "amount": "0 - {tgt:_MORALE} * ({plr:_FUNDS} / 500 * 1 / 100 __ 1)",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SASH_cop_lock",
+            "bucket": "stat",
+            "tags": ["co", "cop", "morale"],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_POWER_LOCK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SASH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SASH_scop_bonds",
+            "bucket": "stat",
+            "tags": ["co", "scop", "funds"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUNDS_FROM_DMG_DEALT",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SASH_scop_lock",
+            "bucket": "stat",
+            "tags": ["co", "scop", "morale"],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_POWER_LOCK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "COLI",
+        "STARS": 3,
+        "value": 30
+      },
+      {
+        "co": "EDGE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ALEX",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SANJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JAKE",
+        "value": 5
+      },
+      {
+        "co": "RACH",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 443-469",
+    "notes": [
+      "CWT Elite Leader Unit (Snapper, user ruling): whatever morale its player gains from one of its attacks, the defender's player loses the same amount (MORALE_DRAIN 100%: charge() in combat.ts takes that share of the attacker's 'dealt' gain off the defender's meter, never below 0). Only its own attacks, not its counterattacks; nothing is drained while its player's power is on (no gain then).",
+      "D2D income '+7.5%' is a decimal formula string ('7.5') on owned properties; floored stacking may turn it into 7%.",
+      "COP drains 10% of the enemy's full gauge (+MORALE max) per whole 5000 funds; it may instead mean 10% of their current charge.",
+      "SCOP '100% damage converted to funds' read as damage dealt (true HP) x the target's default cost / 100, per hit Sasha's unit deals; like Nana, it assumes a CO's postCombat action fires only when its own unit attacks. Counterattack damage is included only if DMG_DEALT covers it.",
+      "D2D 'allied properties' = owned and teammate properties (one valueOwner T action); a teammate's property pays the extra to its own owner.",
+      "CWT: Skipped the '[Veteran Medallion Ability - Bull Market]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: COP drain = current enemy MORALE x funds / 50000, capped at 100%.",
+      "CWT: SCOP funds = damage dealt (true HP) x the target's default cost / 100 x 25%, per hit (postCombat), as the CW block.",
+      "CWT: 'Disables power activation' uses POWER_LOCK on enemy players (as KOSH).",
+      "2026-11-25 user review (reports/intake/SASH.md): damage to funds is the unit stat FUNDS_FROM_DMG_DEALT ('+N% conversion of enemy unit damage to funds'): she gets N% of the value of the damage her units deal (the hit unit's base cost x true HP taken / 100), on their attacks and counterattacks, so it is written as a stat '(owned units)' and not with 'post-combat'; Bull Market (medallion) 50%, COZ 25% for veteran+, War Bonds 25% (SASH_scop_bonds, was a postCombat funds action on her attacks only). Bull Market also '-50% morale charge rate (enemy players)': player stat CHARGE_RATE, now applied to every charge gain (so the older 'morale bar frozen' lines, CHARGE_RATE 0, now freeze too). Market Crash's drain keeps its effect, written '-1% morale per 500G owned funds (enemy players)' (each 500 G of her funds drains 1% of the enemy's current bar, at most 100%); the paste's 'Enemy Morale Bar drained [(Current funds / 50000G.) * 100]%' can't be read (brackets inside the action). 'Disables Power Activation while this power is active' is an alias of 'can't use powers'. Snapper (elite from ATNK): '+5% attack per filled star in owned active CO morale bar' (alias of '+{n}% attack per charged star', SASH_elite_atk) and 'Drains enemy morale on attack (this unit)' (new phrase, alias 'Attacks from this unit negatively affects morale bar'; SASH_elite_morale_drain). Synergy: Colin 'Trust Fund' 3* +30 (was 1* +10), Jake, Rachel +5, Von Bolt -10, Sturm -20; Edge, Alex, Sanjuro stay.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: SASH_coz_25_conversion_of -> SASH_coz_bonds, SASH_medallion_50_conversion_of -> SASH_medallion_bonds, SASH_medallion_50_morale_charge -> SASH_medallion_enemy_charge; CWT COP descriptions rewritten to match the actions."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Sasha",
+        "title": "A Real Lady",
+        "army": "Blue Moon Army",
+        "bio": "Colin's older sister. Normally ladylike, but becomes daring when she gets angry.",
+        "hit": "Truffles",
+        "miss": "Pork rinds",
+        "d2d": "Being the heir to a vast fortune, she gets additional income from allied properties.",
+        "SASH_cop": "Market Crash",
+        "SASH_cop_desc": "The more funds she has, the more she can decrease the enemy's power gauge.",
+        "SASH_scop": "War Bonds",
+        "SASH_scop_desc": "Earns funds when she inflicts damage on a foe. The greater the damage, the more she earns."
+      }
+    },
+    "CWT": {
+      "en": {
+        "medallion": "Bull Market",
+        "elite": "Snapper",
+        "elite_desc": "+5% attack per filled star of your power meter; the enemy loses as much power meter as its attacks charge yours.",
+        "name": "Sasha",
+        "army": "Blue Moon Army",
+        "bio": "Colin's older sister. Normally ladylike, but becomes daring when she gets angry.",
+        "hit": "Truffles",
+        "miss": "Pork Rinds",
+        "d2d": "Income +10% from her properties.",
+        "SASH_cop": "Market Crash",
+        "SASH_cop_desc": "Each enemy's power meter drops 1% per 500G of her funds. Enemies can't use powers while it lasts.",
+        "SASH_scop": "War Bonds",
+        "SASH_scop_desc": "Earns funds equal to 25% of the value of damage she deals. Enemies can't use powers while it lasts.",
+        "quotes": {
+          "power": [
+            "Wealth is power.",
+            "I won't go easy on you.",
+            "I'll keep fighting until peace is restored.",
+            "I will not back down.",
+            "I'll show you my true strength.",
+            "You've made me very, very...upset."
+          ],
+          "victory": [
+            "Even kittens have claws.",
+            "Money is power.",
+            "Bravo!"
+          ],
+          "defeat": [
+            "This is like some horrible dream.",
+            "This is such a nightmare."
+          ],
+          "swap": [
+            "You won't like...what I'm about to do.",
+            "I won't back down!"
+          ],
+          "tag": {
+            "COLI": [
+              [
+                "SASH: Say something clever, Colin.",
+                "COLI: Um... Don't mess with the best! Oh, that was lame."
+              ],
+              [
+                "SASH: Our sibling bond can never be broken!",
+                "COLI: Yep! That's why we're the best."
+              ]
+            ]
+          }
+        },
+        "pair_COLI": "Trust Fund",
+        "pair_EDGE": "Confident Abilities",
+        "pair_ALEX": "Perestroika",
+        "pair_SANJ": "Break the Bank"
+      }
+    }
+  }
+}

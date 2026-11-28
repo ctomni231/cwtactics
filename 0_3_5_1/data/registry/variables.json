@@ -1,0 +1,1179 @@
+[
+  {
+    "id": "HP",
+    "kind": "state",
+    "on": ["unit", "invention"]
+  },
+  {
+    "id": "FUEL",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "MATERIAL",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "LOAD",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "ACTED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "MOVED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "HIDDEN",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "FORCED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "TRAPPED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "LUCK_CARRY",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DMG",
+    "kind": "state",
+    "on": ["unit", "weapon"]
+  },
+  {
+    "id": "DMG_DEALT",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "LUCK",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "BASE_DMG",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "AMMO",
+    "kind": "state",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "STAR_VALUE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "MOVE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "FUEL_DAILY",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CAPACITY",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "LEVEL",
+    "kind": "stat",
+    "on": ["unit", "terrain"]
+  },
+  {
+    "id": "ATK",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "FIRE_HP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "POS_LUCK",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "NEG_LUCK",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CAPTURE_RATE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CAPTURE_PLUS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "RANGE_IN",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "RANGE_OUT",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "LEVEL_LO",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "LEVEL_HI",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "DEF",
+    "kind": "stat",
+    "on": ["unit", "terrain", "property", "invention"]
+  },
+  {
+    "id": "VISION_IN",
+    "kind": "stat",
+    "on": ["unit", "terrain", "property", "invention"]
+  },
+  {
+    "id": "VISION_OUT",
+    "kind": "stat",
+    "on": ["unit", "terrain", "property", "invention"]
+  },
+  {
+    "id": "VISION_TYPE",
+    "kind": "stat",
+    "on": ["unit", "terrain", "property", "invention"]
+  },
+  {
+    "id": "STEP",
+    "kind": "stat",
+    "on": ["terrain", "property", "invention"]
+  },
+  {
+    "id": "WAITED_NOW",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "REPAIRED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "SPAWNED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "STUNNED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "TILES_MOVED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "MORALE_DRAIN",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "ATTACKS_MADE",
+    "kind": "state",
+    "on": ["unit", "player"]
+  },
+  {
+    "id": "STRIKES",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "OVERHEAL",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "RESUPPLY",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CAN_COUNTER",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "COUNTER_FIRST",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "COUNTER_IN",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "COUNTER_OUT",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "COUNTER_FULL",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CLOAK",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "ADDED_AMMO",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "MATERIAL_BONUS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "WAITED_LAST",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "CARGO",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CHANCE",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain"]
+  },
+  {
+    "id": "ID",
+    "kind": "state",
+    "on": ["unit", "property", "player"]
+  },
+  {
+    "id": "OWNER",
+    "kind": "state",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "OWNED",
+    "kind": "state",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "BUILT_TYPE",
+    "kind": "state",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "SHOW_HP",
+    "kind": "stat",
+    "on": ["player"],
+    "keyed": true
+  },
+  {
+    "id": "SHOW_FUNDS",
+    "kind": "stat",
+    "on": ["player"],
+    "keyed": true
+  },
+  {
+    "id": "SHOW_MORALE",
+    "kind": "stat",
+    "on": ["player"],
+    "keyed": true
+  },
+  {
+    "id": "SHOW_PREVIEW",
+    "kind": "stat",
+    "on": ["player"],
+    "keyed": true
+  },
+  {
+    "id": "SHOW_CAPTURE",
+    "kind": "stat",
+    "on": ["player"],
+    "keyed": true
+  },
+  {
+    "id": "SHOW_TYPE",
+    "kind": "stat",
+    "on": ["player"],
+    "keyed": true
+  },
+  {
+    "id": "STAR_SIZE",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "WEATHER",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain", "commander"]
+  },
+  {
+    "id": "WEATHER_DAYS",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain", "commander"]
+  },
+  {
+    "id": "DAY",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain", "commander"]
+  },
+  {
+    "id": "COUNTER_PCT",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CHARGE_RATE",
+    "kind": "stat",
+    "on": ["unit", "player"]
+  },
+  {
+    "id": "REPAIR_COST",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "REPAIR_PCT",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "REPAIR_PLUS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DEF_HP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "FUEL_SPENT",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "SUPPLIED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "SALVAGE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "STATIONARY",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "BUILD_LEFT",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "IS_COUNTER",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "ENEMY_INCOME",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "FIRE_DIST",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "RETALIATES",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "TYPE_ID",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "TILE_COST",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "THREAT_DMG",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DMG_MAX",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DIST_DEF",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DIST_SRC",
+    "kind": "state",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "DIST_CHOSEN",
+    "kind": "state",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "IN_ENEMY_ZONE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DECOY_FREE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DECOY_MAX",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "KNOCKBACK",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "BUILD_RATE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DECOYS_MADE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "NEG_STARS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CAPTURING",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "ON_HIDDEN_TILE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "HEAL_COST",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "TOTAL_INCOME",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "FUNDS_SPENT",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "POWER_LOCK",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "NO_REPAIR",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "WEAPON_OFF",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "NO_BUILD",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "DEBT_LIMIT",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "REPAIR_ANY",
+    "kind": "stat",
+    "on": ["player", "unit"]
+  },
+  {
+    "id": "LOAD_CAP",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "FUEL_CRASH",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "INCENDIARY",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "MORALE_FROZEN",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "ZERO_COST",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "HEAL_PAID",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "SAME_TYPE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "AMMO_USE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "FIRE_EMPTY",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "AMMO_SHIELD",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "ZONE_GROWTH_OFF",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "NO_DRAWBACK",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "THORNS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "BASE_DMG_TAKEN",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "ENEMY_AMMO_USE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DELETE_ACTED",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "HIDE_HP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "NO_ENEMY_COUNTER",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CALC_COST",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DETECTOR",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "AMMO_PLUS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "UNIT_BUILD",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "WEATHER_CHANCE",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "OVERKILL",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "CHEAT_DEATH",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "SWAP_ATK_DEF",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DMG_TAKEN_LESS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "HP_FLOOR",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CHEAT_DEATH_CHANCE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "REPAIR_HERE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "RESUPPLY_HERE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "BUILD_ENEMY",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "AS_NEUTRAL",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "DECOY",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "DECOY_DAYS",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "ACTIVE",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain"]
+  },
+  {
+    "id": "INCOME_RATE",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain"]
+  },
+  {
+    "id": "ENEMIES",
+    "kind": "state",
+    "on": ["unit", "player", "property", "terrain"]
+  },
+  {
+    "id": "MEDALLION",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "HQ_LOST",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "LABS_OWNED",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "UNITS_OWNED",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "HAD_UNITS",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "CO_UNIT_LOST",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "PROPS_OWNED",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "TURN_LIMIT",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
+    "id": "PROPS_TO_WIN",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
+    "id": "MOST_PROPS",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
+    "id": "HIT_NONLETHAL",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
+    "id": "COST",
+    "kind": "stat",
+    "on": ["unit", "terrain", "property", "invention"],
+    "keyed": true
+  },
+  {
+    "id": "BURNING",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "FROZEN",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "ICE",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "CAPTURE",
+    "kind": "state",
+    "on": ["property"]
+  },
+  {
+    "id": "CAPTURER",
+    "kind": "state",
+    "on": ["property"]
+  },
+  {
+    "id": "INCOME",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "INCOME_TAKEN",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "REPAIR",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "FUNDS",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "MORALE",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "POWERS_USED",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "POWER_ON",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "FOG",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "DETECT",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "DARK",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "STARS",
+    "kind": "stat",
+    "on": ["commander"]
+  },
+  {
+    "id": "CO_UNIT",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "BOARDING",
+    "kind": "stat",
+    "on": ["player", "commander", "rules"]
+  },
+  {
+    "id": "INNER_POCKET",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "MISSILE_RANGE",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "PROJECTILE_DMG",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "MISSILE_FIRE",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "OUTER_POCKET",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "IN_ZONE",
+    "kind": "stat",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "RANK",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "RANK_TEMP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "TERRAIN_STARS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "MOVE_ONLY",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "ATTACK_ONLY",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "EJECTED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "UNLOAD_ONLY",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "SLR_ABOARD",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "CARGO_COST",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "CARGO_BUILD",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "VS_STARS",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DOUBLE_STRIKE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "NO_REDUCE",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "LUCK_FLIP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "NO_ALLY_PASS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "READY_POWERS",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "POWER_COUNT",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "ENTRENCHED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "MINE",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "ZONE_CHARGE",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "LOOKOUTS",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "DEPLOY_COST",
+    "kind": "stat",
+    "on": ["property"],
+    "keyed": true
+  },
+  {
+    "id": "UPGRADE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DOWNGRADE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "UPGRADABLE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "DOWNGRADABLE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "FIRING_SLOT",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "OWN_DISCOUNT",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "DETECTABLE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CAPTURE_FULL_HP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "BUILD_FULL_HP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "COIN_FLIP",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "DMG_DEALT_TURN",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "HEAL_PER_DMG",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CARGO_OF",
+    "kind": "stat",
+    "on": ["unit"],
+    "keyed": true
+  },
+  {
+    "id": "KEEP_CAPTURE",
+    "kind": "stat",
+    "on": ["property"]
+  },
+  {
+    "id": "FUNDS_FROM_DMG_TAKEN",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "FUNDS_FROM_DMG_DEALT",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "IS_HIDDEN",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "IN_ENEMY_VISION",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "UNSEEN",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "BUILD_PLUS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "GAIN_FUNDS",
+    "kind": "state",
+    "on": ["unit", "property"]
+  },
+  {
+    "id": "TRAP_STRIKE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "STUN_DAMAGE",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "REFLECT_PCT",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "SECONDARY_FIRST",
+    "kind": "stat",
+    "on": ["unit"]
+  }
+]

@@ -1,0 +1,482 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "CARR_d2d_same_type",
+        "bucket": "combat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({att:#@GRD} * {def:#@GRD} + {att:#@WTR} * {def:#@WTR} + {att:#@SKY} * {def:#@SKY} > 0) * {att:owner} * (1 - {IS_COUNTER})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CARR_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "CARR_cop_reanimate_acted",
+            "bucket": "CARR_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "top",
+                "percent": 20,
+                "score": "{d_COST}"
+              }
+            },
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CARR_cop_reanimate_moved",
+            "bucket": "CARR_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "top",
+                "percent": 20,
+                "score": "{d_COST}"
+              }
+            },
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CARR_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "CARR_scop_stun",
+            "bucket": "CARR_scop",
+            "tags": [
+              "co",
+              "scop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "percent": 50
+              }
+            },
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": "1",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOSH",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "JARE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "ZAND",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "ELITE_BASE": "BKBM",
+    "d2d": [
+      {
+        "id": "CARR_d2d_same_type",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "((({att:#@GRD} * {def:#@GRD}) + ({att:#@WTR} * {def:#@WTR}) + ({att:#@SKY} * {def:#@SKY})) > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CARR_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "CARR_cop_reanimate_acted",
+            "bucket": "CARR_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "top",
+                "percent": 20,
+                "score": "{d_COST} * {_HP} / 100"
+              }
+            },
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CARR_cop_reanimate_moved",
+            "bucket": "CARR_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "top",
+                "percent": 20,
+                "score": "{d_COST} * {_HP} / 100"
+              }
+            },
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CARR_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "CARR_scop_stun",
+            "bucket": "CARR_scop",
+            "tags": [
+              "co",
+              "scop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "percent": 50
+              }
+            },
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": 1,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      1
+    ],
+    "synergy": [
+      {
+        "co": "DRAK",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "WALT",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JARE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "faction": "JS",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "KOSH",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "AMYY",
+        "value": 5
+      },
+      {
+        "co": "HACH",
+        "value": 5
+      },
+      {
+        "co": "SONJ",
+        "value": 5
+      },
+      {
+        "co": "NELL",
+        "value": -10
+      },
+      {
+        "co": "FLAK",
+        "value": -10
+      },
+      {
+        "co": "JUGG",
+        "value": -10
+      },
+      {
+        "co": "RACH",
+        "value": -15
+      },
+      {
+        "co": "ZAND",
+        "STARS": 1,
+        "value": 5
+      }
+    ],
+    "medallion": [
+      {
+        "id": "CARR_medallion_exact_type",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{SAME_TYPE}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "CARR_coz_same_type_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ((({att:#@GRD} * {def:#@GRD}) + ({att:#@WTR} * {def:#@WTR}) + ({att:#@SKY} * {def:#@SKY})) > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "CARR_elite_fire",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "({dist:S:*} <= 3)",
+        "valueEffect": "_BURNING",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1127-1152",
+    "notes": [
+      "SCOP paralysis sets the STUNNED unit state on a random half of the enemy units.",
+      "CWT intake 2026-11-19 (reports/intake/CARR.md): 'of the same type' = attacker and defender share one of @GRD, @WTR, @SKY (a unit in two matches either); 'of the exact same type' = the same unit type (SAME_TYPE). Attack lines count on attacks and counterattacks (user: 'attack' covers both). Engine Restart: the top 20% of her units by cost \u00d7 HP / 100 (rounded up) act again; Critical Malfunction: a random 50% of enemy units (rounded up) are stunned. Firebull: when destroyed (shot down or by its own explosion), every tile within 3 catches fire (DEATH_FIRE), any tile. Synergy: the game's extra partners are kept for now (user will review).",
+      "2026-11-20: Firebull's fire uses the general 'when destroyed' bucket: 'Set on fire (all tiles within [0~3] range from this unit when destroyed)' (DEATH_FIRE removed)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Carrie",
+        "title": "Saboteur",
+        "army": "Jade Sun",
+        "bio": "A stubborn young woman from Orange Star. Carries a hot temper.",
+        "hit": "Commando Crisis",
+        "miss": "Bullies",
+        "d2d": "Units receive a firepower boost when attacking an enemy of the same domain (ground, sea or air). (110/100 vs same type)",
+        "CARR_cop": "Engine Restart",
+        "CARR_cop_desc": "Engine performance is put into high gear, allowing her most expensive units to receive orders twice. (20% most expensive reanimation)",
+        "CARR_scop": "Critical Malfunction",
+        "CARR_scop_desc": "Half of opponent's units become paralyzed. (Half enemy units paralyzed)",
+        "quotes": {
+          "power": [
+            "Their weakpoint is exposed, hit it for massive damage!",
+            "This part is connected to the firing mechanism, so when it breaks...",
+            "Mechanical failure in 3, 2, 1...",
+            "Hey! They broke my gamegizmo! Oh, I'm mad now!",
+            "They never bother to check their parts. Big mistake!",
+            "This is nothing compared to level 36!"
+          ],
+          "victory": [
+            "And now, back to Commando Crisis!",
+            "I win, you lose, and your parts suck.",
+            "Looks like I threw a monkey wrench into your plans!"
+          ],
+          "defeat": [
+            "Game over? No continues?!",
+            "Ugh! That boss was so cheap!"
+          ],
+          "swap": [
+            "Time to get to work..",
+            "But I was just about to beat the boss!"
+          ],
+          "tag": {
+            "KOSH": [
+              [
+                "KOSH: Oh, Carrie, you've got such mo-e glasses...",
+                "CARR: Moe A? What in the world...?!"
+              ],
+              [
+                "KOSH: Carrie, you remind me of a mufffin.",
+                "CARR: A muffin? Oh great, now I'm hungry..."
+              ],
+              [
+                "CARR: It's over.. I'm gonna take a bre...zzz...",
+                "KOSH: Oh, thine sleeping green-haired beauty...WHERE'S MY CAMERA?"
+              ],
+              [
+                "CARR: You see, Kosh, sabotage is my forte...",
+                "KOSH: Just please don't sabotage my heart! ;__;"
+              ],
+              [
+                "KOSH: We're cool, because we both utilize... ... Stuff.",
+                "CARR: Stuff? I can work with that."
+              ],
+              [
+                "CARR: It's over.. I'm gonna take a bre...zzz...",
+                "KOSH: Oh, thine sleeping green-haired beauty... ZOMG WHERE'S MY CAMERA?"
+              ],
+              [
+                "CARR: I just don't get it.. How do we work together so well?",
+                "KOSH: Dunno. Can I have your number now? :3"
+              ]
+            ],
+            "JARE": [
+              [
+                "JARE: Hmm.. Mechanical sabotage? Interesting..",
+                "CARR: And you work with computer sabotage! We're a perfect pair."
+              ],
+              [
+                "JARE: That's odd.. There was no security for this computer at all..",
+                "CARR: That's not a computer! That's my gamegizmo! YOU HACKED MY GAMEGIZMO?!"
+              ],
+              [
+                "CARR: C'mon, Jared, you should relax. Let's go out together and grab some lunch.",
+                "JARE: Eh, maybe I should... Wait, like a date? Uh.."
+              ],
+              [
+                "CARR: Well, we won. Now, take a break.. Oh, come on! You're working already?",
+                "JARE: Sorry, Carrie. I have a database to hack."
+              ]
+            ],
+            "ARTE": [
+              [
+                "ARTE: We won! If only Rachel was here to see this..",
+                "CARR: ... Yeah, Rachel..."
+              ],
+              [
+                "ARTE: You know, Carrie, we make a good team.",
+                "CARR: Yeah, we certainly do."
+              ],
+              [
+                "CARR: Artemis, I wanna tell you something..",
+                "ARTE: Hold on, Carrie, I've gotta talk to Rachel.."
+              ]
+            ]
+          }
+        },
+        "elite": "Firebull",
+        "medallion": "Tinkerbell",
+        "pair_DRAK": "Hydration Agents",
+        "pair_WALT": "Cosmology",
+        "pair_JARE": "Atomisation",
+        "pair_KOSH": "Otaku Attack",
+        "pair_ZAND": "Hourglass"
+      }
+    }
+  }
+}

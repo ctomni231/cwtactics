@@ -1,0 +1,624 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "COMMANDER_WARS"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 26,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "MIST"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "FRST"
+   }
+  ],
+  "map": [
+   [0, 1, 2, 1, 0, 0, 0, 0, 0, 1, 0, 0, 1, 2, 2, 1, 0, 0, 1, 0, 0, 3, 0, 1, 2, 2],
+   [1, 4, 2, 2, 1, 0, 3, 0, 1, 2, 1, 0, 0, 0, 3, 0, 0, 1, 2, 1, 0, 0, 1, 2, 2, 2],
+   [2, 2, 2, 2, 2, 1, 0, 1, 2, 2, 2, 1, 0, 1, 0, 0, 1, 2, 2, 2, 1, 0, 1, 2, 2, 2],
+   [0, 0, 5, 6, 6, 6, 0, 1, 2, 2, 1, 0, 1, 2, 1, 0, 1, 2, 2, 2, 1, 0, 1, 2, 2, 2],
+   [0, 0, 2, 7, 1, 0, 0, 1, 2, 2, 1, 0, 1, 2, 2, 0, 1, 2, 2, 2, 1, 0, 1, 2, 2, 2],
+   [2, 2, 2, 2, 1, 0, 0, 1, 1, 1, 0, 1, 2, 2, 2, 1, 0, 1, 2, 2, 1, 0, 1, 2, 2, 2],
+   [2, 4, 2, 2, 2, 1, 0, 0, 0, 0, 1, 1, 2, 6, 2, 1, 0, 0, 1, 1, 0, 0, 2, 2, 2, 2],
+   [1, 2, 7, 2, 1, 0, 0, 1, 0, 1, 2, 6, 2, 6, 2, 2, 1, 0, 0, 0, 0, 6, 6, 6, 6, 2],
+   [0, 1, 2, 1, 0, 0, 1, 1, 0, 1, 2, 6, 2, 6, 2, 2, 1, 0, 1, 2, 2, 2, 6, 2, 6, 2],
+   [0, 0, 0, 0, 0, 1, 2, 2, 1, 0, 2, 6, 6, 6, 2, 1, 0, 1, 2, 2, 2, 2, 6, 6, 6, 2],
+   [0, 0, 3, 0, 0, 1, 2, 1, 0, 0, 1, 0, 2, 6, 2, 1, 0, 1, 2, 2, 2, 2, 2, 6, 2, 2],
+   [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 6, 0, 0, 0, 1, 2, 2, 2, 2, 2, 6, 2, 2]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 2,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "PORT",
+    "x": 13,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 14,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 25,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 24,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "APRT",
+    "x": 2,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 4,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 18,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 9,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "BASE",
+    "x": 24,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 25,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 18,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 25,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "BASE",
+    "x": 0,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "HQTR",
+    "x": 2,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 12,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "BASE",
+    "x": 13,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "BASE",
+    "x": 24,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "BASE",
+    "x": 4,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "HQTR",
+    "x": 25,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "BASE",
+    "x": 10,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "CITY",
+    "x": 14,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "CITY",
+    "x": 15,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "PORT",
+    "x": 2,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "CITY",
+    "x": 12,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "BASE",
+    "x": 23,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 27,
+    "type": "CITY",
+    "x": 25,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 28,
+    "type": "CITY",
+    "x": 7,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 29,
+    "type": "CITY",
+    "x": 14,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 30,
+    "type": "BASE",
+    "x": 20,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 31,
+    "type": "BASE",
+    "x": 6,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 32,
+    "type": "CITY",
+    "x": 19,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 33,
+    "type": "CITY",
+    "x": 22,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 34,
+    "type": "CITY",
+    "x": 25,
+    "y": 11,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MTNK",
+    "x": 14,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "TANK",
+    "x": 2,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "BKBT",
+    "x": 22,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 23,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "ARTY",
+    "x": 1,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "TANK",
+    "x": 3,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "BCTR",
+    "x": 6,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "AAIR",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "INFT",
+    "x": 23,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "MISS",
+    "x": 8,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "TANK",
+    "x": 18,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "BKBT",
+    "x": 22,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "INFT",
+    "x": 23,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "TANK",
+    "x": 9,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "MISS",
+    "x": 13,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "ARTY",
+    "x": 18,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "INFT",
+    "x": 23,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "BCRT",
+    "x": 25,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "ARTY",
+    "x": 1,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "ATNK",
+    "x": 3,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "GNBT",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "BCRT",
+    "x": 22,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "AAIR",
+    "x": 23,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "ACRT",
+    "x": 24,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "MISS",
+    "x": 2,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "BCTR",
+    "x": 6,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "ARTY",
+    "x": 12,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 27,
+    "type": "ARTY",
+    "x": 14,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 28,
+    "type": "BCRT",
+    "x": 22,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 29,
+    "type": "AAIR",
+    "x": 23,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 30,
+    "type": "ACRT",
+    "x": 24,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 31,
+    "type": "CRUS",
+    "x": 0,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 32,
+    "type": "ARTY",
+    "x": 3,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 33,
+    "type": "MISS",
+    "x": 12,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 34,
+    "type": "TANK",
+    "x": 10,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 35,
+    "type": "TANK",
+    "x": 14,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 36,
+    "type": "ACAR",
+    "x": 4,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 37,
+    "type": "SEAP",
+    "x": 4,
+    "y": 9,
+    "owner": 1,
+    "LOAD": 36
+   },
+   {
+    "id": 38,
+    "type": "GNBT",
+    "x": 13,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 39,
+    "type": "RCKT",
+    "x": 12,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 40,
+    "type": "TANK",
+    "x": 21,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 41,
+    "type": "GNBT",
+    "x": 0,
+    "y": 11,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Konall"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Day at the Beach\" (commander_wars.camp/dayAtTheBeach.map).",
+   "31 × Desert (DESERT) -> PLIN",
+   "4 × Lake (LAKE) -> SEAS",
+   "1 × Heavy Hovercraft (HEAVY_HOVERCRAFT) -> BCRT",
+   "5 × Amphibious Factory (AMPHIBIOUSFACTORY) -> BASE",
+   "2 × Hovercraft (HOVERCRAFT) -> BCRT",
+   "2 × Hover Anti-Air (HOVERFLAK) -> AAIR",
+   "1 × Frigate (FRIGATE) -> CRUS",
+   "COs (dropped): CO_AMY, CO_SMITAN"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Day at the Beach",
+    "description": "Drake is confident he can control the area through naval power. But can Amy's tech turn the tides and liberate the Inkblot Isles?"
+   }
+  }
+ }
+}

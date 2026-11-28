@@ -1,0 +1,405 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "AB",
+    "d2d": [
+      {
+        "id": "AINN_d2d_counter_preview",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "attrtext": "Show counterattacks (this player)"
+      },
+      {
+        "id": "AINN_d2d_no_counter_luck",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "attrtext": "No luck (enemy units in combat on counterattacks), {0} priority",
+        "attrarr": [
+          10
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "id": "AINN_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "AINN_cop_reanimate",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "attrtext": "Movement reanimation (owned units)"
+          },
+          {
+            "id": "AINN_cop_mist",
+            "tags": [
+              "co",
+              "cop",
+              "fog"
+            ],
+            "attrtext": "Mist of war (all players)"
+          },
+          {
+            "id": "AINN_cop_vision",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "attrtext": "-{0} vision (enemy units)",
+            "attrarr": [
+              1
+            ]
+          },
+          {
+            "id": "AINN_cop_vision_min",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "attrtext": "Set minimum vision to {0} (enemy units)",
+            "attrarr": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "AINN_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "AINN_scop_reanimate",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "attrtext": "Movement reanimation (owned units)"
+          },
+          {
+            "id": "AINN_scop_mist",
+            "tags": [
+              "co",
+              "scop",
+              "fog"
+            ],
+            "attrtext": "Mist of war (all players)"
+          },
+          {
+            "id": "AINN_scop_vision",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "attrtext": "-{0} vision (enemy units)",
+            "attrarr": [
+              2
+            ]
+          },
+          {
+            "id": "AINN_scop_no_ally_pass",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "attrtext": "Allied units block movement (enemy units)"
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "GRAV",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "SABA",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ZAND",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "AB",
+    "ELITE_BASE": "STLH",
+    "d2d": [
+      {
+        "id": "AINN_d2d_counter_preview",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "attrtext": "Show counterattacks (this player)"
+      },
+      {
+        "id": "AINN_d2d_no_counter_luck",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "attrtext": "No luck (enemy units in combat on counterattacks), {0} priority",
+        "attrarr": [
+          10
+        ]
+      }
+    ],
+    "powers": [
+      {
+        "id": "AINN_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "AINN_cop_reanimate",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "attrtext": "Movement reanimation (owned units)"
+          },
+          {
+            "id": "AINN_cop_mist",
+            "tags": [
+              "co",
+              "cop",
+              "fog"
+            ],
+            "attrtext": "Mist of war (all players)"
+          },
+          {
+            "id": "AINN_cop_vision",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "attrtext": "-{0} vision (enemy units)",
+            "attrarr": [
+              1
+            ]
+          },
+          {
+            "id": "AINN_cop_vision_min",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "attrtext": "Set minimum vision to {0} (enemy units)",
+            "attrarr": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "AINN_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "AINN_scop_reanimate",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "attrtext": "Movement reanimation (owned units)"
+          },
+          {
+            "id": "AINN_scop_mist",
+            "tags": [
+              "co",
+              "scop",
+              "fog"
+            ],
+            "attrtext": "Mist of war (all players)"
+          },
+          {
+            "id": "AINN_scop_vision",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "attrtext": "-{0} vision (enemy units)",
+            "attrarr": [
+              2
+            ]
+          },
+          {
+            "id": "AINN_scop_no_ally_pass",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "attrtext": "Allied units block movement (enemy units)"
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      2
+    ],
+    "synergy": [
+      {
+        "co": "GRAV",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "SABA",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "ZAND",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "KOSH",
+        "value": 5
+      },
+      {
+        "co": "THAN",
+        "value": -10
+      },
+      {
+        "co": "LEVE",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "VARL",
+        "value": -30
+      }
+    ],
+    "coz": [
+      {
+        "id": "AINN_coz_1",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "attrtext": "+{0} terrain star (owned veteran+ units)",
+        "attrarr": [
+          1
+        ]
+      }
+    ],
+    "medallion": [
+      {
+        "id": "AINN_medallion_1",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "attrtext": "{0}x terrain stars [rounded up] (enemy units)",
+        "attrarr": [
+          "0.5"
+        ]
+      }
+    ],
+    "elite": [
+      {
+        "id": "AINN_elite_1",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "attrtext": "{0}x vision range (this unit)",
+        "attrarr": [
+          2
+        ]
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1273-1298",
+    "notes": [
+      "D2D 'Counter %' = SHOW_PREVIEW[E] 2 for Ain (his previews against enemy units also show the counter damage).",
+      "D2D 'no luck enemy counters' (user ruling 2026-11): enemy units' counterattacks only, LUCK set 0 in the combat bucket while IS_COUNTER.",
+      "Movement reanimation (user ruling 2026-11): units that had already acted may move again, then only Wait (MOVE_ONLY); units that hadn't acted keep their normal move and action. The phrase gives _move_only, _moved and _acted actions.",
+      "Mist of War covers every player, Ain included (user ruling 2026-11): FOG at least 2 (Light Mist of War) for the power's day.",
+      "COP -1 vision has a minimum of 1 (set minimum vision); SCOP -2 vision has none (user ruling 2026-11).",
+      "SCOP 'no ally pass' = NO_ALLY_PASS 1 on enemy units: they can't move through their own or their teammates' units (they may still end on one to Load or Join).",
+      "CWT terrain stars (user ruling 2026-11): TERRAIN_STARS per unit, by default its tile's DEF; the damage formula and the battle view read it. COZ +1 for owned veteran+ units; Medallion halves enemy units' stars, rounded up."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Ain",
+        "title": "Guerilla Philosopher",
+        "army": "Amber Blaze Idealist",
+        "bio": "A serious and determined individual who is always aware of himself and his surroundings. Often sees things through a philosophical standpoint.",
+        "hit": "Laughter and hope",
+        "miss": "Machiavelli",
+        "d2d": "Ain receives damage estimations from counterattacks. With this, he's able to keep enemy retaliation to a minimum. (Counter %, no luck enemy counters)",
+        "AINN_cop": "Diversionary Tactics",
+        "AINN_scop": "Ace of Swords",
+        "quotes": {
+          "power": [
+            "All warfare is based on deception. And there's no deceiving me.",
+            "I gaze into the abyss and see nothing that frightens me!",
+            "True power is the ability to lead your men to triumph.",
+            "It seems you've overlooked a fatal flaw.",
+            "You may have power, but you lack the ability to control it.",
+            "If you cannot fight for a true purpose, then it is best to surrender now."
+          ],
+          "victory": [
+            "No battle is hopeless whilst I still stand.",
+            "I know myself and I know you. I fear not a hundred more battles.",
+            "I still have hope. That is enough."
+          ],
+          "defeat": [
+            "Pull back! Remaining here would be an exercise in futility!",
+            "The odds are insurmountable! We must retreat!"
+          ],
+          "swap": [
+            "The enemy's revealed enough to be of use to me.",
+            "This is no lost cause."
+          ]
+        },
+        "elite": "Plato Storm",
+        "medallion": "Socrates Slam",
+        "pair_GRAV": "Jenseits von Gut und Böse",
+        "pair_SABA": "High Visionary",
+        "pair_ZAND": "Winds of War"
+      }
+    }
+  }
+}

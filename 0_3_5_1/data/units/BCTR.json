@@ -1,0 +1,81 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["BCTR", "@SKY", "@DIR", "@ARL", "@CTR"],
+    "HP": 100,
+    "STAR_VALUE": 60,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 9000,
+      "at": "@SKY"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 3],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 2,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "ROKT",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 6
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 75],
+        "MECH": [-1, 65],
+        "BIKE": [-1, 65],
+        "AAIR": [25, 8],
+        "TANK": [70, 8],
+        "ARTY": [65, 25],
+        "BCTR": [-1, 65],
+        "MDTK": [55, 5],
+        "NTNK": [35, 1],
+        "WTNK": [25, 1],
+        "RCKT": [75, 35],
+        "RECN": [75, 35],
+        "FTNK": [75, 30],
+        "ATNK": [20, 1],
+        "MISS": [75, 35],
+        "PRNR": [70, 8],
+        "GNBT": [85],
+        "SUBM": [25],
+        "CRUS": [55],
+        "ACAR": [25],
+        "DSYR": [25],
+        "BSHP": [25],
+        "APCR": [70, 30],
+        "TCTR": [-1, 85],
+        "BKBT": [85],
+        "LNDR": [25],
+        "OOZM": [25, 20],
+        "SRNR": [70, 8]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "B-Copter"
+      }
+    }
+  }
+}

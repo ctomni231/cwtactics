@@ -1,0 +1,422 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "AW2",
+   "BLUE_MOON"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 18,
+  "height": 20,
+  "typemap": [
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 2, 2, 1, 2, 1, 3, 1, 2, 1, 1, 2, 2, 2, 1, 1],
+   [0, 1, 2, 2, 1, 2, 2, 2, 3, 2, 2, 2, 2, 1, 2, 1, 1, 1],
+   [1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 2, 2, 2, 2, 2, 1, 1, 1],
+   [2, 2, 0, 0, 1, 1, 0, 3, 3, 3, 0, 0, 0, 2, 0, 2, 2, 1],
+   [0, 2, 2, 1, 1, 1, 2, 3, 3, 3, 2, 0, 1, 1, 2, 1, 1, 1],
+   [0, 0, 2, 2, 1, 1, 2, 3, 3, 3, 2, 2, 1, 1, 1, 1, 1, 2],
+   [2, 0, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1],
+   [2, 2, 0, 1, 1, 1, 2, 2, 1, 1, 2, 1, 1, 1, 1, 1, 2, 2],
+   [4, 4, 2, 2, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 2, 2, 2],
+   [2, 4, 4, 1, 1, 4, 1, 1, 4, 1, 1, 1, 4, 4, 1, 4, 4, 4],
+   [2, 0, 1, 1, 1, 2, 2, 1, 2, 2, 1, 2, 1, 1, 2, 1, 2, 2],
+   [0, 0, 1, 1, 1, 2, 1, 2, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1],
+   [0, 1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 2, 2, 2, 1, 1, 1, 1],
+   [0, 1, 1, 2, 1, 1, 2, 2, 2, 2, 2, 1, 2, 2, 2, 1, 2, 0],
+   [1, 2, 2, 1, 1, 2, 2, 1, 2, 2, 2, 2, 2, 2, 1, 2, 0, 0],
+   [1, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 4, 4, 4, 4],
+   [1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2, 2, 1],
+   [2, 2, 2, 2, 2, 2, 4, 4, 2, 4, 4, 2, 2, 2, 4, 1, 2, 2],
+   [1, 2, 1, 2, 2, 2, 4, 2, 2, 2, 4, 2, 2, 1, 4, 2, 2, 0],
+   [4, 4, 4, 4, 2, 4, 2, 4, 2, 4, 2, 4, 2, 4, 4, 1, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 6,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 10,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 5,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 11,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 6,
+    "y": 4,
+    "owner": 2
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 10,
+    "y": 4,
+    "owner": 2
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 6,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 10,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 0,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 2,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 10,
+    "type": "APRT",
+    "x": 17,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "APRT",
+    "x": 0,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 9,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 17,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 7,
+    "y": 12,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 1,
+    "y": 15,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 2,
+    "y": 15,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 13,
+    "y": 16,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "BASE",
+    "x": 5,
+    "y": 17,
+    "owner": -1
+   },
+   {
+    "id": 19,
+    "type": "BASE",
+    "x": 8,
+    "y": 17,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "BASE",
+    "x": 11,
+    "y": 17,
+    "owner": -1
+   },
+   {
+    "id": 21,
+    "type": "CITY",
+    "x": 7,
+    "y": 18,
+    "owner": -1
+   },
+   {
+    "id": 22,
+    "type": "CITY",
+    "x": 9,
+    "y": 18,
+    "owner": -1
+   },
+   {
+    "id": 23,
+    "type": "CITY",
+    "x": 4,
+    "y": 19,
+    "owner": -1
+   },
+   {
+    "id": 24,
+    "type": "BASE",
+    "x": 6,
+    "y": 19,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "HQTR",
+    "x": 8,
+    "y": 19,
+    "owner": 0
+   },
+   {
+    "id": 26,
+    "type": "BASE",
+    "x": 10,
+    "y": 19,
+    "owner": 0
+   },
+   {
+    "id": 27,
+    "type": "CITY",
+    "x": 12,
+    "y": 19,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MECH",
+    "x": 0,
+    "y": 16,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 1,
+    "y": 16,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "MECH",
+    "x": 2,
+    "y": 16,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "APCR",
+    "x": 2,
+    "y": 17,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 1,
+    "y": 17,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "AAIR",
+    "x": 0,
+    "y": 17,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "AAIR",
+    "x": 2,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "RCKT",
+    "x": 1,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "ARTY",
+    "x": 0,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "MDTK",
+    "x": 1,
+    "y": 19,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "TANK",
+    "x": 16,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 11,
+    "type": "AAIR",
+    "x": 17,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 12,
+    "type": "BCTR",
+    "x": 3,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 13,
+    "type": "BCTR",
+    "x": 1,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 14,
+    "type": "BCTR",
+    "x": 2,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 15,
+    "type": "ARTY",
+    "x": 1,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 16,
+    "type": "ARTY",
+    "x": 17,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 17,
+    "type": "NTNK",
+    "x": 5,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 18,
+    "type": "RECN",
+    "x": 17,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 19,
+    "type": "AAIR",
+    "x": 8,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 20,
+    "type": "RECN",
+    "x": 9,
+    "y": 9,
+    "owner": 2
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars 2 map \"Factoryblues (Hard Campaign)\".",
+   "1 × Pipeseam -> PIPE (not in CWT yet)",
+   "10 × Black Hole invention tile -> PIPE (not in CWT yet)",
+   "1 × Black Factory -> PIPE (not in CWT yet)",
+   "3 × Missile Silo -> PLIN (not in CWT yet)",
+   "Original colours: Orange Star, Blue Moon, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Factoryblues (Hard Campaign)"
+   }
+  }
+ }
+}

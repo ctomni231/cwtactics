@@ -1,0 +1,26 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": [
+      "FLRE"
+    ],
+    "scope": "unit",
+    "order": 21,
+    "enabled": "(1 - {src:_ACTED}) * {src:_STATIONARY}",
+    "target": {
+      "kind": "tile",
+      "area": "in_range(src)"
+    },
+    "buckets": [
+      "flare"
+    ],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Lob"
+      }
+    }
+  }
+}

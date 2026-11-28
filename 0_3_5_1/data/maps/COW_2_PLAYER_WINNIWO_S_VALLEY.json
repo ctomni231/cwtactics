@@ -1,0 +1,182 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "2_PLAYER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 5,
+  "height": 17,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "BRDG"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0],
+   [0, 1, 2, 1, 0],
+   [0, 3, 2, 3, 0],
+   [4, 3, 2, 3, 4],
+   [3, 3, 2, 3, 3],
+   [3, 0, 2, 0, 3],
+   [3, 5, 2, 5, 3],
+   [3, 3, 2, 3, 3],
+   [4, 6, 7, 6, 4],
+   [3, 3, 2, 3, 3],
+   [3, 5, 2, 5, 3],
+   [3, 0, 2, 0, 3],
+   [3, 3, 2, 3, 3],
+   [4, 3, 2, 3, 4],
+   [0, 3, 2, 3, 0],
+   [0, 1, 2, 1, 0],
+   [0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 0,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 1,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 2,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 3,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 4,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 0,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 4,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 0,
+    "y": 15,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 4,
+    "y": 15,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 0,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 1,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "HQTR",
+    "x": 2,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 3,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "BASE",
+    "x": 4,
+    "y": 16,
+    "owner": 0
+   }
+  ],
+  "units": []
+ },
+ "meta": {
+  "auth": [
+   "Everglass"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Winniwo's Valley\" (2_player/Winniwo's Valley.map).",
+   "18 × Desert (DESERT) -> PLIN",
+   "12 × Desert Rock (DESERT_ROCK) -> MNTN",
+   "10 × Desert Path (DESERT_PATH) -> ROAD",
+   "4 × Desert Wasteland (DESERT_WASTELAND) -> WTLD"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Winniwo's Valley",
+    "description": "A tug of war battle in between sandy corridors."
+   }
+  }
+ }
+}

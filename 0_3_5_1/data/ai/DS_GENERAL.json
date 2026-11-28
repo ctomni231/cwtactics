@@ -1,0 +1,16 @@
+{
+  "CWT": {
+    "type": "ai",
+    "weights": {
+      "kill": 0,
+      "counter": 60,
+      "threat": 40
+    }
+  },
+  "meta": {
+    "notes": [
+      "Dual Strike, General style (cwt-ai-mimic-awds): doesn't go for low-HP finishes (kill 0), easily baited (counter 60, threat 40).",
+      "An AI style preset (docs/29-ai.md#ai-styles): only the weights it changes from data/ai/weights.json; played by CWT's planner."
+    ]
+  }
+}

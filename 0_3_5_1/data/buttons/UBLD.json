@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["UBLD"],
+    "scope": "unit",
+    "order": 47,
+    "enabled": "(1 - {src:_ACTED})",
+    "target": {
+      "kind": "unitType"
+    },
+    "buckets": ["unitBuilt"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Build"
+      }
+    }
+  }
+}

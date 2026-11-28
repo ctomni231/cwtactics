@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["CANC"],
+    "scope": "unit",
+    "order": 90,
+    "enabled": "(1 - {src:_ACTED}) * (({src:_MOVED} + {src:_EJECTED}) > 0)",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": [],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cancel"
+      }
+    }
+  }
+}

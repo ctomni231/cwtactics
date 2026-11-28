@@ -1,0 +1,45 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["RSEA", "@H2O"],
+    "DEF": 2,
+    "STEP": -1,
+    "LEVEL": 10,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#204890",
+    "hide": [],
+    "COST": {
+      "@INF": -1,
+      "@MEC": -1,
+      "@THR": -1,
+      "@TIR": -1,
+      "@BIK": -1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": 2,
+      "@SEA": 2,
+      "@PIP": -1,
+      "@HVR": 2,
+      "@OOZ": -1
+    },
+    "actions": [],
+    "art": {
+      "color": "204890",
+      "letter": "S",
+      "connects": ["S"]
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Rough Sea"
+      }
+    }
+  }
+}

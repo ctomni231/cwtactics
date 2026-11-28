@@ -1,0 +1,24 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["FIRE"],
+    "scope": "unit",
+    "order": 20,
+    "enabled": "(1 - {src:_ACTED}) * ({count:E:*:in_range(src)} > 0)",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "E",
+      "area": "in_range(src)",
+      "level": "normal"
+    },
+    "buckets": ["preCombat", "combat", "applyDamage", "postCombat"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Fire"
+      }
+    }
+  }
+}

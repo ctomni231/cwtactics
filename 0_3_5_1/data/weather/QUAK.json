@@ -1,0 +1,84 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": [
+      "QUAK",
+      "weather",
+      "RANDOM_WEATHER_IF_ALLOWED"
+    ],
+    "light": [
+      {
+        "id": "QUAK_no_income_build",
+        "bucket": "stat",
+        "tags": [
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "duration": -1,
+        "priority": 50,
+        "disable": {
+          "tags": [
+            "income",
+            "build"
+          ]
+        }
+      },
+      {
+        "id": "QUAK_no_build",
+        "bucket": "stat",
+        "tags": [
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "valueEffect": "_NO_BUILD",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "heavy": [
+      {
+        "id": "QUAK_no_income_build_heavy",
+        "bucket": "stat",
+        "tags": [
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "duration": -1,
+        "priority": 50,
+        "disable": {
+          "tags": [
+            "income",
+            "build"
+          ]
+        }
+      },
+      {
+        "id": "QUAK_no_build_heavy",
+        "bucket": "stat",
+        "tags": [
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "valueEffect": "_NO_BUILD",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "immune": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Earthquake"
+      }
+    }
+  }
+}

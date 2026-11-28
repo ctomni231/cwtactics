@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["REPR"],
+    "scope": "unit",
+    "order": 47,
+    "enabled": "(1 - {src:_ACTED}) * {src:#REPR} * ({count:O:*:near(src,1)} > 0)",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "O",
+      "area": "near(src,1)"
+    },
+    "buckets": ["repair"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Repair"
+      }
+    }
+  }
+}

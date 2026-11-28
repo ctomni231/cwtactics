@@ -1,0 +1,16 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["CLEAR", "weather"],
+    "light": [],
+    "heavy": [],
+    "immune": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Clear"
+      }
+    }
+  }
+}

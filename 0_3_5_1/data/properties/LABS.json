@@ -1,0 +1,43 @@
+{
+  "CWT": {
+    "type": "property",
+    "mod": [],
+    "tags": ["LABS", "@PROP"],
+    "DEF": 3,
+    "STEP": 1,
+    "VISION": [0, 0],
+    "VISION_TYPE": 0,
+    "COST": {
+      "@INF": 1,
+      "@MEC": 1,
+      "@THR": 1,
+      "@TIR": 1,
+      "@BIK": 1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@HVR": 1,
+      "@OOZ": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1
+    },
+    "CAPTURE": 20,
+    "INCOME": 1000,
+    "REPAIR": 20,
+    "repairs": ["@GRD"],
+    "build": ["reserve"],
+    "actions": ["capture_reset", "income", "repair", "resupply"]
+  },
+  "meta": {
+    "auth": ["Nintendo"],
+    "notes": ["DEF, INCOME, CAPTURE, REPAIR and COST are Advance Wars defaults (docs/19-properties.md)."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Lab"
+      }
+    }
+  }
+}

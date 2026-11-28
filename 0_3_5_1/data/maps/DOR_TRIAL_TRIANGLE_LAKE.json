@@ -1,0 +1,241 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 1, 0, 0, 0, 0, 0, 0, 2, 0],
+   [0, 3, 0, 0, 0, 0, 4, 4, 2, 0],
+   [1, 0, 0, 0, 1, 4, 4, 4, 2, 1],
+   [0, 0, 0, 0, 4, 4, 4, 4, 2, 1],
+   [0, 5, 5, 4, 4, 4, 4, 4, 2, 1],
+   [0, 0, 3, 4, 4, 0, 1, 0, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+   [0, 2, 0, 5, 1, 5, 0, 0, 0, 0],
+   [0, 2, 0, 0, 5, 5, 5, 3, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 7,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "HQTR",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 5,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 2,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "HQTR",
+    "x": 0,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 2,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 9,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "BASE",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 0,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 3,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "RECN",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "WTNK",
+    "x": 0,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "INFT",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "INFT",
+    "x": 8,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "ARTY",
+    "x": 7,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "ACAR",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "ATNK",
+    "x": 7,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "ARTY",
+    "x": 8,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "WTNK",
+    "x": 6,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "MECH",
+    "x": 6,
+    "y": 1,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 29,
+   "days": {
+    "gold": 9,
+    "silver": 11,
+    "bronze": 13,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": []
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Triangle Lake\" (Trial #29, file TR28.map).",
+   "P1: (none)",
+   "P2: (none)",
+   "CO names are the European ones the ROM uses",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Triangle Lake",
+    "description": "Days of Ruin Trial #29. COs: P1 (none), P2 (none)."
+   }
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      { "id": "CONR_d2d_no_pos_luck", "bucket": "stat", "tags": ["co", "d2d", "luck"],
+        "valueOwner": "O", "targetType": "unit",
+        "valueEffect": "+POS_LUCK", "operation": "force", "amount": "0", "duration": -1, "priority": 50 },
+      { "id": "CONR_d2d_no_neg_luck", "bucket": "stat", "tags": ["co", "d2d", "luck"],
+        "valueOwner": "O", "targetType": "unit",
+        "valueEffect": "+NEG_LUCK", "operation": "force", "amount": "0", "duration": -1, "priority": 50 },
+      { "id": "CONR_d2d_fixed_bonus", "bucket": "applyDamage", "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O", "targetType": "unit",
+        "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" },
+        "valueEffect": "_DMG", "operation": "add", "amount": "({att:_HP} / 10 |^) / 2", "duration": -1, "priority": 50 },
+      { "id": "CONR_d2d_vision_bonus", "bucket": "applyDamage", "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O", "targetType": "unit",
+        "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" },
+        "valueEffect": "_DMG", "operation": "add", "amount": "1 * {count:A:*:in_vision}", "duration": -1, "priority": 50 },
+      { "id": "CONR_d2d_weak_counters", "bucket": "stat", "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O", "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT", "operation": "add", "amount": "-10", "duration": -1, "priority": 50 }
+    ],
+    "powers": [
+      { "id": "CONR_cop", "kind": "cop", "STARS": 3, "actions": [
+        { "id": "CONR_cop_vision", "bucket": "stat", "tags": ["co", "cop", "vision"],
+          "valueOwner": "O", "targetType": "unit",
+          "valueEffect": "_VISION_OUT", "operation": "add", "amount": "1", "duration": 1, "priority": 50 },
+        { "id": "CONR_cop_vision_bonus", "bucket": "applyDamage", "tags": ["co", "cop", "attack"],
+          "valueOwner": "O", "targetType": "unit",
+          "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" },
+          "valueEffect": "_DMG", "operation": "add", "amount": "5 * {count:A:*:in_vision}", "duration": 1, "priority": 50 }
+      ] },
+      { "id": "CONR_scop", "kind": "scop", "STARS": 7, "actions": [
+        { "id": "CONR_scop_luck", "bucket": "stat", "tags": ["co", "scop", "luck"],
+          "valueOwner": "O", "targetType": "unit",
+          "valueEffect": "+POS_LUCK", "operation": "force", "amount": "8 * {count:E:*} + {_LUCK_CARRY}", "duration": 1, "priority": 60 },
+        { "id": "CONR_scop_luck_carry", "bucket": "postCombat", "tags": ["co", "scop", "luck"],
+          "valueOwner": "O", "targetType": "unit",
+          "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" },
+          "valueEffect": "_LUCK_CARRY", "operation": "set", "amount": "({DMG} - {DMG_DEALT}) ^^ 0", "duration": 1, "priority": 50 },
+        { "id": "CONR_scop_vision_bonus", "bucket": "applyDamage", "tags": ["co", "scop", "attack"],
+          "valueOwner": "O", "targetType": "unit",
+          "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" },
+          "valueEffect": "_DMG", "operation": "add", "amount": "2 * {count:A:*:in_vision}", "duration": 1, "priority": 50 }
+      ] }
+    ],
+    "synergy": [
+      {
+        "co": "PETE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "MISS",
+    "d2d": [
+      {
+        "id": "CONR_d2d_no_pos_luck",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "luck"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "force",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CONR_d2d_no_neg_luck",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "luck"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "force",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CONR_d2d_fixed_bonus",
+        "bucket": "applyDamage",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_DMG",
+        "operation": "add",
+        "amount": "({tgt:_ID} = {att:_ID}) * (1 - {IS_COUNTER}) * ({att:_HP} / 10 |^) * 0.5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CONR_d2d_vision_bonus",
+        "bucket": "applyDamage",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_DMG",
+        "operation": "add",
+        "amount": "({tgt:_ID} = {att:_ID}) * (1 - {IS_COUNTER}) * {count:O:*:sees(def)} * 0.1 * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CONR_d2d_weak_counters",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CONR_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "CONR_cop_vision",
+            "bucket": "stat",
+            "tags": ["co", "cop", "vision"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CONR_cop_vision_bonus",
+            "bucket": "applyDamage",
+            "tags": ["co", "cop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_DMG",
+            "operation": "add",
+            "amount": "({tgt:_ID} = {att:_ID}) * (1 - {IS_COUNTER}) * {count:O:*:sees(def)} * 0.4 * 10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CONR_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "CONR_scop_luck",
+            "bucket": "stat",
+            "tags": ["co", "scop", "luck"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "force",
+            "amount": "{count:E:*} * 8",
+            "duration": 1,
+            "priority": 60
+          },
+          {
+            "id": "CONR_scop_vision_bonus",
+            "bucket": "applyDamage",
+            "tags": ["co", "scop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_DMG",
+            "operation": "add",
+            "amount": "({tgt:_ID} = {att:_ID}) * (1 - {IS_COUNTER}) * {count:O:*:sees(def)} * 0.2 * 10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CONR_scop_overkill",
+            "bucket": "applyDamage",
+            "tags": ["co", "scop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_DMG",
+            "operation": "add",
+            "amount": "({tgt:_ID} = {att:_ID}) * (1 - {IS_COUNTER}) * {plr:_OVERKILL} * 0.1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [0, 0],
+    "synergy": [
+      {
+        "co": "PETE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "HAWK",
+        "value": -10
+      },
+      {
+        "co": "FALC",
+        "value": -10
+      },
+      {
+        "co": "SKYE",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 10
+      }
+    ],
+    "medallion": [
+      {
+        "id": "CONR_medallion_vision",
+        "bucket": "stat",
+        "tags": ["co", "medallion", "vision"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "CONR_coz_thorns",
+        "bucket": "stat",
+        "tags": ["co", "coz"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_THORNS",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "CONR_elite_vision",
+        "bucket": "stat",
+        "tags": ["co", "leader", "vision"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "set",
+        "amount": "{_VISION_OUT} * 2",
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 677-704",
+    "notes": ["'Exact damage estimations' read as no random luck: positive and negative luck max forced to 0 (force also overrides the CWT default +10 luck).", "'HP/2 extra dmg' read as a fixed bonus of displayed HP / 2 damage points (5 at full HP, like average luck); an alternative reading is that it describes the weak counters.", "'Weak counters' has no number; COUNTER_PCT -10 is a placeholder (COUNTER_PCT treated as a percent value with default 100).", "'0.1 dmg per unit' read as 0.1 displayed HP = 1 true damage point per unit; units counted are all units (any owner) in Conrad's vision via {count:A:*:in_vision}.", "COP 'additional .5' added on top of the D2D 0.1 (+5 per unit); SCOP '+0.3' read as a total including the D2D, so +2 per unit.", "SCOP '+8%L per enemy unit' counts all enemy units on the map; force on max luck resets the min part to Default, so luck still rolls 0..max unless min is also raised.", "Luck carry-over: excess damage beyond the defender's remaining HP (DMG - DMG_DEALT) is stored in LUCK_CARRY and added to the next attack's luck; 'effectiveness drops as more orders are issued' is only covered through the falling enemy count.", "CWT intake 2026-11-20 (reports/intake/CONR.md): 'Luck disabled' forces luck and bad luck to 0. '[0.5 * remaining HP / 100] HP damage' = +0.5 HP at full HP, scaled by his attacker's displayed HP, on his own attacks only (not counterattacks). '+0.1 HP damage per owned unit vision covering defending enemy unit' counts his units whose own vision reaches the defender ({count:O:*:sees(def)}), on his attacks only; COP 0.4 and SCOP 0.2 are extra lines on top. '-20% counterattacks' is counterattack damage.", "COZ: Thorns 5 HP damage: an enemy that attacks one of his veterans in the [0~0] zone (not a counterattack) takes 5 HP after the fight if both survive, never below 0.1 HP (THORNS). SCOP: luck forced to 8 per living enemy unit (60 priority, over the D2D luck disable); +0.1 HP damage per HP of overkill from his player's previous attack (OVERKILL, kept per player, carried across turns). Replaces LUCK_CARRY. Medallion +2 vision; Sightline 2x vision. Synergy: the game-only Sonja entry is kept."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Conrad",
+        "title": "Target Locked",
+        "army": "Green Earth Army",
+        "bio": "A damage analyst from Green Earth who favors precision. Highly intelligent but inexperienced.",
+        "hit": "Techno",
+        "miss": "Blackouts",
+        "d2d": "Damage estimations show exact damage to be dealt. Firepower increases as more units are within vision range. Weak counters. (HP/2 extra dmg, +0.1 dmg per unit within vision)",
+        "CONR_cop": "Calculated Strike",
+        "CONR_cop_desc": "Unit vision is extended. Firepower rises even higher as more units are within vision range. (+1V, additional .5 dmg per unit in vision)",
+        "CONR_scop": "Precision Assault",
+        "CONR_scop_desc": "Firepower is greatly increased, however effectiveness drops as more orders are issued. (+8%L per enemy unit, excess L is used for next attack, +0.3 dmg per unit in vision)",
+        "quotes": {
+          "power": ["You might be more experienced, but that doesn't mean I can't teach you a thing or two!", "I won't go down that easily! This battle isn't even close to finished!", "The chances of you pulling through are pretty slim. Believe me, I would know!", "My attack plan is perfect! Even I can't mess it up!", "Your strategy doesn't add up. Mine practically multiplies!", "Don't make me angry! ...It makes me screw up my numbers."],
+          "victory": ["Solid tactics get solid results!", "That was easier than I expected. Were my numbers off?", "Either I'm getting better, or you guys are getting worse!"],
+          "defeat": ["What? I didn't see that.", "How could you hide from me?"],
+          "swap": ["Hey, hold on! I still need to make some calculations!", "The real test starts now!"]
+        },
+        "elite": "Sightline",
+        "medallion": "Overflow Assault",
+        "pair_PETE": "Show of Skill",
+        "pair_SONJ": "Master Plan"
+      }
+    }
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "SPEC_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SPEC_d2d_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SPEC_d2d_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SPEC_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SPEC_cop_damaged",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_HP} <= 90",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SPEC_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "SPEC_scop_hidden",
+            "bucket": "SPEC_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "HIDDEN"
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "BCTR",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "SPEC_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SPEC_d2d_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SPEC_d2d_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SPEC_d2d_boarding",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": "{count:O:*} * -1",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SPEC_medallion_ally_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "T",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({count:O:*} + {count:F:*}) * 1",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SPEC_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "T",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (({tgt:_HP} / 10 |^) < 10)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SPEC_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SPEC_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SPEC_cop_damaged",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({tgt:_HP} / 10 |^) < 10)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SPEC_cop_ally_damaged",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "T",
+            "targetType": "unit",
+            "condition": "(({tgt:_HP} / 10 |^) < 10)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SPEC_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "SPEC_scop_hidden",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_CLOAK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "FLAK",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2622-2636",
+    "notes": [
+      "'Less than 10 HP' read as displayed HP < 10 (true HP <= 90).",
+      "'Hidden' uses invented unit tag HIDDEN (shown only to adjacent enemies).",
+      "Source typo 'Assualt' kept in the power name.",
+      "2026-11-25 user review (reports/intake/SPEC.md): faction Black Hole (BH), zone [0~3], COP named Team Assault (was the typo 'Team Assualt'). D2D: -1% boarding cost per owned unit, written '(this player)' (a player variable; the paste's '(owned units)' reads but targets units, where it does nothing); the other D2D lines stay. Medallion Team Tactics: +1% attack per allied unit on the map for every allied unit (allied = owned + teammate, literally). COZ: +20% defense for allied veteran+ units under 10 HP. COP: SPEC_cop_damaged (+50% for his units under 10 HP) is now +30% (owned units < 10 HP, same key) plus +20% (allied units < 10 HP, SPEC_cop_ally_damaged): his own damaged units get both, +50% as before (user: intended); teammates' get +20%. SCOP: 'Hidden (owned units)' (_CLOAK 1, until his next turn) replaces the HIDDEN tag line (same key; a power's stat lasts until his next turn, as the tag did). Battlehawk (elite from BCTR): double-strike during its own turn. Synergy Flak -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Spec",
+        "bio": "A mercenary from Black Hole. Values brain over brawn. Uses Flak as target practice.",
+        "hit": "Complexity",
+        "miss": "Flak",
+        "d2d": "Units -30% firepower and -50% counterattack damage, but they strike first when attacked. His CO unit costs 1% less to board for each unit he owns.",
+        "SPEC_cop": "Team Assault",
+        "SPEC_cop_desc": "Damaged units (under 10 HP) +30% firepower; damaged allied units, his own included, +20% more.",
+        "SPEC_scop": "Night Operation",
+        "SPEC_scop_desc": "All units are hidden until his next turn.",
+        "quotes": {
+          "power": [
+            "You are already dead.",
+            "You won't even see this coming.",
+            "You're finished.",
+            "Like lambs to the slaughter.",
+            "Time to go to sleep.",
+            "Even Flak would put up a better fight than this."
+          ],
+          "victory": [
+            "You had no hope of victory."
+          ],
+          "defeat": [
+            "Hmph. I miscalculated.",
+            "Even Flak couldn't have... no. Never mind."
+          ],
+          "swap": [
+            "Leave it to the professional.",
+            "Watch closely. Or don't. You won't see it coming."
+          ]
+        },
+        "medallion": "Team Tactics",
+        "elite": "Battlehawk",
+        "elite_desc": "A Battle Copter that strikes twice on its own turn."
+      }
+    }
+  }
+}

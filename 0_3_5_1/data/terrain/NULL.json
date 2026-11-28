@@ -1,0 +1,45 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["NULL"],
+    "DEF": 0,
+    "STEP": 0,
+    "LEVEL": 30,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#000000",
+    "hide": [],
+    "COST": {
+      "@INF": 0,
+      "@MEC": 0,
+      "@THR": 0,
+      "@TIR": 0,
+      "@BIK": 0,
+      "@ARL": 0,
+      "@ARM": 0,
+      "@ARH": 0,
+      "@LDR": 0,
+      "@SEA": 0,
+      "@PIP": -1,
+      "@HVR": 0,
+      "@OOZ": 0
+    },
+    "actions": [],
+    "art": {
+      "color": "000000",
+      "letter": "~",
+      "connects": []
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Null Void"
+      }
+    }
+  }
+}

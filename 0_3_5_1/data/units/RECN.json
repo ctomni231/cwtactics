@@ -1,0 +1,66 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["RECN", "@GRD", "@DIR", "@TIR", "@VEH", "@RCN", "@SWP"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 4000,
+      "at": "@GRD"
+    },
+    "MOVE": 8,
+    "VISION": [-1, 5],
+    "VISION_TYPE": 0,
+    "FUEL": 80,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [75],
+        "MECH": [65],
+        "BIKE": [65],
+        "AAIR": [10],
+        "TANK": [10],
+        "ARTY": [45],
+        "BCTR": [18],
+        "MDTK": [5],
+        "NTNK": [1],
+        "WTNK": [1],
+        "RCKT": [55],
+        "RECN": [40],
+        "FTNK": [35],
+        "ATNK": [25],
+        "MISS": [55],
+        "PRNR": [8],
+        "APCR": [50],
+        "TCTR": [35],
+        "OOZM": [20],
+        "SRNR": [8]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Recon"
+      }
+    }
+  }
+}

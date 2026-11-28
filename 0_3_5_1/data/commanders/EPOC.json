@@ -1,0 +1,449 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "EPOC_cop",
+        "kind": "cop",
+        "STARS": 1,
+        "actions": [
+          {
+            "id": "EPOC_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_cop_hide_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "fog"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_HP[S]",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EPOC_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "EPOC_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_direct_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_indirect_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_hide_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "fog"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_HP[S]",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "FLAK",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "EPOC_cop",
+        "kind": "cop",
+        "STARS": 1,
+        "actions": [
+          {
+            "id": "EPOC_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_cop_hide_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HIDE_HP",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EPOC_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "EPOC_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_direct_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_indirect_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EPOC_scop_hide_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HIDE_HP",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "FLAK",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "LASH",
+        "value": 5
+      },
+      {
+        "co": "ANDY",
+        "value": 5
+      },
+      {
+        "co": "JUGG",
+        "value": 5
+      },
+      {
+        "co": "KOAL",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "EPOC_medallion_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "EPOC_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "EPOC_elite_incendiary",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_INCENDIARY",
+        "operation": "set",
+        "amount": "1 + 1",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "ELITE_BASE": "PRNR"
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1822-1848",
+    "notes": [
+      "'Hidden HP' = SHOW_HP[S] 0 on enemy players: per viewer, it hides only Epoch's units' HP.",
+      "CWT intake 2026-11-21 (reports/intake/EPOC.md): zone [0~3], SCOP 'Byte Shocker', Junkyard from PRNR. The medallion's -20% defense and the COZ's -20% attack are intended penalties. Hidden HP (both powers): other teams see '?' for his units' HP everywhere but battle animations (HIDE_HP; the AI is not affected). Junkyard: incendiary rounds that also set the tiles next to the hit unit on fire (INCENDIARY 2). Synergy merged, the stronger on a conflict: Jugger and Koal +5; Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Epoch",
+        "title": "Whars Beta",
+        "army": "Beige Quantum Army",
+        "bio": "Crude in design and technology, the power systems of Epoch are extremely prone to short circuiting, resulting in bursts of energy and instability.",
+        "hit": "Tests",
+        "miss": "Upgrades",
+        "d2d": "Epoch is blessed with simple programming so it has only basic command abilities. Epoch's power gauge is the shortest among all COs. (Bland)",
+        "EPOC_cop": "Short Circuit",
+        "EPOC_cop_desc": "Firepower and defense is increased and unit HP is hidden from opponents. (120/120, hidden HP)",
+        "EPOC_scop": "Byte Shocker",
+        "EPOC_scop_desc": "Direct combat units gain one movement and indirect combat units receive one extra range. Hides HP from opponents. Firepower and defense is increased. (130/110, +1M, +1R, hidden HP)",
+        "quotes": {
+          "power": [
+            "Error: Overcharged. initiate saftey mode.",
+            "Power surge detected.",
+            "Overload! Release Energy!",
+            "System Over. Overload equals very yes.",
+            "Blackout!",
+            "Register your firmware for continued use!"
+          ],
+          "victory": [
+            "Epoch Succesful. Upgrade irrelevant",
+            "Test Completed. Anaylsing battle log...",
+            "Victory recorded in database and filed under category 'insulting'"
+          ],
+          "defeat": [
+            "Press Any Key to continue, not that one.",
+            "Shut down."
+          ],
+          "swap": [
+            "Compiling database for a shocking performance",
+            "Tactics upgraded, only time remains."
+          ]
+        },
+        "pair_FLAK": "High Voltage",
+        "medallion": "Breakdown",
+        "elite": "Junkyard"
+      }
+    }
+  }
+}

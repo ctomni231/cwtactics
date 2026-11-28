@@ -1,0 +1,148 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DUAL_STRIKE_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 2, 1, 0, 1, 1, 0, 0, 0, 1, 2, 0, 0, 1],
+   [0, 0, 1, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 1, 1, 1],
+   [2, 2, 2, 1, 1, 1, 1, 2, 0, 0, 1, 1, 1, 1, 1, 1],
+   [0, 1, 2, 2, 3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 4],
+   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 4, 4, 4, 4, 4],
+   [1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 4, 1, 1, 1, 1, 1],
+   [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 0],
+   [1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 5],
+   [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 0, 5],
+   [0, 0, 1, 0, 1, 1, 1, 1, 0, 1, 1, 5, 0, 0, 5, 5],
+   [0, 5, 0, 1, 1, 0, 0, 1, 1, 1, 1, 1, 5, 5, 0, 5],
+   [0, 0, 5, 0, 0, 0, 5, 0, 0, 0, 0, 5, 0, 0, 5, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 11,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 9,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 3,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 5,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 7,
+    "y": 5,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 11,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 11,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 3,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "TANK",
+    "x": 8,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 5,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "MECH",
+    "x": 6,
+    "y": 7,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Jake's Trial\" (advance_wars_dual_strike_campaign/Jake's Trial.map).",
+   "Original armies: OS, OS",
+   "COs (dropped): CO_JAKE, CO_RACHEL"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Jake's Trial"
+   }
+  }
+ }
+}

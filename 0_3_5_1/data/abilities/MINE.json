@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["MINE"],
+    "tags": ["MINE"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Lay Mines"
+      }
+    }
+  }
+}

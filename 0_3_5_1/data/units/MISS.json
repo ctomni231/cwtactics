@@ -1,0 +1,54 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["MISS", "@GRD", "@IND", "@TIR", "@VEH", "@SAM"],
+    "HP": 100,
+    "STAR_VALUE": 70,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 12000,
+      "at": "@GRD"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 5],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "AAMS",
+        "type": "I",
+        "RANGE": [3, 6],
+        "LEVELS": [40, 60],
+        "AMMO": 5
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "BCTR": [120],
+        "BMBR": [100],
+        "DUST": [105],
+        "FGTR": [100],
+        "STLH": [100],
+        "BKBM": [120],
+        "SEAP": [105],
+        "TCTR": [120]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Missiles"
+      }
+    }
+  }
+}

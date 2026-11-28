@@ -1,0 +1,1206 @@
+{
+  "type": "portraits-pencil",
+  "note": "CO ID -> pencil portrait (docs/12-assets.md#pencil-portraits). Written by scripts/portraits-pencil.py; edit by hand to fix matches. main/alt/alt2/alt3/alt4 (the outfits) are source files (relative to the source folder, \"FINAL/...\" to the cleaned-up set); the game reads data/image/portraits/pencil/<ID>-<outfit>.webp. Set \"manual\": true to keep your outfits/source on the next run; set an ID to null to give it no pencil portrait. \"head\" overrides { \"main\": [x, y, w, h], \"alt\": [...] } (in the 512x768 image) stay while their source file does; \"auto\" holds the estimated head boxes and is rewritten.",
+  "size": [
+    512,
+    768
+  ],
+  "portraits": {
+    "ADAM": {
+      "main": "FINAL/normal/coadam.png",
+      "alt": "FINAL/alt/coadam.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [190, 0, 129, 129],
+        "alt": [200, 0, 112, 112]
+      }
+    },
+    "ADDE": {
+      "main": "FINAL/normal/coadder.png",
+      "alt": "FINAL/alt/coadder.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [157, 10, 114, 114],
+        "alt": [139, 14, 81, 81]
+      }
+    },
+    "AINN": {
+      "main": "FINAL/normal/coain.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [222, 16, 110, 110]
+      }
+    },
+    "AIRA": {
+      "main": "FINAL/normal/coaira.png",
+      "alt": "FINAL/alt/coaira.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [203, 30, 99, 99],
+        "alt": [253, 14, 112, 112]
+      }
+    },
+    "ALEX": {
+      "main": "FINAL/normal/coalex.png",
+      "alt": "FINAL/alt/coalex.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [186, 23, 116, 116],
+        "alt": [203, 34, 112, 112]
+      }
+    },
+    "ALIC": {
+      "main": "FINAL/normal/coalice.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [147, 3, 140, 140]
+      }
+    },
+    "ALXS": {
+      "main": "FINAL/normal/coalexis.png",
+      "alt": "FINAL/alt/coalexis.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [178, 14, 110, 110],
+        "alt": [195, 73, 81, 81]
+      }
+    },
+    "AMYY": {
+      "main": "FINAL/normal/coamy.png",
+      "alt": "FINAL/alt/coamy.png",
+      "alt2": "FINAL/alt2/coamy.png",
+      "alt3": "FINAL/alt3/coamy.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [217, 16, 110, 110],
+        "alt": [271, 65, 82, 82],
+        "alt2": [180, 16, 121, 121],
+        "alt3": [189, 34, 82, 82]
+      }
+    },
+    "ANDY": {
+      "main": "FINAL/normal/coandy.png",
+      "alt": "FINAL/alt/coandy.png",
+      "alt2": "FINAL/alt2/coandy.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [209, 64, 87, 87],
+        "alt": [159, 32, 112, 112],
+        "alt2": [181, 16, 110, 110]
+      }
+    },
+    "ARTE": {
+      "main": "FINAL/normal/coartemis.png",
+      "alt": "FINAL/alt/coartemis.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [184, 15, 95, 95],
+        "alt": [153, 20, 100, 100]
+      }
+    },
+    "BILY": {
+      "main": "FINAL/normal/cobilly.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [200, 16, 110, 110]
+      }
+    },
+    "BREN": {
+      "main": "FINAL/normal/cobrenner.png",
+      "alt": "Official/AWDR_Brenner.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Brenner.png), no FINAL alt",
+      "auto": {
+        "main": [205, 0, 112, 112],
+        "alt": [200, 0, 117, 117]
+      }
+    },
+    "BUGG": {
+      "main": "FINAL/normal/cobug.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [169, 16, 110, 110]
+      }
+    },
+    "CARL": {
+      "main": "FINAL/normal/cocarla.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [238, 16, 110, 110]
+      }
+    },
+    "CARM": {
+      "main": "FINAL/normal/cocarmen.png",
+      "alt": "carmen-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (carmen-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [184, 17, 105, 105],
+        "alt": [178, 28, 112, 112]
+      }
+    },
+    "CARR": {
+      "main": "FINAL/normal/cocarrie.png",
+      "alt": "FINAL/alt/cocarrie.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [216, 24, 112, 112],
+        "alt": [184, 38, 124, 124]
+      }
+    },
+    "CASS": {
+      "main": "FINAL/normal/cocassidy.png",
+      "alt": "FINAL/alt/cocassidy.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [175, 27, 81, 81],
+        "alt": [175, 14, 116, 116]
+      }
+    },
+    "CAUL": {
+      "main": "FINAL/normal/cocaulder.png",
+      "alt": "Official/AWDR_Caulder.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Caulder.png), no FINAL alt",
+      "auto": {
+        "main": [126, 49, 81, 81],
+        "alt": [126, 49, 81, 81]
+      }
+    },
+    "COLD": {
+      "main": "FINAL/normal/cocoldstl.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [216, 30, 128, 128]
+      }
+    },
+    "COLI": {
+      "main": "FINAL/normal/cocolin.png",
+      "alt": "FINAL/alt/cocolin.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [204, 45, 112, 112],
+        "alt": [199, 7, 116, 116]
+      }
+    },
+    "CONR": {
+      "main": "FINAL/normal/coconrad.png",
+      "alt": "FINAL/alt/coconrad.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [169, 0, 140, 140],
+        "alt": [161, 0, 140, 140]
+      }
+    },
+    "CROL": {
+      "main": "FINAL/normal/cocaroline.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [205, 29, 112, 112]
+      }
+    },
+    "DEEJ": {
+      "main": "FINAL/normal/codeejus.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [230, 9, 134, 134]
+      }
+    },
+    "DRAK": {
+      "main": "FINAL/normal/codrake.png",
+      "alt": "FINAL/alt/codrake.png",
+      "alt2": "FINAL/alt2/codrake.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [177, 31, 129, 129],
+        "alt": [151, 43, 110, 110],
+        "alt2": [187, 11, 112, 112]
+      }
+    },
+    "DRED": {
+      "main": "FINAL/normal/codreadnaught.png",
+      "alt": "FINAL/alt/codreadnaught.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [204, 49, 100, 100],
+        "alt": [158, 16, 110, 110]
+      }
+    },
+    "DRKV": {
+      "main": "FINAL/normal/codrakov.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [174, 82, 92, 92]
+      }
+    },
+    "EAGL": {
+      "main": "FINAL/normal/coeagle.png",
+      "alt": "FINAL/alt/coeagle.png",
+      "alt2": "FINAL/alt2/coeagle.png",
+      "alt3": "FINAL/alt3/coeagle.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [196, 9, 112, 112],
+        "alt": [174, 9, 112, 112],
+        "alt2": [192, 10, 126, 126],
+        "alt3": [221, 10, 112, 112]
+      }
+    },
+    "EDGE": {
+      "main": "FINAL/normal/coedge.png",
+      "alt": "FINAL/alt/coedge.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [177, 14, 126, 126],
+        "alt": [192, 26, 114, 114]
+      }
+    },
+    "EDWA": {
+      "main": "FINAL/normal/coedward.png",
+      "alt": "FINAL/alt/coedward.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [204, 51, 81, 81],
+        "alt": [171, 55, 81, 81]
+      }
+    },
+    "EMBE": {
+      "main": "FINAL/normal/coember.png",
+      "alt": "FINAL/alt/coember.png",
+      "alt2": "FINAL/alt2/coember.png",
+      "alt3": "FINAL/alt3/coember.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [177, 42, 97, 97],
+        "alt": [186, 43, 87, 87],
+        "alt2": [210, 24, 112, 112],
+        "alt3": [215, 60, 81, 81]
+      }
+    },
+    "ENIA": {
+      "main": "FINAL/normal/coeniac.png",
+      "alt": "FINAL/alt/coeniac.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [166, 43, 112, 112],
+        "alt": [165, 24, 126, 126]
+      }
+    },
+    "EPOC": {
+      "main": "FINAL/normal/coepoch.png",
+      "alt": "FINAL/alt/coepoch.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [208, 54, 94, 94],
+        "alt": [225, 18, 140, 140]
+      },
+      "head": {
+        "alt": [100, 120, 110, 110]
+      }
+    },
+    "ERIC": {
+      "main": "FINAL/normal/coeric.png",
+      "alt": "eric-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (eric-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [99, 69, 140, 140],
+        "alt": [178, 39, 81, 81]
+      }
+    },
+    "FALC": {
+      "main": "FINAL/normal/cofalcone.png",
+      "alt": "FINAL/alt/cofalcone.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [229, 34, 110, 110],
+        "alt": [174, 41, 105, 105]
+      }
+    },
+    "FAUS": {
+      "main": "FINAL/normal/cofaust.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [200, 80, 79, 79]
+      }
+    },
+    "FLAK": {
+      "main": "FINAL/normal/coflak.png",
+      "alt": "FINAL/alt/coflak.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [112, 46, 81, 81],
+        "alt": [160, 31, 81, 81]
+      }
+    },
+    "FOLT": {
+      "main": "FINAL/normal/cofolter.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [247, 16, 110, 110]
+      }
+    },
+    "FORS": {
+      "main": "FINAL/normal/coforsythe.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [196, 41, 112, 112]
+      }
+    },
+    "GAGE": {
+      "main": "FINAL/normal/cogage.png",
+      "alt": "Official/AWDR_Gage.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Gage.png), no FINAL alt",
+      "auto": {
+        "main": [179, 49, 112, 112],
+        "alt": [179, 49, 112, 112]
+      }
+    },
+    "GRAT": {
+      "main": "FINAL/normal/cograt.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [200, 46, 109, 109]
+      }
+    },
+    "GRAV": {
+      "main": "FINAL/normal/cograves.png",
+      "alt": "FINAL/alt/cograves.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [149, 19, 107, 107],
+        "alt": [153, 35, 102, 102]
+      }
+    },
+    "GREY": {
+      "main": "FINAL/normal/cogreyfield.png",
+      "alt": "Official/AWDR_Greyfield.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Greyfield.png), no FINAL alt",
+      "auto": {
+        "main": [192, 38, 99, 99],
+        "alt": [182, 33, 116, 116]
+      }
+    },
+    "GRIM": {
+      "main": "FINAL/normal/cogrimm.png",
+      "alt": "FINAL/alt/cogrimm.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [216, 44, 81, 81],
+        "alt": [206, 46, 81, 81]
+      }
+    },
+    "GRIT": {
+      "main": "FINAL/normal/cogrit.png",
+      "alt": "FINAL/alt/cogrit.png",
+      "alt2": "FINAL/alt2/cogrit.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [135, 23, 104, 104],
+        "alt": [141, 19, 104, 104],
+        "alt2": [174, 25, 99, 99]
+      }
+    },
+    "GUST": {
+      "main": "FINAL/normal/cogustav.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [113, 0, 140, 140]
+      }
+    },
+    "HACH": {
+      "main": "FINAL/normal/cohachi.png",
+      "alt": "FINAL/alt/cohachi.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [215, 16, 110, 110],
+        "alt": [207, 31, 104, 104]
+      }
+    },
+    "HAWK": {
+      "main": "FINAL/normal/cohawke.png",
+      "alt": "FINAL/alt/cohawke.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [192, 37, 87, 87],
+        "alt": [172, 16, 110, 110]
+      }
+    },
+    "IKB7": {
+      "main": "FINAL/normal/coik486b7.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [188, 16, 110, 110]
+      }
+    },
+    "ISAB": {
+      "main": "FINAL/normal/coisabella.png",
+      "alt": "Official/AWDR_Isabella.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Isabella.png), no FINAL alt",
+      "auto": {
+        "main": [178, 58, 81, 81],
+        "alt": [176, 55, 81, 81]
+      }
+    },
+    "ITLO": {
+      "main": "FINAL/normal/coitlog.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [208, 0, 140, 140]
+      }
+    },
+    "IVAN": {
+      "main": "FINAL/normal/coivan.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [186, 32, 83, 83]
+      }
+    },
+    "JAKE": {
+      "main": "FINAL/normal/cojake.png",
+      "alt": "FINAL/alt/cojake.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [176, 11, 112, 112],
+        "alt": [165, 40, 81, 81]
+      }
+    },
+    "JARE": {
+      "main": "FINAL/normal/cojared.png",
+      "alt": "FINAL/alt/cojared.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [213, 78, 81, 81],
+        "alt": [171, 39, 87, 87]
+      }
+    },
+    "JAVI": {
+      "main": "FINAL/normal/cojavier.png",
+      "alt": "FINAL/alt/cojavier.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [219, 23, 81, 81],
+        "alt": [215, 9, 81, 81]
+      }
+    },
+    "JESS": {
+      "main": "FINAL/normal/cojess.png",
+      "alt": "FINAL/alt/cojess.png",
+      "alt2": "FINAL/alt2/cojess.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [221, 27, 105, 105],
+        "alt": [193, 10, 116, 116],
+        "alt2": [184, 10, 114, 114]
+      }
+    },
+    "JOEY": {
+      "main": "FINAL/normal/cojoey.png",
+      "alt": "FINAL/alt/cojoey.png",
+      "alt2": "FINAL/alt2/cojoey.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [290, 40, 81, 81],
+        "alt": [190, 16, 110, 110],
+        "alt2": [266, 55, 81, 81]
+      }
+    },
+    "JOON": {
+      "main": "FINAL/normal/cojoon.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [163, 40, 140, 140]
+      }
+    },
+    "JUGG": {
+      "main": "FINAL/normal/cojugger.png",
+      "alt": "FINAL/alt/cojugger.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [224, 33, 105, 105],
+        "alt": [329, 38, 105, 105]
+      },
+      "head": {
+        "main": [100, 70, 150, 150],
+        "alt": [100, 80, 150, 150]
+      }
+    },
+    "JULI": {
+      "main": "FINAL/normal/cojulia.png",
+      "alt": "julia-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (julia-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [173, 4, 112, 112],
+        "alt": [184, 19, 112, 112]
+      }
+    },
+    "KANB": {
+      "main": "FINAL/normal/cokanbei.png",
+      "alt": "FINAL/alt/cokanbei.png",
+      "alt2": "FINAL/alt2/cokanbei.png",
+      "alt3": "FINAL/alt3/cokanbei.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [158, 27, 81, 81],
+        "alt": [171, 16, 110, 110],
+        "alt2": [168, 16, 110, 110],
+        "alt3": [191, 9, 81, 81]
+      }
+    },
+    "KIND": {
+      "main": "FINAL/normal/cokindle.png",
+      "alt": "FINAL/alt/cokindle.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [184, 58, 110, 110],
+        "alt": [183, 9, 112, 112]
+      }
+    },
+    "KOAL": {
+      "main": "FINAL/normal/cokoal.png",
+      "alt": "FINAL/alt/cokoal.png",
+      "alt2": "FINAL/alt2/cokoal.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [181, 36, 114, 114],
+        "alt": [188, 0, 133, 133],
+        "alt2": [199, 74, 109, 109]
+      }
+    },
+    "KOSH": {
+      "main": "FINAL/normal/cokoshi.png",
+      "alt": "koshi-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (koshi-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [158, 14, 117, 117],
+        "alt": [192, 31, 102, 102]
+      }
+    },
+    "LASH": {
+      "main": "FINAL/normal/colash.png",
+      "alt": "FINAL/alt/colash.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [169, 30, 112, 112],
+        "alt": [178, 31, 114, 114]
+      }
+    },
+    "LEVE": {
+      "main": "FINAL/normal/colevenworth.png",
+      "alt": "FINAL/alt/colevenworth.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [206, 30, 92, 92],
+        "alt": [211, 50, 81, 81]
+      }
+    },
+    "LIBE": {
+      "main": "FINAL/normal/coliberty.png",
+      "alt": "Mangs/Liberty-pose2.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Mangs/Liberty-pose2.png), no FINAL alt",
+      "auto": {
+        "main": [249, 16, 110, 110],
+        "alt": [253, 16, 110, 110]
+      }
+    },
+    "LILY": {
+      "main": "FINAL/normal/colily.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [221, 16, 110, 110]
+      }
+    },
+    "LINN": {
+      "main": "FINAL/normal/colin.png",
+      "alt": "Official/AWDR_Lin.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Lin.png), no FINAL alt",
+      "auto": {
+        "main": [237, 34, 88, 88],
+        "alt": [232, 30, 94, 94]
+      }
+    },
+    "MAND": {
+      "main": "FINAL/normal/coamanda.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [176, 38, 112, 112]
+      }
+    },
+    "MANE": {
+      "main": "FINAL/normal/comanes.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [217, 138, 94, 94]
+      },
+      "head": {
+        "main": [60, 200, 150, 150]
+      }
+    },
+    "MARN": {
+      "main": "FINAL/normal/comarne.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [217, 36, 112, 112]
+      }
+    },
+    "MARY": {
+      "main": "FINAL/normal/comary.png",
+      "alt": "FINAL/alt/comary.png",
+      "alt2": "FINAL/alt2/comary.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [173, 5, 136, 136],
+        "alt": [191, 10, 126, 126],
+        "alt2": [232, 54, 79, 79]
+      }
+    },
+    "MAXX": {
+      "main": "FINAL/normal/comax.png",
+      "alt": "FINAL/alt/comax.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [155, 10, 97, 97],
+        "alt": [146, 6, 109, 109]
+      }
+    },
+    "MEIY": {
+      "main": "FINAL/normal/comeiyo.png",
+      "alt": "meiyo-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (meiyo-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [149, 0, 140, 140],
+        "alt": [157, 17, 112, 112]
+      }
+    },
+    "MELA": {
+      "main": "FINAL/normal/comelanthe.png",
+      "alt": "FINAL/alt/comelanthe.png",
+      "alt2": "FINAL/alt2/comelanthe.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [209, 49, 87, 87],
+        "alt": [186, 16, 112, 112],
+        "alt2": [188, 11, 112, 112]
+      }
+    },
+    "MILE": {
+      "main": "FINAL/normal/comiles.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [138, 12, 131, 131]
+      }
+    },
+    "MILO": {
+      "main": "FINAL/normal/comotorlord.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [223, 16, 110, 110]
+      }
+    },
+    "MINA": {
+      "main": "FINAL/normal/comina.png",
+      "alt": "FINAL/alt/comina.png",
+      "alt2": "FINAL/alt2/comina.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [228, 16, 110, 110],
+        "alt": [196, 6, 112, 112],
+        "alt2": [221, 27, 140, 140]
+      }
+    },
+    "MINM": {
+      "main": "FINAL/normal/cominamoto.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [198, 45, 81, 81]
+      }
+    },
+    "MIRV": {
+      "main": "FINAL/normal/comirvana.png",
+      "alt": "FINAL/alt/comirvana.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [225, 56, 81, 81],
+        "alt": [217, 46, 81, 81]
+      }
+    },
+    "MISA": {
+      "main": "FINAL/normal/comisairu.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [191, 45, 133, 133]
+      }
+    },
+    "NANA": {
+      "main": "FINAL/normal/conana.png",
+      "alt": "FINAL/alt/conana.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [121, 56, 81, 81],
+        "alt": [161, 32, 112, 112]
+      }
+    },
+    "NAPO": {
+      "main": "FINAL/normal/conapoleon.png",
+      "alt": "FINAL/alt/conapoleon.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [179, 16, 110, 110],
+        "alt": [192, 16, 110, 110]
+      }
+    },
+    "NATA": {
+      "main": "FINAL/normal/conatalie.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [199, 17, 112, 112]
+      }
+    },
+    "NELL": {
+      "main": "FINAL/normal/conell.png",
+      "alt": "FINAL/alt/conell.png",
+      "alt2": "FINAL/alt2/conell.png",
+      "alt3": "FINAL/alt3/conell.png",
+      "alt4": "FINAL/alt4/conell.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [195, 1, 112, 112],
+        "alt": [188, 1, 112, 112],
+        "alt2": [199, 0, 112, 112],
+        "alt3": [179, 21, 112, 112],
+        "alt4": [156, 29, 112, 112]
+      }
+    },
+    "OLAF": {
+      "main": "FINAL/normal/coolaf.png",
+      "alt": "FINAL/alt/coolaf.png",
+      "alt2": "FINAL/alt2/coolaf.png",
+      "alt3": "FINAL/alt3/coolaf.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [193, 39, 81, 81],
+        "alt": [167, 39, 81, 81],
+        "alt2": [167, 39, 83, 83],
+        "alt3": [207, 61, 95, 95]
+      }
+    },
+    "ORWE": {
+      "main": "FINAL/normal/coorwell.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [150, 16, 110, 110]
+      }
+    },
+    "OZZY": {
+      "main": "FINAL/normal/coozzy.png",
+      "alt": "FINAL/alt/coozzy.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [247, 0, 140, 140],
+        "alt": [155, 0, 140, 140]
+      }
+    },
+    "PENY": {
+      "main": "FINAL/normal/copenny.png",
+      "alt": "Official/AWDR_Penny.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Penny.png), no FINAL alt",
+      "auto": {
+        "main": [213, 75, 81, 81],
+        "alt": [216, 83, 81, 81]
+      }
+    },
+    "PETE": {
+      "main": "FINAL/normal/copeter.png",
+      "alt": "FINAL/alt/copeter.png",
+      "alt2": "FINAL/alt2/copeter.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [195, 30, 81, 81],
+        "alt": [188, 16, 110, 110],
+        "alt2": [254, 48, 81, 81]
+      }
+    },
+    "PYRE": {
+      "main": "FINAL/normal/copyre.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [204, 55, 90, 90]
+      }
+    },
+    "RACH": {
+      "main": "FINAL/normal/corachel.png",
+      "alt": "FINAL/alt/corachel.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [165, 16, 124, 124],
+        "alt": [159, 18, 116, 116]
+      }
+    },
+    "RATT": {
+      "main": "FINAL/normal/corattigan.png",
+      "alt": "rattigan-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (rattigan-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [178, 23, 122, 122],
+        "alt": [211, 0, 133, 133]
+      }
+    },
+    "RICA": {
+      "main": "FINAL/normal/coricard.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [135, 12, 117, 117]
+      }
+    },
+    "ROBO": {
+      "main": "FINAL/normal/coroboandy.png",
+      "alt": "roboandy-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (roboandy-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [176, 16, 110, 110],
+        "alt": [191, 16, 110, 110]
+      }
+    },
+    "ROBS": {
+      "main": "FINAL/normal/corobosturm.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [196, 16, 110, 110]
+      }
+    },
+    "SABA": {
+      "main": "FINAL/normal/cosabaki.png",
+      "alt": "FINAL/alt/cosabaki.png",
+      "alt2": "FINAL/alt2/cosabaki.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [150, 29, 97, 97],
+        "alt": [245, 14, 138, 138],
+        "alt2": [176, 25, 104, 104]
+      }
+    },
+    "SALL": {
+      "main": "FINAL/normal/cosally.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [224, 42, 122, 122]
+      }
+    },
+    "SAMI": {
+      "main": "FINAL/normal/cosami.png",
+      "alt": "FINAL/alt/cosami.png",
+      "alt2": "FINAL/alt2/cosami.png",
+      "alt3": "FINAL/alt3/cosami.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [261, 24, 105, 105],
+        "alt": [194, 53, 81, 81],
+        "alt2": [189, 52, 83, 83],
+        "alt3": [216, 26, 109, 109]
+      }
+    },
+    "SANJ": {
+      "main": "FINAL/normal/cosanjuro.png",
+      "alt": "sanjuro-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (sanjuro-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [177, 22, 81, 81],
+        "alt": [175, 8, 87, 87]
+      }
+    },
+    "SASH": {
+      "main": "FINAL/normal/cosasha.png",
+      "alt": "FINAL/alt/cosasha.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [179, 33, 87, 87],
+        "alt": [170, 22, 112, 112]
+      }
+    },
+    "SENS": {
+      "main": "FINAL/normal/cosensei.png",
+      "alt": "FINAL/alt/cosensei.png",
+      "alt2": "FINAL/alt2/cosensei.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [198, 16, 110, 110],
+        "alt": [123, 37, 109, 109],
+        "alt2": [151, 0, 140, 140]
+      }
+    },
+    "SISU": {
+      "main": "FINAL/normal/cosisu.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [184, 36, 114, 114]
+      }
+    },
+    "SKYE": {
+      "main": "FINAL/normal/coskye.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [195, 34, 81, 81]
+      }
+    },
+    "SMIT": {
+      "main": "FINAL/normal/cosmitan.png",
+      "alt": "smitan-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (smitan-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [169, 13, 140, 140],
+        "alt": [189, 0, 140, 140]
+      }
+    },
+    "SONJ": {
+      "main": "FINAL/normal/cosonja.png",
+      "alt": "FINAL/alt/cosonja.png",
+      "alt2": "FINAL/alt2/cosonja.png",
+      "alt3": "FINAL/alt3/cosonja.png",
+      "alt4": "FINAL/alt4/cosonja.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [158, 20, 133, 133],
+        "alt": [164, 0, 112, 112],
+        "alt2": [165, 0, 112, 112],
+        "alt3": [187, 4, 112, 112],
+        "alt4": [156, 14, 114, 114]
+      }
+    },
+    "SOPH": {
+      "main": "FINAL/normal/cosophie.png",
+      "alt": "FINAL/alt/cosophie.png",
+      "alt2": "FINAL/alt2/cosophie.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [169, 16, 110, 110],
+        "alt": [191, 31, 109, 109],
+        "alt2": [200, 48, 81, 81]
+      }
+    },
+    "SPEC": {
+      "main": "FINAL/normal/cospec.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [99, 26, 105, 105]
+      }
+    },
+    "STUR": {
+      "main": "FINAL/normal/costurm.png",
+      "alt": "FINAL/alt/costurm.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [197, 16, 110, 110],
+        "alt": [206, 16, 110, 110]
+      }
+    },
+    "TABB": {
+      "main": "FINAL/normal/cotabby.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [305, 72, 93, 93]
+      }
+    },
+    "TABI": {
+      "main": "FINAL/normal/cotabitha.png",
+      "alt": "Official/AWDR_Tabitha.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Tabitha.png), no FINAL alt",
+      "auto": {
+        "main": [221, 52, 81, 81],
+        "alt": [207, 54, 81, 81]
+      }
+    },
+    "TAKA": {
+      "main": "FINAL/normal/cotaka.png",
+      "alt": "Mangs/Taka-pose2.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Mangs/Taka-pose2.png), no FINAL alt",
+      "auto": {
+        "main": [177, 79, 83, 83],
+        "alt": [163, 69, 116, 116]
+      }
+    },
+    "TALY": {
+      "main": "FINAL/normal/cotalyx.png",
+      "alt": "talyx-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (talyx-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [182, 55, 81, 81],
+        "alt": [179, 16, 110, 110]
+      }
+    },
+    "TASH": {
+      "main": "FINAL/normal/cotasha.png",
+      "alt": "Official/AWDR_Tasha.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Tasha.png), no FINAL alt",
+      "auto": {
+        "main": [148, 43, 94, 94],
+        "alt": [147, 40, 100, 100]
+      }
+    },
+    "TEMP": {
+      "main": "FINAL/normal/cotempest.png",
+      "alt": "tempest-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (tempest-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [181, 23, 109, 109],
+        "alt": [211, 16, 140, 140]
+      }
+    },
+    "THAN": {
+      "main": "FINAL/normal/cothanatos.png",
+      "alt": "thanatos-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (thanatos-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [151, 0, 139, 139],
+        "alt": [210, 0, 119, 119]
+      }
+    },
+    "TOND": {
+      "main": "FINAL/normal/cotondra.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [179, 6, 140, 140]
+      }
+    },
+    "VARL": {
+      "main": "FINAL/normal/covarlot.png",
+      "alt": "varlot-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (varlot-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [183, 20, 112, 112],
+        "alt": [194, 16, 81, 81]
+      }
+    },
+    "VELI": {
+      "main": "FINAL/normal/covelia.png",
+      "alt": "FINAL/alt/covelia.png",
+      "alt2": "FINAL/alt2/covelia.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [203, 16, 110, 110],
+        "alt": [210, 16, 110, 110],
+        "alt2": [165, 16, 110, 110]
+      }
+    },
+    "VONB": {
+      "main": "FINAL/normal/covonbolt.png",
+      "alt": "FINAL/alt/covonbolt.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [262, 16, 110, 110],
+        "alt": [293, 0, 81, 81]
+      },
+      "head": {
+        "main": [185, 110, 100, 100],
+        "alt": [250, 160, 90, 90]
+      }
+    },
+    "WALT": {
+      "main": "FINAL/normal/cowalter.png",
+      "alt": "FINAL/alt/cowalter.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [165, 6, 112, 112],
+        "alt": [189, 3, 112, 112]
+      }
+    },
+    "WAYL": {
+      "main": "FINAL/normal/cowaylon.png",
+      "alt": "Official/AWDR_Waylon.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Waylon.png), no FINAL alt",
+      "auto": {
+        "main": [183, 15, 81, 81],
+        "alt": [174, 25, 112, 112]
+      }
+    },
+    "WILL": {
+      "main": "FINAL/normal/cowill.png",
+      "alt": "Official/AWDR_Will.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (Official/AWDR_Will.png), no FINAL alt",
+      "auto": {
+        "main": [169, 0, 112, 112],
+        "alt": [167, 0, 112, 112]
+      }
+    },
+    "WLTH": {
+      "main": "FINAL/normal/cowalther.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [318, 0, 112, 112]
+      },
+      "head": {
+        "main": [170, 30, 160, 160]
+      }
+    },
+    "WURM": {
+      "main": "FINAL/normal/cowurm.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [164, 0, 117, 117]
+      }
+    },
+    "XAVI": {
+      "main": "FINAL/normal/coxavier.png",
+      "alt": "FINAL/alt/coxavier.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [230, 21, 81, 81],
+        "alt": [185, 16, 110, 110]
+      }
+    },
+    "YUKI": {
+      "main": "FINAL/normal/coyukio.png",
+      "alt": "yukio-alternate.png",
+      "source": "FINAL",
+      "review": "alternate kept from before (yukio-alternate.png), no FINAL alt",
+      "auto": {
+        "main": [189, 0, 112, 112],
+        "alt": [198, 0, 112, 112]
+      }
+    },
+    "ZAND": {
+      "main": "FINAL/normal/cozandra.png",
+      "alt": "FINAL/alt/cozandra.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [169, 35, 112, 112],
+        "alt": [185, 49, 81, 81]
+      }
+    },
+    "ZEKE": {
+      "main": "FINAL/normal/cozeke-kaina.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [249, 14, 121, 121]
+      }
+    },
+    "ZHAO": {
+      "main": "FINAL/normal/cozhoatiantong.png",
+      "source": "FINAL",
+      "auto": {
+        "main": [210, 24, 112, 112]
+      }
+    }
+  }
+}

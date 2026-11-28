@@ -1,0 +1,601 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "NE",
+    "d2d": [
+      {
+        "id": "CASS_d2d_ammo_dmg",
+        "bucket": "applyDamage",
+        "tags": [
+          "co",
+          "d2d",
+          "damage",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{att:_AMMO[1]} >= 0",
+        "valueEffect": "_DMG",
+        "operation": "add",
+        "amount": "({att:d_AMMO[1]} - {att:_AMMO[1]}) * 2.5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CASS_d2d_resupply",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%RESUPPLY",
+        "operation": "add",
+        "amount": "-50",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CASS_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "CASS_cop_drain_ammo",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({def:_AMMO[1]} > 0) * ({att:#@DIR} + {att:#@IND} > 0)",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CASS_cop_no_resupply",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%RESUPPLY",
+            "operation": "add",
+            "amount": "-100",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CASS_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "CASS_scop_ammo_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_AMMO[1]} >= 0",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "({d_AMMO[1]} - {_AMMO[1]}) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CASS_scop_heal",
+            "bucket": "CASS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_AMMO[1]} >= 0",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "({d_AMMO[1]} - {_AMMO[1]}) * 10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CASS_scop_dmg_to_ammo",
+            "bucket": "applyDamage",
+            "tags": [
+              "co",
+              "scop",
+              "ammo",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_AMMO[1]} > 0",
+            "valueEffect": "_AMMO[*]",
+            "operation": "add",
+            "amount": "0 - ({DMG} / 15 |^)",
+            "duration": 1,
+            "priority": 40
+          },
+          {
+            "id": "CASS_scop_dmg_absorb",
+            "bucket": "applyDamage",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{d_AMMO[1]} > 0",
+            "valueEffect": "_DMG",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 60
+          },
+          {
+            "id": "CASS_scop_no_ammo_use",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{att:_AMMO[1]} >= 0",
+            "valueEffect": "_AMMO[*]",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ALXS",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "XAVI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "VARL",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "NE",
+    "ELITE_BASE": "TCTR",
+    "d2d": [
+      {
+        "id": "CASS_d2d_ammo_dmg",
+        "bucket": "applyDamage",
+        "tags": [
+          "co",
+          "d2d",
+          "damage",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_DMG",
+        "operation": "add",
+        "amount": "({tgt:_ID} = {att:_ID}) * ({att:d_AMMO[1]} - {att:_AMMO[1]}) * 0.25 * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CASS_d2d_resupply",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_RESUPPLY",
+        "operation": "set",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CASS_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "CASS_cop_drain_ammo",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{vs:owner}",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CASS_cop_no_resupply",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "operation": "add_tag",
+            "tag": "NO_SUPPLY",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CASS_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "CASS_scop_fire_empty",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FIRE_EMPTY",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CASS_scop_ammo_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "({tgt:d_AMMO[1]} - {tgt:_AMMO[1]}) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CASS_scop_heal",
+            "bucket": "CASS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "({tgt:d_AMMO[1]} - {tgt:_AMMO[1]}) * 1 * 10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CASS_scop_ammo_shield",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO_SHIELD",
+            "operation": "set",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "synergy": [
+      {
+        "co": "ALXS",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "XAVI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VARL",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "JESS",
+        "value": -20
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 10
+      }
+    ],
+    "medallion": [
+      {
+        "id": "CASS_medallion_no_ammo",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "ammo"
+        ],
+        "valueOwner": "T",
+        "targetType": "unit",
+        "valueEffect": "%AMMO_USE",
+        "operation": "add",
+        "amount": -100,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "CASS_coz_ammo_use",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ENEMY_AMMO_USE",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "CASS_elite_load_cap",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[@FOT]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CASS_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CASS_elite_cargo_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": "-1 * {tgt:_CARGO}",
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2029-2057",
+    "notes": [
+      "CWT intake 2026-11-20 (reports/intake/CASS.md): 'used ammo' is the primary weapon's missing ammo (d_AMMO[1] - AMMO[1]; 0 for unlimited weapons). D2D: +0.25 HP damage per used ammo on her units' hits (applyDamage); every resupply (properties, APCs, carriers) gives her units back only 50% of their missing ammo, rounded up (RESUPPLY, the intended drawback).",
+      "Medallion: allied units' primary weapons use no ammo (AMMO_USE 0%); COZ: enemy units fighting her veterans use 2 primary ammo per shot (read in the fight's roles). COP: enemy units in a fight with her units lose all ammo after it ('vs. owned units'), and enemy properties don't resupply (they still repair).",
+      "SCOP: her units fire the primary weapon with 0 ammo, get +5% attack and heal 1 HP per used ammo, and their primary ammo is a shield: each 15 true HP of damage costs 1 ammo instead of HP until it runs out (AMMO_SHIELD; user ruling 2026-11-20). Abacus Transport: carries 1 more foot soldier, +1 movement, -1 movement per unit carried. Synergy: one Varlot entry, 'Strictly Business' (user will track the other name, 'Decisive Ambush'); Thanatos kept.",
+      "2026-11-21: her COZ now sits on her veterans: enemy units fighting them use 2 primary ammo per shot (ENEMY_AMMO_USE, read from the other unit in the fight), so it works wherever the enemy stands (user ruling, as Eagle's COZ)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cassidy",
+        "title": "Formulas, etc.",
+        "army": "Noir Enigma",
+        "bio": "A former Green Earth logistics officer who grew up during the civil war. Seeks the truth behind the war between Green Earth and Beige Quantum.",
+        "hit": "Statistics",
+        "miss": "Probability",
+        "d2d": "As Cassidy's units spend ammo, their effectiveness in battle increases. However, her resupplying skills are poor and cannot completely restore ammo. (0.25HP dmg per ammo under max, half resupply)",
+        "CASS_cop": "Number Crunching",
+        "CASS_cop_desc": "Attacks with primary weapons deplete enemy ammunition stocks. (Atks deplete all enemy ammo and cannot resupply)",
+        "CASS_scop": "Spreadsheet Scramble",
+        "CASS_scop_desc": "As ammo is spent, HP is restored and they receive firepower boosts. Instead of taking damage, units lose ammo instead. No ammo is spent when attacking. (+5 atk +1HP used ammo, 1.5HP = 1 ammo, no ammo use)",
+        "quotes": {
+          "power": [
+            "War can be mastered to an exact science.",
+            "Can't you see that I control your every reaction?",
+            "Even the smallest details can be turned towards success.",
+            "Wasting firepower? If you think that's what I'm doing, you haven't learned anything.",
+            "Offense and defense are actions, not strategies.",
+            "It takes more than chance to win wars!"
+          ],
+          "victory": [
+            "Wasting supplies led to your ruin!",
+            "Take no chances. I learned that a long time ago.",
+            "And they still haven't figured out my strategy..."
+          ],
+          "defeat": [
+            "The possibility of victory is now an outlier...",
+            "What factor did I miss?"
+          ],
+          "swap": [
+            "Time to bring accuracy back to this battle.",
+            "I'm not leaving this up to luck."
+          ],
+          "tag": {
+            "ALXS": [
+              [
+                "ALXS: Our strategy was flawless!",
+                "CASS: Statistically speaking, nothing actually is... but we sure got close."
+              ],
+              [
+                "ALXS: Their defenses were as soft as gypsum!",
+                "CASS: You really love those crystals, don't you..."
+              ],
+              [
+                "CASS: Why are you working for Dark Matter?",
+                "ALXS: Talyx only wants the best. I trust him."
+              ],
+              [
+                "CASS: We don't take victory for granted.",
+                "ALXS: Just like crystals, plans must be formed."
+              ]
+            ],
+            "XAVI": [
+              [
+                "XAVI: The enemy's static friction coefficient was far too low.",
+                "CASS: The battle played out just as I calculated."
+              ],
+              [
+                "XAVI: Simpler designs are inevitably more effective.",
+                "CASS: What is unnecessary only gets in the way."
+              ],
+              [
+                "CASS: How long before Dark Matter has no more use for us?",
+                "XAVI: They're not using me. I'm using them."
+              ],
+              [
+                "CASS: Sad, isn't it? They put no real thought into their strategy.",
+                "XAVI: Exactly. We defy reality, while they just deny reality."
+              ]
+            ],
+            "VARL": [
+              [
+                "VARL: Truly, money can buy everything.",
+                "CASS: Even victory, it would seem..."
+              ],
+              [
+                "VARL: Showing mercy is a sign of weakness.",
+                "CASS: But brutality gains you no popular support..."
+              ],
+              [
+                "CASS: I wish we didn't have to fight this battle...",
+                "VARL: Indeed. We would have saved resources if they'd just surrendered."
+              ],
+              [
+                "CASS: Reliability is my top priority!",
+                "VARL: To take a chance is to risk your assets."
+              ]
+            ],
+            "THAN": [
+              [
+                "CASS: When we know what is ahead, we can advance with no fear.",
+                "THAN: True. For this reason, I have already infiltrated the area."
+              ],
+              [
+                "CASS: Are our enemies truly so easily fooled?",
+                "THAN: Do not underestimate the gullibility of fools. They believe only what they see, nothing else."
+              ],
+              [
+                "THAN: There are too many who would waste what could be saved.",
+                "CASS: And it is those same people who hoard what could be done without."
+              ],
+              [
+                "THAN: I will not allow anyone to harm my country. Even you.",
+                "CASS: And I would never do so... without a reason strong enough to sway even you."
+              ]
+            ]
+          }
+        },
+        "elite": "Abacus Transport",
+        "medallion": "Arts and Crafts",
+        "pair_ALXS": "Diamond and Sapphire",
+        "pair_XAVI": "Hidden Agendas",
+        "pair_VARL": "Strictly Business",
+        "pair_THAN": "Decisive Ambush"
+      }
+    }
+  }
+}

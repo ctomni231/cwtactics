@@ -1,0 +1,407 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "MISA_d2d_amc_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#AAIR} + {tgt:#MISS} + {tgt:#CRUS} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MISA_d2d_amc_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#AAIR} + {tgt:#MISS} + {tgt:#CRUS} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MISA_d2d_miss_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#MISS}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MISA_d2d_air_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MISA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MISA_cop_ind_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MISA_cop_miss_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#MISS}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MISA_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "MISA_scop_near_ind_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{dist:O:#@IND} <= 2",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "YC",
+    "ELITE_BASE": "MISS",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "MISA_d2d_amc_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MISA_d2d_amc_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MISA_d2d_miss_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#MISS}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MISA_d2d_air_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MISA_medallion_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MISA_coz_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MISA_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MISA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MISA_cop_ind_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MISA_cop_miss_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#MISS}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MISA_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "MISA_scop_near_ind_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({dist:O:#@IND} <= 2)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2450-2465",
+    "notes": [
+      "SCOP '2x2 range' read as radius 2 (per 06-targeting wording); indirect units themselves (distance 0) also get it.",
+      "2026-11-23 user review: faction Yellow Comet (was GD). D2D +10% attack / +25% defense now for all @SAM units (Anti-Air, Missiles, Cruiser, Zeppelin, Aircraft Carrier; was AAIR, MISS, CRUS). Derivative (medallion): +1 movement for @SAM; COZ: +1 movement for veteran+ @SAM. Calculus Ray from MISS: double-strike on her own turn only (not on counters). Synergy: Sonja, Classical Mates 1* +10; Von Bolt -10; Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Misairu",
+        "bio": "Eager girl at the military academy who looks up to Sonja as her senpai.",
+        "hit": "Math",
+        "miss": "Hornets",
+        "d2d": "(+10/+25) (owned AAIR, MISS and CRUS units) +1 outer range (owned MISS units) -1 movement (owned air units)",
+        "MISA_cop": "Geo Defense",
+        "MISA_cop_desc": "+50% defense (owned indirect units) +2 movement (owned MISS units)",
+        "MISA_scop": "Inverse Geometry",
+        "MISA_scop_desc": "+40% defense (owned units within 2x2 range of owned indirect unit)",
+        "quotes": {
+          "power": [
+            "Targets acquired. Locking on.",
+            "Line them up, shoot them down!",
+            "No enemy aircraft will get through my defenses!",
+            "Clearing area of hostile targets in three, two, one...",
+            "After this, there won't be any enemies left.",
+            "My defense formation is flawless."
+          ],
+          "victory": [
+            "Hehe! Yay, I won!"
+          ],
+          "defeat": [
+            "My calculations were wrong?! Sonja would be so disappointed...",
+            "Th-that wasn't supposed to happen!"
+          ],
+          "swap": [
+            "Calculating new firing solutions!",
+            "I'll do my best, senpai!"
+          ]
+        },
+        "medallion": "Derivative",
+        "elite": "Calculus Ray",
+        "pair_SONJ": "Classical Mates"
+      }
+    }
+  }
+}

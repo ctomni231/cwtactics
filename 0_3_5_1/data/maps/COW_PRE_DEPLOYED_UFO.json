@@ -1,0 +1,140 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "RUIN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 1, 1, 0, 0, 0, 0],
+   [0, 0, 0, 1, 1, 1, 1, 0, 0, 0],
+   [0, 0, 1, 2, 2, 3, 3, 3, 0, 0],
+   [2, 2, 3, 2, 2, 2, 2, 3, 2, 2],
+   [2, 3, 2, 2, 4, 2, 2, 3, 3, 2],
+   [0, 0, 1, 4, 4, 4, 5, 5, 0, 0],
+   [0, 0, 0, 5, 5, 5, 6, 0, 0, 0],
+   [0, 0, 0, 0, 2, 2, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "RADR",
+    "x": 3,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "RADR",
+    "x": 6,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 4,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 5,
+    "y": 8,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "TANK",
+    "x": 0,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "MECH",
+    "x": 8,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "TANK",
+    "x": 9,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "ARTY",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "ARTY",
+    "x": 9,
+    "y": 5,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"UFO\" (pre_deployed/UFO.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "UFO"
+   }
+  }
+ }
+}

@@ -1,0 +1,548 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [
+      {
+        "id": "SAMI_d2d_foot",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SAMI_d2d_direct",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#@FOT})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SAMI_d2d_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SAMI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SAMI_cop_foot",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SAMI_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "SAMI_scop_foot",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 60,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_scop_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR}",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 2000,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 3,
+        "value": 0
+      },
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "MECH",
+    "d2d": [
+      {
+        "id": "SAMI_d2d_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SAMI_d2d_foot_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SAMI_d2d_direct_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - {tgt:#@SLR}) * {tgt:#@DIR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SAMI_d2d_transport_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SAMI_medallion_keep_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "condition": "(1 - {tgt:#HQTR}) * ({tgt:_OWNER} != {plr:_ID})",
+        "valueEffect": "_KEEP_CAPTURE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SAMI_coz_movecost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@SLR}",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SAMI_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SAMI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SAMI_cop_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR}",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_cop_foot_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SAMI_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "SAMI_scop_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR}",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 2000,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_scop_foot_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SAMI_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 3,
+        "value": 20
+      },
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ANDY",
+        "value": 5
+      },
+      {
+        "co": "MAXX",
+        "value": 5
+      },
+      {
+        "co": "NELL",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 98-122",
+    "notes": [
+      "SCOP instant capture encoded as %CAPTURE_RATE +2000 on foot soldiers (enough for a 1 HP unit to finish any 20-point capture); a dedicated 'instant capture' flag may be cleaner.",
+      "'Directs' penalty read as non-infantry directs, per the text; it stays active during powers.",
+      "CWT: Skipped the '[Veteran Medallion Ability - Guerilla Raid]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "'Foot soldiers' (firepower, movement; the -10% for other direct units) = @FOT (Infantry, Mech); 'soldiers' (capture) = @SLR, which also has the Bike. Transports = @TRN.",
+      "2026-11-25 user review (reports/intake/SAMI.md): the paste everywhere. The attack lines use soldier units (@SLR, was @FOT): D2D +20%, Double Time +20%, Victory March +50% attack (the shorthand's +0 defense gives no action); the -10% attack is on non-soldier direct units; the movement lines stay @FOT. Guerilla Raid (medallion): 'Capture Points > 0 don't reset to max' (new phrase: property stat KEEP_CAPTURE) on all non-HQTR properties not owned by her ('non-owned' is written with the new clause 'not owned by this player'): a partly captured neutral or enemy property keeps its points when the capturing unit, anyone's, leaves or is destroyed, and the next capturer goes on from there; only while she holds the medallion. COZ: perfect movement for veteran+ soldier units. Commando: '[MECH] 4 movement' reads as SAMI_elite_move (set movement to 4; new phrase '{n} movement', alias '[MECH] {n} movement'). Synergy: Eagle 'Earth and Sky' 3* +20 (was 1* +10), Andy, Max, Nell +5, Von Bolt -10, Sturm -20; Sonja stays.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: SAMI_medallion_capture_points_0 -> SAMI_medallion_keep_capture, SAMI_coz_cost -> SAMI_coz_movecost; Commando: SAMI_elite_move is now '+2 movement (this unit)' (_MOVE add 2: Mech 2 -> 4) instead of '[MECH] 4 movement' (set 4); the '[MECH] {n} movement' phrase is removed."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Sami",
+        "title": "Darling of the Soldiers",
+        "army": "Orange Star Army",
+        "bio": "A strong-willed Orange Star special forces commander who backs up Max and Andy.",
+        "hit": "Chocolate",
+        "miss": "Cowards",
+        "d2d": "Being an infantry specialist, her foot soldiers do more damage and capture faster. However, non-infantry direct-combat units have weaker firepower.",
+        "SAMI_cop": "Double Time",
+        "SAMI_cop_desc": "Foot soldiers receive a movement bonus of one space. Their attack also increases.",
+        "SAMI_scop": "Victory March",
+        "SAMI_scop_desc": "All foot soldiers can capture in one turn even if they're not at full HP. Their movement and attack power is greatly increased."
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Commando",
+        "elite_desc": "+2 movement (4 in all).",
+        "name": "Sami",
+        "army": "Orange Star Army",
+        "bio": "A strong-willed Orange Star special forces commander who backs up Max and Andy.",
+        "hit": "Chocolate",
+        "miss": "Cowards",
+        "d2d": "Foot soldiers +20% firepower. Soldiers +50% capture rate. Other direct units -10% firepower. Transports +1 movement.",
+        "SAMI_cop": "Double Time",
+        "SAMI_cop_desc": "Foot soldiers +20% firepower and +1 movement. Soldiers +50% capture rate.",
+        "SAMI_scop": "Victory March",
+        "SAMI_scop_desc": "Foot soldiers +50% firepower and +2 movement. Soldiers capture in one turn (+2000% capture rate).",
+        "quotes": {
+          "power": [
+            "You're not bad!  Now it's my turn!",
+            "All right!  Time to end this!",
+            "Infantry... Assault!",
+            "Ready or not, here I come!",
+            "All right, it's make-or-break time!",
+            "Move out, grunts!"
+          ],
+          "victory": [
+            "Mission accomplished! Awaiting orders!",
+            "Commandos always complete their mission.",
+            "Score one for the grunts!"
+          ],
+          "defeat": [
+            "Things would be easier if we had more infantry units...",
+            "Next time's for real. I won't lose focus."
+          ],
+          "swap": [
+            "Roger! Advance to the front lines!",
+            "Ready for duty!"
+          ],
+          "tag": {
+            "SONJ": [
+              [
+                "SAMI: Thanks for the support, Sonja!",
+                "SONJ: Let's do this again sometime."
+              ],
+              [
+                "SAMI: Don't ignore us because we're girls!",
+                "SONJ: Our team is second to none."
+              ]
+            ],
+            "EAGL": [
+              [
+                "SAMI: See, Eagle? I can totally help!",
+                "EAGL: It's true. Let's team up next time, too."
+              ],
+              [
+                "SAMI: Success! Let's move out, Eagle.",
+                "EAGL: Don't worry. I've got your back."
+              ]
+            ]
+          }
+        },
+        "pair_EAGL": "Earth and Sky",
+        "pair_SONJ": "Girl Power",
+        "medallion": "Guerilla Raid"
+      }
+    }
+  }
+}

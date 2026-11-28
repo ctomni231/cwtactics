@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["ENDT"],
+    "scope": "player",
+    "order": 90,
+    "enabled": "1",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["endTurn"],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "End Turn"
+      }
+    }
+  }
+}

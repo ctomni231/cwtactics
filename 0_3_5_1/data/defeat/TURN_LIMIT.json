@@ -1,0 +1,10 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["TURN_LIMIT"],
+    "applies": "{TURN_LIMIT} > 0",
+    "condition": "({DAY} > {TURN_LIMIT}) * ({plr:_PROPS_OWNED} < {MOST_PROPS})",
+    "check": ["endTurn"],
+    "outcome": {}
+  }
+}

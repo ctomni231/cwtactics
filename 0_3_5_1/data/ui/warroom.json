@@ -1,0 +1,84 @@
+{
+  "type": "warroom",
+  "size": 512,
+  "tiers": {
+    "NORMAL": {
+      "plaque": "warroom/plaque_normal.webp",
+      "width": 512,
+      "height": 181,
+      "box": {
+        "x": 51,
+        "y": 46,
+        "w": 411,
+        "h": 85
+      },
+      "trophy16": "warroom/trophy16_normal.webp",
+      "trophy32": "warroom/trophy32_normal.webp"
+    },
+    "BRONZE": {
+      "plaque": "warroom/plaque_bronze.webp",
+      "width": 512,
+      "height": 171,
+      "box": {
+        "x": 77,
+        "y": 43,
+        "w": 358,
+        "h": 73
+      },
+      "trophy16": "warroom/trophy16_bronze.webp",
+      "trophy32": "warroom/trophy32_bronze.webp"
+    },
+    "SILVER": {
+      "plaque": "warroom/plaque_silver.webp",
+      "width": 512,
+      "height": 171,
+      "box": {
+        "x": 71,
+        "y": 59,
+        "w": 370,
+        "h": 64
+      },
+      "trophy16": "warroom/trophy16_silver.webp",
+      "trophy32": "warroom/trophy32_silver.webp"
+    },
+    "GOLD": {
+      "plaque": "warroom/plaque_gold.webp",
+      "width": 512,
+      "height": 181,
+      "box": {
+        "x": 68,
+        "y": 66,
+        "w": 376,
+        "h": 63
+      },
+      "trophy16": "warroom/trophy16_gold.webp",
+      "trophy32": "warroom/trophy32_gold.webp"
+    },
+    "PLATINUM": {
+      "plaque": "warroom/plaque_platinum.webp",
+      "width": 512,
+      "height": 171,
+      "box": {
+        "x": 111,
+        "y": 57,
+        "w": 290,
+        "h": 55
+      },
+      "trophy16": "warroom/trophy16_platinum.webp",
+      "trophy32": "warroom/trophy32_platinum.webp"
+    },
+    "DIAMOND": {
+      "plaque": "warroom/plaque_diamond.webp",
+      "width": 512,
+      "height": 171,
+      "box": {
+        "x": 111,
+        "y": 71,
+        "w": 290,
+        "h": 42
+      },
+      "trophy16": "warroom/trophy16_diamond.webp",
+      "trophy32": "warroom/trophy32_diamond.webp"
+    }
+  }
+}

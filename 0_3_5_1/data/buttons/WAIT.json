@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["WAIT"],
+    "scope": "unit",
+    "order": 80,
+    "enabled": "(1 - {src:_ACTED}) * {src:_MOVED}",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["wait"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Wait"
+      }
+    }
+  }
+}

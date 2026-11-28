@@ -1,0 +1,334 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "YC",
+    "d2d": [
+      {
+        "id": "MEIY_d2d_foot_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MEIY_d2d_foot_no_charge",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "morale"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_CHARGE_RATE",
+        "operation": "set",
+        "amount": "0",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MEIY_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "MEIY_cop_ind_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MEIY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MEIY_scop_blockade",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "condition": "{count:O:#@IND:in_range(tgt)} > 0",
+            "operation": "add_tag",
+            "tag": "BLOCKADE",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": []
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "YC",
+    "ELITE_BASE": "MISS",
+    "d2d": [
+      {
+        "id": "MEIY_d2d_foot_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MEIY_d2d_foot_no_charge",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "morale"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_CHARGE_RATE",
+        "operation": "set",
+        "amount": "0",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MEIY_medallion_cover_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_COST[COVERED]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MEIY_coz_min_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MEIY_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MEIY_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "MEIY_cop_ind_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MEIY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MEIY_scop_min_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_IN[*]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MEIY_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MEIY_scop_cover_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "valueEffect": "_COST[COVERED]",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 856-880",
+    "notes": [
+      "No tag partners are listed for Meiyo; synergy left empty.",
+      "No-charge foot: CHARGE_RATE set to 0 on her foot soldiers, read as 'damage they receive gives Meiyo no meter'; confirm whether the enemy's meter should still charge.",
+      "Supreme Blockade: tiles in range of her indirects (in_range(tgt)) get an invented terrain tag BLOCKADE; movement rules must treat BLOCKADE tiles as impassable for her enemies.",
+      "Whether blockade range includes the COP's +1 range is not stated (powers don't overlap, so the SCOP uses base range).",
+      "2026-11-23 user review: Hit 'Court Television'. Entrench (medallion): +2 movement cost on the tiles her indirect units could fire at, for all units (hers too: powers can be controlled); Supreme Blockade: +20 there (replaces the old blockade line). The tiles show dark green to both players. COZ: -1 inner range for veteran+ indirects; SCOP -1 inner / +1 outer range. SAM Truck from MISS: +3 outer range if it waited last turn. Synergy: Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Meiyo",
+        "title": "Great Wall",
+        "army": "Yellow Comet Army",
+        "bio": "Dictated by her extreme definition of justice, Meiyo went against tradition as she climbed up to her position as captain of the Imperial Guard.",
+        "hit": "Court Television",
+        "miss": "Sitcoms",
+        "d2d": "The Imperial Guard centers on foot soldiers' superior defense, however damage dealt to them do not increase her power gauge. (100/120 no-charge foot)",
+        "MEIY_cop": "Teikou",
+        "MEIY_cop_desc": "Increases range of indirect units by one space. (+1R indirects)",
+        "MEIY_scop": "Supreme Blockade",
+        "MEIY_scop_desc": "Enemies can no longer move into spaces in range of her indirect units. (Enemies cannot enter indirect range)",
+        "quotes": {
+          "power": [
+            "Your meager assault attempts have failed.",
+            "Remove these invaders from my sight at once!",
+            "In memory of those who have fallen!",
+            "What does it feel like to fight against a wall of might?",
+            "For the pride of Yellow Comet!",
+            "Retreat is a perfectly viable option. I suggest you take it."
+          ],
+          "victory": [
+            "No one can get past the Imperial Guard. No one.",
+            "The battle was arduous, but the reward is great.",
+            "History will be kind to me, for I intend to write it."
+          ],
+          "defeat": [
+            "The wall... has fallen.",
+            "The Imperial Guard will rise again. Mark my words."
+          ],
+          "swap": [
+            "Another tradition down... -sigh-",
+            "Imperial Guard, move out! We have been summoned!"
+          ]
+        },
+        "medallion": "Entrench",
+        "elite": "SAM Truck"
+      }
+    }
+  }
+}

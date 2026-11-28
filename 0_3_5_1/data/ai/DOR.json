@@ -1,0 +1,19 @@
+{
+  "CWT": {
+    "type": "ai",
+    "weights": {
+      "counter": 120,
+      "indirectThreat": 200,
+      "cautionMin": 60,
+      "buildRate": 90,
+      "buildMix": 3,
+      "lookahead": 1
+    }
+  },
+  "meta": {
+    "notes": [
+      "Days of Ruin (cwt-ai-mimic-dor): fair fog, stays out of indirect fire (indirectThreat 200, cautionMin 60), hard to bait (counter 120, lookahead on), cheap builds (buildRate 90, buildMix 3).",
+      "An AI style preset (docs/29-ai.md#ai-styles): only the weights it changes from data/ai/weights.json; played by CWT's planner."
+    ]
+  }
+}

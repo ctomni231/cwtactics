@@ -1,0 +1,79 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["PRNR", "@GRD", "@IND", "@PIP", "@VEH"],
+    "HP": 100,
+    "STAR_VALUE": 100,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 20000,
+      "at": "@GRD"
+    },
+    "MOVE": 9,
+    "VISION": [-1, 4],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "PIPC",
+        "type": "I",
+        "RANGE": [2, 5],
+        "LEVELS": [10, 60],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [95],
+        "MECH": [90],
+        "BIKE": [90],
+        "AAIR": [85],
+        "TANK": [80],
+        "ARTY": [85],
+        "BCTR": [105],
+        "MDTK": [70],
+        "NTNK": [55],
+        "WTNK": [40],
+        "RCKT": [90],
+        "BMBR": [75],
+        "DUST": [85],
+        "RECN": [90],
+        "FTNK": [85],
+        "ATNK": [65],
+        "MISS": [90],
+        "PRNR": [80],
+        "FGTR": [65],
+        "STLH": [75],
+        "BKBM": [120],
+        "SEAP": [85],
+        "GNBT": [105],
+        "SUBM": [75],
+        "CRUS": [80],
+        "ACAR": [60],
+        "DSYR": [55],
+        "BSHP": [45],
+        "APCR": [85],
+        "TCTR": [105],
+        "BKBT": [105],
+        "LNDR": [70],
+        "OOZM": [15]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Piperunner"
+      }
+    }
+  }
+}

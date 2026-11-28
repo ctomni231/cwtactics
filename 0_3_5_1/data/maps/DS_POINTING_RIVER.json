@@ -1,0 +1,264 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 18,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "REEF"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1],
+   [2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 0, 0, 0],
+   [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 5, 1, 6],
+   [3, 4, 6, 6, 6, 4, 4, 4, 4, 4, 6, 6, 6, 4, 5, 5, 1, 1],
+   [3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 6, 1, 1],
+   [3, 1, 4, 4, 4, 4, 4, 6, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1],
+   [3, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 6, 1, 1, 1],
+   [0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 1, 1, 1, 6],
+   [0, 0, 0, 0, 7, 0, 0, 1, 1, 1, 1, 0, 6, 1, 6, 1, 1, 1],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 16,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 17,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 14,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 16,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 1,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 15,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 17,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "BASE",
+    "x": 1,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 16,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 17,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 14,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 15,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 16,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 7,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 8,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 9,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 10,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 13,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "CITY",
+    "x": 15,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 19,
+    "type": "CITY",
+    "x": 16,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 20,
+    "type": "CITY",
+    "x": 17,
+    "y": 10,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 16,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 13,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 16,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 14,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "INFT",
+    "x": 16,
+    "y": 7,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Pointing River\" (Dual Strike map (mode 9) #3).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Hawke (Black Hole)",
+   "24 × Black Hole invention tile -> PIPE (not in CWT yet)",
+   "3 × Black Cannon -> PIPE (not in CWT yet)",
+   "2 × Minicannon -> PIPE (not in CWT yet)",
+   "Original colours: Orange Star, Black Hole"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Pointing River",
+    "description": "Dual Strike map (mode 9). Opponents: Hawke (Black Hole). S-rank: 9 days."
+   }
+  }
+ }
+}

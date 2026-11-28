@@ -1,0 +1,267 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 11,
+  "typemap": [
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PIPE"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [],
+  "units": [
+   {
+    "id": 0,
+    "type": "AAIR",
+    "x": 8,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "TANK",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "RCKT",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 1,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "AAIR",
+    "x": 4,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "MDTK",
+    "x": 5,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "TANK",
+    "x": 13,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "RCKT",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "ARTY",
+    "x": 5,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "ARTY",
+    "x": 6,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "RCKT",
+    "x": 9,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "TANK",
+    "x": 10,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "BIKE",
+    "x": 1,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "MTNK",
+    "x": 2,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "MTNK",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "ATNK",
+    "x": 7,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "MECH",
+    "x": 14,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "ATNK",
+    "x": 15,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "MDTK",
+    "x": 4,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "MDTK",
+    "x": 5,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "MECH",
+    "x": 8,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "APCR",
+    "x": 9,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "RECN",
+    "x": 11,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "TANK",
+    "x": 12,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "AAIR",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "RECN",
+    "x": 1,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "MTNK",
+    "x": 13,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 27,
+    "type": "MTNK",
+    "x": 14,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 28,
+    "type": "TANK",
+    "x": 7,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 29,
+    "type": "RECN",
+    "x": 8,
+    "y": 10,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Crash Landing\" (advance_wars_day_of_ruin_campaign.camp/Crash Landing.map).",
+   "Original armies: OS, BM",
+   "COs (dropped): CO_LIN, CO_PENNY"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Crash Landing"
+   }
+  }
+ }
+}

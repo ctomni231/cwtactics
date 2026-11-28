@@ -1,0 +1,158 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "PIPE"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 2, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3],
+   [1, 0, 2, 3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3],
+   [0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2],
+   [0, 2, 3, 3, 3, 3, 5, 5, 5, 5, 3, 3, 3, 2, 1, 0],
+   [0, 2, 3, 3, 3, 3, 5, 5, 5, 5, 3, 3, 3, 2, 0, 1],
+   [0, 2, 3, 3, 3, 3, 5, 5, 5, 5, 3, 3, 3, 2, 0, 1],
+   [0, 2, 3, 3, 3, 3, 5, 5, 5, 5, 3, 3, 3, 2, 0, 0],
+   [0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2],
+   [1, 0, 2, 3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3, 3],
+   [1, 1, 0, 2, 3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3],
+   [0, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+   [1, 1, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 0,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 14,
+    "y": 5,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 1,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 1,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "TCTR",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "LNDR",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "LNDR",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "BKBT",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "BKBT",
+    "x": 1,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CRUS",
+    "x": 12,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "SUBM",
+    "x": 12,
+    "y": 4,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Scarab Road\" (Dual Strike map (mode 9) #2).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Von Bolt (Green Earth)",
+   "16 × Black Hole invention tile -> PIPE (not in CWT yet)",
+   "Original colours: Orange Star, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Scarab Road",
+    "description": "Dual Strike map (mode 9). Opponents: Von Bolt (Green Earth). S-rank: 5 days."
+   }
+  }
+ }
+}

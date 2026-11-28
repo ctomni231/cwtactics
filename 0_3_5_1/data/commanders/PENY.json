@@ -1,0 +1,249 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "GS",
+    "ELITE_BASE": "RCKT",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "PENY_d2d_weather_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "IMMUNE_WEATHER"
+      }
+    ],
+    "medallion": [
+      {
+        "id": "PENY_medallion_damage",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "medallion",
+          "weather",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "({WEATHER:#CLEAR} == 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "PENY_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 2",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "PENY_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 2",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "PENY_elite_air_offense",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_MISS_VS_@SKY",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "PENY_elite_explosion",
+        "bucket": "ko",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "(({count:E:*:near(src,0)} > 0) * ({count:S:*:near(att,0)} > 0))",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "PENY_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "PENY_cop_weather",
+            "bucket": "PENY_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "weather": "RANDOM",
+            "strength": "heavy",
+            "days": 1,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "PENY_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "PENY_scop_weather",
+            "bucket": "PENY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "weather": "RANDOM",
+            "strength": "heavy",
+            "days": 3,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "TABI",
+        "STARS": 2,
+        "value": 20
+      }
+    ],
+    "design": {
+      "notes": [
+        {
+          "text": "Random Weather",
+          "sub": [
+            "These ones are always available: Snow, Rain, Sandstorm",
+            "These ones depend on if those weathers are allowed: Heatwave, Thunderstorm, Acid Rain, Earthquake"
+          ]
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "Faction GD is a placeholder: the Intelligent Defense Systems isn't in data/registry/factions.json; the army name is in text.",
+      "Weather immunity: tag IMMUNE_WEATHER on her units (every weather), so each weather file's immune list runs for them.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-24 user review: Faction Grey Sky (Intelligent Defense Systems); zone [0~3]. D2D: the game-only +5% attack and +5% defense are removed. Cursed Corridor (medallion): 2 HP damage to enemy units at the start of her turn while the weather isn't Clear ('during non-clear weather' = 'in non-Clear weather'). COZ: +2% attack and defense base and per rank. Stormfront / Enigma: 'Random heavy weather (1 day)' / '(3 days)' (weather RANDOM): one heavy weather with equal chances from Snow, Rain and Sandstorm always (tag RANDOM_WEATHER) plus Heatwave, Thunderstorm, Acid Rain, Earthquake and Windstorm (tag RANDOM_WEATHER_IF_ALLOWED; Windstorm added by the user) unless the match's weather settings ban them (weight 0); the coin-flip lines (CHANCE roll and the four weathers) are removed. Missile Battery: the Rocket hits air units with the Missiles' damage and firing levels (tag PRIMARY_AS_MISS_VS_@SKY), its own damage against everything else; when it destroys an enemy unit, a [0~2] 2 HP explosion on that tile hits all units (bucket ko, att = the unit that destroyed it; tag missile, so missile immunity blocks it). Earlier notes about the elite not being encoded, the GD placeholder and the coin-flip roll are superseded. Synergy: Tabitha's Weathervane (2* +20) unchanged.",
+      "2026-11-25 cleanup: CWT COP and SCOP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Missile Battery",
+        "elite_desc": "Missiles anti-air attack; destroyed enemies explode for 2 HP in range 0-2.",
+        "name": "Penny",
+        "army": "Intelligent Defense Systems",
+        "bio": "Dr. Caulder's youngest child, left with a broken mind by his experiments. She talks to her stuffed bear and can call down storms.",
+        "hit": "Mr. Bear",
+        "miss": "Broken Toys",
+        "d2d": "Immune to weather effects (owned units).",
+        "PENY_cop": "Stormfront",
+        "PENY_cop_desc": "Random heavy weather for 1 day.",
+        "PENY_scop": "Enigma",
+        "PENY_scop_desc": "Random heavy weather for 3 days.",
+        "quotes": {
+          "power": [
+            "Tee hee hee!",
+            "Dimensional index rising, nonlinear oscillator producing fluid bifur ...BOOM!",
+            "Go boom now! BOOOOOOM!",
+            "Do you like Mr. Bear? He HATES you!",
+            "Stormfront! STORMFRONT!",
+            "Penny doesn't understand. But Mr. Bear does. Yay!"
+          ],
+          "victory": [
+            "Hey, Mr. Bear. We won!",
+            "BOOOOOOOOOOOM! Tee hee hee!",
+            "Daddy will be happy!"
+          ],
+          "defeat": [
+            "Mr. Bear is sad now...",
+            "Waaah! Penny's toys broke!"
+          ],
+          "swap": [
+            "Penny's turn! Tee hee hee!",
+            "Mr. Bear wants to play!"
+          ]
+        },
+        "pair_TABI": "Weathervane",
+        "medallion": "Cursed Corridor"
+      }
+    }
+  }
+}

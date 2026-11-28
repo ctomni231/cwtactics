@@ -1,0 +1,56 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["SAND", "weather", "RANDOM_WEATHER"],
+    "light": [
+      {
+        "id": "SAND_range",
+        "bucket": "stat",
+        "tags": ["weather", "range"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "heavy": [
+      {
+        "id": "SAND_range_heavy",
+        "bucket": "stat",
+        "tags": ["weather", "range"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SAND_atk",
+        "bucket": "stat",
+        "tags": ["weather", "attack"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "immune": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sandstorm"
+      }
+    }
+  }
+}

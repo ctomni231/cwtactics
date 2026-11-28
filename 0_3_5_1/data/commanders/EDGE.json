@@ -1,0 +1,389 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "EDGE_d2d_atk_low",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def:d_COST} < {att:d_COST}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EDGE_d2d_atk_high",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def:d_COST} > {att:d_COST}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "EDGE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "EDGE_cop_atk_high",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:d_COST} > {att:d_COST}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "40",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EDGE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "EDGE_scop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EDGE_scop_atk_high",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:d_COST} > {att:d_COST}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EDGE_scop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{att:d_COST} > {def:d_COST}",
+            "valueEffect": "_COUNTER_FIRST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "d2d": [
+      {
+        "id": "EDGE_d2d_atk_low",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({vs:_CALC_COST} < {tgt:_CALC_COST})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EDGE_d2d_atk_high",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({vs:_CALC_COST} > {tgt:_CALC_COST})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "EDGE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "EDGE_cop_atk_high",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({vs:_CALC_COST} > {tgt:_CALC_COST})",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EDGE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "EDGE_scop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EDGE_scop_atk_high",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({vs:_CALC_COST} > {tgt:_CALC_COST})",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EDGE_scop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({vs:_CALC_COST} > {tgt:_CALC_COST})",
+            "valueEffect": "_COUNTER_FIRST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SASH",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "GRIM",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JARE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "COLI",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "EDGE_medallion_enemy_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "cost"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "EDGE_coz_atk_high",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({vs:_CALC_COST} > {tgt:_CALC_COST})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "EDGE_elite_calc_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_CALC_COST",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "ELITE_BASE": "WTNK"
+  },
+  "meta": {
+    "source": "OtherCCO2.txt lines 26-41",
+    "notes": [
+      "Deployment cost compared on default build cost (d_COST), so the SCOP's -20% doesn't change which enemies count as higher. Equal costs get neither bonus.",
+      "Attack bonuses apply on counterattacks too (att = whoever deals the hit).",
+      "First strike: Edge's defending unit counters first when the attacker costs more.",
+      "CWT intake 2026-11-20 (reports/intake/EDGE.md): faction BM, zone [0~3], Bulldozer from WTNK (paste). 'higher / lower deployment cost enemy unit' compares CALC_COST (the base build cost) of the two units in the fight; the Bulldozer's CALC_COST is 0 ('deployment cost counts as 0 for calculations'; the paste's comma form can't be read), so every enemy costs more than it. 'Deployment costs (owned / enemy properties)' is read as the units' cost (user ruling), which also changes their repair costs. Synergy Von Bolt -10 and Sturm -20 added."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Edge",
+        "title": "Adrenaline Junkie",
+        "army": "Blue Moon",
+        "bio": "Loves to live and fight on the edge. He prefers risks and gambles over safety.",
+        "hit": "Disadvantages",
+        "miss": "Cheaters",
+        "d2d": "-10% attack vs. units with lower deployment cost; +20% attack vs. units with higher deployment cost.",
+        "EDGE_cop": "Eccentricity",
+        "EDGE_cop_desc": "+40% attack vs. units with higher deployment cost.",
+        "EDGE_scop": "Tempestous Technique",
+        "EDGE_scop_desc": "-20% deployment costs. +10% attack and first-strike counterattacks vs. units with higher deployment cost.",
+        "quotes": {
+          "power": [
+            "I feel a bit dirty for doing this...",
+            "I gave you a chance, but you didn't want it.",
+            "You gotta live life on the edge!",
+            "You were never too good.",
+            "You're going to be feeling edgy about this...",
+            "C'mon, give the little guys a chance!",
+            "What's a little risk taking going to hurt?"
+          ],
+          "victory": [
+            "Heh, good game.",
+            "Power isn't everything y'know...",
+            "Big risk, big reward!"
+          ],
+          "defeat": [
+            "Heh... guess the risk didn't pay off this time.",
+            "No cheating, no regrets. Good game."
+          ],
+          "swap": [
+            "This game is gonna become a whole lot riskier!",
+            "This better not be too easy"
+          ]
+        },
+        "pair_SASH": "Confident Abilities",
+        "pair_GRIM": "Daredevil Business",
+        "pair_JARE": "Forward Drive",
+        "medallion": "Cliffhanger",
+        "elite": "Bulldozer"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["REPR"],
+    "tags": ["REPR"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Repair"
+      }
+    }
+  }
+}

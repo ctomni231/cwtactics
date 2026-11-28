@@ -1,0 +1,84 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["DSYR", "@WTR", "@IND", "@SEA", "@SHP", "@BAL"],
+    "HP": 100,
+    "STAR_VALUE": 90,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 25000,
+      "at": "@WTR"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 3],
+    "VISION_TYPE": 0,
+    "FUEL": 80,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "FLAK",
+        "type": "I",
+        "RANGE": [3, 5],
+        "LEVELS": [10, 60],
+        "AMMO": 3
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [75],
+        "MECH": [70],
+        "BIKE": [70],
+        "AAIR": [65],
+        "TANK": [65],
+        "ARTY": [70],
+        "BCTR": [75],
+        "MDTK": [50],
+        "NTNK": [40],
+        "WTNK": [30],
+        "RCKT": [75],
+        "DUST": [75],
+        "RECN": [70],
+        "FTNK": [70],
+        "ATNK": [55],
+        "MISS": [75],
+        "PRNR": [65],
+        "BKBM": [105],
+        "SEAP": [65],
+        "GNBT": [40],
+        "SUBM": [30],
+        "CRUS": [30],
+        "ACAR": [20],
+        "DSYR": [20],
+        "BSHP": [10],
+        "APCR": [70],
+        "TCTR": [75],
+        "BKBT": [40],
+        "LNDR": [35],
+        "OOZM": [5],
+        "ZPLN": [105]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "ZPLN": [105]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Destroyer"
+      }
+    }
+  }
+}

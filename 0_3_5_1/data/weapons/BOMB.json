@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "weapon",
+    "tags": ["BOMB"],
+    "counters": 1,
+    "splash": null
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Bombs"
+      }
+    }
+  }
+}

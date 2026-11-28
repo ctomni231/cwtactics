@@ -1,0 +1,459 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "LIBE_d2d_tank_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TNK}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LIBE_d2d_tile_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "({count:O:*:near(tgt,0)} > 0) * ({dist:O:#@TNK} <= 5)",
+        "valueEffect": "_DEF",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "LIBE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "LIBE_cop_tank_heal",
+            "bucket": "LIBE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "LIBE_cop_tank_fuel",
+            "bucket": "LIBE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "LIBE_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "LIBE_scop_tank_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LIBE_scop_tank_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "CG",
+    "ELITE_BASE": "FTNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "LIBE_d2d_tank_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TNK}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LIBE_d2d_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({count:O:#@TNK:near(tgt,5)} - {count:O:#@TNK:near(tgt,0)}) > 0)",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "LIBE_medallion_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({dist:O:#VETERAN&@TNK} <= 5)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "LIBE_coz_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LIBE_coz_tank_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TNK} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "LIBE_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LIBE_elite_missile_lob",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "MSLE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LIBE_elite_missile",
+        "bucket": "missileLob",
+        "tags": [
+          "co",
+          "leader",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "chosen",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "LIBE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "LIBE_cop_tank_heal",
+            "bucket": "LIBE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "LIBE_cop_tank_fuel",
+            "bucket": "LIBE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "LIBE_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "LIBE_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "LIBE_scop_tank_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LIBE_scop_tank_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TNK}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MAXX",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "JESS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VELI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2328-2343",
+    "notes": [
+      "+2 terrain stars encoded on the tiles under his units within 5 tiles of an owned tank (terrain _DEF +2). Tanks are within 0 tiles of themselves, so they get it too; 'radius 5' read as up to 5 tiles away.",
+      "2026-11-23 user review: faction CG, zone [0~3], COP stays 2*. D2D: +2 terrain stars for units within [1~5] of one of her tanks (replaces the tile +2 DEF). Last Initiation (medallion): +1 movement within [0~5] of a veteran+ tank (VETERAN tag, '#VETERAN&@TNK'). COZ: +1 star for veteran+ units and +1 more for veteran+ tanks. COP: +1 movement for tanks, fuel refill kept. Medic Tank from FTNK: its Flare (primary weapon, sets tiles burning) is off, Napalm stays; the Healmist button heals her units within [0~2] of it by 2 HP and ends its action. Synergy: Max, Jess, Velia, Von Bolt, Sturm.",
+      "2026-11-23 user review: Healmist is a lob, like a launched healing attack: the player picks a tile in the Medic Tank's lob (mortar) range, and her units within [0~2] of that tile heal 2 HP ('1 [0~2] range 2 HP healing aura (player targeted owned units on healmist)'). Like the mortar it is fired before moving; it needs no ammo.",
+      "2026-11-23 user review: Healmist is the Medic Tank's Lob (one Lob command for all Flame Tanks): it costs 1 mortar ammo like any lob (3 ammo).",
+      "2026-11-24 user review (Rachel/Liberty Leader swap): Liberty's Leader is now the Strike Tank from Rachel's paste (from FTNK): '+1 material' as 'gains +1 material (this unit)', and a 3 HP [0~2] player-targeted missile lob that replaces the Flare and costs 1 Material, built like Marne's Mobile Silo (tag MSLE: 'lob becomes missile with material'; '1 [0~2] range 3 HP damage missile (player targeted on missile lob)'). '(affects owned units)' is read as the missile being hers and hitting every unit in the blast, her own included, as Marne's does. Her Medic Tank (Flare off, Healmist lob) went to Rachel.",
+      "2026-11-25 cleanup: CWT COP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Liberty",
+        "bio": "A charming, energetic tank-commander who is always the first to answer the call of duty.",
+        "hit": "March Music",
+        "miss": "Stalemates",
+        "d2d": "+10% attack (owned tank units) +2 terrain stars (owned units within 5 radius from owned tank unit)",
+        "LIBE_cop": "Fortify",
+        "LIBE_cop_desc": "+3 HP heal, fuel resupply and +1 movement (owned tank units)",
+        "LIBE_scop": "Valkyrie Charge",
+        "LIBE_scop_desc": "+2 movement (owned tank units) +50% attack (owned tank units)",
+        "quotes": {
+          "power": [
+            "Let's liberate them, with explosions!",
+            "You're not taking our freedoms away!",
+            "Check out these massive guns!",
+            "We will fight to the last!",
+            "They will never break our spirit!",
+            "I'm a strong old tree, and my men are the SONS OF LIBERTY!"
+          ],
+          "victory": [
+            "All have been liberated!"
+          ],
+          "defeat": [
+            "We'll regroup... freedom never surrenders!",
+            "This isn't over. Not while one tank still runs!"
+          ],
+          "swap": [
+            "Liberty, reporting for duty!",
+            "Tanks, roll out! I'm taking point!"
+          ]
+        },
+        "medallion": "Last Initiation",
+        "elite": "Strike Tank",
+        "pair_MAXX": "Breakthrough",
+        "pair_JESS": "Offroad Assault",
+        "pair_VELI": "Hidden Figures",
+        "elite_desc": "+1 Material as a leader; with Material its Lob fires a 3 HP missile at range 0-2 of a chosen tile instead of the Flare (costs 1 Material)."
+      }
+    }
+  }
+}

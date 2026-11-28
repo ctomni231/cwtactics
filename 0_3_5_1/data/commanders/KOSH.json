@@ -1,0 +1,630 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "KOSH_d2d_hide_morale",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "morale"
+        ],
+        "valueOwner": "E",
+        "targetType": "player",
+        "valueEffect": "_SHOW_MORALE[S]",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "KOSH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "KOSH_cop_hide_type",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_TYPE[S]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_hide_preview",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_PREVIEW[S]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_power_lock",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_POWER_LOCK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_pos_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_neg_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_enemy_pos_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_enemy_neg_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "KOSH_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "KOSH_scop_fog",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "fog"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_FOG",
+            "operation": "set",
+            "amount": "{FOG} ^^ 4",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_scop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_scop_no_charge",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_CHARGE_RATE",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "CARR",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ENIA",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "OZZY",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "ADAM",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "ELITE_BASE": "NTNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "KOSH_d2d_hide_morale",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "morale"
+        ],
+        "valueOwner": "E",
+        "targetType": "player",
+        "valueEffect": "_SHOW_MORALE[S]",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "KOSH_medallion_enemy_pocket",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "pocket"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KOSH_medallion_enemy_bad_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "KOSH_coz_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (({vs:#ELITE} + {vs:#CO_UNIT}) > 0)",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "KOSH_elite_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "luck"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "(({vs:#ELITE} + {vs:#CO_UNIT}) > 0)",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "KOSH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "KOSH_cop_hide_preview",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_PREVIEW[S]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_hide_type",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_TYPE[S]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_power_lock",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_POWER_LOCK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_pos_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_neg_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_enemy_pos_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_cop_enemy_neg_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "KOSH_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "KOSH_scop_fog",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "fog"
+            ],
+            "valueOwner": "A",
+            "targetType": "player",
+            "valueEffect": "_FOG",
+            "operation": "set",
+            "amount": "{FOG} ^^ 4",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_scop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KOSH_scop_no_charge",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_CHARGE_RATE",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "OZZY",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "CARR",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "ENIA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "faction": "JS",
+        "value": 5
+      },
+      {
+        "co": "ADDE",
+        "value": -10
+      },
+      {
+        "co": "ADAM",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "When hiding readouts and types, use ??? to hide",
+        "When hiding morale bar, stars just show gold with no progress; you can still see the amount of stars in his bar"
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1095-1123",
+    "notes": [
+      "D2D: SHOW_MORALE[S] 0 on enemy players hides only Koshi's meter (per viewer); the COP's SHOW_TYPE[S] and SHOW_PREVIEW[S] likewise cover only his units.",
+      "COP 'SFW swap' is unclear; read as enemies misreading Koshi's unit types (SHOW_TYPE 0).",
+      "COP 'no powers' uses invented player variable POWER_LOCK (1 = power buttons disabled).",
+      "SCOP 'Enemy FOW' set to Light Fog of War (4) or higher.",
+      "2026-11-23 user review: zone [0~3], Elite Leader Cluck Norris from NTNK. The hiding effects are now shown in the match screen: his unit names read ??? to enemies (COP), damage previews with his units read ??? (COP), and his star bar shows every star plain gold with no progress (D2D). Fowl Play (medallion): enemy units' pocket zone range set to 0, +25% bad luck for enemy units. COZ and Cluck Norris: +25% luck against enemy Elite Leader and CO units. SCOP fog on all players (paste). Synergy: Von Bolt -10, Sturm -20 added."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Koshi",
+        "title": "Blinding Tactics",
+        "army": "Jade Sun",
+        "bio": "Jade Sun' lead intel-anaylst. Has a long history with strategy games, which his peers believe is what helped him to achieve his position. Specializes in communications sabotage.",
+        "hit": "Palm computers",
+        "miss": "Notepad",
+        "d2d": "Koshi's experience with intel analysis and computer networking allows him to hide his status from his opponents. (Hides D2D bar)",
+        "KOSH_cop": "Quirky Berzerky",
+        "KOSH_cop_desc": "Scrambles enemy readouts. Opponents cannot view damage estimations and misreads Koshi's unit types. Damage fluctuates and enemies cannot activate powers. (SFW swap, no powers, +30%/-15%L, +15%/-30% enemy L)",
+        "KOSH_scop": "Chicken Kick",
+        "KOSH_scop_desc": "Enemies are faced with Fog of War and their vision is reduced to one. In addition, their power gauge does not charge. (Enemy FOW, enemy V reduced to 1, no gauge charge)",
+        "quotes": {
+          "power": [
+            "Anonymous does not forgive, and neither will I!",
+            "I just downloaded this strategy from the Internet!",
+            "Believe it! Check out my troops' ninja skills! Believe it!",
+            "Super fighting power, initiate!",
+            "Now you see me...now you don't!",
+            "lol"
+          ],
+          "victory": [
+            "Might wanna go back to the noob server...",
+            "War's a game. Gaming's my life. It's what I do.",
+            "I win. You lose. Where's my Internet?"
+          ],
+          "defeat": [
+            "I seem to have confused myself.",
+            "You figured out my strategy?"
+          ],
+          "swap": [
+            "My turn already?! But I haven't --",
+            "And we're off! Squadellah!"
+          ],
+          "tag": {
+            "CARR": [
+              [
+                "KOSH: o carrie you make me feel so saef",
+                "CARR: thx kosh"
+              ],
+              [
+                "KOSH: Hey Carrie, I've gotta say that battle was epic.",
+                "CARR: Yeah well, it was pretty obvious halfway through."
+              ],
+              [
+                "CARR: See, the key to victory is like a well-oiled machine...",
+                "KOSH: What? No. How...what? No."
+              ],
+              [
+                "CARR: Hey Kosh, what did the Scouter say about our success rate?",
+                "KOSH: It's...what?! Nine thousand?! That can't be right!"
+              ]
+            ],
+            "OZZY": [
+              [
+                "KOSH: Boom, boom, bop! I'm down with hip-hop!",
+                "OZZY: Bam bam whoop... Rock rocks your...uh, mother's...socks. Ugh..."
+              ],
+              [
+                "KOSH: Ozzy! After this, I wanna join your band! Can I?",
+                "OZZY: You play the AIR TRUMPET. Actually...a trumpet? Hmm."
+              ],
+              [
+                "OZZY: Still unpredictable. Kosh, you're a master of insanity...",
+                "KOSH: More like \"master of Internet\" right? amirite?"
+              ],
+              [
+                "OZZY: Hah - another victory, another medley...",
+                "KOSH: Victories are good, but A MEDLEY IS FINE TOO."
+              ]
+            ]
+          }
+        },
+        "pair_OZZY": "Ramble On",
+        "pair_CARR": "Otaku Attack",
+        "pair_ENIA": "Hard Drive",
+        "medallion": "Fowl Play",
+        "elite": "Cluck Norris"
+      }
+    }
+  }
+}

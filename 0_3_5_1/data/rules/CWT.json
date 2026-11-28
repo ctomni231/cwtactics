@@ -1,0 +1,429 @@
+{
+  "CWT": {
+    "type": "rules",
+    "flow": {
+      "startOfTurn": {
+        "next": ["selectUnit", "endTurn"]
+      },
+      "selectUnit": {
+        "next": ["preCombat", "selectUnit", "endTurn"]
+      },
+      "preCombat": {
+        "next": ["combat"]
+      },
+      "combat": {
+        "next": ["applyDamage"]
+      },
+      "applyDamage": {
+        "next": ["postCombat"]
+      },
+      "postCombat": {
+        "next": ["selectUnit", "endTurn"]
+      },
+      "endTurn": {
+        "next": ["startOfTurn"]
+      }
+    },
+    "buckets": {
+      "startOfTurn": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "selectUnit": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "preCombat": {
+        "roles": ["att", "def", "src", "tgt", "tile", "plr"]
+      },
+      "combat": {
+        "roles": ["att", "def", "src", "tgt", "tile", "plr"]
+      },
+      "applyDamage": {
+        "roles": ["att", "def", "src", "tgt", "tile", "plr"]
+      },
+      "postCombat": {
+        "roles": ["att", "def", "src", "tgt", "tile", "plr"]
+      },
+      "struck": {
+        "roles": ["att", "def", "src", "tgt", "tile", "plr"]
+      },
+      "endTurn": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "destroyed": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "powerUsed": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "enemyPowerUsed": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "enemyTurnStart": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "unitDestroyed": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "propertyCaptured": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "inventionDestroyed": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "dayStart": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "unitBuilt": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "unitMoved": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "move": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "wait": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "capture": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "load": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "unload": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "supply": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "healmist": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "missileLob": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "stunLob": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "iceLob": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "slowLob": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "ko": {
+        "roles": ["src", "plr", "att"]
+      },
+      "join": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "hide": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "launch": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "buildTemp": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "flare": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "repair": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "explode": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "delete": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "build": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "power": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "yield": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "loadCO": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "decoy": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "upgrade": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "promote": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "mine": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
+      "push": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      }
+    },
+    "allow": {
+      "combat": {
+        "tags": ["combat", "co", "weather", "terrain", "property"]
+      }
+    },
+    "buttons": ["MOVE", "CANC", "WAIT", "FIRE", "CAPT", "LOAD", "UNLD", "EJCT", "SUPP", "JOIN", "HIDE", "LNCH", "BLDT", "FLRE", "REPR", "EXPL", "DELE", "DECY", "ELUP", "PROM", "MINE", "PUSH", "BULD", "POWR", "ENDT", "YELD", "COUN"],
+    "damage": "((({att:_BASE_DMG} * {att:=ATK} / 100 + {att:_LUCK}) * {att:=FIRE_HP} / 100 * (200 - ({def:=DEF} + {def:=TERRAIN_STARS} * {def:=DEF_HP} / 10)) / 100 ^^ 0) + (({att:_BASE_DMG} + {att:_LUCK}) * {att:=FIRE_HP} / 100 * {att:=ATK} / ({def:=DEF} + {def:=TERRAIN_STARS} * {def:=DEF_HP} / 10) ^^ 0)) / 2 |_",
+    "charge": {
+      "AWDS": {
+        "taken": "(({def:_STAR_VALUE} > 0) * {def:_STAR_VALUE} * 100 + ({def:_STAR_VALUE} <= 0) * {def:_COST}) * {att:_DMG_DEALT} * (1 + {ZONE_CHARGE} * {def:_IN_ZONE}) / 100 |_",
+        "dealt": "(({def:_STAR_VALUE} > 0) * {def:_STAR_VALUE} * 100 + ({def:_STAR_VALUE} <= 0) * {def:_COST}) * {att:_DMG_DEALT} * (1 + {ZONE_CHARGE} * {att:_IN_ZONE}) / 200 |_"
+      },
+      "AW2": {
+        "taken": "{def:_COST} * {att:_DMG_DEALT} * (1 + {ZONE_CHARGE} * {def:_IN_ZONE}) / 100 |_",
+        "dealt": "{def:_COST} * {att:_DMG_DEALT} * (1 + {ZONE_CHARGE} * {att:_IN_ZONE}) / 200 |_"
+      },
+      "CWT": {
+        "taken": "({def:_IN_ZONE} * (({def:_STAR_VALUE} > 0) * {def:_STAR_VALUE} * 100 + ({def:_STAR_VALUE} <= 0) * {def:_COST}) + (1 - {def:_IN_ZONE}) * {def:_COST}) * {att:_DMG_DEALT} / 100 |_",
+        "dealt": "({att:_IN_ZONE} * (({def:_STAR_VALUE} > 0) * {def:_STAR_VALUE} * 100 + ({def:_STAR_VALUE} <= 0) * {def:_COST}) + (1 - {att:_IN_ZONE}) * {def:_COST}) * {att:_DMG_DEALT} / 200 |_"
+      }
+    },
+    "starSize": "(9000 + 1800 * {plr:_POWERS_USED}) * ({plr:_POWERS_USED} < 10) + 18000 * ({plr:_POWERS_USED} >= 10)",
+    "powerBoost": {
+      "ATK": "10 * {tgt:_IN_ZONE}",
+      "DEF": 10
+    },
+    "noTerrainStars": ["@SKY"],
+    "coUnit": {
+      "zone": [0, 2],
+      "rank": 3,
+      "boardAt": ["HQTR", "BASE", "APRT", "PORT"],
+      "cost": "{src:d_COST} * {plr:=BOARDING} / 100 |_",
+      "wholeMap": "hq",
+      "wholeMapRank": 4,
+      "wholeMapOwnHq": 1,
+      "materials": 0,
+      "rankMaterials": 1
+    },
+    "medallion": 1,
+    "entrench": 1,
+    "elite": {
+      "build": 150,
+      "upgrade": 50,
+      "buildMaterial": 1,
+      "upgradeMaterial": 1
+    },
+    "upgradePaths": [
+      ["INFT", "MECH"],
+      ["BIKE", "RECN", "FTNK", "AAIR", "MISS"],
+      ["TANK", "MDTK", "NTNK", "WTNK", "MTNK"],
+      ["ARTY", "ATNK", "RCKT"],
+      ["CRUS", "ACAR"],
+      ["DUST", "FGTR"],
+      ["SEAP", "STLH"],
+      ["BKBT", "LNDR"],
+      ["BMBR", "BKBM"],
+      ["GNBT", "DSYR", "BSHP"]
+    ],
+    "BOARDING": {
+      "value": 50,
+      "min": 0,
+      "max": 100
+    },
+    "defaults": [
+      {
+        "id": "CWT_luck_pos_min",
+        "bucket": "stat",
+        "tags": ["rules", "luck"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "-POS_LUCK",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_luck_pos_max",
+        "bucket": "stat",
+        "tags": ["rules", "luck"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "set",
+        "amount": 9,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_luck_neg_min",
+        "bucket": "stat",
+        "tags": ["rules", "luck"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "-NEG_LUCK",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_luck_neg_max",
+        "bucket": "stat",
+        "tags": ["rules", "luck"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_fuel_daily",
+        "bucket": "startOfTurn",
+        "tags": ["rules", "fuel"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE}) * ({tgt:=FUEL_DAILY} > 0)",
+        "valueEffect": "_FUEL",
+        "operation": "add",
+        "amount": "0 - {tgt:=FUEL_DAILY}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_counter_pct",
+        "bucket": "applyDamage",
+        "tags": ["rules", "damage"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" },
+        "condition": "{IS_COUNTER} * ({tgt:=COUNTER_PCT} != 100)",
+        "valueEffect": "_DMG",
+        "operation": "set",
+        "amount": "{tgt:_DMG} * {tgt:=COUNTER_PCT} / 100",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_nonlethal",
+        "bucket": "applyDamage",
+        "tags": ["rules", "nonlethal_clamp"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{HIT_NONLETHAL}",
+        "valueEffect": "_DMG",
+        "operation": "set",
+        "amount": "{_DMG} __ ({def:_HP} - 1)",
+        "duration": -1,
+        "priority": 90
+      },
+      {
+        "id": "CWT_fire_no_stars",
+        "bucket": "stat",
+        "tags": ["rules", "defense"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:_BURNING} > 0",
+        "valueEffect": "_DEF",
+        "operation": "force",
+        "amount": 0,
+        "duration": -1,
+        "priority": 90
+      },
+      {
+        "id": "CWT_rank_atk",
+        "bucket": "stat",
+        "tags": ["rules", "rank"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:_RANK} > 0",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "5 * {tgt:_RANK}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_rank_def",
+        "bucket": "stat",
+        "tags": ["rules", "rank"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:_RANK} > 0",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "5 * {tgt:_RANK}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_rank_pocket",
+        "bucket": "stat",
+        "tags": ["rules", "rank", "pocket"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (1 - {tgt:#CO_UNIT})",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_pocket_ready",
+        "bucket": "stat",
+        "tags": ["rules", "pocket"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#CO_UNIT} * ({READY_POWERS} > 0) * ({tgt:_ZONE_GROWTH_OFF} <= 0)",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "add",
+        "amount": "{READY_POWERS}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_pocket_single",
+        "bucket": "stat",
+        "tags": ["rules", "pocket"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#CO_UNIT} * ({POWER_COUNT} = 1) * ({READY_POWERS} > 0) * ({tgt:_ZONE_GROWTH_OFF} <= 0)",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "defeat": ["HQ_ANY", "LABS_ALL", "UNITS_ALL", "CO_UNIT", "TURN_LIMIT", "PROPS_TO_WIN"],
+    "settings": {
+      "fog": 1,
+      "detect": 0,
+      "dark": 0,
+      "weather": {
+        "CLEAR": 50
+      },
+      "startFunds": 0,
+      "income": 1000,
+      "turnLimit": 0,
+      "propsToWin": 0,
+      "charge": "CWT",
+      "zoneCharge": 0,
+      "offensiveSiege": 0,
+      "defensiveSiege": 0,
+      "entrench": 0,
+      "leaders": "both",
+      "unitCap": 0,
+      "time": [0, 0, 0],
+      "powers": 1,
+      "ranks": 1,
+      "weaponChoice": "auto"
+    }
+  },
+  "meta": {
+    "notes": ["CO unit and zones (docs/32-co-unit-and-zones.md): the Load CO button (COUN) costs the unit's full build cost x BOARDING / 100; the CO unit carries the commander's pocket zone ([0~2] unless its file gives a zone), +1 per ready power (+2 for a one-power CO). Ranks: +5/+5 per rank; Veteran and Ace emit a [0~0] pocket. The power boost's +10 attack applies only inside the owner's zone. Charge style CWT (default): AW2 values outside the side's own zone, AWDS star values inside; AWDS/AW2 double in the zone with the zoneCharge option. The zone covers the whole map while an Ace CO unit stands on its own HQ (wholeMapRank, wholeMapOwnHq). The CO unit gets 3 Material on boarding and 1 per rank it rises; each leader unit built or upgraded uses 1 (elite.buildMaterial, upgradeMaterial; no cap). medallion, entrench and elite turn on the Flash Medallion, Entrenched (also needs the entrench match setting, off by default) and Elite Leader Units (docs/32-co-unit-and-zones.md#more-cwt-systems).", "Charge (docs/24-commanders.md#charging): a star is 9000 charge points, 20% more per power used, 18000 from the 10th use on. The side hit gains the full value of the HP it lost, the attacker half. AWDS values a unit at STAR_VALUE x 100 (its cost if it has none), AW2 at its cost."]
+  }
+}

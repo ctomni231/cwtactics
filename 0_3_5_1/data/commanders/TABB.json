@@ -1,0 +1,453 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "TABB_d2d_lone",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{count:A:*:near(def,1)} <= 1",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TABB_d2d_water",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:#SEAS} + {tile:#RSEA} + {tile:#REEF} + {tile:#SHOA} + {tile:#RIVR} + {tile:#MIST} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "TABB_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "TABB_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TABB_cop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "TABB_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "TABB_scop_reanimate_acted",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_reanimate_moved",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_waited_heal",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_WAITED_NOW}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_fuel",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_ammo",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "NTNK",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "TABB_d2d_water",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@H2O}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TABB_d2d_lone",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({count:E:*:near(vs,1)} == 1)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "TABB_medallion_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:_ON_HIDDEN_TILE}",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "TABB_coz_hiding_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:_ON_HIDDEN_TILE}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "TABB_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({count:E:*:near(vs,1)} == 1) * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "TABB_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "TABB_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TABB_cop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "TABB_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "TABB_scop_reanimate_acted",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_reanimate_moved",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_waited_heal",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({tgt:_TILES_MOVED} == 0) * (({tgt:_WAITED_NOW} > 0) + ({tgt:_ACTED} == 0) > 0))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_fuel",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TABB_scop_ammo",
+            "bucket": "TABB_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ANDY",
+        "STARS": 1,
+        "value": 5
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2248-2267",
+    "notes": [
+      "Lone test counts all units within 1 tile of the defender, including itself, so <= 1 means no neighbours. Read literally, a direct attacker is itself a neighbour, so the bonus would only work for indirect attacks; likely the attacker should be excluded. Needs a decision.",
+      "'Non-urban water and beach tiles' read as SEAS, RSEA, REEF, SHOA, RIVR, MIST (ports excluded); including rivers is a guess.",
+      "'Waited this turn' uses unit state WAITED_NOW.",
+      "2026-11-25 user review (reports/intake/TABB.md): faction Orange Star (OS), zone [0~0], COP named Sneaky Prowl. D2D: -20% attack on @H2O tiles (the @H2O group is SEAS, RSEA, REEF, SHOA, RIVR, MIST and also SWMP: the old list had no Swamp); '+25% attack (owned units vs. enemy lone units)' replaces TABB_d2d_lone (same key): 'lone' is the reader's 'vs. enemy units with no adjacent enemy units' (only enemy units next to the defender count, the old line counted any unit next to it). Medallion Deadly Pounce: first-strike counterattacks on hiding tiles ('on hiding tiles' = 'on hidden tiles', ON_HIDDEN_TILE: a tile whose terrain hides the unit's group - Forest, Ruins, Swamp for ground units; Reef, Mist, Swamp for sea units - or a HIDE_<group> tag). COZ: veteran+ units on hiding tiles +25% attack. SCOP: +3 HP heal for 'waited' units (the reader's word: didn't move and waited or hasn't acted), reanimate @GRD and full resupply kept. Yarnball (elite from NTNK): double-strike against lone enemy units during its own turn. Synergy Andy Scratching Post 1* +5."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Tabby",
+        "bio": "A literal cat CO promoted by Andy. Surprisingly good at commanding.",
+        "hit": "Fish",
+        "miss": "Water",
+        "d2d": "Units +25% firepower against lone enemy units (no enemy unit next to them), -20% firepower on water tiles.",
+        "TABB_cop": "Sneaky Prowl",
+        "TABB_cop_desc": "Units +1 movement and +1 vision.",
+        "TABB_scop": "Fancy Feast",
+        "TABB_scop_desc": "Ground units can act again, units that waited heal 3 HP, and all units are resupplied.",
+        "quotes": {
+          "power": [
+            "Meoooooooow!"
+          ],
+          "victory": [
+            "Meoooooooow!"
+          ],
+          "defeat": [
+            "Mrrrow...",
+            "Hssss!"
+          ],
+          "swap": [
+            "Meow?",
+            "Mrrp!"
+          ]
+        },
+        "medallion": "Deadly Pounce",
+        "elite": "Yarnball",
+        "elite_desc": "A Neotank that strikes twice on its own turn against lone enemy units.",
+        "pair_ANDY": "Scratching Post",
+        "army": "Orange Star Army"
+      }
+    }
+  }
+}

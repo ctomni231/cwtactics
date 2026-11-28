@@ -1,0 +1,476 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "RICA_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RICA_d2d_fuel_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{_FUEL_SPENT} * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "RICA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "RICA_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_cop_perfect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{WEATHER:#CLEAR}",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "RICA_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "RICA_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_scop_perfect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{WEATHER:#CLEAR}",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_scop_reanimate_acted",
+            "bucket": "unitBuilt",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_scop_reanimate_moved",
+            "bucket": "unitBuilt",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "TANK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "RICA_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RICA_d2d_fuel_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tgt:_FUEL_SPENT} * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "RICA_medallion_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({sum:E:_POWER_ON} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "RICA_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RICA_coz_atk_full_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@DIR} * {tgt:#@VEH} * ({tgt:_TILES_MOVED} >= {tgt:=MOVE}) * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RICA_coz_atk_full_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@IND} * {tgt:#@VEH} * ({FIRE_DIST} >= {tgt:=RANGE_OUT[1]}) * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "RICA_elite_atk_per_tile",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tgt:_TILES_MOVED} * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "RICA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "RICA_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_cop_perfect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{WEATHER:#CLEAR}",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "RICA_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "RICA_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_scop_perfect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{WEATHER:#CLEAR}",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RICA_scop_reanimate_acted",
+            "bucket": "RICA_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_SPAWNED} > 0) * {tgt:#@VEH}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "RICA_scop_reanimate_moved",
+            "bucket": "RICA_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_SPAWNED} > 0) * {tgt:#@VEH}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "EAGL",
+        "value": -30
+      }
+    ],
+    "design": {
+      "notes": [
+        {
+          "text": "Spawned (phrase keyword)",
+          "sub": [
+            "Newly created units this turn"
+          ]
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2346-2362",
+    "notes": [
+      "'Per fuel spent' read as fuel the unit spent this turn (invented unit state FUEL_SPENT); could instead mean tiles moved or fuel spent all match.",
+      "Perfect movement = every passable tile costs 1, only in Clear weather; set on the unit's _COST[*] (impassable -1 costs must stay impassable).",
+      "SCOP 'spawned vehicle units' read as vehicles built while the SCOP is active (unitBuilt bucket), which may act at once; vehicles built earlier that turn, before pressing, are not covered.",
+      "Source typos 'attck' and 'Calvary Charge' (Cavalry) kept in the text.",
+      "2026-11-24 user review (reports/intake/RICA.md): faction GE, Hit 'Honor', COP 'Honorable Charge', SCOP 'Cavalry Charge' (the paste's 'Calvary' fixed), zone [0~3]. D2D '+5% attack per fuel spent this turn' is a phrase now ({tgt:_FUEL_SPENT} * 5: the old formula's value). On-guard (medallion): +1 movement while an enemy power is on ('during enemy power activation': {sum:E:_POWER_ON} > 0, from the enemy's use until that enemy's next Start of Turn). COZ: -5% attack on veteran+ units; '+25% attack (owned veteran+ vehicle units attacking at max range)' is two actions on their own attacks (during owner's turn): direct vehicles 'at max movement range' (tiles moved this turn >= their movement) and indirect vehicles 'at max firing range' (the target at the primary weapon's outer range). SCOP Reanimate: only vehicles spawned this turn (as Edward's Smuggled Goods): it runs once when the power is used, so vehicles built after pressing are not covered (was bucket unitBuilt: vehicles built during the SCOP). Cavalier Tank (TANK): +5% attack per tile moved. Synergy: Von Bolt -10, Sturm -20, Eagle -30.",
+      "2026-11-24 (user): RICA_d2d_atk (-10% attack) is tagged drawback, so 'disables negative D2D effects' can skip it.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: RICA_coz_25_attack_direct -> RICA_coz_atk_full_move, RICA_coz_25_attack_indirect -> RICA_coz_atk_full_range, RICA_elite_atk -> RICA_elite_atk_per_tile."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Ricard",
+        "bio": "Green Earth's finest chevalier. Has won a fencing match against Javier.",
+        "hit": "Honor",
+        "miss": "Eagle",
+        "medallion": "On-guard",
+        "elite": "Cavalier Tank",
+        "d2d": "-10% attack (owned units) +5% attck per fuel spent (owned units)",
+        "RICA_cop": "Honorable Charge",
+        "RICA_cop_desc": "+1 movement (owned units) Perfect movement (owned units in clear weather)",
+        "RICA_scop": "Cavalry Charge",
+        "RICA_scop_desc": "Reanimate (owned spawned vehicle units) +2 movement (owned units) Perfect movement (owned units in clear weather)",
+        "quotes": {
+          "power": [
+            "Chaaaaaaaaaaaaaarge!",
+            "For the glory of Green Earth!",
+            "Every man to the frontlines!",
+            "Rush ahead, my brave soldiers! Leave no enemies left standing!",
+            "All troops, forward!",
+            "Time to take the fight to the enemy!"
+          ],
+          "victory": [
+            "The enemy stood no chance."
+          ],
+          "defeat": [
+            "Retreat with honour, men!",
+            "I yield... this time."
+          ],
+          "swap": [
+            "Saddle up! I lead the charge!",
+            "En garde!"
+          ]
+        }
+      }
+    }
+  }
+}

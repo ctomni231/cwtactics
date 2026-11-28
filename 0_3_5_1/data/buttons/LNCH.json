@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["LNCH"],
+    "scope": "unit",
+    "order": 45,
+    "enabled": "(1 - {src:_ACTED}) * {src:#LNCH} * {src.tile:#SILO}",
+    "target": {
+      "kind": "tile",
+      "area": "all"
+    },
+    "buckets": ["launch"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Launch"
+      }
+    }
+  }
+}

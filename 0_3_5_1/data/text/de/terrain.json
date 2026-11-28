@@ -1,0 +1,16 @@
+{
+ "type": "text",
+ "language": "de",
+ "category": "terrain",
+ "text": {
+  "FRST": {
+   "name": "Wald"
+  },
+  "MNTN": {
+   "name": "Berg"
+  },
+  "PLIN": {
+   "name": "Wiese"
+  }
+ }
+}

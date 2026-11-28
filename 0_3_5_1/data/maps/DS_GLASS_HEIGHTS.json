@@ -1,0 +1,253 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "PLIN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 1, 2, 2, 2, 2, 2, 2, 1, 0, 0, 0, 0],
+   [0, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0, 0],
+   [0, 1, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0],
+   [0, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 2, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 5,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CMTR",
+    "x": 7,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "BASE",
+    "x": 10,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CMTR",
+    "x": 3,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CMTR",
+    "x": 12,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "BASE",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 7,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 8,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "BASE",
+    "x": 14,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 7,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "BASE",
+    "x": 8,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "CMTR",
+    "x": 1,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CMTR",
+    "x": 14,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "BASE",
+    "x": 2,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "BASE",
+    "x": 13,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "CMTR",
+    "x": 5,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "BASE",
+    "x": 7,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "HQTR",
+    "x": 8,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "CMTR",
+    "x": 11,
+    "y": 10,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "OOZM",
+    "x": 6,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "OOZM",
+    "x": 9,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "OOZM",
+    "x": 9,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "OOZM",
+    "x": 7,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "OOZM",
+    "x": 8,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "OOZM",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "OOZM",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "OOZM",
+    "x": 8,
+    "y": 4,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Glass Heights\" (Dual Strike map (mode 9) #22).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Drake (Green Earth)",
+   "Original colours: Orange Star, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Glass Heights",
+    "description": "Dual Strike map (mode 9). Opponents: Drake (Green Earth). S-rank: 6 days."
+   }
+  }
+ }
+}

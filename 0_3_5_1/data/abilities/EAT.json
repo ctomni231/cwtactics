@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": [],
+    "tags": ["EAT"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Eat"
+      }
+    }
+  }
+}

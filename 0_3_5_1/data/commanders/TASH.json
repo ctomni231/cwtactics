@@ -1,0 +1,319 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "CS",
+    "ELITE_BASE": "BMBR",
+    "zone": [
+      0,
+      1
+    ],
+    "d2d": [
+      {
+        "id": "TASH_d2d_atk_vs_no_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({RETALIATES} == 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "TASH_medallion_enemy_no_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{att:#@SKY}",
+        "valueEffect": "_CAN_COUNTER",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TASH_medallion_atk_vs_no_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({RETALIATES} == 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "TASH_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TASH_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 6",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "TASH_elite_air_shadow",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "AIR_SHADOW",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "TASH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "TASH_cop_enemy_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_COUNTER_PCT",
+            "operation": "add",
+            "amount": -50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TASH_cop_atk_vs_no_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({RETALIATES} == 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TASH_cop_move_air",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "TASH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "TASH_scop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "_COUNTER_FIRST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TASH_scop_enemy_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_COUNTER_PCT",
+            "operation": "add",
+            "amount": -50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TASH_scop_atk_vs_no_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({RETALIATES} == 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "TASH_scop_move_air",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "WILL",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "GAGE",
+        "STARS": 1,
+        "value": 10
+      }
+    ]
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: Shadow (moving through enemy air units): no movement rule for passing enemies.",
+      "Faction GD is a placeholder: the Lazurian Army isn't in data/registry/factions.json; the army name is in text.",
+      "'Non-retaliating enemy units' = Tasha's unit attacks and the defender is indirect or has CAN_COUNTER 0. It doesn't know about range or weapon matchups that also stop a counter.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/TASH.md): the whole paste applied. Faction Cerulean Storm (CS), zone [0~1]. D2D: TASH_d2d_air_atk / TASH_d2d_air_def (+25/+15 air) removed. 'Non-retaliating enemy units' is now a clause: the enemy unit this unit attacks can't counterattack this attack for any reason (the engine's own counter test: counter range, so indirect fire, weapons and ammo, counterattack disabled, enemy can't counterattack; readable {RETALIATES} == 0, 'vs. retaliating enemy units' is {RETALIATES} > 0); never on a counterattack, never outside a fight. It replaces the nonret_atk lines: +10% (TASH_d2d_atk_vs_no_counter), COP / SCOP +20% (TASH_cop_atk_vs_no_counter, TASH_scop_atk_vs_no_counter). Medallion Fox One: enemy units can't counterattack her air units (the vs. unit of 'counterattack disabled' is the attacker, like a first-strike counter), and +15% vs. non-retaliating enemy units. COZ: +10% attack and +6% defense base and per rank on air units (unranked 1x .. ace 5x, like Tabitha). Albatross (BMBR): Air Shadow (tag AIR_SHADOW): like Shadow, but it passes only enemy air units; enemy ground and sea units still block it and trap it as usual. Synergy Will New Era 2* +10, Gage Old Soldiers 1* +10."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Albatross",
+        "elite_desc": "A Bomber that passes through enemy air units as though they were allied (Air Shadow).",
+        "name": "Tasha",
+        "army": "Lazurian Army",
+        "bio": "A Lazurian pilot out to avenge the brother she lost in the war. Fierce and driven, she fights from the skies.",
+        "hit": "Revenge",
+        "miss": "Sympathy",
+        "d2d": "Units +10% firepower against enemy units that can't counterattack them (any reason: indirect fire, out of counter range, no weapon or ammo).",
+        "TASH_cop": "Sonic Boom",
+        "TASH_cop_desc": "-50% counterattacks (enemy units). +20% firepower against enemy units that can't counterattack. Air units +1 movement.",
+        "TASH_scop": "Hypersonic",
+        "TASH_scop_desc": "Air units strike first when attacked. -50% counterattacks (enemy units). +20% firepower against enemy units that can't counterattack. Air units +2 movement.",
+        "quotes": {
+          "power": [
+            "Hold on to your pain. Never forget where it came from.",
+            "I will fight on, even if it costs me my life!",
+            "All units, follow me!",
+            "I can almost taste revenge!",
+            "Retreat is not an option!",
+            "Sonic Boom!!!"
+          ],
+          "victory": [
+            "Stop thinking and start fighting!",
+            "REVENGE!",
+            "Of course we won!"
+          ],
+          "defeat": [
+            "This isn't over! I'll have my revenge!",
+            "Not yet... I can't fall yet..."
+          ],
+          "swap": [
+            "Get out of my way. This is my fight!",
+            "I'll take it from here. Don't hold me back!"
+          ]
+        },
+        "medallion": "Fox One",
+        "pair_WILL": "New Era",
+        "pair_GAGE": "Old Soldiers"
+      }
+    }
+  }
+}

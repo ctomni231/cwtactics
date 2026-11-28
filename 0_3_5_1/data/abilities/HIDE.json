@@ -1,0 +1,38 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["HIDE"],
+    "tags": ["HIDE"],
+    "actions": [
+      {
+        "id": "HIDE_fuel",
+        "bucket": "stat",
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "valueEffect": "_FUEL_DAILY",
+        "operation": "add",
+        "amount": "3",
+        "duration": -1
+      },
+      {
+        "id": "HIDE_level",
+        "bucket": "stat",
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "valueEffect": "_LEVEL",
+        "operation": "add",
+        "amount": "5",
+        "duration": -1
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Hide"
+      }
+    }
+  }
+}

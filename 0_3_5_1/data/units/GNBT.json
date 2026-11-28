@@ -1,0 +1,81 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["GNBT", "@WTR", "@DIR", "@LDR", "@SHP", "@SWP"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 6000,
+      "at": "@WTR"
+    },
+    "MOVE": 7,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 1,
+    "cargo": ["INFT", "MECH"],
+    "weapons": [
+      {
+        "id": "MISL",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 20],
+        "AMMO": 1
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": ["TRAN", "CAPT"],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 65],
+        "MECH": [-1, 60],
+        "BIKE": [-1, 60],
+        "AAIR": [-1, 8],
+        "TANK": [-1, 8],
+        "ARTY": [-1, 35],
+        "BCTR": [-1, 15],
+        "MDTK": [-1, 5],
+        "NTNK": [-1, 1],
+        "WTNK": [-1, 1],
+        "RCKT": [-1, 45],
+        "RECN": [-1, 12],
+        "FTNK": [-1, 10],
+        "ATNK": [-1, 20],
+        "MISS": [-1, 45],
+        "PRNR": [-1, 8],
+        "GNBT": [75],
+        "SUBM": [40],
+        "CRUS": [40],
+        "ACAR": [40],
+        "DSYR": [40],
+        "BSHP": [40],
+        "APCR": [-1, 35],
+        "TCTR": [-1, 35],
+        "BKBT": [75],
+        "LNDR": [55],
+        "OOZM": [-1, 20],
+        "SRNR": [-1, 8]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Gunboat"
+      }
+    }
+  }
+}

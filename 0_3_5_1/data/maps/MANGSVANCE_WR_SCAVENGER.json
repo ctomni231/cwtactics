@@ -1,0 +1,566 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "MANGSVANCE",
+   "WAR_ROOM"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 22,
+  "height": 16,
+  "typemap": [
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 1, 1, 0, 1, 0, 1, 1, 1, 1, 2, 0, 1, 3, 1, 3, 0, 0, 1, 4],
+   [0, 4, 0, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 4, 1, 5, 5, 5, 1, 0, 0, 0],
+   [0, 1, 1, 1, 2, 1, 1, 0, 1, 1, 2, 1, 1, 1, 2, 0, 6, 0, 1, 1, 5, 3],
+   [1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0, 1, 0, 0, 3, 0, 5, 6, 5, 7, 5, 1],
+   [1, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 7, 1, 4, 0],
+   [1, 1, 1, 2, 0, 0, 1, 1, 1, 2, 0, 0, 1, 1, 5, 1, 1, 1, 5, 1, 1, 2],
+   [7, 7, 7, 7, 1, 7, 7, 7, 7, 1, 1, 1, 1, 7, 7, 7, 7, 2, 7, 7, 7, 7],
+   [7, 1, 8, 8, 8, 8, 7, 8, 7, 1, 7, 7, 8, 7, 8, 1, 8, 1, 7, 8, 8, 7],
+   [7, 8, 8, 7, 1, 8, 1, 8, 7, 8, 7, 7, 1, 7, 8, 7, 8, 8, 8, 8, 1, 7],
+   [7, 7, 7, 7, 2, 7, 7, 7, 7, 1, 1, 1, 1, 7, 7, 7, 7, 1, 7, 7, 7, 7],
+   [2, 1, 1, 5, 1, 1, 1, 5, 1, 1, 0, 0, 2, 1, 1, 1, 0, 0, 2, 1, 1, 1],
+   [0, 4, 1, 7, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 1],
+   [1, 5, 7, 5, 6, 5, 0, 3, 0, 0, 1, 0, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1],
+   [3, 5, 1, 1, 0, 6, 0, 2, 1, 1, 1, 2, 1, 1, 0, 1, 1, 2, 1, 1, 1, 0],
+   [0, 0, 0, 1, 5, 5, 5, 1, 4, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 0, 4, 0],
+   [4, 1, 0, 0, 3, 1, 3, 1, 0, 2, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0, 1, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 1,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 6,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 10,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 14,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 16,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "APRT",
+    "x": 20,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 3,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 8,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 12,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 18,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 0,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 5,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "BASE",
+    "x": 21,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "HQTR",
+    "x": 2,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 11,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 16,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 7,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 13,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "CITY",
+    "x": 19,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 19,
+    "type": "BASE",
+    "x": 4,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 20,
+    "type": "CITY",
+    "x": 1,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 21,
+    "type": "CITY",
+    "x": 9,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 22,
+    "type": "PORT",
+    "x": 15,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 23,
+    "type": "PORT",
+    "x": 6,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 24,
+    "type": "CITY",
+    "x": 12,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 25,
+    "type": "CITY",
+    "x": 20,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 26,
+    "type": "CITY",
+    "x": 17,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 27,
+    "type": "CITY",
+    "x": 2,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 28,
+    "type": "CITY",
+    "x": 8,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 29,
+    "type": "CITY",
+    "x": 14,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 30,
+    "type": "CITY",
+    "x": 5,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 31,
+    "type": "CITY",
+    "x": 10,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 32,
+    "type": "HQTR",
+    "x": 19,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 33,
+    "type": "BASE",
+    "x": 0,
+    "y": 12,
+    "owner": 1
+   },
+   {
+    "id": 34,
+    "type": "CITY",
+    "x": 16,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 35,
+    "type": "CITY",
+    "x": 21,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 36,
+    "type": "BASE",
+    "x": 3,
+    "y": 13,
+    "owner": 1
+   },
+   {
+    "id": 37,
+    "type": "CITY",
+    "x": 9,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 38,
+    "type": "CITY",
+    "x": 13,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 39,
+    "type": "CITY",
+    "x": 18,
+    "y": 14,
+    "owner": 0
+   },
+   {
+    "id": 40,
+    "type": "APRT",
+    "x": 1,
+    "y": 15,
+    "owner": 1
+   },
+   {
+    "id": 41,
+    "type": "BASE",
+    "x": 5,
+    "y": 15,
+    "owner": 1
+   },
+   {
+    "id": 42,
+    "type": "CITY",
+    "x": 7,
+    "y": 15,
+    "owner": -1
+   },
+   {
+    "id": 43,
+    "type": "CITY",
+    "x": 11,
+    "y": 15,
+    "owner": -1
+   },
+   {
+    "id": 44,
+    "type": "CITY",
+    "x": 15,
+    "y": 15,
+    "owner": -1
+   },
+   {
+    "id": 45,
+    "type": "CITY",
+    "x": 20,
+    "y": 15,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "CRUS",
+    "x": 19,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 0,
+    "y": 12,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 3,
+    "y": 13,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 5,
+    "y": 15,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "INFT",
+    "x": 20,
+    "y": 15,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "MDTK",
+    "x": 1,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "MDTK",
+    "x": 3,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "MDTK",
+    "x": 3,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "RECN",
+    "x": 0,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "ARTY",
+    "x": 11,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "RCKT",
+    "x": 7,
+    "y": 12,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "AAIR",
+    "x": 1,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "AAIR",
+    "x": 19,
+    "y": 15,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "MISS",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "FGTR",
+    "x": 2,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "FGTR",
+    "x": 2,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "FGTR",
+    "x": 14,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "FGTR",
+    "x": 15,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "BMBR",
+    "x": 0,
+    "y": 15,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "MANGSVANCE",
+   "number": 20,
+   "days": {
+    "gold": 30,
+    "silver": 32,
+    "bronze": 34,
+    "source": "GOLD_ONLY"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "GE",
+     "cos": [
+      "DEEJ"
+     ]
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "AWBW"
+  ],
+  "notes": [
+   "Converted from the Mangsvance Wars (AW2 hack) War Room map \"Scavenger\" (#20).",
+   "P1: (you pick) (Orange Star)",
+   "P2: Deejus (Green Earth)",
+   "4 × Pipeseam -> PIPE (not in CWT yet)",
+   "Original colours: Orange Star, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Scavenger",
+    "description": "Mangsvance Wars War Room. Opponents: Deejus (Green Earth). S-rank: 30 days."
+   }
+  }
+ }
+}

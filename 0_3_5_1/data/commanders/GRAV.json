@@ -1,0 +1,417 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [
+      {
+        "id": "GRAV_d2d_stun",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "stun"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{_HP} <= 20",
+        "valueEffect": "_STUNNED",
+        "operation": "set",
+        "amount": "1",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GRAV_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "GRAV_cop_mapdmg",
+            "bucket": "GRAV_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GRAV_cop_stun",
+            "bucket": "GRAV_cop",
+            "tags": [
+              "co",
+              "cop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{_HP} <= 30",
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": "1",
+            "duration": 0,
+            "priority": 60
+          }
+        ]
+      },
+      {
+        "id": "GRAV_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "GRAV_scop_mapdmg",
+            "bucket": "GRAV_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GRAV_scop_stun",
+            "bucket": "GRAV_scop",
+            "tags": [
+              "co",
+              "scop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{_HP} <= 40",
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": "1",
+            "duration": 0,
+            "priority": 60
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "HAWK",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "AINN",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "FALC",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [
+      {
+        "id": "GRAV_d2d_stun",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "stun"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({tgt:_HP} / 10 |^) < 3) * {vs:owner}",
+        "valueEffect": "_STUNNED",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GRAV_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "GRAV_cop_mapdmg",
+            "bucket": "GRAV_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GRAV_cop_stun",
+            "bucket": "GRAV_cop",
+            "tags": [
+              "co",
+              "cop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_HP} / 10 |^) < 4)",
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": 1,
+            "duration": 0,
+            "priority": 60
+          }
+        ]
+      },
+      {
+        "id": "GRAV_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "GRAV_scop_mapdmg",
+            "bucket": "GRAV_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GRAV_scop_stun",
+            "bucket": "GRAV_scop",
+            "tags": [
+              "co",
+              "scop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_HP} / 10 |^) < 5)",
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": 1,
+            "duration": 0,
+            "priority": 60
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "HAWK",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "FALC",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "AINN",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "SKYE",
+        "value": 5
+      }
+    ],
+    "zone": [
+      0,
+      0
+    ],
+    "ELITE_BASE": "FTNK",
+    "medallion": [
+      {
+        "id": "GRAV_medallion_damage",
+        "bucket": "enemyTurnStart",
+        "tags": [
+          "co",
+          "medallion",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "({tgt:_STUNNED} > 0) * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "GRAV_coz_stun",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "coz",
+          "stun"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({tgt:_HP} / 10 |^) < 6) * ({vs:owner} * ({vs:_RANK} >= 3))",
+        "valueEffect": "_STUNNED",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "GRAV_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "stun"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRAV_elite_stun_lob",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "STNL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRAV_elite_stun",
+        "bucket": "stunLob",
+        "tags": [
+          "co",
+          "leader",
+          "stun"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "target": {
+          "center": "chosen",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "valueEffect": "_STUNNED",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1967-1998",
+    "notes": [
+      "HP thresholds read as displayed HP (2 HP = true HP 20 or less).",
+      "CWT intake 2026-11-21 (user review): zone [0~0], Elite Leader from the Flame Tank. \"Paralyze\" = stun. \"< n HP\" counts displayed HP ((({tgt:_HP} / 10 |^) < n)); the game's old lines read the attacker's HP by mistake. D2D: after combat, an enemy unit under 3 HP that fought one of his units is stunned (not every enemy on the map). Medallion Black Death: a stunned enemy unit takes 1 HP damage at the start of its own turn, before the stun ends (enemyTurnStart). COZ [0~0]: the zone checks his own unit in the fight (an action on enemy units reading \"vs. owned units\" checks the zone on that owned unit), so enemies under 6 HP fighting his veteran+ unit in the zone (his CO unit) are stunned. Powers: map damage first, then enemy units under 4 HP (COP) / 5 HP (SCOP) are stunned (priority 60). Synergy: Ain +15 \"Decisive Ambush\" (merge kept the higher value), Skye +5 new.",
+      "EMP Construct (user ruling 2026-11-21): it gets 1 Material when it becomes the leader; each attack it makes while it has Material stuns the unit it attacked (it still deals the napalm's damage) and uses 1 Material; with none it just attacks.",
+      "2026-11-23 user review: Lob is the Flame Tank's one command and carries its leader's ability: EMP Construct's Lob, while it has Material, fires a stun bolt at a tile in lob range (the enemy unit there is stunned; 1 Material and 1 mortar ammo) instead of setting it burning. Its napalm attacks no longer stun."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Graves",
+        "title": "Stoic Slayer",
+        "army": "Beige Quantum Army",
+        "bio": "A former assassin dissatisfied with where Wars World is headed. Secretly aiding Hawke's cause and overtly aiding Beige Quantum, none knows where his true loyalties lie.",
+        "hit": "Mystery Novels",
+        "miss": "Romance Novels",
+        "d2d": "Enemy units with two or less HP become paralyzed. (2 or less HP become paralyzed)",
+        "GRAV_cop": "Plague",
+        "GRAV_cop_desc": "Enemy units suffer one HP of damage. Enemy units with three or less HP become paralyzed. (1MD, 3 or less HP become paralyzed)",
+        "GRAV_scop": "Perdition",
+        "GRAV_scop_desc": "Enemy units suffer two HP of damage. Enemy units with four or less HP become paralyzed. (2MD, 4 or less HP become paralyzed)",
+        "quotes": {
+          "power": [
+            "Fear is a valuble tool. I suggest you learn how to use it.",
+            "Do you desire death that greatly?",
+            "You must give everything if you want to win.",
+            "You are ill prepared to face me.",
+            "A valiant effort. But futile, nonetheless.",
+            "Prepare yourself."
+          ],
+          "victory": [
+            "That was it? ...I overestimated you.",
+            "Such a victory was... so rudely forced",
+            "Lives could have been spared had you just accepted your fate."
+          ],
+          "defeat": [
+            "Not planned, but still not the end.",
+            "It seems that I underestimated your strength."
+          ],
+          "swap": [
+            "Fear the shadow that rises to meet you.",
+            "I will show you fear in a handful of dust."
+          ]
+        },
+        "pair_HAWK": "Antagonistic Desire",
+        "pair_FALC": "Debilitate",
+        "pair_THAN": "Memento Mori",
+        "medallion": "Black Death",
+        "elite": "EMP Construct",
+        "pair_AINN": "Decisive Ambush"
+      }
+    }
+  }
+}

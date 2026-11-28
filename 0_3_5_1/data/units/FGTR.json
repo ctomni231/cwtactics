@@ -1,0 +1,54 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["FGTR", "@SKY", "@DIR", "@ARH", "@PLN", "@SAM"],
+    "HP": 100,
+    "STAR_VALUE": 90,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 20000,
+      "at": "@SKY"
+    },
+    "MOVE": 9,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "AAMS",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [40, 65],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "BCTR": [120],
+        "BMBR": [100],
+        "DUST": [120],
+        "FGTR": [55],
+        "STLH": [85],
+        "BKBM": [120],
+        "SEAP": [100],
+        "TCTR": [120]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Fighter"
+      }
+    }
+  }
+}

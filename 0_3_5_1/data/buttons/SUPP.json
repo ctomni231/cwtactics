@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["SUPP"],
+    "scope": "unit",
+    "order": 42,
+    "enabled": "(1 - {src:_ACTED}) * {src:#SUPP} * ({count:O:*:near(src,1)} > 0)",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["supply"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Supply"
+      }
+    }
+  }
+}

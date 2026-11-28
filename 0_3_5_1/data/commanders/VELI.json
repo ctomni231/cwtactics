@@ -1,0 +1,384 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "STLH",
+    "d2d": [
+      {
+        "id": "VELI_d2d_hidden_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:_IS_HIDDEN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_d2d_hidden_fuel",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "fuel"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:_IS_HIDDEN}",
+        "valueEffect": "_FUEL_DAILY",
+        "operation": "add",
+        "amount": -2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_d2d_deploy_hidden",
+        "bucket": "unitBuilt",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@STL}",
+        "valueEffect": "_HIDDEN",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_d2d_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "VELI_medallion_unused_move_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "(({tgt:=MOVE} - {tgt:_TILES_MOVED}) ^^ 0) * 4",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "VELI_coz_hidden_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:_IS_HIDDEN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "VELI_elite_bomber_offense",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "OFFENSE_AS_BMBR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "VELI_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "VELI_cop_hidden_mark",
+            "bucket": "VELI_cop",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_IN_ENEMY_VISION} == 0)",
+            "valueEffect": "_UNSEEN",
+            "operation": "set",
+            "amount": 1,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "VELI_cop_hidden",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_UNSEEN} > 0)",
+            "valueEffect": "_CLOAK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VELI_cop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_TRAP_STRIKE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "VELI_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "VELI_scop_hidden",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_CLOAK",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VELI_scop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_TRAP_STRIKE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VELI_scop_shadow",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "SHADOW",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JAVI",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "LASH",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -30
+      }
+    ],
+    "design": {
+      "notes": [
+        "First-strike counterattack (owned units vs. enemy trapped units): when enemy units get trapped, it causes combat if the attacker can strike the defender and the defender can strike the attacker; a normal trap if not"
+      ],
+      "lines": {
+        "elite": [
+          "Loses [STLH] offensive (this unit): no line of its own, the Bomber’s weapon (OFFENSE_AS_BMBR) replaces the Stealth’s"
+        ]
+      }
+    }
+  },
+  "meta": {
+    "source": "docs/sources/new-cos.md",
+    "notes": [
+      "Units with a hide/dive command = STLH and SUBM. 'Deploy hidden' sets HIDDEN 1 when they are built.",
+      "COP 'owned units outside enemy vision range are hidden' and SCOP 'owned units are hidden' not encoded: the engine can't hide units that have no hide/dive ability. Only the first-strike line of each power is in.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, Elite Leader Unit, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/VELI.md): the whole paste applied; the old \"not encoded\" hiding note no longer holds. \"While hidden\" (and \"hidden\" in brackets) is now any hiding: dived, a hidden Stealth, or hidden by an action (IS_HIDDEN, CLOAK included), so her +20% attack and -2 daily fuel drain (an alias of the +2 daily fuel reading) work on units her powers hide; \"while dived\" is the unit's own dive / hide. Spawn hidden: her @STL units (Sniper, Stealth, Sub: the group as defined) are built hidden. Medallion Underground Railroad: +4% defense per unused movement (movement after its changes minus tiles moved this turn; on the enemy turn it is what she left unused). COZ: +20% attack for hidden veteran+ units. Night Sky: \"Hidden (owned units outside enemy vision range)\" is decided when the power is used: units then outside every enemy player's vision ranges are marked UNSEEN (until her next turn) and the marked ones are hidden (CLOAK). Night Sky / Midnight Hour \"First-strike counterattack (owned units vs. enemy trapped units)\" (TRAP_STRIKE, replaces the COUNTER_FIRST lines): when an enemy unit's move is trapped by one of her units and both can strike each other (hers as a counterattack, the enemy as an attack from where it stopped), they fight at once: her unit strikes first, then the trapped unit hits back; the trapped unit still may only Wait. Otherwise it is a normal trap. Midnight Hour: all her units hidden, and Shadow (\"passes through enemy units\"). B-2 Bomber (elite from STLH): attacks with the Bomber's weapon (OFFENSE_AS_BMBR: its damage and firing levels, so the Stealth's own air attacks are gone: \"Loses [STLH] offensive\" needs no line of its own) and double-strikes. Synergy Von Bolt -10, Sturm -30 added; Eagle, Javier, Lash kept."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Velia",
+        "army": "Green Earth",
+        "hit": "Chameleons",
+        "miss": "Snakes",
+        "d2d": "Hidden units +20% firepower and 2 less daily fuel drain. Stealths and Subs are built hidden. Units -1 vision.",
+        "VELI_cop": "Night Sky",
+        "VELI_cop_desc": "Units outside enemy vision when it is used are hidden until her next turn. An enemy unit trapped by one of her units is struck first, then hits back, when both can attack each other.",
+        "VELI_scop": "Midnight Hour",
+        "VELI_scop_desc": "All units are hidden and pass through enemy units. An enemy unit trapped by one of her units is struck first, then hits back, when both can attack each other.",
+        "quotes": {
+          "power": [
+            "It's time to disappear.",
+            "The sun is setting.",
+            "Father, give my units strength.",
+            "You can't hit what you can't see.",
+            "My research will not go in vain.",
+            "Units, move to the shadows."
+          ],
+          "victory": [
+            "Whew, I pulled through.",
+            "Victory is only for those who believe.",
+            "The fate of those who attack blindly is defeat."
+          ],
+          "defeat": [
+            "How... could they have seen my flaws?",
+            "Why didn't I have the tactical strength?"
+          ],
+          "swap": [
+            "Ok, I've got a plan.",
+            "Let's see what I can do."
+          ],
+          "tag": {
+            "EAGL": [
+              [
+                "EAGL: That was too easy...",
+                "VELI: Whew, we survived the struggle..."
+              ],
+              [
+                "EAGL: They were no match for my speed...",
+                "VELI: You must be more careful, Eagle..."
+              ],
+              [
+                "VELI: Thanks, without your help, I don't think...",
+                "EAGL: Ha... It was nothing..."
+              ],
+              [
+                "VELI: Speed and hidden troops cause less casualties...",
+                "EAGL: Do you have to analyze every battle?"
+              ]
+            ],
+            "JAVI": [
+              [
+                "JAVI: No enemy force can withstand my mighty blade.",
+                "VELI: You are really a true knight..."
+              ],
+              [
+                "JAVI: My fortress subdues the mightiest of beasts.",
+                "VELI: Supplying strong tactics to a strong foundation ensures victory."
+              ],
+              [
+                "VELI: Do you mind showing me your castle...",
+                "JAVI: Be focused, madam, on the movements of thine enemies..."
+              ],
+              [
+                "VELI: Your support gives me confidence...",
+                "JAVI: Fear not, a virtuous knight always protects his people..."
+              ]
+            ]
+          }
+        },
+        "pair_EAGL": "Hidden Sky",
+        "pair_JAVI": "Flying Fortress",
+        "bio": "Daughter of a Air Force hero and part of her father's air force squadron. After realizing the immense casualties of war, she joined a top-secret research group called S.T.E.A.L.T.H. It was her father's wish that after his death, she become commander of the air force squadron. With her knowledge from the research group, she rises to fill her new role.",
+        "medallion": "Underground Railroad",
+        "elite": "B-2 Bomber",
+        "elite_desc": "A Stealth that fires a Bomber's weapon instead of its own, and strikes twice."
+      }
+    }
+  }
+}

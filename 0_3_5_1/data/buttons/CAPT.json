@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["CAPT"],
+    "scope": "unit",
+    "order": 30,
+    "enabled": "(1 - {src:_ACTED}) * (({src:#CAPT} + {src:#CAPTURE_FROM_INSIDE}) > 0) * {src.tile:#@PROP} * ({src.tile:_OWNER} != {src:_OWNER})",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["capture"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Capture"
+      }
+    }
+  }
+}

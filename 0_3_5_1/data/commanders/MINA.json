@@ -1,0 +1,343 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "SC",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "MINA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MINA_cop_enemy_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "50",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MINA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MINA_scop_mapdmg",
+            "bucket": "MINA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": "top",
+              "share": 20,
+              "score": "{_COST}"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-50",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ARTE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "XAVI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JULI",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "SC",
+    "ELITE_BASE": "NTNK",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "MINA_d2d_board",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "commander",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": -25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MINA_medallion_storm_immunity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_STRM",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MINA_medallion_rain_immunity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_RAIN",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MINA_coz_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MINA_elite_heal",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{WEATHER:#STRM}",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MINA_elite_stun_immunity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "stun"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_STUN",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MINA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MINA_cop_enemy_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "50",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MINA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MINA_scop_weather",
+            "bucket": "MINA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "strength": "heavy",
+            "weather": "STRM",
+            "days": 1
+          },
+          {
+            "id": "MINA_scop_mapdmg",
+            "bucket": "MINA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "top",
+                "percent": 20,
+                "score": "{d_COST}"
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -50,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ARTE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JULI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "XAVI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2116-2142",
+    "notes": [
+      "SCOP target uses share-of-targets selection (21 ag). Ties and rounding of 20% (e.g. fewer than 5 enemy units) need a decision.",
+      "2026-11-23 user review: the paste replaces the old lines. Schizophrenia (medallion) is two lines: Thunderstorm immunity and Rain immunity (owned units). -25% boarding cost is on owned commanders. COZ +25% luck = +25 maximum luck. Dark Lightning: Heavy Thunderstorm for 1 day, and -5 HP to the top 20% enemy units by cost (replaces the old map damage, same hit). Plasma Ball from NTNK: +3 HP in Thunderstorm at start of turn; stun immunity (tag IMMUNE_STUN: the engine skips stuns on it). Synergy: Von Bolt -10, Sturm -20 added; Artemis, Julia, Xavier stay."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mina",
+        "title": "Pale Moon",
+        "army": "Silver Climate",
+        "bio": "An young enigmatic girl who serves Silver Climate. Deceptively dangerous.",
+        "hit": "Victory",
+        "miss": "Uncertainty",
+        "d2d": "Mina's unstable emotional state resulted in no strengths or weaknesses for all types of unit. (Bland)",
+        "MINA_cop": "Portent of Misfortune",
+        "MINA_cop_desc": "Unit's defenses may unexpectedly rise. (-50% enemy L)",
+        "MINA_scop": "Dark Lightning",
+        "MINA_scop_desc": "More expensive enemy units suffer five HP of damage. (5MD to 20% most expensive enemies)",
+        "quotes": {
+          "power": [
+            "Enemy is in range. Activating counter-measures...",
+            "Please stop fighting! I don't want to do this!",
+            "Stop! ... ... Ignore that outburst, activate the weapons.",
+            "The target will be eliminated shortly.",
+            "Your defeat is now certain.",
+            "I'm sorry..."
+          ],
+          "victory": [
+            "No... What... ... ... The battle is over.",
+            "What have I done?",
+            "The enemy has been routed. It is done."
+          ],
+          "defeat": [
+            "I failed... I'm sorry...",
+            "Mission failed. Shutting down... I'm so tired."
+          ],
+          "swap": [
+            "Very well.",
+            "I will take over, now."
+          ]
+        },
+        "pair_ARTE": "Kinship's Bond",
+        "pair_JULI": "Carrot and Stick",
+        "pair_XAVI": "Kaleidoscope",
+        "medallion": "Schizophrenia",
+        "elite": "Plasma Ball"
+      }
+    }
+  }
+}

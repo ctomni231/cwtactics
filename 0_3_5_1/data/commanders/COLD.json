@@ -1,0 +1,401 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "COLD_d2d_tab_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "COLD_d2d_tab_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "COLD_d2d_other_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "1 - {tgt:#@TRN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "COLD_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "COLD_cop_tab_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "COLD_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "COLD_scop_tab_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 3,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "COLD_scop_tab_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "ARTY",
+    "d2d": [
+      {
+        "id": "COLD_d2d_tab_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "COLD_d2d_tab_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - {tgt:#@SLR}) * ({tgt:d_COST} <= 10000)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "COLD_d2d_other_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "1 - {tgt:#@TRN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "COLD_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "COLD_cop_tab_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "COLD_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(1 - {tgt:#@SLR}) * ({tgt:d_COST} <= 10000)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "COLD_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "COLD_scop_tab_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#TANK} + {tgt:#ARTY} + {tgt:#BCTR} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 3,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "COLD_scop_tab_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(1 - {tgt:#@SLR}) * ({tgt:d_COST} <= 10000)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      2
+    ],
+    "synergy": [
+      {
+        "faction": "BH",
+        "value": 5
+      },
+      {
+        "co": "MAXX",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "COLD_medallion_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:d_COST} <= 10000)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "COLD_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - {tgt:#@SLR}) * ({tgt:_RANK} >= 3) * ({tgt:d_COST} <= 10000)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "COLD_elite_inner_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "COLD_elite_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_CAN_COUNTER",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2548-2563",
+    "notes": [
+      "CWT intake 2026-11-20 (reports/intake/COLD.md): his +10% (D2D, COP) and +40% (SCOP) are for non-foot units costing 10000G. or less; with the D2D's -10% for all non-transport units, those net 0 on the D2D. Blitzrieg: -1 inner range (1~3) and can counterattack (adjacent direct attackers)."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Coldstl"
+      }
+    },
+    "CWT": {
+      "en": {
+        "name": "Coldsteel",
+        "hit": "Nine Inch Nails",
+        "miss": "Max",
+        "d2d": "+1 move (owned TANK, ARTY, and BCTR units) +10% attack (owned TANK, ARTY, and BCTR units) -10% attack (owned non-transport units)",
+        "COLD_cop": "Blitz",
+        "COLD_cop_desc": "+2 move (owned TANK, ARTY, and BCTR units)",
+        "COLD_scop": "Breakthrough",
+        "COLD_scop_desc": "+3 move (owned TANK, ARTY, and BCTR units) +40% attack (owned TANK, ARTY, and BCTR units)",
+        "quotes": {
+          "power": [
+            "Pssh...nothing personell, kid.",
+            "Heh. You almost made me use 10 percent of my power.",
+            "Fuck you Max, stop linking people my DeviantArt page.",
+            "*teleports behind u*",
+            "Crawling in my skin, these wounds they will not heal!",
+            "You thought you attacked me, but it was just a hologram."
+          ],
+          "victory": [
+            "Heh. That was easy."
+          ],
+          "defeat": [
+            "Lag. Totally lag.",
+            "Whatever. I wasn't even trying."
+          ],
+          "swap": [
+            "Step aside. Pros only.",
+            "*sigh* Fine. I'll carry."
+          ]
+        },
+        "bio": "A Black Hole CO who specializes in mobile warfare. He prefers speed over heavy hits.",
+        "elite": "Blitzrieg",
+        "medallion": "Lightweight"
+      }
+    }
+  }
+}

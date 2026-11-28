@@ -1,0 +1,279 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "GS",
+    "ELITE_BASE": "DSYR",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [],
+    "medallion": [
+      {
+        "id": "TABI_medallion_projectile_dmg",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "condition": "{plr:_POWER_ON}",
+        "valueEffect": "%PROJECTILE_DMG",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TABI_medallion_missile_fire",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "condition": "{plr:_POWER_ON}",
+        "valueEffect": "_MISSILE_FIRE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "TABI_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TABI_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "TABI_elite_weapon",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "WEAPON_FIRST_BSHP",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TABI_elite_ammo",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_ADDED_AMMO",
+        "operation": "set",
+        "amount": 6,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "TABI_cop",
+        "kind": "cop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "TABI_cop_bomb",
+            "bucket": "TABI_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "target": {
+              "center": "random",
+              "between": [
+                {
+                  "center": "auto",
+                  "score": "{_HP}",
+                  "weights": {
+                    "A": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100",
+                  "weights": {
+                    "A": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100 * (1 + {tgt:#@IND})",
+                  "weights": {
+                    "A": 1
+                  }
+                }
+              ],
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "TABI_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "TABI_scop_bomb",
+            "bucket": "TABI_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "target": {
+              "center": "random",
+              "between": [
+                {
+                  "center": "auto",
+                  "score": "{_HP}",
+                  "weights": {
+                    "A": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100",
+                  "weights": {
+                    "A": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100 * (1 + {tgt:#@IND})",
+                  "weights": {
+                    "A": 1
+                  }
+                }
+              ],
+              "expansion": "circle",
+              "radius": 3,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -40,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "PENY",
+        "STARS": 2,
+        "value": 20
+      }
+    ]
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "D2D has only a Veteran Medallion Ability, so it is empty.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/TABI.md): faction Grey Sky (GS), zone [0~0]. Medallion Firestarter: during her powers her targeted non-lethal projectiles (aimed by the player, by score or at random) deal 2x damage ('2x projectile damage', PROJECTILE_DMG percent on the player) and her missiles set the land tiles they hit on fire ('missiles set fire', MISSILE_FIRE). COZ: +10% attack and defense base and per rank (unranked +10, rank I +20, rank II +30, veteran +40, ACE +50). Firestorm / Apocalypse: one [0~2] 2 HP / [0~3] 4 HP missile aimed at random between highest combined HP, highest units value and 2x indirect value, hitting all units, hers included (same keys TABI_cop_bomb / TABI_scop_bomb; was enemy units only, aimed by indirect-doubled value). Pulsatrix Ship (elite from DSYR): the Battleship's weapon added as primary with 6 ammo. Synergy Penny Weathervane 2* +20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Pulsatrix Ship",
+        "elite_desc": "A Destroyer with the Battleship's primary weapon (6 ammo, sea and ground).",
+        "name": "Tabitha",
+        "army": "Intelligent Defense Systems",
+        "bio": "One of Dr. Caulder's daughters, serving in his private army, Intelligent Defense Systems. Cruel and vengeful, she treats war as a game.",
+        "hit": "Breakfast in Bed",
+        "miss": "Weak People",
+        "d2d": "No daily abilities. Firestarter: during her powers her targeted missiles deal double damage and set the tiles they hit on fire.",
+        "TABI_cop": "Firestorm",
+        "TABI_cop_desc": "A [0~2] range missile deals 2 HP damage to all units, aimed at random at the highest combined HP, unit value, or double indirect value.",
+        "TABI_scop": "Apocalypse",
+        "TABI_scop_desc": "A [0~3] range missile deals 4 HP damage to all units, aimed at random at the highest combined HP, unit value, or double indirect value.",
+        "quotes": {
+          "power": [
+            "Isn't this fun?",
+            "This will make Father happy!",
+            "Enemy coordinates entered... Now let's enjoy the show!",
+            "Don't die too quickly. I'm having so much fun!",
+            "Come on, at least fight back! Don't you want to play?",
+            "You're so weak this isn't fair. But who cares?!"
+          ],
+          "victory": [
+            "The weak disgust me.",
+            "It's over already?",
+            "That wasn't even worth the trouble."
+          ],
+          "defeat": [
+            "Father will be furious... This isn't fair!",
+            "You broke my game! I hate you!"
+          ],
+          "swap": [
+            "My turn to play!",
+            "Let's see how long they last!"
+          ]
+        },
+        "medallion": "Firestarter",
+        "pair_PENY": "Weathervane"
+      }
+    }
+  }
+}

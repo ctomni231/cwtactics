@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["LOAD", "UNLD"],
+    "tags": ["TRAN"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Transport"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["YELD"],
+    "scope": "player",
+    "order": 99,
+    "enabled": "1",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["yield"],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Yield"
+      }
+    }
+  }
+}

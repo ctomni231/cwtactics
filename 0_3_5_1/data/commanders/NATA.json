@@ -1,0 +1,565 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "NATA_d2d_airsea_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "NATA_d2d_airsea_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "NATA_d2d_weather",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "1 - {WEATHER:#CLEAR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "NATA_d2d_sea_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "NATA_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "NATA_cop_reanimate_acted",
+            "bucket": "NATA_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "NATA_cop_reanimate_moved",
+            "bucket": "NATA_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "NATA_cop_waited_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_WAITED_NOW}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": -2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_cop_waited_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_WAITED_NOW}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -100,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "NATA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "NATA_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_scop_airsea_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_scop_airsea_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "DUST",
+    "d2d": [
+      {
+        "id": "NATA_d2d_airsea_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "NATA_d2d_airsea_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "NATA_d2d_weather",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({WEATHER:#CLEAR} == 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "NATA_d2d_sea_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "NATA_medallion_clear",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_WEATHER",
+        "operation": "set",
+        "duration": -1,
+        "priority": 50,
+        "strength": "heavy",
+        "weather": "CLEAR",
+        "days": 1
+      }
+    ],
+    "coz": [
+      {
+        "id": "NATA_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {WEATHER:#CLEAR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "NATA_elite_bmbr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "OFFENSE_AS_BMBR",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "NATA_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "NATA_cop_reanimate_acted",
+            "bucket": "NATA_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "NATA_cop_reanimate_moved",
+            "bucket": "NATA_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "NATA_cop_waited_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({tgt:_TILES_MOVED} == 0) * (({tgt:_WAITED_NOW} > 0) + ({tgt:_ACTED} == 0) > 0))",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": -2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_cop_waited_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({tgt:_TILES_MOVED} == 0) * (({tgt:_WAITED_NOW} > 0) + ({tgt:_ACTED} == 0) > 0))",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -100,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "NATA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "NATA_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_scop_airsea_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NATA_scop_airsea_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "NELL",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2186-2205",
+    "notes": [
+      "'Units which waited this turn' uses unit state WAITED_NOW (ended its action with Wait this turn, kept after reanimation); WAITED_LAST means last turn.",
+      "COP reads as: naval/air units are reanimated, but units that had already waited get -2 move and -100% attack, so in effect only units that attacked get a free extra move. Please confirm the intent.",
+      "2026-11-24 user review: faction Orange Star (was GD). Clear Skies (medallion): using a power sets Clear weather for 1 day ('when owned power triggered' in the weather brackets). 'waited' is the paste's word (didn't move, and waited or hasn't acted; was Wait pressed this turn). Warbird from DUST: attacks with the Bomber's firepower and targets (OFFENSE_AS_BMBR); its own ammo and range. Synergy: Nell, Amelia Earhart 2* +20; Von Bolt -10; Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Natalie",
+        "bio": "Orange Star's naval aviator. A bit of a joker and an old friend of Nell's.",
+        "hit": "Light Blue Skies",
+        "miss": "Bad Weather",
+        "d2d": "(+15/+15) (owned air and sea units) -10% attack (owned units in non-Clear weather) -20% deployment costs (owned sea units)",
+        "NATA_cop": "Quickstrike",
+        "NATA_cop_desc": "Reanimate (owned naval and air units) -2 movement (owned units which waited this turn) -100% attack (owned units which waited this turn)",
+        "NATA_scop": "Alpha Strike",
+        "NATA_scop_desc": "+20% attack (owned units) +1 movement (owned units) +1 movement (owned sea and air units) +40% defense (owned sea and air units)",
+        "quotes": {
+          "power": [
+            "Oh dear, I had better step up the game a little!",
+            "Let's turn and burn!",
+            "Are you just trying to piss me off?",
+            "I have you now!",
+            "You put up a good fight, but this is the end!",
+            "Interceptors, launch!"
+          ],
+          "victory": [
+            "Ha! Ha! Great balls of fire!"
+          ],
+          "defeat": [
+            "Well, that went south fast.",
+            "Mayday, mayday! I'm going down!"
+          ],
+          "swap": [
+            "Scramble the interceptors!",
+            "My turn to fly!"
+          ]
+        },
+        "medallion": "Clear Skies",
+        "elite": "Warbird",
+        "pair_NELL": "Amelia Earhart"
+      }
+    }
+  }
+}

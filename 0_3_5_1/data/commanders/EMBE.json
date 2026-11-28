@@ -1,0 +1,336 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "EMBE_d2d_lesshp_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def:_HP} < {att:_HP}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EMBE_d2d_delete_anytime",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "operation": "add_tag",
+        "tag": "DELETE_ANYTIME",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "EMBE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "EMBE_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EMBE_cop_lesshp_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:_HP} < {att:_HP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EMBE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "EMBE_scop_mapdmg",
+            "bucket": "EMBE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "EMBE_scop_lesshp_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:_HP} < {att:_HP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "50",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOAL",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "KIND",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "EMBE_d2d_lesshp_atk",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({vs:_HP} / 10 |^) < ({tgt:_HP} / 10 |^))",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EMBE_d2d_delete",
+        "bucket": "stat",
+        "tags": ["co", "d2d"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_ACTED} > 0)",
+        "valueEffect": "_DELETE_ACTED",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "EMBE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "EMBE_cop_atk",
+            "bucket": "stat",
+            "tags": ["co", "cop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EMBE_cop_lesshp_atk",
+            "bucket": "stat",
+            "tags": ["co", "cop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({vs:_HP} / 10 |^) < ({tgt:_HP} / 10 |^))",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EMBE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "EMBE_scop_mapdmg",
+            "bucket": "EMBE_scop",
+            "tags": ["co", "scop", "damage", "nonlethal"],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "EMBE_scop_lesshp_atk",
+            "bucket": "stat",
+            "tags": ["co", "scop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({vs:_HP} / 10 |^) < ({tgt:_HP} / 10 |^))",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 70,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOAL",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "KIND",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "FLAK",
+        "value": 5
+      },
+      {
+        "co": "FALC",
+        "value": 5
+      },
+      {
+        "co": "GRAV",
+        "value": -15
+      },
+      {
+        "co": "ARTE",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "EMBE_medallion_atk",
+        "bucket": "stat",
+        "tags": ["co", "medallion", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "EMBE_coz_first_strike",
+        "bucket": "stat",
+        "tags": ["co", "coz"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (({vs:_HP} / 10 |^) < ({tgt:_HP} / 10 |^))",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "EMBE_elite_incendiary",
+        "bucket": "stat",
+        "tags": ["co", "leader"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_INCENDIARY",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [0, 0],
+    "ELITE_BASE": "ATNK"
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1683-1710",
+    "notes": ["'Less HP' compares true HP of the defender and attacker for this hit (counters included, since roles swap); could instead mean displayed HP.", "'Delete units at any time' has no action field: encoded as a player tag DELETE_ANYTIME (add_tag), which the Delete button rule must test.", "COP: 120/100 for all plus 150/100 vs less HP read as +20 all and +10 more vs less HP (D2D +20 included in the 150).", "CWT intake 2026-11-21 (reports/intake/EMBE.md): zone [0~0], Firecracker from ATNK. 'vs. less HP enemy units' compares displayed HP (user ruling). 'Delete command (owned acted units)': his units can be deleted after acting (DELETE_ACTED, read by the Delete button); replaces the unused DELETE_ANYTIME tag. Medallion +10% attack; COZ first-strike counters for veterans vs. enemies with less HP."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Ember",
+        "title": "Ruthless Flame",
+        "army": "Black Hole Army",
+        "bio": "An extremely belligerent commander notorious for her ruthlessness. Fights purely for the thrill of battle and feared by both enemies and allies.",
+        "hit": "Roses",
+        "miss": "Violets",
+        "d2d": "Troops show no mercy. Increased firepower when attacking a unit with less HP. Can delete units even after they have performed an action. (120/100 vs less HP, delete units at any time)",
+        "EMBE_cop": "Rampage",
+        "EMBE_cop_desc": "Offensive boost. Firepower is increased even further when attacking a unit with less HP. (120/100, 150/100 vs less HP)",
+        "EMBE_scop": "Scorched Earth",
+        "EMBE_scop_desc": "All enemies suffer one HP of damage. Firepower is greatly increased when attacking a unit with less HP. (1MD, 170/100 vs less HP)",
+        "quotes": {
+          "power": ["Take no prisoners!", "Ahahaha… I’ll destroy you all!", "You won't like me when I am angry!", "I swear to make you rue this day!", "Burn everything! I don’t want to see anything left untouched!", "I have fury!"],
+          "victory": ["You better hope we do not meet again.", "I love this job!", "I wished the battle had lasted a little longer. Oh well."],
+          "defeat": ["You'll regret the day you defeated me.", "Next time I'll kill you."],
+          "swap": ["I'm going to enjoy this...", "Time to die!"]
+        },
+        "pair_KOAL": "Road Rage",
+        "pair_KIND": "Fire Starters",
+        "medallion": "Infuriation",
+        "elite": "Firecracker"
+      }
+    }
+  }
+}

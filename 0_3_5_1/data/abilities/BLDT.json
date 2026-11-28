@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["BLDT"],
+    "tags": ["BLDT"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Build Temporary Building"
+      }
+    }
+  }
+}

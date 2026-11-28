@@ -1,0 +1,215 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 15,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 1, 2, 2, 2, 2, 2, 0, 2, 2, 2, 0, 1, 2, 2, 0],
+   [0, 2, 0, 1, 0, 0, 2, 2, 2, 0, 2, 0, 0, 0, 2, 0],
+   [0, 2, 1, 0, 0, 2, 2, 0, 2, 0, 2, 2, 2, 2, 2, 0],
+   [0, 2, 0, 0, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 2, 0],
+   [0, 2, 2, 2, 0, 1, 1, 0, 2, 2, 1, 0, 0, 2, 2, 0],
+   [0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0],
+   [0, 1, 0, 1, 0, 2, 2, 2, 2, 2, 2, 0, 2, 0, 1, 0],
+   [0, 2, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 2, 0, 2, 0],
+   [0, 2, 0, 2, 2, 2, 0, 1, 1, 0, 2, 2, 2, 0, 2, 0],
+   [0, 2, 2, 2, 0, 0, 0, 2, 2, 2, 0, 0, 0, 1, 2, 0],
+   [0, 2, 0, 2, 2, 1, 0, 2, 0, 2, 2, 2, 0, 1, 2, 0],
+   [0, 2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 2, 1, 0, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 0, 1, 2, 2, 2, 2, 1, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 12,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "BASE",
+    "x": 3,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "BASE",
+    "x": 2,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 5,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 6,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 10,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 1,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 3,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 14,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 7,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 8,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 13,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 5,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "BASE",
+    "x": 13,
+    "y": 11,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "BASE",
+    "x": 12,
+    "y": 12,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 9,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "HQTR",
+    "x": 14,
+    "y": 13,
+    "owner": 1
+   }
+  ],
+  "units": [],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 23,
+   "days": {
+    "gold": 13,
+    "silver": 15,
+    "bronze": 17,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": []
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Metro Map\" (Trial #23, file zzz_maeda06.map).",
+   "P1: (none)",
+   "P2: (none)",
+   "CO names are the European ones the ROM uses",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Metro Map",
+    "description": "Days of Ruin Trial #23. COs: P1 (none), P2 (none)."
+   }
+  }
+ }
+}

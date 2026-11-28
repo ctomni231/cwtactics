@@ -1,0 +1,601 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "SALL_d2d_movecost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TIR} * ({_COST[*]} > 0)",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": "1",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TIR}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_d2d_refuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "fuel"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({count:O:#@TIR:near(tgt,1)} - {tgt:#@TIR}) > 0",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_d2d_rearm",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({count:O:#@TIR:near(tgt,1)} - {tgt:#@TIR}) > 0",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SALL_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "SALL_cop_heal",
+            "bucket": "SALL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_REPAIRED}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TIR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SALL_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({_REPAIRED} + {tgt:#@TIR}) > 0",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SALL_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "SALL_scop_reanimate_acted",
+            "bucket": "SALL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_REPAIRED}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": "0",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_reanimate_moved",
+            "bucket": "SALL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_REPAIRED}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": "0",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_heal",
+            "bucket": "SALL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_REPAIRED}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TIR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({_REPAIRED} + {tgt:#@TIR}) > 0",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "40",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "RC",
+    "ELITE_BASE": "ATNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "SALL_d2d_movecost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} > 0)",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_d2d_refuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "fuel"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(((({count:O:#@TIR:near(tgt,1)} - {count:O:#@TIR:near(tgt,0)}) > 0) + (({count:O:#@BIK:near(tgt,1)} - {count:O:#@BIK:near(tgt,0)}) > 0)) > 0)",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_d2d_rearm",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(((({count:O:#@TIR:near(tgt,1)} - {count:O:#@TIR:near(tgt,0)}) > 0) + (({count:O:#@BIK:near(tgt,1)} - {count:O:#@BIK:near(tgt,0)}) > 0)) > 0)",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SALL_medallion_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_REPAIRED} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SALL_coz_resupply_fuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "coz",
+          "resupply"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} > 0) * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SALL_coz_resupply_ammo",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "coz",
+          "resupply"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} > 0) * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SALL_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SALL_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "SALL_cop_heal",
+            "bucket": "SALL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_REPAIRED} > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@TIR} + {tgt:#@BIK} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SALL_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({tgt:_REPAIRED} > 0) + {tgt:#@TIR} + {tgt:#@BIK} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SALL_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "SALL_scop_reanimate_acted",
+            "bucket": "SALL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_REPAIRED} > 0)",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_reanimate_moved",
+            "bucket": "SALL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_REPAIRED} > 0)",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_heal",
+            "bucket": "SALL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_REPAIRED} > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@TIR} + {tgt:#@BIK} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SALL_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({tgt:_REPAIRED} > 0) + {tgt:#@TIR} + {tgt:#@BIK} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ANDY",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO2.txt lines 108-127",
+    "notes": [
+      "'Repaired units' use a new unit state variable REPAIRED (engine-set: 1 if the unit was healed by property repair or a heal effect this turn, reset each turn).",
+      "Tire units = movement group @TIR (Tire-B, if separate, not covered). 'Perfect movement' = every passable tile costs 1.",
+      "D2D resupply runs at start of turn (like an APC) for owned units with an owned tire unit within 1 tile, not counting the unit itself.",
+      "SCOP reanimation resets ACTED and MOVED for repaired units.",
+      "Power heals target only units already repaired this turn.",
+      "2026-11-24 user review (reports/intake/SALL.md): faction Rose Crater (RC), Hit 'Reckless Driving', Miss 'Written Tests', COP name 'Fixer-upper', zone [0~3]. Every @TIR line now also covers @BIK (D2D defense and perfect movement, the D2D resupply next to them, the powers' movement and attack). The 'repaired' lines are reworded only ('({tgt:_REPAIRED} > 0)', same effect). The D2D resupply keeps its keys SALL_d2d_refuel / SALL_d2d_rearm ('within [1~1] range from owned @TIR or @BIK units': the unit itself never counts). Peak Performance (medallion): +1 movement for repaired units. COZ: 'Resupply (owned @TIR or @BIK veteran+ units at start of turn)' (SALL_coz_resupply_fuel / _ammo). Burnout Launcher (elite, from ATNK): double-strike during its owner's turn. Synergy: Andy 'Repair Shop' 2* +15, Von Bolt -10, Sturm -20. The earlier note that Tire-B is not covered is superseded.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: SALL_d2d_tire_movecost -> SALL_d2d_movecost, SALL_d2d_tire_def -> SALL_d2d_def; CWT d2d, COP and SCOP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sally",
+        "bio": "Ever since she was little, Sally has been obsessed with tires. Now, she brings her experience to the battlefield!",
+        "d2d": "Tire and bike units have perfect movement and +20% defense; units next to them are fully resupplied.",
+        "SALL_cop": "Fixer-upper",
+        "SALL_cop_desc": "Repaired units heal 2 HP. Tire and bike units +1 movement. Repaired, tire and bike units +20% firepower.",
+        "SALL_scop": "Roadside Assistance",
+        "SALL_scop_desc": "Repaired units can act again and heal 4 HP. Tire and bike units +2 movement. Repaired, tire and bike units +40% firepower.",
+        "quotes": {
+          "power": [
+            "Roll out, everybody!",
+            "Fresh tires, fresh start!",
+            "Nothing a little roadside assistance can't fix!",
+            "Keep those wheels turning!",
+            "Treads? Please. Tires are where it's at!",
+            "Fixed up and ready to roll!"
+          ],
+          "victory": [
+            "Smooth ride all the way!",
+            "That's how you take a corner!",
+            "Not even a flat!"
+          ],
+          "defeat": [
+            "I think we blew a tire...",
+            "We're stuck on the shoulder..."
+          ],
+          "swap": [
+            "Let me take the wheel!",
+            "Tire check complete. I'm in!"
+          ]
+        },
+        "hit": "Reckless Driving",
+        "miss": "Written Tests",
+        "medallion": "Peak Performance",
+        "elite": "Burnout Launcher",
+        "pair_ANDY": "Repair Shop"
+      }
+    }
+  }
+}

@@ -1,0 +1,510 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "APCR",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "STUR_d2d_all_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_d2d_all_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_d2d_movecost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({WEATHER:#SNOW} == 0)",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_d2d_snow_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "IMMUNE_SNOW"
+      }
+    ],
+    "medallion": [
+      {
+        "id": "STUR_medallion_quake",
+        "bucket": "enemyPowerUsed",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_WEATHER",
+        "operation": "set",
+        "weather": "QUAK",
+        "strength": "heavy",
+        "days": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "STUR_coz_pocket",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (1 - {tile:#HQTR})",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_coz_def_as_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "force",
+        "amount": "{tgt:%ATK}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "STUR_elite_explosion_empty",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "({src:_CARGO_OF[INFT]} == 0) * ({src:_CARGO_OF[MECH]} == 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_elite_explosion_inft",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "({src:_CARGO_OF[INFT]} > 0) * ({src:_CARGO_OF[MECH]} == 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -40,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_elite_explosion_mech",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "({src:_CARGO_OF[MECH]} > 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "STUR_scop",
+        "kind": "scop",
+        "STARS": 10,
+        "actions": [
+          {
+            "id": "STUR_scop_meteor",
+            "bucket": "STUR_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "random",
+              "between": [
+                {
+                  "center": "auto",
+                  "score": "{_HP}",
+                  "weights": {
+                    "E": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100",
+                  "weights": {
+                    "E": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100 * (1 + {tgt:#@IND})",
+                  "weights": {
+                    "E": 1
+                  }
+                }
+              ],
+              "expansion": "circle",
+              "radius": 3,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -80,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "STUR_scop_all_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "faction": "OS",
+        "value": -20
+      },
+      {
+        "faction": "BM",
+        "value": -20
+      },
+      {
+        "faction": "GE",
+        "value": -20
+      },
+      {
+        "faction": "YC",
+        "value": -20
+      }
+    ]
+  },
+  "CW": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "STUR_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "STUR_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "15",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "STUR_cop",
+        "kind": "cop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "STUR_cop_meteor",
+            "bucket": "STUR_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect",
+              "score": "{_COST} * {_HP} / 100",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-40",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "STUR_scop",
+        "kind": "scop",
+        "STARS": 10,
+        "actions": [
+          {
+            "id": "STUR_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "STUR_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "STUR_scop_meteor",
+            "bucket": "STUR_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect",
+              "score": "{_COST} * {_HP} / 100",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-80",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": []
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1741-1765",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: the explosion when destroyed (3/4/5 HP by cargo, [0~2], all units): a leader's actions end with it, and cargo-dependent damage on death has no pattern yet.",
+      "Meteor area assumed as the classic AW one: auto-centered radius 2 diamond on the highest enemy value (cost x HP), ignoring fog. The size is not in the source.",
+      "No tag partners are listed.",
+      "CWT block: from docs/sources/medallion-edition.md.",
+      "CWT: No COP (0 stars in the source): only the SCOP is listed.",
+      "CWT: Meteor: auto-centred radius 3 circle, score cost x HP with indirect units counted double, ignoring fog.",
+      "CWT: 'Snow movement immunity' encoded as tag IMMUNE_SNOW, which is broader: it also skips snow's fuel effect.",
+      "CWT: Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/STUR.md): faction Black Hole kept, zone [0~0]. No COP: the paste's 'None (COP) [0*] - So powerful, he doesn't need a CO Power' is a design line, nothing to build. Medallion Armageddon: each time an enemy activates a power, heavy Earthquake weather for 1 day (bucket enemyPowerUsed). D2D: 'Non-snowy weather perfect movement (owned units)' = Robosturm's 'perfect movement (owned units in non-snow weather)' (STUR_d2d_movecost, same key); { +20 / -20 }% and snow immunity kept. COZ: his veteran+ units' pocket CO zone is set to [0~0] except on HQ tiles (OUTER_POCKET 0, tagged drawback); their defense percent equals their attack percent ('defense matches offense': D2D +20/-20 becomes +20/+20). SCOP Meteor Strike: the paste's random aim from three (highest HP, highest funds, highest funds with indirect x2), like Robosturm's; { +20 / +0 }% kept. Nuclea-Rig (elite from APCR): explodes when destroyed like Robosturm's Nuclea-Copter (3 / 4 / 5 HP by cargo, [0~2], all units, tagged missile so missile immunity blocks it). Synergy: Orange Star, Blue Moon, Green Earth, Yellow Comet factions -20."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Sturm",
+        "title": "Enigma",
+        "army": "Black Hole Commander",
+        "bio": "The original commander of the Black Hole army. A mysterious invader from another world. Mastermind of the Cosmo and Macro wars.",
+        "hit": "Invasions",
+        "miss": "Peace",
+        "d2d": "All units possess superior defense capabilities. Low firepower. (90/115)",
+        "STUR_cop": "Why Do I Have A COP?",
+        "STUR_cop_desc": "Pulls a giant meteor from space, which deals 4 HP of damage to all affected units. (4HP dmg meteor)",
+        "STUR_scop": "Meteor Strike",
+        "STUR_scop_desc": "Pulls a giant meteor from space, which deals 8 HP of damage to all affected units. Firepower and defense is increased. (100/125, 8HP dmg meteor)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Nuclea-Rig",
+        "elite_desc": "Explodes when destroyed: 3 HP in range 0-2 (4 HP carrying Infantry, 5 HP carrying a Mech).",
+        "name": "Sturm",
+        "army": "Black Hole",
+        "bio": "The original commander of the Black Hole army. A mysterious invader from another world. Mastermind of the Cosmo and Macro wars.",
+        "hit": "Invasions",
+        "miss": "Peace",
+        "d2d": "{ +20 / -20 }% (owned units). Perfect movement outside snow, and immune to snow movement penalties (owned units).",
+        "STUR_scop": "Meteor Strike",
+        "STUR_scop_desc": "A [0~3] range meteor deals 8 HP damage to enemy units, aimed at random at the highest combined HP, unit value, or double indirect value. { +20 / +0 }% (owned units).",
+        "quotes": {
+          "power": [
+            "Prepare to embrace darkness!",
+            "You will tremble before my power!",
+            "Fear is all you have left...",
+            "You shall not survive!",
+            "Burning earth!!!",
+            "Such power... I regret crushing it."
+          ],
+          "victory": [
+            "Who would have thought you could oppose me?",
+            "My name is Sturm. Hear it and tremble.",
+            "This is but a taste of my power!"
+          ],
+          "defeat": [
+            "Gwaaaaaaaaaahhhh! I underestimated the strength of these worms!",
+            "NOOOOOOOOOOOOOOOOOOO!!!"
+          ],
+          "swap": [
+            "You will learn to fear my power!",
+            "...."
+          ]
+        },
+        "medallion": "Armageddon"
+      }
+    }
+  }
+}

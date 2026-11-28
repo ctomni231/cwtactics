@@ -1,0 +1,426 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [
+      {
+        "id": "HACH_d2d_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "HACH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "HACH_cop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "HACH_cop_citybuild",
+            "bucket": "HACH_cop",
+            "tags": [
+              "co",
+              "cop",
+              "cost"
+            ],
+            "valueOwner": "T",
+            "targetType": "property",
+            "condition": "{tgt:#CITY}",
+            "operation": "add_tag",
+            "tag": "BUILD@GRD",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "HACH_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "HACH_scop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -35,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ZAND",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "NANA",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "RECN",
+    "d2d": [
+      {
+        "id": "HACH_d2d_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "HACH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "HACH_cop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "HACH_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "HACH_scop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "HACH_scop_no_service",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "repair"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "operation": "add_tag",
+            "tag": "NO_SERVICE",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "HACH_scop_no_service_units",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "repair"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "NO_SERVICE",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "NANA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SANJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -10
+      }
+    ],
+    "zone": [
+      0,
+      0
+    ],
+    "medallion": [
+      {
+        "id": "HACH_medallion_enemy_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "cost"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": "{OWN_DISCOUNT}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "HACH_medallion_city_grd",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#CITY} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "BUILD_@GRD",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "HACH_coz_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "HACH_coz_service_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_REPAIR_HERE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "HACH_coz_service_resupply",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_RESUPPLY_HERE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "HACH_elite_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "CAPT",
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 243-267",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: \"Gains +100% capture rate ability\": a Recon has no Capture ability and actions can't give a unit an ability (button). A CAPTURE_RATE bonus alone would do nothing.",
+      "COP city deployment encoded as add_tag 'BUILD@GRD' on cities for 1 day; the tag name is invented and the build rules must read it. Does the tag get removed when the duration ends?",
+      "'Any allied city' = owned and teammate cities (one valueOwner T action); a teammate's city builds for its own owner.",
+      "CWT: Skipped the '[Veteran Medallion Ability - Art of the Deal]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "CWT: 'Deployment costs' = %COST on her units (as the CW block).",
+      "CWT: SCOP 'enemy costs increased by your discount' read as her whole discount during the SCOP: 10 (D2D) + 20 = +30% enemy %COST.",
+      "CWT: SCOP 'repair and resupply disabled' encoded as REPAIR_PCT 0 on enemy units (no property repair); there is no variable to block resupply only, so resupply is not blocked.",
+      "2026-11-22 user review: zone [0~0]. Deployment costs are on his properties (DEPLOY_COST). Medallion: enemy properties cost more by his largest current discount on his own properties (OWN_DISCOUNT). COZ resupply and repair from any property, any owner. SCOP: repair and resupply disabled on enemy properties and units (NO_SERVICE); the old +30% enemy unit cost removed. Sensei synergy keeps +10 (paste gives no value).",
+      "2026-11-22 user ruling: deployment costs are the unit cost (%COST on his units), not the property price (DEPLOY_COST): -10% D2D, -20% COZ (units in the zone, read on the property's tile when building), -20% powers; the medallion raises enemy units' cost by his largest current discount on his own units (OWN_DISCOUNT)."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Hachi",
+        "title": "Industrialist Extraordinaire",
+        "army": "Orange Star Army",
+        "bio": "Rumored to be Orange Star's former commander-in-chief, he's closing up shop to hit the battlefield.",
+        "hit": "Tea",
+        "miss": "Medicine",
+        "d2d": "Uses secret trade routes for lowered deployment costs.",
+        "HACH_cop": "Merchant Union",
+        "HACH_cop_desc": "Merchant pals gather from around the globe and help him deploy ground units from any allied city.",
+        "HACH_scop": "Barter",
+        "HACH_scop_desc": "Speaks with such authority that he obtains even lower deployment costs."
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Smuggler",
+        "elite_desc": "Gains the Capture ability at +100% capture rate.",
+        "name": "Hachi",
+        "army": "Orange Star Army",
+        "bio": "Rumored to be Orange Star's former commander-in-chief, he's closing up shop to hit the battlefield.",
+        "hit": "Tea",
+        "miss": "Medicine",
+        "d2d": "Deployment costs -10%.",
+        "HACH_cop": "Barter",
+        "HACH_cop_desc": "Deployment costs -20%.",
+        "HACH_scop": "Merchant Union",
+        "HACH_scop_desc": "Deployment costs -20%. Enemy deployment costs rise by her discount, and enemies can't repair.",
+        "quotes": {
+          "power": [
+            "This brings back memories!",
+            "Runnin' away won't prove anything! Stand your ground, soldier!",
+            "No need to get all worked up!",
+            "Hey, I'm no retiree!",
+            "I may be old, but I can still rumble!",
+            "This is my best seller!"
+          ],
+          "victory": [
+            "Battles cost too much!",
+            "Rematches are free!",
+            "Thank you, come again!"
+          ],
+          "defeat": [
+            "I'm getting too old for this.",
+            "Shop's closing for today..."
+          ],
+          "swap": [
+            "I'm open for business!",
+            "Switch all you want--it's free!"
+          ],
+          "tag": {
+            "SENS": [
+              [
+                "HACH: Shop 'til you drop! Or until I drop you!",
+                "SENS: Ha ha ha! You're such the businessman."
+              ],
+              [
+                "HACH: We have to show up those kids.",
+                "SENS: Yep. You've got that right!"
+              ]
+            ]
+          }
+        },
+        "pair_SENS": "Grizzled Vets",
+        "pair_NANA": "Loving Granddaddy",
+        "pair_SANJ": "Risky Business",
+        "medallion": "Art of the Deal"
+      }
+    }
+  }
+}

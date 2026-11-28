@@ -1,0 +1,79 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["STLH", "@SKY", "@DIR", "@ARH", "@PLN", "@STL"],
+    "HP": 100,
+    "STAR_VALUE": 100,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 24000,
+      "at": "@SKY"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 4],
+    "VISION_TYPE": 0,
+    "FUEL": 60,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MISL",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 65],
+        "AMMO": 6
+      }
+    ],
+    "abilities": ["HIDE"],
+    "damage": {
+      "atkbase": {
+        "INFT": [100],
+        "MECH": [95],
+        "BIKE": [95],
+        "AAIR": [75],
+        "TANK": [85],
+        "ARTY": [80],
+        "BCTR": [105],
+        "MDTK": [80],
+        "NTNK": [70],
+        "WTNK": [45],
+        "RCKT": [90],
+        "BMBR": [70],
+        "DUST": [85],
+        "RECN": [90],
+        "FTNK": [90],
+        "ATNK": [65],
+        "MISS": [85],
+        "PRNR": [85],
+        "FGTR": [45],
+        "STLH": [55],
+        "BKBM": [120],
+        "SEAP": [70],
+        "GNBT": [85],
+        "SUBM": [55],
+        "CRUS": [70],
+        "ACAR": [45],
+        "DSYR": [45],
+        "BSHP": [35],
+        "APCR": [85],
+        "TCTR": [120],
+        "BKBT": [85],
+        "LNDR": [65],
+        "OOZM": [30]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Stealth"
+      }
+    }
+  }
+}

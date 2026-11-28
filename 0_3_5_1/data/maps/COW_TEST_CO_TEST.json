@@ -1,0 +1,2402 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "TEST"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 20,
+  "height": 33,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "MIST"
+   },
+   {
+    "type": "RSEA"
+   },
+   {
+    "type": "LAVA"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [1, 0, 2, 3, 4, 5, 0, 6, 0, 0, 1, 1, 0, 7, 0, 7, 0, 0, 1, 7],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 4, 0, 0],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [2, 0, 1, 5, 2, 1, 1, 3, 3, 7, 7, 7, 7, 7, 7, 9, 0, 9, 9, 9],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [1, 0, 2, 0, 0, 0, 1, 0, 0, 7, 0, 1, 0, 2, 0, 0, 0, 0, 0, 4],
+   [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9],
+   [9, 10, 9, 10, 9, 9, 11, 9, 9, 12, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9],
+   [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 2, 0, 6, 0, 0, 1, 1, 2, 0, 5, 0, 1, 0, 2, 0, 1, 2, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 2, 1, 0, 0, 0, 2, 0, 1, 0, 0, 2, 0, 0, 0, 2, 0, 0, 3],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [0, 8, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2],
+   [8, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13, 13],
+   [0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8],
+   [0, 4, 4, 0, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 0, 4, 4, 0, 4, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 1,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 16,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 1,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 5,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 8,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 10,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 15,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "PORT",
+    "x": 4,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "PORT",
+    "x": 13,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 0,
+    "y": 17,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 5,
+    "y": 17,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 12,
+    "y": 17,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 0,
+    "y": 22,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 5,
+    "y": 22,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 10,
+    "y": 22,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 14,
+    "y": 22,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 17,
+    "y": 22,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 19,
+    "y": 27,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "BCRY",
+    "x": 0,
+    "y": 29,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "BHMC",
+    "x": 3,
+    "y": 29,
+    "owner": 0,
+    "facing": "E"
+   },
+   {
+    "id": 20,
+    "type": "BHMC",
+    "x": 8,
+    "y": 29,
+    "owner": 0,
+    "facing": "N"
+   },
+   {
+    "id": 21,
+    "type": "QURY",
+    "x": 14,
+    "y": 29,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "BHMC",
+    "x": 17,
+    "y": 29,
+    "owner": 0,
+    "facing": "W"
+   },
+   {
+    "id": 23,
+    "type": "BHMC",
+    "x": 19,
+    "y": 29,
+    "owner": 0,
+    "facing": "W"
+   },
+   {
+    "id": 24,
+    "type": "RADR",
+    "x": 12,
+    "y": 30,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "QURY",
+    "x": 6,
+    "y": 31,
+    "owner": 0
+   },
+   {
+    "id": 26,
+    "type": "CMTR",
+    "x": 8,
+    "y": 31,
+    "owner": 0
+   },
+   {
+    "id": 27,
+    "type": "HQTR",
+    "x": 14,
+    "y": 31,
+    "owner": 0
+   },
+   {
+    "id": 28,
+    "type": "QURY",
+    "x": 15,
+    "y": 31,
+    "owner": 0
+   },
+   {
+    "id": 29,
+    "type": "HQTR",
+    "x": 17,
+    "y": 31,
+    "owner": 0
+   },
+   {
+    "id": 30,
+    "type": "CITY",
+    "x": 19,
+    "y": 31,
+    "owner": 0
+   },
+   {
+    "id": 31,
+    "type": "SILO",
+    "x": 0,
+    "y": 32,
+    "owner": -1
+   },
+   {
+    "id": 32,
+    "type": "BOBL",
+    "x": 2,
+    "y": 30,
+    "owner": 0
+   },
+   {
+    "id": 33,
+    "type": "CMTR",
+    "x": 5,
+    "y": 32,
+    "owner": 0
+   },
+   {
+    "id": 34,
+    "type": "CMTR",
+    "x": 7,
+    "y": 32,
+    "owner": 0
+   },
+   {
+    "id": 35,
+    "type": "BHCN",
+    "x": 9,
+    "y": 30,
+    "owner": 0,
+    "facing": "N"
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "MECH",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "MECH",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "MECH",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "BIKE",
+    "x": 5,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "BIKE",
+    "x": 6,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "BIKE",
+    "x": 7,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "INFT",
+    "x": 8,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "INFT",
+    "x": 9,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "BIKE",
+    "x": 10,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "BIKE",
+    "x": 11,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "MECH",
+    "x": 12,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "MECH",
+    "x": 13,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "INFT",
+    "x": 14,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "INFT",
+    "x": 15,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "MECH",
+    "x": 16,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "MECH",
+    "x": 17,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "TANK",
+    "x": 18,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "TANK",
+    "x": 19,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "ARTY",
+    "x": 16,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "ARTY",
+    "x": 17,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "INFT",
+    "x": 0,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "INFT",
+    "x": 1,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "MECH",
+    "x": 2,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "MECH",
+    "x": 3,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "RECN",
+    "x": 4,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 27,
+    "type": "BIKE",
+    "x": 5,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 28,
+    "type": "BIKE",
+    "x": 6,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 29,
+    "type": "BIKE",
+    "x": 7,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 30,
+    "type": "INFT",
+    "x": 8,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 31,
+    "type": "INFT",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 32,
+    "type": "RECN",
+    "x": 10,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 33,
+    "type": "RECN",
+    "x": 11,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 34,
+    "type": "MECH",
+    "x": 12,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 35,
+    "type": "MECH",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 36,
+    "type": "INFT",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 37,
+    "type": "INFT",
+    "x": 15,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 38,
+    "type": "TANK",
+    "x": 18,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 39,
+    "type": "TANK",
+    "x": 19,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 40,
+    "type": "BCRT",
+    "x": 0,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 41,
+    "type": "BCRT",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 42,
+    "type": "BCRT",
+    "x": 2,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 43,
+    "type": "BCRT",
+    "x": 3,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 44,
+    "type": "BCRT",
+    "x": 4,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 45,
+    "type": "BCRT",
+    "x": 5,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 46,
+    "type": "AAIR",
+    "x": 6,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 47,
+    "type": "AAIR",
+    "x": 7,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 48,
+    "type": "AAIR",
+    "x": 8,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 49,
+    "type": "ACRT",
+    "x": 9,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 50,
+    "type": "ACRT",
+    "x": 10,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 51,
+    "type": "ACRT",
+    "x": 11,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 52,
+    "type": "BCTR",
+    "x": 12,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 53,
+    "type": "BCTR",
+    "x": 13,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 54,
+    "type": "DUST",
+    "x": 14,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 55,
+    "type": "DUST",
+    "x": 15,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 56,
+    "type": "BMBR",
+    "x": 16,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 57,
+    "type": "BMBR",
+    "x": 17,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 58,
+    "type": "STLH",
+    "x": 18,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 59,
+    "type": "STLH",
+    "x": 19,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 60,
+    "type": "APCR",
+    "x": 10,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 61,
+    "type": "RECN",
+    "x": 0,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 62,
+    "type": "RECN",
+    "x": 1,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 63,
+    "type": "RECN",
+    "x": 2,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 64,
+    "type": "TANK",
+    "x": 3,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 65,
+    "type": "TANK",
+    "x": 4,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 66,
+    "type": "TANK",
+    "x": 5,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 67,
+    "type": "BCTR",
+    "x": 6,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 68,
+    "type": "INFT",
+    "x": 7,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 69,
+    "type": "INFT",
+    "x": 8,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 70,
+    "type": "INFT",
+    "x": 9,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 71,
+    "type": "INFT",
+    "x": 10,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 72,
+    "type": "INFT",
+    "x": 11,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 73,
+    "type": "RECN",
+    "x": 12,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 74,
+    "type": "RECN",
+    "x": 13,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 75,
+    "type": "RECN",
+    "x": 14,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 76,
+    "type": "RECN",
+    "x": 15,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 77,
+    "type": "RECN",
+    "x": 16,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 78,
+    "type": "RECN",
+    "x": 17,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 79,
+    "type": "RECN",
+    "x": 18,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 80,
+    "type": "RECN",
+    "x": 19,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 81,
+    "type": "FGTR",
+    "x": 0,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 82,
+    "type": "FGTR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 83,
+    "type": "FGTR",
+    "x": 2,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 84,
+    "type": "MTNK",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 85,
+    "type": "ZPLN",
+    "x": 4,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 86,
+    "type": "ZPLN",
+    "x": 5,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 87,
+    "type": "ZPLN",
+    "x": 6,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 88,
+    "type": "SEAP",
+    "x": 7,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 89,
+    "type": "SEAP",
+    "x": 8,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 90,
+    "type": "SEAP",
+    "x": 9,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 91,
+    "type": "RECN",
+    "x": 10,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 92,
+    "type": "RECN",
+    "x": 11,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 93,
+    "type": "RECN",
+    "x": 12,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 94,
+    "type": "RECN",
+    "x": 13,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 95,
+    "type": "RECN",
+    "x": 14,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 96,
+    "type": "TANK",
+    "x": 15,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 97,
+    "type": "TANK",
+    "x": 16,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 98,
+    "type": "AAIR",
+    "x": 17,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 99,
+    "type": "AAIR",
+    "x": 18,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 100,
+    "type": "AAIR",
+    "x": 19,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 101,
+    "type": "BCTR",
+    "x": 18,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 102,
+    "type": "FGTR",
+    "x": 0,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 103,
+    "type": "FGTR",
+    "x": 1,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 104,
+    "type": "FGTR",
+    "x": 2,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 105,
+    "type": "APCR",
+    "x": 3,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 106,
+    "type": "RECN",
+    "x": 4,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 107,
+    "type": "RECN",
+    "x": 5,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 108,
+    "type": "RECN",
+    "x": 6,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 109,
+    "type": "APCR",
+    "x": 7,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 110,
+    "type": "APCR",
+    "x": 8,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 111,
+    "type": "APCR",
+    "x": 9,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 112,
+    "type": "INFT",
+    "x": 10,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 113,
+    "type": "INFT",
+    "x": 11,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 114,
+    "type": "INFT",
+    "x": 12,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 115,
+    "type": "INFT",
+    "x": 13,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 116,
+    "type": "INFT",
+    "x": 14,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 117,
+    "type": "TANK",
+    "x": 15,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 118,
+    "type": "INFT",
+    "x": 16,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 119,
+    "type": "BCTR",
+    "x": 17,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 120,
+    "type": "BCTR",
+    "x": 18,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 121,
+    "type": "BCTR",
+    "x": 19,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 122,
+    "type": "GNBT",
+    "x": 0,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 123,
+    "type": "GNBT",
+    "x": 1,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 124,
+    "type": "GNBT",
+    "x": 2,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 125,
+    "type": "GNBT",
+    "x": 3,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 126,
+    "type": "GNBT",
+    "x": 4,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 127,
+    "type": "GNBT",
+    "x": 5,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 128,
+    "type": "CRUS",
+    "x": 6,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 129,
+    "type": "CRUS",
+    "x": 7,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 130,
+    "type": "DSYR",
+    "x": 8,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 131,
+    "type": "DSYR",
+    "x": 9,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 132,
+    "type": "CRUS",
+    "x": 10,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 133,
+    "type": "CRUS",
+    "x": 11,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 134,
+    "type": "SUBM",
+    "x": 12,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 135,
+    "type": "SUBM",
+    "x": 13,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 136,
+    "type": "BSHP",
+    "x": 14,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 137,
+    "type": "BSHP",
+    "x": 15,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 138,
+    "type": "BSHP",
+    "x": 16,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 139,
+    "type": "BSHP",
+    "x": 17,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 140,
+    "type": "ACAR",
+    "x": 18,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 141,
+    "type": "ACAR",
+    "x": 19,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 142,
+    "type": "SUBM",
+    "x": 16,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 143,
+    "type": "SUBM",
+    "x": 17,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 144,
+    "type": "LNDR",
+    "x": 0,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 145,
+    "type": "LNDR",
+    "x": 1,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 146,
+    "type": "LNDR",
+    "x": 2,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 147,
+    "type": "GNBT",
+    "x": 3,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 148,
+    "type": "LNDR",
+    "x": 4,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 149,
+    "type": "LNDR",
+    "x": 5,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 150,
+    "type": "GNBT",
+    "x": 6,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 151,
+    "type": "LNDR",
+    "x": 7,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 152,
+    "type": "LNDR",
+    "x": 8,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 153,
+    "type": "LNDR",
+    "x": 9,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 154,
+    "type": "SUBM",
+    "x": 10,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 155,
+    "type": "LNDR",
+    "x": 11,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 156,
+    "type": "LNDR",
+    "x": 12,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 157,
+    "type": "SUBM",
+    "x": 13,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 158,
+    "type": "LNDR",
+    "x": 14,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 159,
+    "type": "LNDR",
+    "x": 15,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 160,
+    "type": "LNDR",
+    "x": 16,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 161,
+    "type": "LNDR",
+    "x": 17,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 162,
+    "type": "LNDR",
+    "x": 18,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 163,
+    "type": "LNDR",
+    "x": 19,
+    "y": 14,
+    "owner": 1
+   },
+   {
+    "id": 164,
+    "type": "PRNR",
+    "x": 0,
+    "y": 15,
+    "owner": 0
+   },
+   {
+    "id": 165,
+    "type": "ARTY",
+    "x": 0,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 166,
+    "type": "ARTY",
+    "x": 1,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 167,
+    "type": "ATNK",
+    "x": 2,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 168,
+    "type": "ATNK",
+    "x": 3,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 169,
+    "type": "MDTK",
+    "x": 4,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 170,
+    "type": "MDTK",
+    "x": 5,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 171,
+    "type": "NTNK",
+    "x": 6,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 172,
+    "type": "NTNK",
+    "x": 7,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 173,
+    "type": "MISS",
+    "x": 8,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 174,
+    "type": "MISS",
+    "x": 9,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 175,
+    "type": "RCKT",
+    "x": 10,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 176,
+    "type": "RCKT",
+    "x": 11,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 177,
+    "type": "MTNK",
+    "x": 12,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 178,
+    "type": "MTNK",
+    "x": 13,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 179,
+    "type": "TANK",
+    "x": 14,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 180,
+    "type": "TANK",
+    "x": 15,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 181,
+    "type": "AAIR",
+    "x": 16,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 182,
+    "type": "AAIR",
+    "x": 17,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 183,
+    "type": "MDTK",
+    "x": 18,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 184,
+    "type": "MDTK",
+    "x": 19,
+    "y": 16,
+    "owner": 0
+   },
+   {
+    "id": 185,
+    "type": "OOZM",
+    "x": 0,
+    "y": 18,
+    "owner": 0
+   },
+   {
+    "id": 186,
+    "type": "TANK",
+    "x": 1,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 187,
+    "type": "TANK",
+    "x": 2,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 188,
+    "type": "TANK",
+    "x": 3,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 189,
+    "type": "TANK",
+    "x": 4,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 190,
+    "type": "TANK",
+    "x": 5,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 191,
+    "type": "TANK",
+    "x": 6,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 192,
+    "type": "TANK",
+    "x": 7,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 193,
+    "type": "TANK",
+    "x": 8,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 194,
+    "type": "TANK",
+    "x": 9,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 195,
+    "type": "TANK",
+    "x": 10,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 196,
+    "type": "TANK",
+    "x": 11,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 197,
+    "type": "BCTR",
+    "x": 12,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 198,
+    "type": "TANK",
+    "x": 13,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 199,
+    "type": "TANK",
+    "x": 14,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 200,
+    "type": "TANK",
+    "x": 15,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 201,
+    "type": "BCTR",
+    "x": 16,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 202,
+    "type": "TANK",
+    "x": 17,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 203,
+    "type": "TANK",
+    "x": 18,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 204,
+    "type": "TANK",
+    "x": 19,
+    "y": 18,
+    "owner": 1
+   },
+   {
+    "id": 205,
+    "type": "TANK",
+    "x": 0,
+    "y": 19,
+    "owner": 1
+   },
+   {
+    "id": 206,
+    "type": "RECN",
+    "x": 0,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 207,
+    "type": "RECN",
+    "x": 1,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 208,
+    "type": "RECN",
+    "x": 2,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 209,
+    "type": "APCR",
+    "x": 3,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 210,
+    "type": "APCR",
+    "x": 4,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 211,
+    "type": "APCR",
+    "x": 5,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 212,
+    "type": "APCR",
+    "x": 6,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 213,
+    "type": "NTNK",
+    "x": 7,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 214,
+    "type": "NTNK",
+    "x": 8,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 215,
+    "type": "NTNK",
+    "x": 9,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 216,
+    "type": "APCR",
+    "x": 10,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 217,
+    "type": "MDTK",
+    "x": 11,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 218,
+    "type": "MDTK",
+    "x": 12,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 219,
+    "type": "MDTK",
+    "x": 13,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 220,
+    "type": "RCKT",
+    "x": 14,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 221,
+    "type": "RCKT",
+    "x": 15,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 222,
+    "type": "APCR",
+    "x": 16,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 223,
+    "type": "APCR",
+    "x": 17,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 224,
+    "type": "ATNK",
+    "x": 18,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 225,
+    "type": "ATNK",
+    "x": 19,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 226,
+    "type": "APCR",
+    "x": 0,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 227,
+    "type": "APCR",
+    "x": 1,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 228,
+    "type": "INFT",
+    "x": 2,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 229,
+    "type": "INFT",
+    "x": 3,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 230,
+    "type": "INFT",
+    "x": 4,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 231,
+    "type": "APCR",
+    "x": 5,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 232,
+    "type": "RECN",
+    "x": 6,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 233,
+    "type": "APCR",
+    "x": 7,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 234,
+    "type": "RECN",
+    "x": 8,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 235,
+    "type": "RECN",
+    "x": 9,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 236,
+    "type": "RECN",
+    "x": 10,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 237,
+    "type": "APCR",
+    "x": 11,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 238,
+    "type": "RECN",
+    "x": 12,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 239,
+    "type": "RECN",
+    "x": 13,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 240,
+    "type": "RECN",
+    "x": 14,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 241,
+    "type": "APCR",
+    "x": 15,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 242,
+    "type": "RECN",
+    "x": 16,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 243,
+    "type": "RECN",
+    "x": 17,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 244,
+    "type": "RECN",
+    "x": 18,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 245,
+    "type": "RECN",
+    "x": 19,
+    "y": 23,
+    "owner": 1
+   },
+   {
+    "id": 246,
+    "type": "BMBR",
+    "x": 0,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 247,
+    "type": "BCTR",
+    "x": 2,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 248,
+    "type": "BCTR",
+    "x": 3,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 249,
+    "type": "INFT",
+    "x": 4,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 250,
+    "type": "BCTR",
+    "x": 5,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 251,
+    "type": "BCTR",
+    "x": 6,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 252,
+    "type": "TCTR",
+    "x": 7,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 253,
+    "type": "TCTR",
+    "x": 8,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 254,
+    "type": "TANK",
+    "x": 9,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 255,
+    "type": "TANK",
+    "x": 10,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 256,
+    "type": "TANK",
+    "x": 11,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 257,
+    "type": "AAIR",
+    "x": 12,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 258,
+    "type": "AAIR",
+    "x": 13,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 259,
+    "type": "MTNK",
+    "x": 14,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 260,
+    "type": "MTNK",
+    "x": 15,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 261,
+    "type": "MECH",
+    "x": 16,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 262,
+    "type": "ARTY",
+    "x": 17,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 263,
+    "type": "MECH",
+    "x": 18,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 264,
+    "type": "ARTY",
+    "x": 19,
+    "y": 25,
+    "owner": 0
+   },
+   {
+    "id": 265,
+    "type": "BMBR",
+    "x": 0,
+    "y": 27,
+    "owner": 0
+   },
+   {
+    "id": 266,
+    "type": "INFT",
+    "x": 2,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 267,
+    "type": "INFT",
+    "x": 3,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 268,
+    "type": "INFT",
+    "x": 4,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 269,
+    "type": "INFT",
+    "x": 5,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 270,
+    "type": "INFT",
+    "x": 6,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 271,
+    "type": "INFT",
+    "x": 7,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 272,
+    "type": "INFT",
+    "x": 8,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 273,
+    "type": "INFT",
+    "x": 9,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 274,
+    "type": "INFT",
+    "x": 10,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 275,
+    "type": "INFT",
+    "x": 11,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 276,
+    "type": "INFT",
+    "x": 12,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 277,
+    "type": "INFT",
+    "x": 13,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 278,
+    "type": "INFT",
+    "x": 14,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 279,
+    "type": "INFT",
+    "x": 15,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 280,
+    "type": "INFT",
+    "x": 16,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 281,
+    "type": "INFT",
+    "x": 17,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 282,
+    "type": "INFT",
+    "x": 18,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 283,
+    "type": "INFT",
+    "x": 19,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 284,
+    "type": "MECH",
+    "x": 1,
+    "y": 29,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Commander Wars"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"co_test\" (test/co_test.map).",
+   "2 × Lake (LAKE) -> SEAS",
+   "1 × Meteor, stand-in until METR exists (METEOR) -> PIPE",
+   "19 × Plasma, stand-in until PLSM exists (PLASMA) -> LAVA",
+   "4 × Sniper (SNIPER) -> INFT",
+   "3 × AT Cycle (ZCOUNIT_AT_CYCLE) -> BIKE",
+   "5 × Commando (ZCOUNIT_COMMANDO) -> MECH",
+   "4 × Partisan (ZCOUNIT_PARTISAN) -> INFT",
+   "3 × Ranger (ZCOUNIT_RANGER) -> MECH",
+   "3 × Hovercraft (HOVERCRAFT) -> BCRT",
+   "3 × Heavy Hovercraft (HEAVY_HOVERCRAFT) -> BCRT",
+   "3 × Hover Anti-Air (HOVERFLAK) -> AAIR",
+   "3 × Kirov (ZCOUNIT_KIROV) -> ZPLN",
+   "2 × Flare (FLARE) -> RECN",
+   "4 × Logistic Truck (ZCOUNIT_LOGIC_TRUCK) -> APCR",
+   "2 × Missile Boat (CANNONBOAT) -> GNBT",
+   "2 × Torpedo Boat (TORPEDOBOAT) -> GNBT",
+   "2 × Frigate (FRIGATE) -> CRUS",
+   "2 × Battlecruiser (BATTLECRUISER) -> BSHP",
+   "2 × Missile Submarine (ZCOUNIT_MISSILE_SUB) -> SUBM",
+   "2 × Auto Tank (ZCOUNIT_AUTO_TANK) -> TANK",
+   "2 × Chaperon (ZCOUNIT_CHAPERON) -> AAIR",
+   "2 × Crystal Tank (ZCOUNIT_CRYSTAL_TANK) -> MDTK",
+   "3 × Hot Tank (ZCOUNIT_HOT_TANK) -> RECN",
+   "4 × Iron Shield Generator (ZCOUNIT_IRON_SHIELD_GENERATOR) -> APCR",
+   "2 × Intel Truck (ZCOUNIT_INTEL_TRUCK) -> APCR",
+   "3 × Neo Spider Tank (ZCOUNIT_NEOSPIDER_TANK) -> NTNK",
+   "2 × Repair Tank (ZCOUNIT_REPAIR_TANK) -> APCR",
+   "3 × Royal Guard (ZCOUNIT_ROYAL_GUARD) -> MDTK",
+   "2 × Siege Cannon (ZCOUNIT_SIEGE_CANNON) -> RCKT",
+   "2 × Smuggler (ZCOUNIT_SMUGGLER) -> APCR",
+   "2 × Tank Hunter (ZCOUNIT_TANK_HUNTER) -> ATNK",
+   "1 × Mine (MINE) -> QURY",
+   "1 × Oil Rig on land (OILRIG) -> QURY",
+   "1 × Fortified HQ (FORTHQ) -> HQTR",
+   "1 × Depot (DEPOT) -> QURY",
+   "1 × Power Plant (POWERPLANT) -> CITY"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "co_test"
+   }
+  }
+ }
+}

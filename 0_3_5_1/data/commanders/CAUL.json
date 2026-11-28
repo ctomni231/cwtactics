@@ -1,0 +1,261 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "GS",
+    "ELITE_BASE": "BKBM",
+    "elite": [
+      {
+        "id": "CAUL_elite_free_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "repair"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_REPAIR_COST",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CAUL_elite_death_heal",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({dist:S:*} <= 2)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "CAUL_d2d_heal_paid",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_HEAL_PAID",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CAUL_d2d_no_zone_growth",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_ZONE_GROWTH_OFF",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CAUL_scop",
+        "kind": "scop",
+        "STARS": 10,
+        "actions": [
+          {
+            "id": "CAUL_scop_acid_rain",
+            "bucket": "CAUL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "strength": "heavy",
+            "weather": "ACID",
+            "days": 1
+          },
+          {
+            "id": "CAUL_scop_heal_paid",
+            "bucket": "CAUL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HEAL_PAID",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CAUL_scop_mapdmg",
+            "bucket": "CAUL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -30,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "medallion": [
+      {
+        "id": "CAUL_medallion_heal_paid",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "medallion",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_HEAL_PAID",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "CAUL_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CAUL_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CAUL_coz_heal_paid",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "coz",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_HEAL_PAID",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "CWT Elite Leader Unit: Encoded: free repairs. Not encoded: the 5 HP [0~2] heal when deleted or destroyed (a leader's actions end with it).",
+      "Faction GD is a placeholder: the Intelligent Defense Systems isn't in data/registry/factions.json; the army name is in text.",
+      "No COP (0 stars in the source): only the SCOP is listed.",
+      "'+1 HP Repair Heal (owned units)' read as a free 1 HP heal for every owned unit at Start of Turn.",
+      "'CO Bar Zone Expansion Disabled' not encoded: zone range and its growth were left out of this pass.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "CWT intake 2026-11-20 (reports/intake/CAUL.md): the old D2D +20%/+20% and free heals are removed. His heals are '+N HP cost heal' (paid like property repair) at start of turn; 'CO bar zone expansion disabled' stops his CO unit's pocket growing with ready powers (ZONE_GROWTH_OFF, read by the rules file's CWT_pocket_ready / CWT_pocket_single). COZ: +10% attack and defense base and per rank (an Ace: +50%). No COP. SCOP: Heavy Acid Rain (1 day), +3 HP cost heal, -3 HP damage to enemies. Creeper: when destroyed or deleted, +5 HP heal (free) to his units within 2 (the 'destroyed' bucket)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Creeper",
+        "elite_desc": "Free repairs; heals owned units 5 HP in range 0-2 when destroyed or deleted.",
+        "name": "Caulder",
+        "army": "Intelligent Defense Systems",
+        "bio": "Head of Intelligent Defense Systems, a private military company. He wants a world where nothing limits his experiments.",
+        "hit": "Experiments",
+        "miss": "Ethics",
+        "d2d": "{ +20 / +20 }% (owned units). +1 HP heal at the start of each turn (owned units). His morale bar doesn't grow his zone.",
+        "CAUL_scop": "Doomed Experiment",
+        "CAUL_scop_desc": "+3 HP heal (owned units). -3 HP damage (enemy units).",
+        "medallion": "Eureka Spores",
+        "quotes": {
+          "power": [
+            "This new weapon... how does it work in battle?",
+            "Time for a new experiment.",
+            "This poison... how do you feel when I use it?",
+            "Prepare to be part of my new experiment.",
+            "Science doesn't need rules. We want to get further in development.",
+            "Fascinating."
+          ],
+          "victory": [
+            "Many thanks. That was very enlightening.",
+            "Death and destruction... How fascinating!",
+            "These results are satisfactory."
+          ],
+          "defeat": [
+            "Well, I'll lose, but I learned how you fear me.",
+            "No. I don't want to lose. I didn't want to find out what dying is like."
+          ],
+          "swap": [
+            "You fear to use those weapons. I don't...",
+            "Now I can do more research."
+          ]
+        }
+      }
+    }
+  }
+}

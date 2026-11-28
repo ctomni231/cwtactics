@@ -1,0 +1,547 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "SMIT_d2d_support_fire",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "10 * ({count:O:#@IND:in_range(def)} + {count:F:#@IND:in_range(def)})",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SMIT_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SMIT_cop_ind_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_cop_move_after_fire",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SMIT_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "SMIT_scop_ind_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_scop_move_after_fire",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_scop_fire_twice",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{tgt:#@IND} * ({tgt:_ATTACKS_MADE} < 2)",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 2,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "DSYR",
+    "d2d": [
+      {
+        "id": "SMIT_d2d_support_fire",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{count:T:#@IND:covers(def)} * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SMIT_d2d_boarding",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "drawback"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SMIT_medallion_boarding",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "E",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SMIT_medallion_support_fire",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{count:T:#@IND:covers(def)} * 10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SMIT_coz_support_fire",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@DIR} * ({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{count:T:#@IND:covers(def)} * 10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SMIT_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SMIT_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SMIT_cop_move_reanimation_move_only",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@IND}",
+            "valueEffect": "_MOVE_ONLY",
+            "operation": "set",
+            "amount": "{_ACTED}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_cop_move_reanimation_moved",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@IND}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_cop_move_reanimation_acted",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@IND}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_cop_ind_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SMIT_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "SMIT_scop_move_reanimation_move_only",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@IND}",
+            "valueEffect": "_MOVE_ONLY",
+            "operation": "set",
+            "amount": "{_ACTED}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_scop_move_reanimation_moved",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@IND}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_scop_move_reanimation_acted",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@IND}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_scop_ind_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SMIT_scop_double_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_DOUBLE_STRIKE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "GRIM",
+        "value": 5
+      },
+      {
+        "co": "FLAK",
+        "value": 5
+      },
+      {
+        "co": "PETE",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 733-762",
+    "notes": [
+      "D2D counts owned and teammate indirects that have the defender within their firing range (in_range(def)).",
+      "SCOP 'fire twice' reads ATTACKS_MADE (this unit's attacks this turn).",
+      "Move after fire: resets MOVED for the indirect that just attacked as the initial attacker; the engine must still keep Fire disabled (COP) unless ACTED is also reset (SCOP, up to 2 shots).",
+      "Range and move-after-fire apply to all indirects, including naval and air indirects in @IND.",
+      "2026-11-25 user review (reports/intake/SMIT.md): 'allied' = owned and teammate units (the reader's owner word 'allied', T, already existed). D2D: '+10% attack per allied @IND with the defender in firing range (owned units during owner's turn)' replaces SMIT_d2d_support_fire (all his units on their own attacks, not only direct ones; same key; the paste's 'that has enemy unit in firing range' is an alias, the enemy unit being the defender); +25% boarding cost on himself (this player, tagged drawback). Medallion Unseen Rage: enemy players +50% boarding cost, and the same attack line. COZ: the attack line for veteran+ units. COP/SCOP: 'Movement Reanimation (owned non-moved @IND post-combat units)' replaces the move-after-fire lines (SMIT_cop/scop_move_after_fire -> SMIT_cop/scop_move_reanimation_move_only/_moved/_acted: an indirect that fired without moving may move again, then only Wait); +1/+2 range kept; SCOP 'Double-strike (owned @IND units)' replaces SMIT_scop_fire_twice (now SMIT_scop_double_strike). Annabelle (elite from DSYR): +3 range if it waited last turn. Synergy Von Bolt -10, Sturm -20 added; Eagle, Grimm, Flak, Peter kept; [Belle] Beauty and the Beast skipped (no such CO yet).",
+      "2026-11-25 user ruling: the support fire (D2D, medallion, COZ) helps only his direct units again (owned @DIR units during owner's turn), as before the previous round widened it to all his units. The count of indirects now reads covers(def) (allied indirects whose firing range reaches the defender, {count:T:#@IND:covers(def)}): the old in_range(def) counted indirects standing inside the defender's own range, so an Artillery 3 tiles from a Tank never counted."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Smitan",
+        "title": "FIRE! FIRE! FIRE!",
+        "army": "Green Earth Army",
+        "bio": "An excessively arrogant and violent Green Earth commander who does not believe in limits. Works surprisingly well with Eagle.",
+        "hit": "Yelling",
+        "miss": "Libraries",
+        "d2d": "Direct units +10% firepower on their own turn for each allied indirect unit with the target in range. His CO unit costs 25% more to board.",
+        "SMIT_cop": "Scramble Tactics",
+        "SMIT_cop_desc": "Indirect units +1 range and can move again after firing without moving.",
+        "SMIT_scop": "Flare Drive",
+        "SMIT_scop_desc": "Indirect units +2 range, can move again after firing without moving, and strike twice.",
+        "quotes": {
+          "power": [
+            "Whites of their eyes? Pahaha!",
+            "It's over! Get used to it!!",
+            "Fire, you idiots!!",
+            "What're you waiting for?! SHOOT them!!",
+            "'Calm before the storm'? ... Nonsense.",
+            "No more games! All units, full power!!"
+          ],
+          "victory": [
+            "Wasn't even any dust to settle.",
+            "Grah hah hah. Ooh, that was FUN."
+          ],
+          "defeat": [
+            "Grah! Ha! Ha. Ooh! What, I lost?",
+            "This and that! And what... I've lost?"
+          ],
+          "swap": [
+            "Get out of the way before you kill yourself, child!",
+            "STEP BACK. This will take but a second."
+          ]
+        },
+        "pair_EAGL": "Overkill",
+        "medallion": "Unseen Rage",
+        "elite": "Annabelle",
+        "elite_desc": "A Destroyer with +3 range if it waited last turn."
+      }
+    }
+  }
+}

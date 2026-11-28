@@ -1,0 +1,282 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "YC",
+    "d2d": [
+      { "id": "GRIM_d2d_atk", "bucket": "stat", "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O", "targetType": "unit",
+        "valueEffect": "%ATK", "operation": "add", "amount": "15", "duration": -1, "priority": 50 },
+      { "id": "GRIM_d2d_def", "bucket": "stat", "tags": ["co", "d2d", "defense"],
+        "valueOwner": "O", "targetType": "unit",
+        "valueEffect": "%DEF", "operation": "add", "amount": "-10", "duration": -1, "priority": 50 }
+    ],
+    "powers": [
+      { "id": "GRIM_cop", "kind": "cop", "STARS": 3, "actions": [
+        { "id": "GRIM_cop_atk", "bucket": "stat", "tags": ["co", "cop", "attack"],
+          "valueOwner": "O", "targetType": "unit",
+          "valueEffect": "%ATK", "operation": "add", "amount": "30", "duration": 1, "priority": 50 }
+      ] },
+      { "id": "GRIM_scop", "kind": "scop", "STARS": 6, "actions": [
+        { "id": "GRIM_scop_atk", "bucket": "stat", "tags": ["co", "scop", "attack"],
+          "valueOwner": "O", "targetType": "unit",
+          "valueEffect": "%ATK", "operation": "add", "amount": "65", "duration": 1, "priority": 50 }
+      ] }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "EDGE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "RATT",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "YC",
+    "ELITE_BASE": "BIKE",
+    "zone": [0, 3],
+    "d2d": [
+      {
+        "id": "GRIM_d2d_all_atk",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIM_d2d_all_def",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "defense"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GRIM_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "GRIM_cop_all_atk",
+            "bucket": "stat",
+            "tags": ["co", "cop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "GRIM_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "GRIM_scop_all_atk",
+            "bucket": "stat",
+            "tags": ["co", "scop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 60,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "medallion": [
+      {
+        "id": "GRIM_medallion_enemy_no_counter",
+        "bucket": "stat",
+        "tags": ["co", "medallion", "attack"],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{vs:owner}",
+        "valueEffect": "_CAN_COUNTER",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "GRIM_coz_def",
+        "bucket": "stat",
+        "tags": ["co", "coz", "defense"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIM_coz_counter",
+        "bucket": "stat",
+        "tags": ["co", "coz", "attack", "drawback"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "GRIM_elite_mech",
+        "bucket": "stat",
+        "tags": ["co", "leader", "attack"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "WEAPON_FIRST_MECH",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIM_elite_mech_ammo",
+        "bucket": "stat",
+        "tags": ["co", "leader", "ammo"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_ADDED_AMMO",
+        "operation": "set",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EDGE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "RATT",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SASH",
+        "value": 5
+      },
+      {
+        "co": "JAVI",
+        "value": 15
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -30
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 881-909",
+    "notes": ["CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).", "CWT intake 2026-11-21 (user review): zone [0~3]. Medallion Wallop: enemy units fighting his units can't counterattack. COZ: +20% defense and -50% counterattack damage for his veteran+ units (a drawback on his own units, tagged drawback). AT Cycle: gains the Mech's bazooka as an extra weapon tried first (WEAPON_FIRST_MECH) with 5 ammo (ADDED_AMMO). Synergy: Sasha +5, Javier +15, Von Bolt -10, Sturm -30 added; Sensei, Edge and Rattigan kept."],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": { "en": {
+    "name": "Grimm",
+    "title": "Lightning Grimm",
+    "army": "Yellow Comet Army",
+    "bio": "A Yellow Comet commander with a dynamic personality. Could care less about the details. Nicknamed Lightning Grimm.",
+    "hit": "Donuts",
+    "miss": "Planning",
+    "d2d": "Firepower of all units is increased, thanks to his daredevil nature, but thier defenses are reduced. (115/90)",
+    "GRIM_cop": "Kamikaze",
+    "GRIM_cop_desc": "Increases the attack of all units. (145/90)",
+    "GRIM_scop": "Haymaker",
+    "GRIM_scop_desc": "Greatly increases the attack of all units. (180/90)"
+  } },
+    "CWT": {
+      "en": {
+        "elite": "AT Cycle",
+        "medallion": "Wallop",
+        "elite_desc": "Gains a Mech bazooka primary weapon with 5 ammo.",
+        "name": "Grimm",
+        "army": "Yellow Comet Army",
+        "bio": "A Yellow Comet commander with a dynamic personality. Could care less about the details. Nicknamed Lightning Grimm.",
+        "hit": "Doughnuts",
+        "miss": "Planning",
+        "d2d": "All units +30% firepower, but -20% defense.",
+        "GRIM_cop": "Knuckleduster",
+        "GRIM_cop_desc": "All units +30% firepower.",
+        "GRIM_scop": "Haymaker",
+        "GRIM_scop_desc": "All units +60% firepower.",
+        "quotes": {
+          "power": [
+            "Things are lookin' Grimm for you! Harrrrr!",
+            "You're about to enter a world of pain!!",
+            "Outta the way! I got crushin' to do!",
+            "Oooh, yeah!!",
+            "Gwar har har!! Go cry like a little girl!!",
+            "What a pencil neck!!"
+          ],
+          "victory": [
+            "Wanna throw down again? Oooh yeah!",
+            "Gwar har har! Hit the road, slick!",
+            "Fear the lightning!"
+          ],
+          "defeat": ["I'm tellin' you, this is awful!", "I'll get you next time! Oooh yeah!"],
+          "swap": [
+            "Oooh yeah!! Now, I mean business!!",
+            "I'll deal with these losers!!"
+          ],
+          "tag": {
+            "SENS": [
+              ["GRIM: Gwar har har! We smoked 'em!!", "SENS: Ha ha! Our victory was guaranteed!"],
+              ["GRIM: Oooh yeah! You entered Grimm's World of Pain!", "SENS: No need to involve me..."]
+            ]
+          }
+        },
+        "pair_SENS": "Rolling Thunder",
+        "pair_EDGE": "Daredevil Business",
+        "pair_RATT": "Cleaning House"
+      }
+    }
+  }
+}

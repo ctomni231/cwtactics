@@ -1,0 +1,543 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "ZEKE_d2d_odd_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{DAY} % 2 == 1",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZEKE_d2d_even_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{DAY} % 2 == 0",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ZEKE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "ZEKE_cop_swap_off",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "duration": 1,
+            "priority": 10,
+            "disable": {
+              "ids": [
+                "ZEKE_d2d_odd_def",
+                "ZEKE_d2d_even_atk"
+              ]
+            }
+          },
+          {
+            "id": "ZEKE_cop_odd_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{DAY} % 2 == 1",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_cop_even_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{DAY} % 2 == 0",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ZEKE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "ZEKE_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_scop_adjacent_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{count:O:*:near(tgt,1)} >= 2",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_scop_waited_heal",
+            "bucket": "ZEKE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_WAITED_NOW}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "RC",
+    "ELITE_BASE": "BIKE",
+    "d2d": [
+      {
+        "id": "ZEKE_d2d_odd_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({DAY} % 2 == 1)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZEKE_d2d_even_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({DAY} % 2 == 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ZEKE_medallion_odd_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({DAY} % 2 == 1)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZEKE_medallion_even_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({DAY} % 2 == 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "ZEKE_coz_odd_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({DAY} % 2 == 1)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZEKE_coz_even_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({DAY} % 2 == 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "ZEKE_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE}) * ({DAY} % 2 == 0)",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZEKE_elite_double_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "defense"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE}) * ({DAY} % 2 == 1)",
+        "valueEffect": "%TERRAIN_STARS",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ZEKE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "ZEKE_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_cop_swap",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_SWAP_ATK_DEF",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ZEKE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "ZEKE_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_scop_waited_heal",
+            "bucket": "ZEKE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_WAITED_NOW} > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ZEKE_scop_partner_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({count:O:*:near(tgt,1)} >= 2)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2309-2325",
+    "notes": [
+      "Odd/even day uses '{DAY} % 2' (assumes % is the tokenizer's modulo).",
+      "COP swap: disables the two D2D actions and adds the swapped ones (+10 attack on odd days, +10 defense on even days).",
+      "SCOP adjacency: count of owned units within 1 tile includes the unit itself, so >= 2 means at least one owned neighbour.",
+      "SCOP heal fires once on press, so it only reaches units that waited before the power was used (WAITED_NOW, waited this turn).",
+      "2026-11-25 user review (reports/intake/ZEKE.md): the whole paste applied; the old COP swap note (disable the D2D lines, add the swapped ones) no longer holds. Faction Rose Crater (RC, was GD); Miss \"Separation\"; SCOP \"Pain and Suffering\" (was Dual Strike). \"on odd / even days\" = the clauses {DAY} % 2 == 1 / == 0. D2D +10% defense odd, +10% attack even (kept); COZ +15% for veteran+ units the same way (new). Medallion Split Personality: +1 outer range for ALL owned units on odd days (direct units too: a Tank then fires at 1-2, user wants this), +1 movement on even days. Rock and Roll: { +20 / +20 }% and \"Swap attack and defense (owned units)\" = each unit's whole total attack and total defense trade places (SWAP_ATK_DEF, read in the engine; replaces ZEKE_cop_swap_off / _odd_atk / _even_def). Pain and Suffering: { +40 / +40 }%; +4 HP to units that already chose Wait this turn when it is used (\"inactive waited\" = WAITED_NOW, as the old ZEKE_scop_waited_heal); +2 movement for \"partner\" units (an owned unit next to it, as the old ZEKE_scop_adjacent_move). Bicycle (elite from BIKE): double-strike on his turn on even days; 2x terrain stars on his turn on odd days (doubles terrain stars, %TERRAIN_STARS +100). Synergy Von Bolt -10, Sturm -20 (there was none)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Zeke-Kaina",
+        "bio": "Zeke and Kaina, who co-lead their army. Ready for any and all scenarios.",
+        "hit": "Teamwork",
+        "miss": "Separation",
+        "d2d": "Units +10% defense on odd days and +10% firepower on even days.",
+        "ZEKE_cop": "Rock and Roll",
+        "ZEKE_cop_desc": "Units { +20 / +20 }%, then each unit's whole firepower and defense trade places.",
+        "ZEKE_scop": "Pain and Suffering",
+        "ZEKE_scop_desc": "Units { +40 / +40 }%. Units that already waited this turn recover 4 HP; units next to another of his units +2 movement.",
+        "quotes": {
+          "power": [
+            "We're not letting you get away!",
+            "Prepare for trouble... And make it double!",
+            "Take this!!!",
+            "Don't underestimate us!",
+            "When the time comes, we do our duty!",
+            "This is not a drill... We won't give up so easily!"
+          ],
+          "victory": [
+            "Whew... We won! We really won!"
+          ],
+          "defeat": [
+            "We lost... together, at least.",
+            "Kaina, run! I'll cover you!"
+          ],
+          "swap": [
+            "Our turn! Let's do this together!",
+            "Two heads are better than one!"
+          ]
+        },
+        "medallion": "Split Personality",
+        "elite": "Bicycle",
+        "elite_desc": "A Bike that strikes twice on his turn on even days and doubles its terrain stars on his turn on odd days."
+      }
+    }
+  }
+}

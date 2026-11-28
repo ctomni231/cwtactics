@@ -1,0 +1,16 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "income",
+    "bucket": "startOfTurn",
+    "tags": ["property", "income"],
+    "valueOwner": "O",
+    "targetType": "player",
+    "condition": "{src:_OWNER} = {ACTIVE}",
+    "valueEffect": "_FUNDS",
+    "operation": "add",
+    "amount": "{src:=INCOME} * {INCOME_RATE} / 1000 * (100 + 10 * ({count:O:#ORIG} + {count:O:#QURY})) / 100 |_",
+    "duration": -1,
+    "priority": 50
+  }
+}

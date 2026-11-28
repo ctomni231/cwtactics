@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["BLDT"],
+    "scope": "unit",
+    "order": 46,
+    "enabled": "(1 - {src:_ACTED}) * {src:#BLDT} * ({src:_MATERIAL} > 0)",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["buildTemp"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Build Temporary"
+      }
+    }
+  }
+}

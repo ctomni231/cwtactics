@@ -1,0 +1,54 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["SUBM", "@WTR", "@DIR", "@SEA", "@STL"],
+    "HP": 100,
+    "STAR_VALUE": 90,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 20000,
+      "at": "@WTR"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 5],
+    "VISION_TYPE": 0,
+    "FUEL": 60,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "TORP",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [5, 20],
+        "AMMO": 6
+      }
+    ],
+    "abilities": ["DIVE"],
+    "damage": {
+      "atkbase": {
+        "GNBT": [120],
+        "SUBM": [55],
+        "CRUS": [25],
+        "ACAR": [85],
+        "DSYR": [75],
+        "BSHP": [65],
+        "BKBT": [120],
+        "LNDR": [95]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Submarine"
+      }
+    }
+  }
+}

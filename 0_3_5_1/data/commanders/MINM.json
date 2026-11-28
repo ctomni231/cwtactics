@@ -1,0 +1,373 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "YC",
+    "d2d": [
+      {
+        "id": "MINM_d2d_mountain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{dist:A:#MNTN} <= 2",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "15",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MINM_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "MINM_cop_knockback",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{DMG_DEALT} > 40",
+            "operation": "MOVE_UNIT",
+            "amount": "2",
+            "collisionDamage": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MINM_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MINM_scop_knockback",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{DMG_DEALT} > 35",
+            "operation": "MOVE_UNIT",
+            "amount": "4",
+            "collisionDamage": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MINM_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KANB",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "SENS",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JAVI",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "YC",
+    "ELITE_BASE": "APCR",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "MINM_d2d_mountain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({dist:A:#MNTN} <= 2)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MINM_medallion_knockback",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%KNOCKBACK",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MINM_coz_mountain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tile:#MNTN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MINM_elite_push",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PUSH",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MINM_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "MINM_cop_knockback",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_ID} = {def:_ID}) * ({att:_DMG_DEALT} > 40))",
+            "operation": "MOVE_UNIT",
+            "amount": 1,
+            "collisionDamage": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MINM_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MINM_scop_knockback",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_ID} = {def:_ID}) * ({att:_DMG_DEALT} > 35))",
+            "operation": "MOVE_UNIT",
+            "amount": 2,
+            "collisionDamage": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MINM_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KANB",
+        "STARS": 0,
+        "value": 20
+      },
+      {
+        "co": "SENS",
+        "STARS": 0,
+        "value": 15
+      },
+      {
+        "co": "SANJ",
+        "STARS": 0,
+        "value": 10
+      },
+      {
+        "co": "JAVI",
+        "STARS": 0,
+        "value": 10
+      },
+      {
+        "co": "SABA",
+        "STARS": 0,
+        "value": -20
+      },
+      {
+        "faction": "AB",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "Knockback: pushes the unit straight away from the attacker; -1 HP damage for each tile it couldn't be pushed (a unit, the map edge, terrain it can't enter)",
+        "Command: Push: performs knockback (1 tile) on an adjacent enemy unit"
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 938-966",
+    "notes": [
+      "'Heavy damage' threshold read as >40 (COP) / >35 (SCOP) true HP dealt in one hit, per the shorthand.",
+      "Knockback applies when the hit is dealt by Minamoto's unit (enemy defender); whether counters also knock back is unclear. Push direction is away from the attacker (MOVE_UNIT default).",
+      "MOVE_UNIT distance is in 'amount'; 'collisionDamage' (10 = 1 HP) is treated as non-lethal CO damage.",
+      "Mountain proximity uses {dist:A:#MNTN} measured from the unit itself.",
+      "2026-11-23 user review: the paste replaces the old lines. Knockback is 1 tile (Wind Blade) and 2 tiles (Storm Blades), was 2 and 4; a blocked push deals 1 HP per tile it couldn't move (collisionDamage 10 times the tiles left). '> 40% dmg' = the attacker dealt more than 40% to that unit this combat. Tornado (medallion): 2x knockback (KNOCKBACK percent on the pusher). D2D: within [0~2] of a Mountain (unchanged). COZ: +50% attack for veteran+ units on Mountains. Bulldozer from APCR: Push button (tag PUSH): an adjacent enemy unit is pushed 1 tile away (2 with Tornado); ends its action. Synergy: Von Bolt -10, Sturm -20 added; the rest stays."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Minamoto",
+        "title": "Death on the Wind",
+        "army": "Yellow Comet Army",
+        "bio": "A skilled but arrogant Yellow Comet commander who grew up in the mountains of Yellow Comet. Despises Amber Blaze's lack of loyalty.",
+        "hit": "Ricecakes",
+        "miss": "Mackerel",
+        "d2d": "Adept in mountainous regions, Minimoto's troops have increased firepower when nearby mountains. (+15 atk if within 2 spaces of a mountain)",
+        "MINM_cop": "Wind Blade",
+        "MINM_cop_desc": "Units that inflict heavy damage the forces the enemy two spaces away and suffer any additional damage from collisions. (Knockback 2 if >40% dmg, 1HP dmg collisions)",
+        "MINM_scop": "Storm Blades",
+        "MINM_scop_desc": "Units that inflict heavy damage the forces the enemy four spaces away and suffer any additional damage from collisions. Movement is increased by two. (Knockback 4 if >35% dmg, 1HP dmg collisions, +2M)",
+        "quotes": {
+          "power": [
+            "Clear a path! We shall not stop for any man!",
+            "You fight skillfully... But I fight flawlessly!",
+            "Are you familiar with the taste of steel? You shall be soon!",
+            "Hm hm hm... Are you trying to mock me, or is this truly your best effort?",
+            "Mountain winds, hone my blade... and scatter my enemies!",
+            "Begone! I do not have time to waste on peons such as yourself!"
+          ],
+          "victory": [
+            "Hm hm hm! Perhaps next time I should use a wooden sword?",
+            "The battle has ended. Yield now, or suffer for this insolence.",
+            "Hm hm hm... I can't fault you for having tried!"
+          ],
+          "defeat": [
+            "My Emperor... I have failed you...",
+            "I underestimated your skill, nothing more!"
+          ],
+          "swap": [
+            "Rest. I shall assume the duties of command.",
+            "My blade is drawn and ready!"
+          ]
+        },
+        "pair_KANB": "Rising Sun",
+        "pair_SENS": "Eastern Gale",
+        "pair_SANJ": "Motherlode",
+        "pair_JAVI": "Sword and Shield",
+        "pair_SABA": "Dual Strike",
+        "medallion": "Tornado",
+        "elite": "Bulldozer"
+      }
+    }
+  }
+}

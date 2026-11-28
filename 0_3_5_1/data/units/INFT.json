@@ -1,0 +1,66 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "INFT",
+    "tags": ["INFT", "@GRD", "@DIR", "@INF", "@SLR", "@FOT"],
+    "HP": 100,
+    "STAR_VALUE": 20,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 1000,
+      "at": "@GRD"
+    },
+    "MOVE": 3,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": ["CAPT", "LNCH"],
+    "damage": {
+      "atkbase": {
+        "INFT": [55],
+        "MECH": [45],
+        "BIKE": [45],
+        "AAIR": [5],
+        "TANK": [5],
+        "ARTY": [15],
+        "BCTR": [8],
+        "MDTK": [3],
+        "NTNK": [1],
+        "WTNK": [1],
+        "RCKT": [25],
+        "RECN": [12],
+        "FTNK": [10],
+        "ATNK": [30],
+        "MISS": [25],
+        "PRNR": [5],
+        "APCR": [20],
+        "TCTR": [30],
+        "OOZM": [20],
+        "SRNR": [5]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Infantry"
+      }
+    }
+  }
+}

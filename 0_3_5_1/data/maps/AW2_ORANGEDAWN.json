@@ -1,0 +1,215 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "AW2",
+   "ORANGE_STAR"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 15,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 1, 0, 1, 0, 1, 2, 2, 2, 2, 2],
+   [0, 3, 0, 3, 0, 3, 3, 3, 3, 1, 4, 4, 1, 0, 2],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 2],
+   [5, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 4, 2, 2],
+   [5, 1, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2, 2],
+   [2, 2, 2, 2, 2, 0, 0, 0, 0, 2, 2, 1, 1, 0, 2],
+   [2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 2],
+   [2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2],
+   [2, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 2],
+   [2, 5, 5, 1, 0, 0, 0, 0, 0, 0, 0, 0, 5, 5, 2]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 0,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "HQTR",
+    "x": 2,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 4,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 12,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 13,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "HQTR",
+    "x": 6,
+    "y": 9,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "BCTR",
+    "x": 7,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BCTR",
+    "x": 8,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "TCTR",
+    "x": 8,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 9,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 11,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "TANK",
+    "x": 11,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "MDTK",
+    "x": 11,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "ARTY",
+    "x": 12,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "MDTK",
+    "x": 0,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "MDTK",
+    "x": 1,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "TANK",
+    "x": 1,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "TANK",
+    "x": 2,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "INFT",
+    "x": 3,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "INFT",
+    "x": 4,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "BCTR",
+    "x": 6,
+    "y": 3,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars 2 map \"Orangedawn\".",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Orangedawn"
+   }
+  }
+ }
+}

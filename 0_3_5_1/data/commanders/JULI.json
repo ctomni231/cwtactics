@@ -1,0 +1,528 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [
+      {
+        "id": "JULI_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JULI_d2d_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": "-50",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JULI_d2d_firehp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_FIRE_HP",
+        "operation": "set",
+        "amount": "{+HP}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JULI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JULI_cop_revive",
+            "bucket": "JULI_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "operation": "SPAWN",
+            "duration": 0,
+            "spawn": {
+              "from": "destroyedLastTurn",
+              "lifetime": 1,
+              "vars": {
+                "_HP": 10,
+                "_ACTED": 0,
+                "_MOVED": 0
+              }
+            },
+            "priority": 50
+          },
+          {
+            "id": "JULI_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JULI_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JULI_scop_provoke",
+            "bucket": "JULI_scop",
+            "tags": [
+              "co",
+              "scop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{dist:O:*} <= {=RANGE_OUT[1]}",
+            "valueEffect": "_FORCED",
+            "operation": "set",
+            "amount": "1",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JULI_scop_skip_turn",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:_FORCED} > 0",
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JULI_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "MINA",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "ELITE_BASE": "BCTR",
+    "zone": [
+      0,
+      1
+    ],
+    "d2d": [
+      {
+        "id": "JULI_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JULI_d2d_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": "-50",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JULI_d2d_firehp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_FIRE_HP",
+        "operation": "set",
+        "amount": "{+HP}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JULI_medallion_pocket",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#CO_UNIT} + ({tgt:_RANK} >= 4) > 0)",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JULI_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JULI_coz_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "JULI_elite_vision_type",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "vision"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_VISION_TYPE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JULI_elite_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "vision"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JULI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JULI_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JULI_cop_revive",
+            "bucket": "JULI_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "S",
+            "targetType": "player",
+            "operation": "SPAWN",
+            "spawn": {
+              "from": "destroyedLastTurn",
+              "vars": {
+                "_HP": 10,
+                "_ACTED": 0,
+                "_MOVED": 0
+              }
+            },
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JULI_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JULI_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JULI_scop_provoke",
+            "bucket": "JULI_scop",
+            "tags": [
+              "co",
+              "scop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_FORCED",
+            "operation": "set",
+            "amount": 1,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JULI_scop_skip_turn",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "stun"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({tgt:_FORCED} > 0)",
+            "valueEffect": "_STUNNED",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "MINA",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "ARTE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "HAWK",
+        "value": -10
+      },
+      {
+        "co": "KIND",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -20
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1878-1906",
+    "notes": [
+      "COP revival: SPAWN with a 'spawn' field {from: destroyedLastTurn, lifetime: 1} (extensions z and aa), targeting her player so it runs once. 'Destroyed last turn' = her units destroyed from the start of her previous turn up to the start of this one; each comes back on the tile where it was destroyed (if free) with 1 HP (10 true HP), fresh fuel and ammo, and can act at once; 'temporary' is read as lasting until her next turn.",
+      "'50/90 counters' on both powers read as counters unchanged at 50% (D2D) and defense 90 (-10 DEF).",
+      "Provoke: 'in range' read as Julia's unit within the enemy's outer weapon range from where it stands; for direct units it may need to include movement.",
+      "'Skip their next turn': the provoked units are STUNNED after their forced attack (postCombat), so they skip the following turn. Could instead mean the forced attack is their whole turn.",
+      "2026-11-22 user review: zone [0~1], Elite Leader Headline from BCTR (piercing vision, +2 vision). Extra Extra (medallion): +2 pocket zone range for her CO unit and Ace units. COZ: +20% attack, +50% counterattack damage for veteran+ units. Powers: -20% defense (paste). Rallying Cry revives her units destroyed last turn at 1 HP as normal units (no lifetime). Media Mayhem provokes every enemy unit (no range condition: a provoked unit must attack if it has a target); a provoked unit that attacks is stunned after it. Synergy: Sturm -20 added."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Julia",
+        "title": "Minister of Propaganda",
+        "army": "Beige Quantum Army",
+        "bio": "A devoted CO who embraces Beige Quantum's ideals and wishes to unite the world. She excels at utilizing propaganda to demoralize her enemies.",
+        "hit": "The Morning Paper",
+        "miss": "The Comics Section",
+        "d2d": "Firepower is unaffected by loss of HP. However, units have reduced offensive power and weak counterattacks. (80/100, 50/100 counters, atk unaffected by HP loss)",
+        "JULI_cop": "Rallying Cry",
+        "JULI_cop_desc": "Units that have been destroyed last turn are temporarily revived with one HP. Defense is reduced. (1HP temporary revival, 50/90 counters)",
+        "JULI_scop": "Media Mayhem",
+        "JULI_scop_desc": "Enemy units with Julia's units in range must immediately attack. These units skip their next turn. Defense is reduced. (Provoke, affected units skip next turn, 50/90 counters)",
+        "quotes": {
+          "power": [
+            "Your defeat is tomorrow's headline.",
+            "Start the presses!",
+            "I don’t receive the news. I make the news.",
+            "I am the only voice of the people.",
+            "Let us see how devoted your people are to your cause.",
+            "You will come to embrace our ideals."
+          ],
+          "victory": [
+            "The proof of our might will forever be etched in your minds.",
+            "How foolish it was of you to try to defy us.",
+            "This victory will be pleasing news to our citizens."
+          ],
+          "defeat": [
+            "Tell the people that we have won this battle.",
+            "You may think you have won. But I say you have lost."
+          ],
+          "swap": [
+            "Our cause is a just one.",
+            "I advise you to yield."
+          ]
+        },
+        "pair_TALY": "Dystopia",
+        "pair_MINA": "Carrot and Stick",
+        "pair_THAN": "Thought Police",
+        "pair_ARTE": "Doublethink",
+        "medallion": "Extra Extra",
+        "elite": "Headline"
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+ "type": "languages",
+ "languages": [
+  {
+   "id": "en",
+   "name": "ENGLISH"
+  },
+  {
+   "id": "de",
+   "name": "DEUTSCH"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["DECY"],
+    "scope": "unit",
+    "order": 49,
+    "enabled": "(1 - {src:_ACTED}) * ({plr:=DECOY} > 0)",
+    "target": {
+      "kind": "tile",
+      "area": "near(src,1)"
+    },
+    "buckets": ["decoy"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Decoy"
+      }
+    }
+  }
+}

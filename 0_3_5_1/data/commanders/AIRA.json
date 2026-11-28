@@ -1,0 +1,448 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BM",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "AIRA_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "AIRA_cop_fuel",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%FUEL_DAILY",
+            "operation": "add",
+            "amount": 400,
+            "duration": 2,
+            "priority": 50
+          },
+          {
+            "id": "AIRA_cop_nosupply",
+            "bucket": "AIRA_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "NO_SUPPLY",
+            "duration": 2,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "AIRA_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "AIRA_scop_damage",
+            "bucket": "AIRA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({tgt:d_COST} < 16000) + {tgt:#@SKY} > 0",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "AIRA_scop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({tgt:d_COST} >= 16000) * (1 - {tgt:#@SKY})",
+            "valueEffect": "%COST[*]",
+            "operation": "add",
+            "amount": 100,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "OLAF",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "ANDY",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "ELITE_BASE": "DUST",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "AIRA_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "AIRA_cop_wind",
+            "bucket": "AIRA_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "strength": "heavy",
+            "weather": "WIND",
+            "priority": 50,
+            "days": 2
+          },
+          {
+            "id": "AIRA_cop_fuel",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%FUEL_DAILY",
+            "operation": "add",
+            "amount": 400,
+            "duration": 2,
+            "priority": 50
+          },
+          {
+            "id": "AIRA_cop_nosupply",
+            "bucket": "AIRA_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "NO_SUPPLY",
+            "duration": 2,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "AIRA_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "AIRA_scop_wind",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "strength": "heavy",
+            "weather": "WIND",
+            "bucket": "AIRA_scop",
+            "priority": 50,
+            "duration": 0,
+            "days": 2
+          },
+          {
+            "id": "AIRA_scop_damage",
+            "bucket": "AIRA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({tgt:#@SKY} + ({tgt:d_COST} < 16000) > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "AIRA_scop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(1 - {tgt:#@SKY}) * ({tgt:d_COST} >= 16000)",
+            "valueEffect": "%COST[*]",
+            "operation": "add",
+            "amount": 100,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "synergy": [
+      {
+        "co": "OLAF",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ANDY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "COLI",
+        "value": 5
+      },
+      {
+        "co": "SASH",
+        "value": 5
+      },
+      {
+        "co": "GRIM",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "DRAK",
+        "value": -30
+      }
+    ],
+    "design": {
+      "lines": {
+        "medallion": [
+          "Windstorms last +1 extra day while owned medallion is active)"
+        ],
+        "coz": [
+          "Windstorm Immunity (owned veteran+ units)"
+        ],
+        "elite": [
+          "+1 movement (this unit in windy weather)"
+        ],
+        "AIRA_cop": [
+          "Windstorm active (1 day)",
+          "5x fuel [2 days] (enemy units)",
+          "Resupply disabled (enemy units)"
+        ],
+        "AIRA_scop": [
+          "Windstorm active (1 day)",
+          "-3 HP damage (enemy units < 16000 G. cost and enemy air units)",
+          "2x movement cost (enemy non-air units >= 16000 G. cost)"
+        ]
+      }
+    },
+    "coz": [
+      {
+        "id": "AIRA_coz_1",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "operation": "add_tag",
+        "tag": "IMMUNE_WIND",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "AIRA_medallion_1",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_WEATHER_DAYS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "AIRA_elite_1",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{WEATHER:#WIND}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 473-497",
+    "notes": [
+      "D2D is Bland: no actions.",
+      "COP 5x fuel is only on daily fuel use (%FUEL_DAILY +400); no variable exists for fuel spent per tile moved.",
+      "COP 'no resupplies from units' uses a unit tag NO_SUPPLY added for 2 days; it ends with the COP, and Supply, Repair, APC and carrier resupply skip it (21-action-extensions#s; properties still resupply).",
+      "COP duration 2 = two of Aira's start-of-turns, covering the enemies' next two turns.",
+      "SCOP 'weak' units = default cost under 16000 (strictly less); damage and double move cost apply to enemies only.",
+      "SCOP double movement cost is %COST[*] +100 on the enemy units themselves (all terrain keys).",
+      "CWT (user ruling 2026-11-15): COP/SCOP windstorm lasts 2 days (the weather action's days: 2); the Medallion adds +1 more (3 days).",
+      "CWT COZ: IMMUNE_WIND on owned veteran+ units (_RANK >= 3) in her zone (23-weather#immunity).",
+      "CWT Elite: +1 move for the leader in any wind, light or heavy (user ruling 2026-11-15)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Aira",
+        "title": "Morning Breeze",
+        "army": "Blue Moon Army",
+        "bio": "A reserved commander who is often found daydreaming. Enjoys walking in the wind.",
+        "hit": "Cool breezes",
+        "miss": "Surprises",
+        "d2d": "Aira never felt a need to specialize, so all units possess average abilities.",
+        "AIRA_cop": "Gust Storm",
+        "AIRA_cop_desc": "Kicks up a windstorm for 2 days. Enemies expend 5 times more fuel for the next two days. They cannot be supplied from other units.",
+        "AIRA_scop": "Hurricannon",
+        "AIRA_scop_desc": "Kicks up a windstorm for 2 days. Weak enemy units and air units suffer 3 HP of damage. All other units have double movement costs.",
+        "quotes": {
+          "power": [
+            "Amazing what a little gust can do...",
+            "How can one fight against what they can't see or damage?",
+            "This is the only surprise I don't mind...",
+            "The winds will move the tides of war.",
+            "A victory depends on whether my enemy can survive this weather.",
+            "I am certain that my determination is not what one would call sub par."
+          ],
+          "victory": [
+            "...Huh? Oh, right. I won. Woohoo?",
+            "I'm glad I expected this. A surprise would have been unbearable.",
+            "Victory blew in my direction today."
+          ],
+          "defeat": [
+            "Oh... I lost? I didn't expect that.",
+            "The wind just... stopped."
+          ],
+          "swap": [
+            "I won't do anything worse than you...I hope.",
+            "I guess it's time for a second wind."
+          ],
+          "tag": {
+            "OLAF": [
+              [
+                "OLAF: Now that's how you defend your homeland!",
+                "AIRA: Yes, I will always protect my home."
+              ],
+              [
+                "OLAF: We pummeled them with snow. What's wrong with you?",
+                "AIRA: S-s-so...so...c-cold..."
+              ],
+              [
+                "AIRA: The winds of war came our way...",
+                "OLAF: ...and punished them all day!"
+              ],
+              [
+                "AIRA: How did you know the snow would come?",
+                "OLAF: Um...er...don't question your superiors, runt!"
+              ]
+            ],
+            "ANDY": [
+              [
+                "ANDY: Woohoo! With no weaknesses, there's no way we'll lose!",
+                "AIRA: We really did choose the best path."
+              ],
+              [
+                "ANDY: A\" stands for awesome!",
+                "AIRA: I always thought it stood for adequete."
+              ],
+              [
+                "AIRA: Whew. It turned out alright.",
+                "ANDY: Of course it did! We're the best!"
+              ],
+              [
+                "AIRA: We finally ended the fighting.",
+                "ANDY: I'm disappointed too. War is fun!"
+              ]
+            ]
+          }
+        },
+        "elite": "Ace Tornado",
+        "medallion": "Dust Devil",
+        "pair_OLAF": "Endless Storm",
+        "pair_ANDY": "A is for Average",
+        "AIRA_cop_fuel": "5x daily fuel for 2 days (enemy units)",
+        "AIRA_cop_nosupply": "Resupply disabled (enemy units)",
+        "AIRA_scop_damage": "3 HP damage (enemy @SKY units or enemy units < 16000G)",
+        "AIRA_scop_movecost": "2x movement cost (enemy non-@SKY units >= 16000G.)",
+        "AIRA_cop_wind": "Heavy Windstorm (2 days)",
+        "AIRA_scop_wind": "Heavy Windstorm (2 days)",
+        "AIRA_coz_1": "Windstorm Immunity (owned veteran+ units)",
+        "AIRA_medallion_1": "Windstorms +1 duration",
+        "AIRA_elite_1": "+1 movement (this unit in windy weather)"
+      }
+    }
+  }
+}

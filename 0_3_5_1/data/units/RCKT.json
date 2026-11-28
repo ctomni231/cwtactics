@@ -1,0 +1,71 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["RCKT", "@GRD", "@IND", "@TIR", "@VEH"],
+    "HP": 100,
+    "STAR_VALUE": 70,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 15000,
+      "at": "@GRD"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "ROKT",
+        "type": "I",
+        "RANGE": [3, 5],
+        "LEVELS": [10, 35],
+        "AMMO": 5
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [95],
+        "MECH": [90],
+        "BIKE": [90],
+        "AAIR": [85],
+        "TANK": [80],
+        "ARTY": [85],
+        "MDTK": [70],
+        "NTNK": [55],
+        "WTNK": [40],
+        "RCKT": [90],
+        "RECN": [90],
+        "FTNK": [85],
+        "ATNK": [65],
+        "MISS": [90],
+        "PRNR": [80],
+        "GNBT": [105],
+        "SUBM": [75],
+        "CRUS": [80],
+        "ACAR": [60],
+        "DSYR": [55],
+        "BSHP": [45],
+        "APCR": [85],
+        "BKBT": [105],
+        "LNDR": [70],
+        "OOZM": [15]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Rockets"
+      }
+    }
+  }
+}

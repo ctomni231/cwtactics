@@ -1,0 +1,341 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "AW2",
+   "PREDEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 15,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 1, 1, 2, 1, 0, 0, 0, 0, 0, 3, 1, 0],
+   [1, 1, 0, 1, 1, 4, 0, 1, 1, 1, 1, 0, 1, 1, 1],
+   [1, 1, 1, 0, 3, 2, 0, 0, 3, 1, 0, 1, 1, 1, 0],
+   [0, 0, 0, 1, 5, 2, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+   [0, 1, 0, 0, 5, 6, 6, 6, 6, 6, 6, 6, 6, 7, 6],
+   [0, 1, 1, 3, 5, 6, 6, 6, 6, 6, 6, 7, 6, 5, 5],
+   [0, 1, 0, 0, 5, 6, 6, 6, 6, 6, 6, 5, 5, 0, 1],
+   [1, 1, 0, 1, 5, 6, 7, 6, 6, 5, 5, 3, 1, 1, 1],
+   [1, 1, 1, 0, 5, 7, 6, 6, 5, 1, 0, 1, 1, 1, 1],
+   [1, 1, 1, 5, 6, 6, 6, 5, 0, 1, 1, 1, 1, 1, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 8,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 1,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 11,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 12,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 14,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "HQTR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 2,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 10,
+    "y": 9,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "LNDR",
+    "x": 4,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "RCKT",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "ARTY",
+    "x": 3,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "TANK",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "MDTK",
+    "x": 0,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "RECN",
+    "x": 2,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CRUS",
+    "x": 5,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "BSHP",
+    "x": 4,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "AAIR",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "MISS",
+    "x": 2,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "APCR",
+    "x": 1,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "MECH",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "INFT",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "TCTR",
+    "x": 6,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "BMBR",
+    "x": 13,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "BCTR",
+    "x": 12,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "BCTR",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "RECN",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "TANK",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "MDTK",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "ARTY",
+    "x": 10,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "RCKT",
+    "x": 10,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "SUBM",
+    "x": 13,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "APCR",
+    "x": 8,
+    "y": 1,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars 2 map \"Pointingriver\".",
+   "2 × Missile Silo -> PLIN (not in CWT yet)",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Pointingriver"
+   }
+  }
+ }
+}

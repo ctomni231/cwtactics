@@ -1,0 +1,295 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 11,
+  "height": 11,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 3, 2, 4, 0, 0, 0, 0],
+   [1, 1, 0, 0, 3, 4, 1, 0, 0, 1, 1],
+   [0, 2, 2, 3, 3, 1, 1, 1, 1, 2, 0],
+   [0, 0, 5, 1, 1, 1, 1, 6, 6, 0, 0],
+   [0, 0, 0, 1, 5, 1, 7, 6, 0, 0, 0],
+   [0, 0, 0, 1, 7, 7, 7, 1, 0, 0, 0],
+   [0, 0, 2, 7, 7, 0, 7, 1, 1, 0, 0],
+   [0, 0, 2, 4, 0, 0, 0, 1, 2, 0, 0],
+   [0, 1, 1, 0, 0, 0, 0, 0, 1, 1, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 5,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 1,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 9,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "APRT",
+    "x": 5,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 4,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 6,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "HQTR",
+    "x": 5,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 2,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 8,
+    "y": 10,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "FTNK",
+    "x": 5,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 5,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "TCTR",
+    "x": 4,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "MECH",
+    "x": 6,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "ARTY",
+    "x": 4,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "RECN",
+    "x": 6,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "ACAR",
+    "x": 9,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "APCR",
+    "x": 5,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "INFT",
+    "x": 10,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "FTNK",
+    "x": 1,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "MECH",
+    "x": 0,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "RECN",
+    "x": 2,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "RECN",
+    "x": 1,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "RECN",
+    "x": 8,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "INFT",
+    "x": 9,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "INFT",
+    "x": 6,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "INFT",
+    "x": 3,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "INFT",
+    "x": 6,
+    "y": 7,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 16,
+   "days": {
+    "gold": 8,
+    "silver": 10,
+    "bronze": 12,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": [
+      "LINN"
+     ]
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": [
+      "BREN"
+     ]
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Pentagram\" (Trial #16, file 5thElements.map).",
+   "P1: Lin",
+   "P2: O'Brian",
+   "CO names are the European ones the ROM uses",
+   "8 × Meteor -> PIPE (stand-in until METR exists)",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Pentagram",
+    "description": "Days of Ruin Trial #16. COs: P1 Lin, P2 O'Brian."
+   }
+  }
+ }
+}

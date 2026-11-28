@@ -1,0 +1,484 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "GUST_d2d_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_d2d_mech_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#MECH}",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": 33,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_d2d_tank_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TNK}",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_d2d_airsea",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GUST_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "GUST_cop_mark",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({_HP} <= 40) * ({tgt:#MECH} + {tgt:#RCKT} + {tgt:#MDTK} > 0)",
+            "operation": "add_tag",
+            "duration": 0,
+            "priority": 10,
+            "tag": "GUST_RESTRUCTURE"
+          },
+          {
+            "id": "GUST_cop_mech_to_inft",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#GUST_RESTRUCTURE} * {tgt:#MECH}",
+            "operation": "TRANSFORM",
+            "amount": "INFT",
+            "duration": 0,
+            "priority": 20
+          },
+          {
+            "id": "GUST_cop_rckt_to_arty",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#GUST_RESTRUCTURE} * {tgt:#RCKT}",
+            "operation": "TRANSFORM",
+            "amount": "ARTY",
+            "duration": 0,
+            "priority": 20
+          },
+          {
+            "id": "GUST_cop_mdtk_to_tank",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#GUST_RESTRUCTURE} * {tgt:#MDTK}",
+            "operation": "TRANSFORM",
+            "amount": "TANK",
+            "duration": 0,
+            "priority": 20
+          },
+          {
+            "id": "GUST_cop_heal",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#GUST_RESTRUCTURE}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 60,
+            "duration": 0,
+            "priority": 30
+          },
+          {
+            "id": "GUST_cop_unmark",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#GUST_RESTRUCTURE}",
+            "operation": "remove_tag",
+            "duration": 0,
+            "priority": 40,
+            "tag": "GUST_RESTRUCTURE"
+          }
+        ]
+      },
+      {
+        "id": "GUST_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "GUST_scop_inft_to_mech",
+            "bucket": "GUST_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#INFT}",
+            "operation": "TRANSFORM",
+            "amount": "MECH",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GUST_scop_arty_to_rckt",
+            "bucket": "GUST_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ARTY}",
+            "operation": "TRANSFORM",
+            "amount": "RCKT",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GUST_scop_tank_to_mdtk",
+            "bucket": "GUST_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#TANK}",
+            "operation": "TRANSFORM",
+            "amount": "MDTK",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JA",
+    "ELITE_BASE": "APCR",
+    "d2d": [
+      {
+        "id": "GUST_d2d_mech_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#MECH}",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": 33,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_d2d_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_d2d_tank_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TNK}",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_d2d_airsea",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GUST_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "GUST_cop_restructure",
+            "bucket": "GUST_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_DOWNGRADABLE} > 0) * (({tgt:_HP} / 10 |^) < 5)",
+            "valueEffect": "_DOWNGRADE",
+            "operation": "set",
+            "amount": 60,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "GUST_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "GUST_scop_upgrade",
+            "bucket": "GUST_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_UPGRADABLE} > 0)",
+            "valueEffect": "_UPGRADE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      0
+    ],
+    "medallion": [
+      {
+        "id": "GUST_medallion_atk_primary",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "40 * ({FIRING_SLOT} = 1)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "GUST_coz_atk_secondary",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "40 * ({FIRING_SLOT} = 2)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "GUST_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GUST_elite_promote",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PROM",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 2,
+        "value": 20
+      }
+    ],
+    "design": {
+      "notes": [
+        "Upgrade paths (Downgrade is opposite): INFT > MECH; BIKE > RECN > FTNK > AAIR > MISS; TANK > MDTK > NTNK > WTNK > MTNK; ARTY > ATNK > RCKT; CRUS > ACAR; DUST > FGTR; SEAP > STLH; BKBT > LNDR; BMBR > BKBM; GNBT > DSYR > BSHP (rules file upgradePaths)"
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2270-2289",
+    "notes": [
+      "'4 HP or less' read as displayed HP <= 4 (true HP <= 40).",
+      "COP uses a temporary tag GUST_RESTRUCTURE so the heal still finds the units after TRANSFORM changes their type.",
+      "TRANSFORM 'amount' holds the new unit ID as a plain string (the spec gives no field name).",
+      "2026-11-22 user review: faction JA; zone [0~0]; Elite Leader Constructor from APCR. Deployment costs are on his properties (DEPLOY_COST), not the unit cost. COP and SCOP use the rules file upgrade paths: Downgrade keeps HP and rank, resets fuel and ammo; the 6 HP heal only reaches units that were downgraded. Promote costs 1 Material and the full price of the unit it becomes. Leader units are never up- or downgraded.",
+      "2026-11-22 user ruling: deployment costs are the unit cost (%COST on his units), not the property price (DEPLOY_COST): -5% for all his units, +33% for his Mechs."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Gustav",
+        "bio": "A sturdy revolutionary veteran. The years taught him to always retreat to fight again.",
+        "hit": "Board Games",
+        "miss": "Recklessness",
+        "d2d": "-5% deployment costs (owned units) +33% deployment costs (owned mech units) +1 vision (owned tank units) -30% attack (owned air and naval units)",
+        "GUST_cop": "Field Restructure",
+        "GUST_cop_desc": "Transform to INFT and +6 HP heal (owned MECH units with 4 HP or less) Transform to ARTY and +6 HP heal (owned RCKT units with 4 HP or less) Transform to TANK and +6 HP heal (owned MDTK units with 4 HP or less)",
+        "GUST_scop": "Grand Promotion",
+        "GUST_scop_desc": "Transform to MECH (owned INFT units) Transform to RCKT (owned ARTY units) Transform to MDTK (owned TANK units)",
+        "quotes": {
+          "power": [
+            "I am old for a reason.",
+            "You think I survived this long by being foolish?",
+            "I have plenty of gas left in the tank.",
+            "Let's make some tactical adjustments, shall we?",
+            "Hah. You youngsters are all the same!",
+            "You think you got this old man beat? Think again!"
+          ],
+          "victory": [
+            "My experience got me through this battle well."
+          ],
+          "defeat": [
+            "Retreat to fight again. That is how I've lived this long.",
+            "Hmph. I'm getting too old for this."
+          ],
+          "swap": [
+            "Let an old hand take over.",
+            "Patience, youngsters. Watch and learn."
+          ]
+        },
+        "medallion": "Ichibanya",
+        "elite": "Constructor",
+        "pair_SENS": "Retirement Home"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "repair",
+    "bucket": "startOfTurn",
+    "tags": ["property", "repair"],
+    "valueOwner": "S",
+    "targetType": "property",
+    "operation": "ENGINE",
+    "duration": -1,
+    "priority": 50,
+    "run": "repair"
+  }
+}

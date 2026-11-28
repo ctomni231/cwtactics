@@ -1,0 +1,157 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "AW2",
+   "VS"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 15,
+  "height": 11,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+   [0, 0, 0, 1, 1, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1],
+   [0, 0, 0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 1, 1, 1],
+   [0, 1, 1, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 1],
+   [0, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 1],
+   [1, 2, 2, 2, 2, 1, 2, 2, 2, 1, 2, 2, 2, 2, 1],
+   [1, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0],
+   [1, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 1, 1, 0],
+   [1, 1, 0, 2, 0, 2, 0, 2, 0, 2, 0, 1, 0, 0, 0],
+   [1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 1, 1, 0, 0, 0],
+   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 13,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 12,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "BASE",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 7,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 5,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 9,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 7,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "BASE",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "HQTR",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "BASE",
+    "x": 2,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "BASE",
+    "x": 1,
+    "y": 10,
+    "owner": 0
+   }
+  ],
+  "units": []
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars 2 map \"Ashphaltmaze\".",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Ashphaltmaze"
+   }
+  }
+ }
+}

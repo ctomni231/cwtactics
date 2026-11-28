@@ -1,0 +1,269 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SBRG"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 1, 0, 1, 1],
+   [0, 0, 2, 2, 2, 2, 1, 1, 1, 1],
+   [0, 0, 2, 0, 0, 0, 0, 2, 0, 0],
+   [0, 1, 1, 0, 0, 0, 0, 2, 0, 0],
+   [0, 1, 1, 1, 2, 2, 1, 1, 0, 0],
+   [0, 0, 1, 0, 0, 0, 1, 1, 1, 0],
+   [0, 0, 2, 0, 0, 0, 2, 0, 1, 0],
+   [0, 0, 2, 0, 0, 0, 2, 0, 0, 0],
+   [0, 0, 1, 1, 1, 1, 1, 0, 0, 0],
+   [0, 0, 0, 1, 1, 1, 1, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "APRT",
+    "x": 8,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 6,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 1,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 3,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 6,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "BASE",
+    "x": 8,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 2,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "HQTR",
+    "x": 3,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 4,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "APRT",
+    "x": 5,
+    "y": 9,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MISS",
+    "x": 6,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "BCTR",
+    "x": 5,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 6,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 7,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "AAIR",
+    "x": 8,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "DUST",
+    "x": 6,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "BCTR",
+    "x": 7,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "DUST",
+    "x": 8,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "DUST",
+    "x": 4,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "FGTR",
+    "x": 5,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "FGTR",
+    "x": 6,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "INFT",
+    "x": 4,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "INFT",
+    "x": 5,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "INFT",
+    "x": 6,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "DUST",
+    "x": 7,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "BCTR",
+    "x": 5,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "DUST",
+    "x": 7,
+    "y": 9,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"8-Bridge Isles\" (pre_deployed/8-Bridge Isles.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "8-Bridge Isles",
+    "description": "A 1v1 pre-deploy map ported from Days of Ruin"
+   }
+  }
+ }
+}

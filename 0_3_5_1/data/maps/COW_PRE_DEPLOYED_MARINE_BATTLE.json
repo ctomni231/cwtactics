@@ -1,0 +1,490 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 4,
+  "width": 15,
+  "height": 15,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "MIST"
+   },
+   {
+    "type": "RSEA"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 1, 1, 2, 3, 3, 3, 2, 1, 1, 1, 0, 0],
+   [0, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 0],
+   [1, 1, 1, 1, 1, 2, 1, 3, 1, 2, 1, 1, 1, 1, 1],
+   [1, 1, 1, 1, 1, 3, 3, 1, 3, 3, 1, 1, 1, 1, 1],
+   [4, 1, 1, 2, 3, 2, 3, 3, 3, 2, 3, 2, 1, 1, 4],
+   [2, 4, 1, 1, 1, 3, 1, 3, 1, 3, 1, 1, 1, 4, 2],
+   [3, 1, 4, 1, 3, 3, 3, 3, 3, 3, 3, 1, 4, 1, 3],
+   [3, 3, 2, 3, 3, 1, 3, 1, 3, 1, 3, 3, 2, 3, 3],
+   [3, 1, 4, 1, 3, 3, 3, 3, 3, 3, 3, 1, 4, 1, 3],
+   [2, 4, 1, 1, 1, 3, 1, 3, 1, 3, 1, 1, 1, 4, 2],
+   [4, 1, 1, 2, 3, 2, 3, 3, 3, 2, 3, 2, 1, 1, 4],
+   [1, 1, 1, 1, 1, 3, 3, 1, 3, 3, 1, 1, 1, 1, 1],
+   [1, 1, 1, 1, 1, 2, 1, 3, 1, 2, 1, 1, 1, 1, 1],
+   [0, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1, 0],
+   [0, 0, 1, 1, 1, 2, 3, 3, 3, 2, 1, 1, 1, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "PORT",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "PORT",
+    "x": 13,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 14,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "PORT",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "PORT",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "PORT",
+    "x": 0,
+    "y": 13,
+    "owner": 2
+   },
+   {
+    "id": 7,
+    "type": "PORT",
+    "x": 14,
+    "y": 13,
+    "owner": 3
+   },
+   {
+    "id": 8,
+    "type": "HQTR",
+    "x": 0,
+    "y": 14,
+    "owner": 2
+   },
+   {
+    "id": 9,
+    "type": "PORT",
+    "x": 1,
+    "y": 14,
+    "owner": 2
+   },
+   {
+    "id": 10,
+    "type": "PORT",
+    "x": 13,
+    "y": 14,
+    "owner": 3
+   },
+   {
+    "id": 11,
+    "type": "HQTR",
+    "x": 14,
+    "y": 14,
+    "owner": 3
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "BSHP",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "SUBM",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CRUS",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CRUS",
+    "x": 11,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "SUBM",
+    "x": 12,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "BSHP",
+    "x": 13,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "BSHP",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "SUBM",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CRUS",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "GNBT",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "GNBT",
+    "x": 11,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "CRUS",
+    "x": 12,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "SUBM",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "BSHP",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "SUBM",
+    "x": 0,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "CRUS",
+    "x": 1,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "GNBT",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "GNBT",
+    "x": 12,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "CRUS",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "SUBM",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "CRUS",
+    "x": 0,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "GNBT",
+    "x": 1,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "GNBT",
+    "x": 13,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "CRUS",
+    "x": 14,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "CRUS",
+    "x": 0,
+    "y": 11,
+    "owner": 2
+   },
+   {
+    "id": 25,
+    "type": "GNBT",
+    "x": 1,
+    "y": 11,
+    "owner": 2
+   },
+   {
+    "id": 26,
+    "type": "GNBT",
+    "x": 13,
+    "y": 11,
+    "owner": 3
+   },
+   {
+    "id": 27,
+    "type": "CRUS",
+    "x": 14,
+    "y": 11,
+    "owner": 3
+   },
+   {
+    "id": 28,
+    "type": "SUBM",
+    "x": 0,
+    "y": 12,
+    "owner": 2
+   },
+   {
+    "id": 29,
+    "type": "CRUS",
+    "x": 1,
+    "y": 12,
+    "owner": 2
+   },
+   {
+    "id": 30,
+    "type": "GNBT",
+    "x": 2,
+    "y": 12,
+    "owner": 2
+   },
+   {
+    "id": 31,
+    "type": "GNBT",
+    "x": 12,
+    "y": 12,
+    "owner": 3
+   },
+   {
+    "id": 32,
+    "type": "CRUS",
+    "x": 13,
+    "y": 12,
+    "owner": 3
+   },
+   {
+    "id": 33,
+    "type": "SUBM",
+    "x": 14,
+    "y": 12,
+    "owner": 3
+   },
+   {
+    "id": 34,
+    "type": "BSHP",
+    "x": 0,
+    "y": 13,
+    "owner": 2
+   },
+   {
+    "id": 35,
+    "type": "SUBM",
+    "x": 1,
+    "y": 13,
+    "owner": 2
+   },
+   {
+    "id": 36,
+    "type": "CRUS",
+    "x": 2,
+    "y": 13,
+    "owner": 2
+   },
+   {
+    "id": 37,
+    "type": "GNBT",
+    "x": 3,
+    "y": 13,
+    "owner": 2
+   },
+   {
+    "id": 38,
+    "type": "GNBT",
+    "x": 11,
+    "y": 13,
+    "owner": 3
+   },
+   {
+    "id": 39,
+    "type": "CRUS",
+    "x": 12,
+    "y": 13,
+    "owner": 3
+   },
+   {
+    "id": 40,
+    "type": "SUBM",
+    "x": 13,
+    "y": 13,
+    "owner": 3
+   },
+   {
+    "id": 41,
+    "type": "BSHP",
+    "x": 14,
+    "y": 13,
+    "owner": 3
+   },
+   {
+    "id": 42,
+    "type": "BSHP",
+    "x": 1,
+    "y": 14,
+    "owner": 2
+   },
+   {
+    "id": 43,
+    "type": "SUBM",
+    "x": 2,
+    "y": 14,
+    "owner": 2
+   },
+   {
+    "id": 44,
+    "type": "CRUS",
+    "x": 3,
+    "y": 14,
+    "owner": 2
+   },
+   {
+    "id": 45,
+    "type": "CRUS",
+    "x": 11,
+    "y": 14,
+    "owner": 3
+   },
+   {
+    "id": 46,
+    "type": "SUBM",
+    "x": 12,
+    "y": 14,
+    "owner": 3
+   },
+   {
+    "id": 47,
+    "type": "BSHP",
+    "x": 13,
+    "y": 14,
+    "owner": 3
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Marine Battle\" (pre_deployed/Marine Battle.map).",
+   "12 × Missile Boat (CANNONBOAT) -> GNBT"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Marine Battle"
+   }
+  }
+ }
+}

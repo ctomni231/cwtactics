@@ -1,0 +1,258 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "MO",
+    "ELITE_BASE": "CRUS",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "MANE_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MANE_d2d_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MANE_medallion_enemy_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MANE_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({vs:_RANK} < {tgt:_RANK})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MANE_elite_load_cap",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MANE_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "MANE_cop_bite",
+            "bucket": "MANE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -10,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MANE_cop_heal",
+            "bucket": "MANE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MANE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MANE_scop_bite",
+            "bucket": "MANE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -10,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MANE_scop_enemy_fuel",
+            "bucket": "MANE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{tgt:_FUEL} - (({tgt:_FUEL} ^^ 0) * 50 / 100 |_)",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MANE_scop_heal",
+            "bucket": "MANE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "user brief",
+    "notes": [
+      "Faction: none given; GD (no faction, like the CCOs) is a placeholder.",
+      "D2D: +20% defense and +10% counterattack damage (COUNTER_PCT +10, applied by the rules file's CWT_counter_pct) on owned units.",
+      "Power damage hits enemy units only and is non-lethal (CO map damage); the heals are on owned units, never above max HP.",
+      "SCOP fuel: enemies keep half their remaining fuel, rounded down; units with unlimited fuel are untouched.",
+      "Power numbers add on top of the D2D; the CWT rules file adds the power boost, so it is not repeated here.",
+      "2026-11-23 user review: faction MO, zone [0~0]. Rabid Frenzy (medallion): +20% attack for enemy units. COZ: +30% attack for veteran+ units vs. lower ranked units ('enemy' may be left out). SCOP: -50% remaining fuel for enemy units replaces the old fuel line. Twilight Moon from CRUS: +1 load capacity. Synergy: Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Manes",
+        "hit": "Challenges",
+        "miss": "Backstabbing",
+        "d2d": "+20% defense and +10% counterattack damage (owned units).",
+        "MANE_cop": "Rabid Bite",
+        "MANE_cop_desc": "1 HP of damage to enemy units (non-lethal). Owned units heal 2 HP.",
+        "MANE_scop": "Feast of the Moon",
+        "MANE_scop_desc": "1 HP of damage to enemy units (non-lethal), and they lose half their remaining fuel. Owned units heal 4 HP.",
+        "quotes": {
+          "power": [
+            "The moon is full. Feel my bite!",
+            "You want a challenge? You've found one!",
+            "Face me head-on, if you dare!",
+            "The pack feeds tonight!",
+            "Come at me from the front, like a true warrior!",
+            "Howl, my wolves! The hunt is on!"
+          ],
+          "victory": [
+            "A worthy hunt.",
+            "The pack has feasted well.",
+            "You faced me openly. I respect that."
+          ],
+          "defeat": [
+            "Grr... You fought with honor. I accept it.",
+            "Stabbed in the back... I should have smelled it coming."
+          ],
+          "swap": [
+            "Let me sink my teeth into this!",
+            "Out of my way! This fight is mine!"
+          ]
+        },
+        "bio": "An obscure hyena passing time with inconsequential strategy games. Seldom entertained.",
+        "medallion": "Rabid Frenzy",
+        "elite": "Twilight Moon"
+      }
+    }
+  }
+}

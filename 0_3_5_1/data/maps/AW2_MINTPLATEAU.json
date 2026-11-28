@@ -1,0 +1,335 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "AW2",
+   "PREDEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 17,
+  "height": 11,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "BRDG"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 1, 2, 2, 2, 0, 3, 0, 2, 2, 2, 2, 1, 0, 0],
+   [0, 1, 1, 1, 2, 2, 2, 0, 3, 0, 1, 2, 2, 1, 1, 1, 0],
+   [1, 1, 4, 4, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 1, 1],
+   [1, 1, 4, 1, 1, 2, 0, 0, 3, 1, 0, 2, 1, 1, 4, 1, 1],
+   [0, 1, 4, 1, 1, 2, 1, 1, 3, 1, 1, 2, 0, 1, 4, 1, 0],
+   [0, 1, 4, 1, 0, 2, 1, 1, 5, 1, 1, 2, 1, 1, 4, 1, 0],
+   [0, 1, 4, 1, 1, 2, 1, 0, 3, 0, 1, 2, 0, 1, 4, 1, 0],
+   [0, 1, 4, 0, 1, 2, 0, 1, 3, 1, 0, 2, 1, 0, 4, 1, 0],
+   [1, 1, 4, 4, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 1, 1],
+   [0, 1, 1, 1, 1, 2, 1, 1, 3, 1, 1, 2, 0, 0, 1, 1, 0],
+   [0, 0, 1, 1, 1, 1, 2, 0, 3, 0, 2, 1, 1, 1, 1, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "HQTR",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 1,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 15,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 3,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 7,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 9,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 13,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 1,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 15,
+    "y": 7,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MECH",
+    "x": 3,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 3,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "RCKT",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "ARTY",
+    "x": 1,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "NTNK",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "MDTK",
+    "x": 2,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "TANK",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "TANK",
+    "x": 3,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "RECN",
+    "x": 3,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "INFT",
+    "x": 3,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "ARTY",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "AAIR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "APCR",
+    "x": 3,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "INFT",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "RCKT",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "MECH",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "ARTY",
+    "x": 15,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "APCR",
+    "x": 13,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "ARTY",
+    "x": 15,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "INFT",
+    "x": 13,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "INFT",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "RECN",
+    "x": 13,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "TANK",
+    "x": 13,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "MECH",
+    "x": 13,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "TANK",
+    "x": 13,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "MDTK",
+    "x": 14,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "NTNK",
+    "x": 15,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 27,
+    "type": "AAIR",
+    "x": 15,
+    "y": 8,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars 2 map \"Mintplateau\".",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Mintplateau"
+   }
+  }
+ }
+}

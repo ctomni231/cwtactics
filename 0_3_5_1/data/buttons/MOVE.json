@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["MOVE"],
+    "scope": "unit",
+    "order": 10,
+    "enabled": "(1 - {src:_ACTED}) * (1 - {src:_MOVED})",
+    "target": {
+      "kind": "tile",
+      "area": "reachable(src)"
+    },
+    "buckets": ["selectUnit", "move", "unitMoved"],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Move"
+      }
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "FAUS_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "FAUS_cop_heal",
+            "bucket": "FAUS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "FAUS_cop_all_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "FAUS_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "FAUS_scop_mapdmg",
+            "bucket": "FAUS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "FAUS_scop_all_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "medallion": [
+      {
+        "id": "FAUS_medallion_heal",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "medallion",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "FAUS_coz_repair_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_REPAIR_COST",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "FAUS_elite_repair",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({dist:S:*} >= 1) * ({dist:S:*} <= 1))",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "ELITE_BASE": "BKBT",
+    "synergy": [
+      {
+        "co": "STUR",
+        "STARS": 3,
+        "value": 30
+      },
+      {
+        "co": "VONB",
+        "value": 5
+      },
+      {
+        "co": "GRIT",
+        "value": -10
+      },
+      {
+        "co": "SONJ",
+        "value": -20
+      },
+      {
+        "co": "ANDY",
+        "value": -30
+      }
+    ]
+  },
+  "meta": {
+    "source": "user brief (CCO)",
+    "notes": [
+      "Faction OS is a placeholder: Faust's faction wasn't given (he is a CCO).",
+      "No D2D abilities.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, Elite Leader Unit, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "CWT intake 2026-11-21 (reports/intake/FAUS.md): Faction BH; COP renamed Hyper Fixer. Repair Boat heals each owned unit next to it 1 HP at the start of his turn (user), the same action as Andy's Elite Leader. Medallion +1 HP heal at start of turn; COZ free repairs for veterans. Synergy: Sturm Constellation 3* +30 (its stars written '3*'), Von Bolt +5, Grit -10, Sonja -20, Andy -30."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Faust",
+        "hit": "Anything Andy likes",
+        "miss": "Ladybugs",
+        "d2d": "No daily abilities.",
+        "FAUS_cop": "Hyper Fixer",
+        "FAUS_cop_desc": "+10% firepower and +2 HP heal (owned units).",
+        "FAUS_scop": "Hyper Downgrade",
+        "FAUS_scop_desc": "+10% firepower (owned units). -2 HP damage (enemy units).",
+        "quotes": {
+          "power": [
+            "Hyper Repair! Just like Andy does it!",
+            "If Andy can fix things, I can break them!",
+            "Watch closely. I learned from the best!",
+            "Time for a downgrade!",
+            "I can fix anything! ...Well, almost anything!",
+            "What would Andy do? This!"
+          ],
+          "victory": [
+            "Did Andy see that?!",
+            "I fixed it! Wait... I mean I won it!",
+            "Just like Andy would have done!"
+          ],
+          "defeat": [
+            "Andy would've won that one...",
+            "Ugh... it's like being swarmed by ladybugs..."
+          ],
+          "swap": [
+            "Andy's not here, so I'll fix it!",
+            "Leave it to me! I've watched Andy do this a hundred times!"
+          ]
+        },
+        "medallion": "Overtune",
+        "elite": "Repair Boat",
+        "pair_STUR": "Constellation",
+        "bio": "A Black Hole officer generated from a sample of Andy's DNA. He has no major weaknesses and is just like Andy in every way."
+      }
+    }
+  }
+}

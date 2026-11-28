@@ -1,0 +1,24 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["PROM"],
+    "scope": "unit",
+    "order": 37,
+    "enabled": "(1 - {src:_ACTED}) * {src:#PROM} * ({src:_MATERIAL} > 0)",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "O",
+      "area": "near(src,1)"
+    },
+    "buckets": ["promote"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Promote",
+        "description": "Upgrades an owned unit next to this one to the next unit on its upgrade path, for 1 of this unit's Material and the new unit's full cost."
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["EXPL"],
+    "scope": "unit",
+    "order": 48,
+    "enabled": "(1 - {src:_ACTED}) * {src:#EXPL}",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["explode"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Explode"
+      }
+    }
+  }
+}

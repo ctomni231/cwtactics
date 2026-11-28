@@ -1,0 +1,530 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BM",
+    "d2d": [
+      {
+        "id": "GRIT_d2d_indirect",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_d2d_direct",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#@SLR})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GRIT_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "GRIT_cop_indirect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GRIT_cop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "GRIT_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "GRIT_scop_indirect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GRIT_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MAXX",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "OLAF",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "ELITE_BASE": "ARTY",
+    "elite": [
+      {
+        "id": "GRIT_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "set",
+        "amount": 4,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_elite_ammo",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "ammo"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_AMMO_PLUS",
+        "operation": "set",
+        "amount": "3 - {tgt:d_AMMO[1]}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_elite_wait_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "GRIT_medallion_min_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "GRIT_d2d_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_d2d_indirect_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_d2d_indirect_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_d2d_direct_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#@SLR})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GRIT_d2d_direct_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#@SLR})",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GRIT_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "GRIT_cop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GRIT_cop_indirect_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "GRIT_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "GRIT_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GRIT_scop_indirect_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MAXX",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "OLAF",
+        "STARS": 1,
+        "value": 15
+      },
+      {
+        "co": "COLI",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "coz": [
+      {
+        "id": "GRIT_coz_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "design": {
+      "lines": {
+        "elite": [
+          {
+            "text": "[2~3] indirect range",
+            "sub": [
+              "Already true: the Artillery fires at 2~3 (user ruling 2026-11-21: design note)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 387-411",
+    "notes": [
+      "'Directs' penalty read as non-infantry directs, per the text.",
+      "CWT: The '[Veteran Medallion Ability - No-Scope]' line is the `medallion` list (active while the player holds the Flash Medallion; 'veteran units' = RANK 3 or more).",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "CWT intake 2026-11-21 (user review): faction BM. D2D adds -20% defense for his indirect units. Medallion No-Scope: -1 inner range for indirect units (Artillery 1~3 counters adjacent attackers; Rockets 2~5 still can't: only units whose range reaches 1 counter next to them). The game's medallion line (+1 range, veteran+ indirects) is now the COZ. Siege Cannon: 4 movement, 3 primary max ammo (AMMO_PLUS -3, also when it becomes the leader), +3 range if its last action last turn was Wait (WAITED_LAST). Synergy: Max \"Big Country\" now 2*; \"[Grit] Snow Patrol\" read as Olaf, +15; Colin +5, Von Bolt -10, Sturm -20 added."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Grit",
+        "title": "The Lone Ranger",
+        "army": "Blue Moon Army",
+        "bio": "A laid-back style masks his dependability. A peerless marksman. Works well with Olaf.",
+        "hit": "Cats",
+        "miss": "Rats",
+        "d2d": "Indirect-combat units cause more damage than usual. Weak in non-infantry direct combat.",
+        "GRIT_cop": "Snipe Attack",
+        "GRIT_cop_desc": "Increases range of indirect units by one space. Firepower of these units also rise.",
+        "GRIT_scop": "Super Snipe",
+        "GRIT_scop_desc": "Increases range of indirect units by two spaces. Firepower of these units greatly rise."
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Siege Cannon",
+        "elite_desc": "4 movement, 3 ammo; range 2-3, +3 outer range after waiting the turn before.",
+        "name": "Grit",
+        "army": "Blue Moon Army",
+        "bio": "A laid-back style masks his dependability. A peerless marksman. Works well with Olaf.",
+        "hit": "Cats",
+        "miss": "Rats",
+        "d2d": "Indirect units +20% firepower and +1 range. Non-soldier direct units -20% firepower and defense.",
+        "GRIT_cop": "Snipe Attack",
+        "GRIT_cop_desc": "Indirect units +30% firepower and +1 range.",
+        "GRIT_scop": "Super Snipe",
+        "GRIT_scop_desc": "Indirect units +30% firepower and +2 range.",
+        "quotes": {
+          "power": [
+            "Once you're in my sights, there's no gettin' away!",
+            "Reckon it's time to take you down!",
+            "Where's the fool who wants to help me with target practice?",
+            "Y'all can run, but you can't hide!",
+            "Y'all gimme no choice... Time to bring in the big guns!",
+            "Aw, shucks. I was hopin' it wouldn't come to this."
+          ],
+          "victory": [
+            "This ain't for show.",
+            "Maybe now I can get some shut-eye.",
+            "I hope this gets easier. That was harder'n college!"
+          ],
+          "defeat": [
+            "Shucks. Missed my mark.",
+            "Reckon I'll go take a nap after that one."
+          ],
+          "swap": [
+            "What's the ruckus?",
+            "Keep your distance, or y'all might get hurt!"
+          ],
+          "tag": {
+            "MAXX": [
+              [
+                "GRIT: With my indrects attacks and your direct power...",
+                "MAXX: Odd couples make the best teams!"
+              ],
+              [
+                "GRIT: That was harder'n whacking snakes with a bucket!",
+                "MAXX: ...A bucket???"
+              ]
+            ],
+            "OLAF": [
+              [
+                "GRIT: Hey, if you want to fight this one, I'll just nap...",
+                "OLAF: Grit! You little...!"
+              ],
+              [
+                "GRIT: If it snows, it's all you.",
+                "OLAF: Snow or rain or sun... I can handle anything!"
+              ]
+            ]
+          }
+        },
+        "pair_MAXX": "Big Country",
+        "pair_OLAF": "Snow Patrol",
+        "medallion": "No-Scope"
+      }
+    }
+  }
+}

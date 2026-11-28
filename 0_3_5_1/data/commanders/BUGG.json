@@ -1,0 +1,288 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "SUBM",
+    "d2d": [
+      {
+        "id": "BUGG_d2d_neutral_income",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "income",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_FUNDS",
+        "operation": "add",
+        "amount": "({count:A:#@PROP} - {count:O:#@PROP} - {count:F:#@PROP} - {count:E:#@PROP} + {sum:E:_AS_NEUTRAL}) * {INCOME_RATE} * 10 / 100 |_",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BUGG_d2d_neutral_resupply_fuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "resupply"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "((({tile:_OWNER} < 0) + ({tile:_AS_NEUTRAL} * {count:E:#@PROP:near(tgt,0)})) > 0) * {tile:#@PROP}",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BUGG_d2d_neutral_resupply_ammo",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "resupply"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "((({tile:_OWNER} < 0) + ({tile:_AS_NEUTRAL} * {count:E:#@PROP:near(tgt,0)})) > 0) * {tile:#@PROP}",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "BUGG_coz_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (((({tile:_OWNER} < 0) + ({tile:_AS_NEUTRAL} * {count:E:#@PROP:near(tgt,0)})) > 0) + ({count:E:#@PROP:near(tgt,0)} > 0) > 0) * {tile:#@PROP}",
+        "valueEffect": "_REPAIR_HERE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "BUGG_medallion_enemy_income",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "medallion",
+          "income",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_FUNDS",
+        "operation": "add",
+        "amount": "{count:E:#@PROP} * {INCOME_RATE} * 10 / 100 |_",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "BUGG_elite_load",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[@GRD]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BUGG_elite_tag_trn",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@TRN",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "BUGG_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "BUGG_cop_no_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "capture"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_CAPTURE_RATE",
+            "operation": "force",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BUGG_cop_neutralize",
+            "bucket": "BUGG_cop",
+            "tags": [
+              "co",
+              "cop",
+              "property"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "condition": "(1 - {tgt:#HQTR}) * ({tgt:_CAPTURE} < 11)",
+            "valueEffect": "_OWNER",
+            "operation": "set",
+            "amount": -1,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "BUGG_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "BUGG_scop_build_enemy",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "build"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_BUILD_ENEMY",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BUGG_scop_enemy_as_neutral",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "property"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_AS_NEUTRAL",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BUGG_scop_neutralize",
+            "bucket": "BUGG_scop",
+            "tags": [
+              "co",
+              "scop",
+              "property"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "condition": "(1 - {tgt:#HQTR}) * ({tgt:_CAPTURE} < 20)",
+            "valueEffect": "_OWNER",
+            "operation": "set",
+            "amount": -1,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      0
+    ],
+    "synergy": [
+      {
+        "faction": "BH",
+        "value": 5
+      }
+    ],
+    "design": {
+      "lines": {
+        "elite": [
+          "Can only load/unload while surfaced (this unit)"
+        ]
+      }
+    }
+  },
+  "meta": {
+    "source": "docs/sources/new-cos.md",
+    "notes": [
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "CWT intake 2026-11-18 (reports/intake/BUGG.md): '+10% income from neutral properties': at his start of turn Bug gets 10% of the income setting per neutral property (the medallion: per enemy property). His SCOP marks enemy properties AS_NEUTRAL: they count as neutral for his income and resupply lines (other COs' counts don't change).",
+      "SCOP build: Bug may build at enemy properties that build (BUILD_ENEMY), paying as usual. COZ Repair: veteran+ units on neutral or enemy properties get that property's repair (2 HP, paid by Bug). Trojan Horse: carries 2 ground units; a dived unit can't load or unload (a general rule)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Bug",
+        "army": "Black Hole",
+        "hit": "Basement",
+        "miss": "Outdoors",
+        "d2d": "Earns 10% of the income of every neutral property. Owned units on neutral properties are resupplied.",
+        "BUGG_cop": "Power Surge",
+        "BUGG_cop_desc": "Enemy units can't capture. Enemy properties other than HQs with under 11 capture points turn neutral.",
+        "BUGG_scop": "Circuit Breaker",
+        "BUGG_scop_desc": "Can use any property as his own; all properties count as neutral for calculations. Enemy properties other than HQs with under 20 capture points turn neutral.",
+        "elite": "Trojan Horse",
+        "medallion": "DDOS",
+        "quotes": {
+          "power": [
+            "Y0u'r3 m1n3!",
+            "t1m3 70 d1v1d3 3v3ry7h1n9 8y 0!",
+            "c4n y0u und3r574nd 7h15?",
+            "i'll 8y73 un71l y0u'r3 8175"
+          ],
+          "victory": [
+            "all y0ur 8453 4r3 83l0n9 70 u5!"
+          ],
+          "defeat": [
+            "p0w3r 0/=/="
+          ],
+          "swap": [
+            "1'm 1n.",
+            "4cc355 9r4n73d!"
+          ]
+        },
+        "bio": "A grand computer hacker who has spent most of his life in darkness. He hacked his way into Black Hole's secret documents and threatened to spread them to the Allied Nations if they didn't follow his demands. Black Hole was impressed, and his demand of becoming a CO was granted."
+      }
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "WURM_d2d_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WURM_d2d_vs_ind",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{att:#@IND}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WURM_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "WURM_cop_grd_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WURM_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "WURM_scop_damage",
+            "bucket": "WURM_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WURM_scop_perfect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{WEATHER:#CLEAR}",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "IN",
+    "ELITE_BASE": "BKBM",
+    "d2d": [
+      {
+        "id": "WURM_d2d_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WURM_d2d_vs_ind",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{att:#@IND}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WURM_d2d_boarding",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "WURM_medallion_cloak",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@GRD} * ({tgt:_RANK} >= 3) * ({sum:E:_POWER_ON} > 0)",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "WURM_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {att:#@IND}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "WURM_elite_cloak",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "vision"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WURM_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "WURM_cop_grd_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WURM_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "WURM_scop_damage",
+            "bucket": "WURM_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WURM_scop_perfect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{WEATHER:#CLEAR}",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "TALY",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "faction": "BH",
+        "value": 5
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2512-2526",
+    "notes": [
+      "Perfect movement = every passable tile costs 1, only in Clear weather.",
+      "2026-11-25 user review (reports/intake/WURM.md): the whole paste applied. Faction Ivory Nebula (IN, was GD). D2D: -1 vision and +30% defense against indirect attackers kept; \"+50% boarding costs (owned commander)\" = Talyx's +50% boarding cost on his own player (_BOARDING, a player stat; \"commander\" in the brackets now reads as the player). Medallion Earth Core: his veteran+ @GRD units are hidden (CLOAK) while an enemy power is active (\"{During Enemy Powers}\"). COZ: +25% defense for veteran+ units against indirect attackers. Tunnel Trouble (+2 movement, @GRD) and Down to Earth (-2 HP non-lethal damage to enemy units, perfect movement in Clear weather) kept. Tunneler (elite from BKBM): always hidden. Synergy Talyx Excavation 2* +15, Black Hole COs +5 (faction entry)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Wurm",
+        "bio": "Born in the dark and molded by it. No one cared who he was without his mask.",
+        "hit": "Black Hole",
+        "miss": "Burning Earth",
+        "d2d": "-1 vision (owned units). +30% defense against indirect units. Boarding his CO unit costs 50% more.",
+        "WURM_cop": "Tunnel Trouble",
+        "WURM_cop_desc": "+2 movement (owned ground units)",
+        "WURM_scop": "Down to Earth",
+        "WURM_scop_desc": "-2 HP damage (enemy units) Perfect movement (owned units in clear weather)",
+        "quotes": {
+          "power": [
+            "Worship me. I am your god.",
+            "I will feast on your remains.",
+            "Surrender now, and maybe the Wurm will show mercy.",
+            "Kneel and repent, sinner.",
+            "The Wurm cannot be stopped!",
+            "The Wurm rules supreme!"
+          ],
+          "victory": [
+            "Bow down and worship the Wurm!"
+          ],
+          "defeat": [
+            "The Wurm... returns to the earth...",
+            "Back into the dark I go..."
+          ],
+          "swap": [
+            "The Wurm rises!",
+            "Make way for your god!"
+          ]
+        },
+        "medallion": "Earth Core",
+        "elite": "Tunneler",
+        "elite_desc": "A Black Bomb that is always hidden.",
+        "pair_TALY": "Excavation"
+      }
+    }
+  }
+}

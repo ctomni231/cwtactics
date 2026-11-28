@@ -1,0 +1,400 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "FTNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "MARN_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#MECH} + {tgt:#ARTY} + {tgt:#BMBR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 40,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARN_d2d_tank_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TNK}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MARN_medallion_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MARN_coz_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MARN_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARN_elite_missile_lob",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "MSLE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARN_elite_missile",
+        "bucket": "missileLob",
+        "tags": [
+          "co",
+          "leader",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "chosen",
+          "expansion": "mask",
+          "mask": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maskCenter": [
+            0,
+            0
+          ],
+          "level": "perfect"
+        },
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARN_elite_missile_fire",
+        "bucket": "missileLob",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "target": {
+          "center": "chosen",
+          "expansion": "mask",
+          "mask": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "maskCenter": [
+            0,
+            0
+          ],
+          "level": "perfect"
+        },
+        "valueEffect": "_BURNING",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MARN_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "MARN_cop_missile",
+            "bucket": "MARN_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -30,
+            "duration": 0,
+            "priority": 50,
+            "target": {
+              "center": "chosen",
+              "expansion": "mask",
+              "mask": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "maskCenter": [
+                0,
+                0
+              ],
+              "level": "perfect"
+            }
+          }
+        ]
+      },
+      {
+        "id": "MARN_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MARN_scop_flip",
+            "bucket": "ko",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({tgt:_ID} = {src:_ID})",
+            "valueEffect": "_CHANCE",
+            "operation": "set",
+            "amount": "99 |?_",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARN_scop_heads",
+            "bucket": "ko",
+            "tags": [
+              "co",
+              "scop",
+              "missile",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "target": {
+              "center": "src",
+              "expansion": "mask",
+              "mask": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "maskCenter": [
+                0,
+                0
+              ],
+              "level": "perfect"
+            },
+            "condition": "(({count:E:*:near(src,0)} > 0) * ({src:_CHANCE} < 50))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARN_scop_tails",
+            "bucket": "ko",
+            "tags": [
+              "co",
+              "scop",
+              "missile",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "target": {
+              "center": "src",
+              "expansion": "mask",
+              "mask": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ],
+              "maskCenter": [
+                0,
+                0
+              ],
+              "level": "perfect"
+            },
+            "condition": "(({count:E:*:near(src,0)} > 0) * ({src:_CHANCE} >= 50))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ANDY",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "user brief",
+    "notes": [
+      "Both missiles are 2x2 silo missiles: they hit every unit in the 2x2 block (his own too, like a silo), never below 1 HP. The block covers the aimed tile and the tiles right, below and below-right of it.",
+      "COP: the player aims the missile (center chosen).",
+      "SCOP: X is rolled once (1 or 2, so 10 or 20 HP); the missile lands where his most recently destroyed unit stood (center lost). If none of his units has been destroyed yet, it hits nothing.",
+      "The CWT rules file adds the power boost, so it is not repeated here.",
+      "Faction OS (confirmed).",
+      "2026-11-23 user review: Hit 'Jetpacks', zone [0~3]. Clusterbomb (medallion): +2 outer range for indirect units. COZ: +2 movement for veteran+ air units. COP: the same 2x2 3 HP missile, aimed by the player (the paste's '1 2x2 player targeted 3 HP damage missile (all units)' reads). Unbridled Fury: each time an enemy unit is destroyed (bucket 'ko', the unit still on its tile), flip a coin for it: heads, a 2x2 2 HP missile on its tile; tails, 1 HP; hits all units; the old one-missile-on-use is gone. Mobile Silo from FTNK: +1 Material as a leader; with Material its lob (mortar) fires a 2x2 3 HP missile at a tile in lob range instead of the Flare (button Missile, costs 1 Material and 1 mortar ammo; hits own units too); with no Material, the normal Flare. Synergy: Andy 1* +5 (Supply Drop), Von Bolt -10, Sturm -20.",
+      "2026-11-24: the Unbridled Fury KO missiles (MARN_scop_heads, MARN_scop_tails) are tagged missile, so missile immunity blocks them like his other missiles (the COP missile and the Mobile Silo lob already counted as missiles: aimed at a chosen tile, and a lob). They stay centred on the destroyed unit's tile.",
+      "2026-11-24: the Elite Leader is the Flame Silo (was Mobile Silo: a Mobile Silo unit exists), from the Flame Tank (FTNK). 'Gains +1 material' is MARN_elite_material. '1 2x2 3 HP damage FIRE missile (costs 1 material and 1 ammo)' is read as the Lob's missile (MSLE: each lob costs 1 Flame Tank ammo and, for the missile, 1 Material; out of Material the player's medallion pays, as before) whose 2x2 tiles also burn like the Flare (MARN_elite_missile_fire: BURNING set on the same 2x2, in missileLob, after the 3 HP damage). Without Material or medallion the Lob stays the plain Flare (its one tile burns).",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: MARN_d2d_tank -> MARN_d2d_tank_atk; CWT SCOP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Marne",
+        "bio": "A jetpack skydiving specialist that got a little carried away strapping her inventions to everything she can find. Promoted to private by Andy, just because he loves fixing the damage she causes.",
+        "hit": "Jetpacks",
+        "miss": "Caves",
+        "d2d": "+40% attack (owned Mechs, Artillery and Bombers). +10% attack (owned tanks).",
+        "MARN_cop": "Missile Strike",
+        "MARN_cop_desc": "Fires a 2x2 silo missile that deals 3 HP damage where you aim it.",
+        "MARN_scop": "Unbridled Fury",
+        "MARN_scop_desc": "Whenever an enemy unit is destroyed, a 2x2 silo missile hits its spot: 2 HP damage on heads, 1 HP on tails.",
+        "quotes": {
+          "power": [
+            "Missiles away!",
+            "Target's marked! Let it fly!",
+            "Nothing like a little free fall to get the blood pumping!",
+            "You hit one of mine? I'll hit back twice as hard!",
+            "I'm all fury now!",
+            "Clear the skies! I'm bringing the boom!"
+          ],
+          "victory": [
+            "What a rush!",
+            "Mission accomplished. Now, who's up for skydiving?",
+            "Direct hit!"
+          ],
+          "defeat": [
+            "Ugh... this feels like being stuck in a cave.",
+            "Pull the ripcord! We're done here!"
+          ],
+          "swap": [
+            "Strap in! I'm taking over!",
+            "Let me drop in on this fight!"
+          ]
+        },
+        "medallion": "Clusterbomb",
+        "elite": "Flame Silo",
+        "pair_ANDY": "Supply Drop"
+      }
+    }
+  }
+}

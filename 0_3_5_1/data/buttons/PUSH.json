@@ -1,0 +1,24 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["PUSH"],
+    "scope": "unit",
+    "order": 49,
+    "enabled": "1 - {src:_ACTED}",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "E",
+      "area": "near(src,1)"
+    },
+    "buckets": ["push"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Push",
+        "description": "Pushes an adjacent enemy unit one tile straight away from this unit. If it can't move there, it takes 1 HP of damage for each tile it couldn't be pushed."
+      }
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DUAL_STRIKE_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SBRG"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 1, 0, 0, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2],
+   [1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2],
+   [4, 4, 1, 1, 1, 2, 2, 2, 1, 0, 2, 2, 2, 2, 2, 2],
+   [2, 2, 4, 4, 2, 2, 2, 2, 5, 2, 2, 2, 2, 2, 2, 2],
+   [2, 2, 2, 2, 2, 4, 4, 1, 1, 2, 2, 2, 3, 2, 2, 2],
+   [2, 2, 2, 2, 4, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 1],
+   [2, 2, 2, 3, 2, 2, 2, 4, 2, 2, 2, 2, 2, 4, 0, 1],
+   [2, 2, 3, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 4, 1, 0],
+   [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 6, 6, 1, 1],
+   [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 6, 6, 1, 0, 1],
+   [2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 4, 6, 1, 0, 1, 1],
+   [2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 4, 6, 6, 6, 6, 6]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 8,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 5,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 6,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "HQTR",
+    "x": 14,
+    "y": 10,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "ARTY",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "LNDR",
+    "x": 14,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "APCR",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "TANK",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "INFT",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "LNDR",
+    "x": 2,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "BSHP",
+    "x": 13,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "RCKT",
+    "x": 6,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CRUS",
+    "x": 10,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "CRUS",
+    "x": 6,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "BCTR",
+    "x": 9,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "SUBM",
+    "x": 12,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "INFT",
+    "x": 14,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "SUBM",
+    "x": 5,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "BSHP",
+    "x": 6,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "RCKT",
+    "x": 12,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "TANK",
+    "x": 12,
+    "y": 9,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"The Ocean Blue\" (advance_wars_dual_strike_campaign/The Ocean Blue.map).",
+   "Original armies: BM, BH",
+   "COs (dropped): CO_COLIN, CO_LASH"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "The Ocean Blue"
+   }
+  }
+ }
+}

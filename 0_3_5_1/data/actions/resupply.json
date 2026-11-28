@@ -1,0 +1,14 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "resupply",
+    "bucket": "startOfTurn",
+    "tags": ["property", "resupply"],
+    "valueOwner": "S",
+    "targetType": "property",
+    "operation": "ENGINE",
+    "duration": -1,
+    "priority": 50,
+    "run": "resupply"
+  }
+}

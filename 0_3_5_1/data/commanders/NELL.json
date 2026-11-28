@@ -1,0 +1,320 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [
+      {
+        "id": "NELL_d2d_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "NELL_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "NELL_cop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "NELL_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "NELL_scop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 65,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "RACH",
+        "STARS": 3,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "TANK",
+    "zone": [
+      0,
+      3
+    ],
+    "elite": [
+      {
+        "id": "NELL_elite_jinx",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({count:S:*:near(att,0)} * ({tgt:_ID} = {def:_ID}) + {count:S:*:near(def,0)} * ({tgt:_ID} = {att:_ID})) > 0)",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "{sum:S:+POS_LUCK:near(def,0)}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "NELL_d2d_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "NELL_medallion_pocket",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "pocket"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_IN_ENEMY_ZONE} > 0)",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "NELL_coz_cheat_death",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_CHEAT_DEATH_CHANCE",
+        "operation": "set",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "NELL_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "NELL_cop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "NELL_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "NELL_scop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 80,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "RACH",
+        "STARS": 3,
+        "value": 30
+      },
+      {
+        "co": "ANDY",
+        "value": 5
+      },
+      {
+        "co": "SAMI",
+        "value": 5
+      },
+      {
+        "co": "MAXX",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 271-295",
+    "notes": [
+      "CWT Elite Leader Unit: Jinx read as: whenever an enemy unit hits the Jinx Tank (attack or counter), that enemy gets +maximum negative luck equal to the Jinx Tank's maximum positive luck (Nell's luck bonuses included). Luck is only rolled for the unit dealing a hit, so it does nothing to the enemy while the Jinx Tank is the one attacking.",
+      "Power luck read as totals including the D2D: COP +25 (40 total), SCOP +65 (80 total).",
+      "CWT: Skipped the '[Veteran Medallion Ability - Shamrock]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "2026-11-24 user review: Shamrock (medallion): her units standing in an enemy CO zone give off a [0~0] pocket zone of hers (IN_ENEMY_ZONE). COZ: 50% Cheat Death for veteran+ units: a combat hit that would destroy one above 0.1 HP leaves it at 0.1 HP on a 50% roll (CHEAT_DEATH_CHANCE; combat damage only). Jinx Tank: an enemy unit fighting it gets bad luck equal to the tank's luck, when it attacks and when it counters. Synergy: Rachel's Windfall rises to 3* +30; Andy, Sami, Max +5; Von Bolt -10; Sturm -20."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Nell",
+        "title": "Lady Luck",
+        "army": "Orange Star Commander",
+        "bio": "The supreme commander of the Orange Star army, Nell is competent with a superb sense of fashion. Attended military school with Grit and Max.",
+        "hit": "Willful Students",
+        "miss": "Downtime",
+        "d2d": "Sometimes strikes with slightly more force than expected. Born under a lucky star.",
+        "NELL_cop": "Lucky Star",
+        "NELL_cop_desc": "Improves her chance to strike with more damage than expected. Lucky!",
+        "NELL_scop": "Lady Luck",
+        "NELL_scop_desc": "Improves her chance to strike with massive damage. Very lucky!"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Jinx Tank",
+        "elite_desc": "Jinx: an enemy unit hitting this unit gets negative luck equal to this unit's positive luck.",
+        "name": "Nell",
+        "army": "Orange Star Commander",
+        "bio": "The supreme commander of the Orange Star army, Nell is competent with a superb sense of fashion. Attended military school with Grit and Max.",
+        "hit": "Willful Students",
+        "miss": "Downtime",
+        "d2d": "Born under a lucky star: +10% maximum luck for all units.",
+        "NELL_cop": "Lucky Star",
+        "NELL_cop_desc": "+40% maximum luck for all units.",
+        "NELL_scop": "Lady Luck",
+        "NELL_scop_desc": "+80% maximum luck for all units.",
+        "quotes": {
+          "power": [
+            "Luck IS a skill!",
+            "Hmm... Time to get serious!",
+            "I'm just getting started!",
+            "Don't hate me just because I'm lucky!",
+            "Everything will work out!",
+            "I'm feelin' lucky!"
+          ],
+          "victory": [
+            "Did I go too far?",
+            "Lady luck was with me!",
+            "...And that's how it's done."
+          ],
+          "defeat": [
+            "Seems like I just wasn't lucky enough...",
+            "Congratulations! You've beaten me!"
+          ],
+          "swap": [
+            "I hope I get lucky...",
+            "Let's get down to business!"
+          ],
+          "tag": {
+            "RACH": [
+              [
+                "NELL: Huh. We won. Lucky us.",
+                "RACH: Don't be such a downer, Nell. Smiling won't kill you!"
+              ],
+              [
+                "NELL: Nice battle, Rachel. You earn a passing grade.",
+                "RACH: I had a good teacher!"
+              ]
+            ]
+          }
+        },
+        "pair_RACH": "Windfall",
+        "medallion": "Shamrock"
+      }
+    }
+  }
+}

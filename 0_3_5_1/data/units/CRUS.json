@@ -1,0 +1,72 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["CRUS", "@WTR", "@DIR", "@SEA", "@SHP", "@CAR", "@TRN", "@SAM"],
+    "HP": 100,
+    "STAR_VALUE": 80,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 18000,
+      "at": "@WTR"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 3],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 2,
+    "cargo": ["@CTR"],
+    "weapons": [
+      {
+        "id": "TORP",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [5, 20],
+        "AMMO": 9
+      },
+      {
+        "id": "VLCN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [40, 60],
+        "AMMO": -1
+      }
+    ],
+    "abilities": ["TRAN", "CSUP"],
+    "damage": {
+      "atkbase": {
+        "BCTR": [-1, 105],
+        "BMBR": [-1, 95],
+        "DUST": [-1, 95],
+        "FGTR": [-1, 85],
+        "STLH": [-1, 95],
+        "BKBM": [-1, 120],
+        "SEAP": [-1, 95],
+        "GNBT": [85],
+        "SUBM": [95],
+        "CRUS": [35],
+        "ACAR": [35],
+        "DSYR": [35],
+        "BSHP": [35],
+        "TCTR": [-1, 105],
+        "BKBT": [85],
+        "LNDR": [40],
+        "SPYP": [-1, 45],
+        "ZPLN": [-1, 85]
+      }
+    }
+  },
+  "CW": {},
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cruiser"
+      }
+    }
+  }
+}

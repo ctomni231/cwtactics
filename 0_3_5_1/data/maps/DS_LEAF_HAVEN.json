@@ -1,0 +1,201 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 2, 3, 2, 4, 4, 2, 3, 2, 4, 4, 2, 2, 3, 2, 0],
+   [0, 3, 2, 4, 4, 5, 5, 5, 5, 5, 4, 4, 3, 2, 2, 0],
+   [0, 3, 2, 4, 5, 2, 1, 1, 1, 2, 5, 4, 3, 2, 2, 0],
+   [0, 3, 2, 2, 5, 1, 0, 0, 0, 1, 5, 2, 3, 2, 2, 0],
+   [0, 2, 3, 2, 5, 1, 0, 0, 0, 1, 5, 2, 2, 3, 2, 0],
+   [0, 3, 2, 4, 5, 2, 1, 1, 1, 2, 5, 4, 2, 2, 2, 0],
+   [0, 2, 2, 4, 4, 5, 5, 5, 5, 5, 4, 4, 3, 2, 2, 0],
+   [0, 2, 3, 2, 4, 4, 2, 3, 2, 4, 4, 2, 3, 2, 2, 0],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0],
+   [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 5,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 9,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 5,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 9,
+    "y": 7,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "BCTR",
+    "x": 6,
+    "y": 6,
+    "owner": 0,
+    "LOAD": 5
+   },
+   {
+    "id": 1,
+    "type": "BCTR",
+    "x": 6,
+    "y": 6,
+    "owner": 0,
+    "LOAD": 5
+   },
+   {
+    "id": 2,
+    "type": "AAIR",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "AAIR",
+    "x": 13,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "MISS",
+    "x": 9,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "ACAR",
+    "x": 6,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "BCTR",
+    "x": 0,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "BCTR",
+    "x": 1,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "BCTR",
+    "x": 1,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BCTR",
+    "x": 0,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "BCTR",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "BCTR",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "BCTR",
+    "x": 13,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "BCTR",
+    "x": 14,
+    "y": 9,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Leaf Haven\" (Dual Strike map (mode 9) #9).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Jake (Yellow Comet)",
+   "Original colours: Orange Star, Yellow Comet"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Leaf Haven",
+    "description": "Dual Strike map (mode 9). Opponents: Jake (Yellow Comet). S-rank: 8 days."
+   }
+  }
+ }
+}

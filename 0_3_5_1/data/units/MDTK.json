@@ -1,0 +1,81 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["MDTK", "@GRD", "@DIR", "@THR", "@VEH", "@TNK"],
+    "HP": 100,
+    "STAR_VALUE": 80,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 16000,
+      "at": "@GRD"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 5
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 90],
+        "MECH": [-1, 80],
+        "BIKE": [-1, 80],
+        "AAIR": [90, 10],
+        "TANK": [70, 10],
+        "ARTY": [85, 50],
+        "BCTR": [-1, 22],
+        "MDTK": [55, 5],
+        "NTNK": [35, 1],
+        "WTNK": [30, 1],
+        "RCKT": [90, 60],
+        "RECN": [95, 45],
+        "FTNK": [90, 40],
+        "ATNK": [40, 1],
+        "MISS": [90, 60],
+        "PRNR": [70, 10],
+        "GNBT": [60],
+        "SUBM": [5],
+        "CRUS": [45],
+        "ACAR": [5],
+        "DSYR": [5],
+        "BSHP": [5],
+        "APCR": [90, 55],
+        "TCTR": [-1, 40],
+        "BKBT": [60],
+        "LNDR": [25],
+        "OOZM": [25, 20],
+        "SRNR": [70, 10]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Medium Tank"
+      }
+    }
+  }
+}

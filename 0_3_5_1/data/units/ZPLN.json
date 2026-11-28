@@ -1,0 +1,106 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["ZPLN", "@SKY", "@IND", "@ARM", "@FLT", "@SAM"],
+    "HP": 100,
+    "STAR_VALUE": 60,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 10000,
+      "at": "@SKY",
+      "condition": "{count:O:#BASE} + {count:O:#FORT}",
+      "needs": ["BASE"]
+    },
+    "MOVE": 5,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 70,
+    "FUEL_DAILY": 2,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "ROKT",
+        "type": "I",
+        "RANGE": [2, 4],
+        "LEVELS": [5, 65],
+        "AMMO": 9
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [50],
+        "MECH": [45],
+        "BIKE": [45],
+        "TANK": [40],
+        "MDTK": [25],
+        "RECN": [45],
+        "AAIR": [40],
+        "MISS": [45],
+        "ARTY": [40],
+        "RCKT": [45],
+        "APCR": [40],
+        "LNDR": [30],
+        "CRUS": [30],
+        "SUBM": [45],
+        "BSHP": [25],
+        "TCTR": [50],
+        "BCTR": [50],
+        "NTNK": [20],
+        "MTNK": [10],
+        "PRNR": [40],
+        "BKBT": [30],
+        "ACAR": [30],
+        "BKBM": [100],
+        "BCRT": [45],
+        "ACRT": [45],
+        "SRNR": [40],
+        "ZPLN": [55],
+        "DSYR": [30],
+        "OOZM": [5],
+        "FTNK": [45],
+        "ATNK": [40],
+        "WTNK": [15],
+        "DUST": [35],
+        "SEAP": [35],
+        "GNBT": [30],
+        "SPYP": [22],
+        "FGTR": [35],
+        "BMBR": [40],
+        "STLH": [45]
+      },
+      "defbase": {
+        "AAIR": [115],
+        "MISS": [115],
+        "PRNR": [105],
+        "ACAR": [115],
+        "FGTR": [120],
+        "STLH": [85]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "SPYP": [22],
+        "FGTR": [35],
+        "BMBR": [40],
+        "STLH": [45]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Custom Wars Beta 27"],
+    "notes": ["Ported from Custom Wars Beta 27 (the unit class and BaseDMG.java normal tables); the other CWT units hit it by its defbase."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Zeppelin"
+      }
+    }
+  }
+}

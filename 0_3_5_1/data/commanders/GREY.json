@@ -1,0 +1,531 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "IN",
+    "ELITE_BASE": "BSHP",
+    "elite": [
+      {
+        "id": "GREY_elite_wtnk_ground",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_WTNK_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_wtnk_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "defense"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "DEFENSE_AS_WTNK_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_aair_low",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_AAIR_VS_@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_aair_mid",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_AAIR_VS_@ARM",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_range_min",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_range_max",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "set",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_load",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "resupply"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[@WTR]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_tag_trn",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@TRN",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_elite_build_wtr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "build"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_UNIT_BUILD[@WTR]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "BOARDING": 30,
+    "d2d": [
+      {
+        "id": "GREY_d2d_move_transport",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GREY_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "GREY_cop_sea_air_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@WTR} + {tgt:#@SKY} + {tgt:#@TRN} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GREY_cop_sea_air_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@WTR} + {tgt:#@SKY} + {tgt:#@TRN} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GREY_cop_resupply_fuel",
+            "bucket": "GREY_cop",
+            "tags": [
+              "co",
+              "cop",
+              "resupply",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GREY_cop_resupply_ammo",
+            "bucket": "GREY_cop",
+            "tags": [
+              "co",
+              "cop",
+              "resupply",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "GREY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "GREY_scop_enemy_ammo",
+            "bucket": "GREY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[1]",
+            "operation": "set",
+            "amount": "{tgt:_AMMO[1]} - (({tgt:_AMMO[1]} - 2) ^^ 0)",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GREY_scop_sea_air_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@WTR} + {tgt:#@SKY} + {tgt:#@TRN} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GREY_scop_sea_air_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@WTR} + {tgt:#@SKY} + {tgt:#@TRN} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GREY_scop_resupply_fuel",
+            "bucket": "GREY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "resupply",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "GREY_scop_resupply_ammo",
+            "bucket": "GREY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "resupply",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "medallion": [
+      {
+        "id": "GREY_medallion_tapt",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#TAPT} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "BUILD_@SKY",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_medallion_tapt_seap",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#TAPT} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "BUILD_SEAP",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_medallion_tspt",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#TSPT} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "BUILD_@WTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_medallion_tspt_seap",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#TSPT} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "BUILD_SEAP",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_medallion_fort",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#FORT} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "BUILD_@GRD",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "GREY_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@WTR} + {tgt:#@ARL} + {tgt:#@ARM} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 4",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GREY_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@WTR} + {tgt:#@ARL} + {tgt:#@ARM} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "synergy": [
+      {
+        "co": "WAYL",
+        "STARS": 1,
+        "value": 10
+      }
+    ],
+    "design": {
+      "lines": {
+        "d2d": [
+          {
+            "text": "-20% CO Unit Boarding cost",
+            "sub": [
+              "Already true: his BOARDING is 30% of the unit cost, the default 50% less 20 (user ruling 2026-11-21: design note)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "CWT Elite Leader Unit: Encoded: [2~10] indirect range. Not encoded: War Tank and Anti-Air damage and War Tank defense (damage tables).",
+      "Low-air = @ARL (copters), mid-air = @ARM (Duster, Seaplane, Black Bomb, Zeppelin); 'air' in the powers = @SKY.",
+      "'-20% CO Unit boarding cost' read as 20 points off the default 50: BOARDING 30.",
+      "Enemy ammo: primary slot (AMMO[1]) lowered to 2 when above 2; unlimited (negative) ammo is untouched.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "CWT intake 2026-11-21 (user review): faction IN, zone [0~3], COP renamed Surge Protocol. Bracket lists with commas read like \"and\" (either); words low-air (@ARL), mid-air (@ARM), transport (@TRN). The old D2D { +10 / +25 }% (sea, low-air, mid-air) is removed: the COZ gives +4% attack and +10% defense base and per rank. D2D +2 movement for transports. Boarding stays 30% (default 50 - 20). Medallion Supply Chain: during his powers his Temporary Airports deploy air units and Seaplanes, Temporary Seaports sea units and Seaplanes, Forts (Stronghold) ground units (BUILD_ tags). SCOP primary ammo cut to 2 is the phrase \"set primary ammo to 2\" (same as before). Dreadnaught: War Tank damage against ground units and War Tank defense against ground attackers (DEFENSE_AS_WTNK_VS_@GRD: Battleship defense against the rest), Anti-Air damage against low- and mid-air units, [2~10] range, +2 sea load capacity, @TRN, builds sea units for 1 Material each (made aboard). Synergy: Waylon \"Wingmen\" 1* +10."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Dreadnaught",
+        "elite_desc": "War Tank ground attack and defense; Anti-Air air attack; range 2-10.",
+        "name": "Greyfield",
+        "army": "New Rubinelle Army",
+        "bio": "Leader of the New Rubinelle Army. Ambitious and hungry for power, he means to crush Lazuria and crown himself king.",
+        "hit": "Power",
+        "miss": "Insubordinates",
+        "d2d": "{ +10 / +25 }% (owned sea, low-air and mid-air units). +1 movement (owned transport units). CO unit boarding costs 20% less.",
+        "GREY_cop": "Surge Protocol",
+        "GREY_cop_desc": "{ +10 / +10 }% (owned sea, air and transport units). Full resupply (owned units).",
+        "GREY_scop": "High Command",
+        "GREY_scop_desc": "Primary weapon ammo cut to 2 (enemy units). { +20 / +20 }% (owned sea, air and transport units). Full resupply (owned units).",
+        "quotes": {
+          "power": [
+            "Do you seek food and shelter? Then bow down to me!",
+            "Overwhelming power requires a mountain of supplies!",
+            "This army obeys no laws but mine!",
+            "I will brook no insubordination! The enemy will be eradicated.",
+            "An army must be ruled with obedience and fear.",
+            "My army needs supplies. I suppose I will allow them this small luxury."
+          ],
+          "victory": [
+            "All who oppose me will hang!",
+            "Fear the fist of Rubinelle!",
+            "I demand loyalty or your life!"
+          ],
+          "defeat": [
+            "Impossible! Who dares defy Rubinelle?!",
+            "Insubordination! I'll have them all court-martialed!"
+          ],
+          "swap": [
+            "Stand aside! I will command this rabble!",
+            "Bow before your admiral!"
+          ]
+        },
+        "medallion": "Supply Chain",
+        "pair_WAYL": "Wingmen"
+      }
+    }
+  }
+}

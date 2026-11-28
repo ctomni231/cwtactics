@@ -1,0 +1,71 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["AAIR", "@GRD", "@DIR", "@THR", "@VEH", "@SAM"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 8000,
+      "at": "@GRD"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 60,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "VLCN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 60],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [105],
+        "MECH": [100],
+        "BIKE": [100],
+        "AAIR": [45],
+        "TANK": [30],
+        "ARTY": [45],
+        "BCTR": [105],
+        "MDTK": [20],
+        "NTNK": [10],
+        "WTNK": [5],
+        "RCKT": [55],
+        "BMBR": [75],
+        "DUST": [85],
+        "RECN": [60],
+        "FTNK": [50],
+        "ATNK": [30],
+        "MISS": [55],
+        "PRNR": [30],
+        "FGTR": [65],
+        "STLH": [75],
+        "BKBM": [120],
+        "SEAP": [85],
+        "APCR": [50],
+        "TCTR": [105],
+        "OOZM": [30]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Anti-Air"
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "INFT",
+    "tags": ["MECH", "@GRD", "@DIR", "@MEC", "@SLR", "@FOT"],
+    "HP": 100,
+    "STAR_VALUE": 20,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 3000,
+      "at": "@GRD"
+    },
+    "MOVE": 2,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 70,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "BZKA",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 35],
+        "AMMO": 3
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": ["CAPT", "LNCH"],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 65],
+        "MECH": [-1, 55],
+        "BIKE": [-1, 55],
+        "AAIR": [55, 8],
+        "TANK": [55, 8],
+        "ARTY": [70, 25],
+        "BCTR": [-1, 12],
+        "MDTK": [25, 5],
+        "NTNK": [15, 1],
+        "WTNK": [15, 1],
+        "RCKT": [85, 35],
+        "RECN": [85, 18],
+        "FTNK": [80, 15],
+        "ATNK": [55, 35],
+        "MISS": [85, 35],
+        "PRNR": [55, 8],
+        "APCR": [75, 30],
+        "TCTR": [-1, 35],
+        "OOZM": [30, 20],
+        "SRNR": [55, 8]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mech"
+      }
+    }
+  }
+}

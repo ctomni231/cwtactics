@@ -1,0 +1,82 @@
+{
+ "type": "text",
+ "language": "de",
+ "category": "unit",
+ "text": {
+  "AAIR": {
+   "name": "Luftabwehr-Panzer"
+  },
+  "ACAR": {
+   "name": "Flugzeugträger"
+  },
+  "APCR": {
+   "name": "Versorgunsfahrz."
+  },
+  "ARTY": {
+   "name": "Artillerie"
+  },
+  "BCTR": {
+   "name": "Kampfhubschrauber"
+  },
+  "BIKE": {
+   "name": "Mot. Aufklärer"
+  },
+  "BKBM": {
+   "name": "S-Bombe"
+  },
+  "BMBR": {
+   "name": "Bomber"
+  },
+  "BSHP": {
+   "name": "Schlachtschiff"
+  },
+  "CRUS": {
+   "name": "Kreuzer"
+  },
+  "FGTR": {
+   "name": "Jet"
+  },
+  "INFT": {
+   "name": "Infanterie"
+  },
+  "LNDR": {
+   "name": "Transportboot"
+  },
+  "MDTK": {
+   "name": "Kampfpanzer"
+  },
+  "MECH": {
+   "name": "Mech. Infanterie"
+  },
+  "MISS": {
+   "name": "Luftabwehr-Raketenw."
+  },
+  "NTNK": {
+   "name": "Neo Panzer"
+  },
+  "RCKT": {
+   "name": "Raketenwerfer"
+  },
+  "RECN": {
+   "name": "Aufklärer"
+  },
+  "SEAP": {
+   "name": "Kampfjet"
+  },
+  "STLH": {
+   "name": "Tarnkappenbomber"
+  },
+  "SUBM": {
+   "name": "U-Boot"
+  },
+  "TANK": {
+   "name": "Leichter Panzer"
+  },
+  "TCTR": {
+   "name": "Transporthubschrauber"
+  },
+  "WTNK": {
+   "name": "Schw. Panzer"
+  }
+ }
+}

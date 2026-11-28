@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "weapon",
+    "tags": ["MRTR"],
+    "counters": 0,
+    "splash": null
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mortar"
+      }
+    }
+  }
+}

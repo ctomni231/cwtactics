@@ -1,0 +1,18 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "siege_defense",
+    "bucket": "stat",
+    "tags": ["rules", "siege"],
+    "valueOwner": "O",
+    "targetType": "unit",
+    "valueEffect": "%DEF",
+    "operation": "add",
+    "amount": "{LOOKOUTS}",
+    "duration": -1,
+    "priority": 50
+  },
+  "meta": {
+    "notes": ["Defensive Siege match option (settings.defensiveSiege): +1 defense per owned unit with 5 or more vision, for owned units (Medallion Edition defaults). {LOOKOUTS} counts plr's units whose VISION_OUT is 5 or more."]
+  }
+}

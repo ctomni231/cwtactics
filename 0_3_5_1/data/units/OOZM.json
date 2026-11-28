@@ -1,0 +1,34 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "INFT",
+    "tags": ["OOZM", "@GRD", "@DIR", "@OOZ", "IMMUNE_CO_DAMAGE", "IMMUNE_CO_HEAL", "IMMUNE_MISSILE"],
+    "HP": 100,
+    "STAR_VALUE": 150,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 11000,
+      "at": "@GRD"
+    },
+    "MOVE": 1,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": -1,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [],
+    "abilities": ["EAT"]
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Oozium"
+      }
+    }
+  }
+}

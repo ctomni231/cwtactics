@@ -1,0 +1,166 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 1, 1, 1, 0, 2, 3, 0, 4, 0, 2, 1, 1, 0, 2, 0],
+   [1, 1, 0, 2, 3, 3, 0, 4, 4, 3, 3, 2, 2, 0, 0, 0],
+   [1, 1, 2, 3, 2, 2, 0, 4, 2, 2, 0, 2, 2, 1, 1, 0],
+   [1, 1, 2, 0, 3, 0, 3, 3, 2, 0, 2, 0, 0, 2, 2, 1],
+   [1, 2, 2, 2, 3, 0, 1, 2, 3, 2, 2, 2, 0, 0, 2, 2],
+   [1, 1, 2, 2, 2, 1, 1, 0, 4, 0, 0, 2, 2, 2, 0, 1],
+   [0, 0, 1, 1, 2, 2, 2, 4, 4, 2, 2, 2, 2, 1, 1, 1],
+   [1, 2, 2, 1, 1, 1, 2, 4, 2, 2, 2, 1, 1, 0, 1, 1],
+   [0, 4, 4, 4, 3, 2, 1, 4, 0, 2, 1, 0, 2, 0, 4, 4],
+   [4, 4, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4, 3, 4, 4, 0],
+   [1, 2, 0, 0, 3, 3, 0, 3, 4, 0, 0, 0, 3, 3, 2, 1],
+   [1, 1, 1, 1, 2, 2, 2, 3, 4, 0, 1, 2, 0, 1, 1, 1]
+  ],
+  "props": [],
+  "units": [
+   {
+    "id": 0,
+    "type": "RECN",
+    "x": 5,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 7,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "RECN",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "BIKE",
+    "x": 8,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "MECH",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "BIKE",
+    "x": 8,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "MECH",
+    "x": 7,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "ARTY",
+    "x": 9,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "MECH",
+    "x": 6,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "RECN",
+    "x": 8,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "INFT",
+    "x": 9,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "TANK",
+    "x": 8,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "BIKE",
+    "x": 10,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "RECN",
+    "x": 8,
+    "y": 11,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Moving On\" (advance_wars_day_of_ruin_campaign.camp/Moving On.map).",
+   "1 × Flare (FLARE) -> RECN",
+   "Original armies: OS, BM",
+   "COs (dropped): CO_LIN, CO_BEAST"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Moving On"
+   }
+  }
+ }
+}

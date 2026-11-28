@@ -1,0 +1,304 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "MANGSVANCE",
+   "WAR_ROOM"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 23,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 1, 1, 2, 2, 2, 2, 2, 3, 4, 5, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2],
+   [1, 2, 2, 5, 5, 2, 2, 5, 4, 4, 2, 2, 6, 2, 2, 2, 2, 2, 2, 2, 5, 5, 5],
+   [2, 2, 2, 2, 5, 5, 5, 5, 4, 6, 2, 3, 3, 2, 2, 2, 5, 5, 2, 5, 5, 5, 5],
+   [6, 5, 5, 5, 5, 5, 3, 5, 5, 6, 2, 3, 3, 5, 2, 2, 2, 5, 2, 2, 1, 2, 2],
+   [4, 4, 4, 5, 3, 6, 3, 3, 3, 5, 2, 5, 3, 3, 2, 2, 2, 2, 2, 2, 1, 0, 2],
+   [4, 5, 2, 2, 2, 5, 3, 3, 6, 2, 2, 6, 1, 2, 2, 3, 2, 2, 2, 2, 2, 1, 1],
+   [4, 3, 2, 2, 2, 3, 5, 5, 5, 2, 0, 0, 1, 2, 2, 2, 3, 5, 2, 3, 3, 5, 2],
+   [4, 5, 3, 5, 3, 3, 5, 5, 2, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+   [4, 4, 4, 5, 5, 5, 5, 5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0, 2, 2, 2],
+   [5, 5, 4, 5, 3, 5, 5, 3, 5, 2, 2, 5, 6, 2, 2, 3, 6, 2, 2, 2, 2, 6, 6],
+   [4, 4, 4, 5, 3, 3, 5, 6, 5, 5, 5, 3, 6, 1, 2, 2, 5, 5, 2, 2, 6, 5, 5],
+   [5, 5, 5, 2, 2, 5, 2, 2, 1, 5, 5, 5, 0, 1, 2, 2, 2, 2, 2, 2, 5, 5, 2]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 10,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 3,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 4,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 20,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 21,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 16,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "BASE",
+    "x": 17,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "BASE",
+    "x": 19,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "HQTR",
+    "x": 20,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 21,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 8,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 13,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "BASE",
+    "x": 3,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "BASE",
+    "x": 11,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 7,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 17,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 21,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "BASE",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "HQTR",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "BASE",
+    "x": 5,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 20,
+    "type": "CITY",
+    "x": 6,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 21,
+    "type": "CITY",
+    "x": 9,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 22,
+    "type": "CITY",
+    "x": 10,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 23,
+    "type": "BASE",
+    "x": 16,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 24,
+    "type": "CITY",
+    "x": 0,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "CITY",
+    "x": 2,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 26,
+    "type": "CITY",
+    "x": 20,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 27,
+    "type": "CITY",
+    "x": 21,
+    "y": 11,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   }
+  ],
+  "warRoom": {
+   "category": "MANGSVANCE",
+   "number": 6,
+   "days": {
+    "gold": 22,
+    "silver": 24,
+    "bronze": 26,
+    "source": "GOLD_ONLY"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "GE",
+     "cos": [
+      "WLTH"
+     ]
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Kartal"
+  ],
+  "notes": [
+   "Converted from the Mangsvance Wars (AW2 hack) War Room map \"Wetlands Cmp.\" (#6).",
+   "P1: (you pick) (Orange Star)",
+   "P2: Walther (Green Earth)",
+   "1 × Missile Silo -> PLIN (not in CWT yet)",
+   "Original colours: Orange Star, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Wetlands Cmp.",
+    "description": "Mangsvance Wars War Room. Opponents: Walther (Green Earth). S-rank: 22 days."
+   }
+  }
+ }
+}

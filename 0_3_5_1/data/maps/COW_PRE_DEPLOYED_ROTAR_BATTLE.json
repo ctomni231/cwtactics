@@ -1,0 +1,390 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "SBRG"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 1, 1, 1, 0, 0, 0, 0],
+   [0, 0, 0, 1, 1, 1, 1, 0, 0, 0],
+   [0, 2, 3, 3, 0, 0, 1, 2, 2, 0],
+   [2, 2, 3, 0, 0, 0, 3, 3, 2, 2],
+   [3, 3, 3, 4, 5, 5, 4, 4, 4, 2],
+   [1, 1, 4, 4, 0, 0, 0, 0, 4, 2],
+   [1, 1, 4, 0, 0, 2, 2, 1, 4, 2],
+   [1, 1, 4, 0, 1, 1, 1, 1, 4, 1],
+   [1, 4, 4, 4, 4, 4, 4, 4, 4, 4],
+   [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 5,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "APRT",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 7,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 0,
+    "y": 7,
+    "owner": 2
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 7,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "HQTR",
+    "x": 9,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 0,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 1,
+    "y": 9,
+    "owner": 2
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "RECN",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BCTR",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "MDTK",
+    "x": 4,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "ATNK",
+    "x": 5,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "MECH",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "MECH",
+    "x": 3,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "MECH",
+    "x": 6,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "INFT",
+    "x": 8,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "INFT",
+    "x": 0,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 9,
+    "type": "MECH",
+    "x": 8,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "BIKE",
+    "x": 0,
+    "y": 6,
+    "owner": 2
+   },
+   {
+    "id": 11,
+    "type": "MECH",
+    "x": 1,
+    "y": 6,
+    "owner": 2
+   },
+   {
+    "id": 12,
+    "type": "ATNK",
+    "x": 8,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "ATNK",
+    "x": 1,
+    "y": 7,
+    "owner": 2
+   },
+   {
+    "id": 14,
+    "type": "BIKE",
+    "x": 2,
+    "y": 7,
+    "owner": 2
+   },
+   {
+    "id": 15,
+    "type": "INFT",
+    "x": 5,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "INFT",
+    "x": 6,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "MISS",
+    "x": 8,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "MTNK",
+    "x": 0,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 19,
+    "type": "ATNK",
+    "x": 1,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 20,
+    "type": "TANK",
+    "x": 2,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 21,
+    "type": "INFT",
+    "x": 3,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 22,
+    "type": "MECH",
+    "x": 4,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 23,
+    "type": "MECH",
+    "x": 6,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "TANK",
+    "x": 7,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "TANK",
+    "x": 8,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "MTNK",
+    "x": 9,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 27,
+    "type": "BCTR",
+    "x": 1,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 28,
+    "type": "INFT",
+    "x": 2,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 29,
+    "type": "INFT",
+    "x": 3,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 30,
+    "type": "BIKE",
+    "x": 4,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 31,
+    "type": "INFT",
+    "x": 5,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 32,
+    "type": "INFT",
+    "x": 7,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 33,
+    "type": "INFT",
+    "x": 8,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 34,
+    "type": "MECH",
+    "x": 9,
+    "y": 9,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Rotar Battle\" (pre_deployed/Rotar Battle.map).",
+   "1 × Flare (FLARE) -> RECN"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Rotar Battle"
+   }
+  }
+ }
+}

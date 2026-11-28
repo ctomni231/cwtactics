@@ -1,0 +1,496 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "RECN",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "LASH_d2d_terrain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tgt:_TERRAIN_STARS} * 10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "LASH_medallion_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_NO_REDUCE[TERRAIN_STARS]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LASH_medallion_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "LASH_coz_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "LASH_elite_tank_gun",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "WEAPON_FIRST_TANK",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LASH_elite_ammo",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "ammo"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_ADDED_AMMO",
+        "operation": "set",
+        "amount": 6,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LASH_elite_foot",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@INF",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LASH_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "set",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "LASH_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "LASH_cop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({WEATHER:#SNOW} == 0)",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LASH_cop_star",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_TERRAIN_STARS",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "LASH_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "LASH_scop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({WEATHER:#SNOW} == 0)",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LASH_scop_double_stars",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%TERRAIN_STARS",
+            "operation": "add",
+            "amount": 100,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "FLAK",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "HAWK",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "MELA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EAGL",
+        "value": -10
+      },
+      {
+        "co": "OLAF",
+        "value": -20
+      },
+      {
+        "co": "COLI",
+        "value": -20
+      }
+    ]
+  },
+  "CW": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "LASH_d2d_terrain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tile:=DEF} * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "LASH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "LASH_cop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "LASH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "LASH_scop_terrain_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "{tile:=DEF} * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LASH_scop_double_stars",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "{tile:=DEF} * {_HP} / 10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LASH_scop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MELA",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "HAWK",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "FLAK",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1477-1506",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: a Tank primary weapon with 6 ammo and Infantry movement 5 replacing the Recon's (weapons and movement group).",
+      "Army 'Black Hole Freelancer' mapped to faction BH.",
+      "'0 M cost' = every passable tile costs 1 (_COST[*] set 1 on his own units); impassable (-1) keys must stay impassable.",
+      "'Double def stars' encoded as extra %DEF equal to one more set of terrain stars (stars x HP / 10), matching the damage formula's D + S x DH / 10.",
+      "SCOP '+10 atk per def star' read as a total including the D2D +5, on the original (undoubled) stars.",
+      "Terrain-star attack bonus applies to all owned units; air units are assumed to read 0 stars.",
+      "CWT block: from docs/sources/medallion-edition.md.",
+      "CWT: Perfect movement = every passable tile costs 1 (_COST[*] set 1), off while it snows.",
+      "CWT: +1 terrain star = %DEF + HP / 10 (one more star in the damage formula's S x DH / 10); air units get none. Doubled stars = %DEF + stars x HP / 10.",
+      "CWT: Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-23 user review: zone [0~3]. D2D: +10% attack per terrain star the unit has (its own stars, so the COZ and COP stars count). Peak Optics (medallion): her units' terrain stars can't be reduced (NO_REDUCE: never below the tile's), Perfect Movement. COZ: +1 terrain star for veteran+ units (the air line dropped). COP +1 terrain star, SCOP doubles terrain stars (replace the old defense-per-HP lines); both keep Perfect Movement outside Snow. Spider-tank: the Tank's cannon added as its primary weapon with 6 ammo, 5 movement as Infantry (@INF). Synergy: Sonja keeps +10; Eagle -10, Olaf -20, Colin -20 added."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Lash",
+        "title": "Feisty Genius",
+        "army": "Black Hole Freelancer",
+        "bio": "The wunderkind of the Black Hole forces. She's small but fierce. Designed most of Black Hole's weapons.",
+        "hit": "Getting her way",
+        "miss": "Not getting it",
+        "d2d": "Skilled at taking advantage of terrain features. Can turn terrain effects into firepower bonuses. (+5 atk per def star on terrain)",
+        "LASH_cop": "Terrain Tactics",
+        "LASH_cop_desc": "All units' movements are unhindered by terrain. (0 M cost)",
+        "LASH_scop": "Prime Tactics",
+        "LASH_scop_desc": "Terrain effects are doubled and used to increase firepower. Additionally, all units' movements are unhindered by terrain. Gains more firepower from terrain. (+10 atk per def star on terrain, Double def stars, 0 M cost)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Spider-tank",
+        "elite_desc": "Tank cannon (6 ammo, ground and sea); 5 Infantry movement.",
+        "name": "Lash",
+        "army": "Black Hole",
+        "bio": "The wunderkind of the Black Hole forces. She's small but fierce. Designed most of Black Hole's weapons.",
+        "hit": "Getting her way",
+        "miss": "Not getting it",
+        "d2d": "{ +10 / +0 }% per terrain star (owned units).",
+        "LASH_cop": "Terrain Tactics",
+        "LASH_cop_desc": "Perfect movement outside snow (owned units). +1 terrain star (owned units).",
+        "LASH_scop": "Prime Tactics",
+        "LASH_scop_desc": "Perfect movement outside snow (owned units). Doubles terrain stars (owned units).",
+        "quotes": {
+          "power": [
+            "Ooh!  You're so annoying!  I'm gonna have to get rid of you now!",
+            "You're no fun... I don't like you at all!",
+            "I've had enough!  I'm bored now!",
+            "Oooo, you're driving me nuts!",
+            "You want to match wits with me? You're so silly!",
+            "Tee hee! C'mon! Let's play!"
+          ],
+          "victory": [
+            "Hee hee hee... Hm? Broken already?",
+            "Tee hee hee! You're a loser!",
+            "Huh? That's all you got? Wow, you're no fun!"
+          ],
+          "defeat": [
+            "Boo! Nothing's going right! That's enough. I'm going home!",
+            "Oh, well. I guess I'll have to find someplace new to play. Toodles!"
+          ],
+          "swap": [
+            "Smashin' you is gonna be fun!",
+            "Tee hee hee!"
+          ],
+          "tag": {
+            "SONJ": [
+              [
+                "LASH: Tee hee hee! I'm going to break everything!",
+                "SONJ: I don't understand why we work so well together..."
+              ],
+              [
+                "LASH: Tee hee hee! Get to the junkyard, losers!",
+                "SONJ: ...Humble. I like that."
+              ]
+            ],
+            "HAWK": [
+              [
+                "LASH: Are we, like, too strong?",
+                "HAWK: Don't get cocky. We must live to fight another day."
+              ],
+              [
+                "LASH: Next time I'll fight with one hand behind my back!",
+                "HAWK: Lash! No more games!"
+              ]
+            ],
+            "FLAK": [
+              [
+                "LASH: Tee hee! We win, Flak!",
+                "FLAK: Grrr! Yeah! That was great!"
+              ],
+              [
+                "LASH: Well, I took care of that... Where've you been?",
+                "FLAK: L-leave me alone!"
+              ]
+            ]
+          }
+        },
+        "pair_SONJ": "Brainstorm",
+        "pair_FLAK": "Bruise Cruise",
+        "pair_HAWK": "Rebel Yell",
+        "pair_MELA": "Earthly Delight",
+        "medallion": "Peak Optics"
+      }
+    }
+  }
+}

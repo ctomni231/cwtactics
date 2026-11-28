@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["POWR"],
+    "scope": "player",
+    "order": 10,
+    "enabled": "1 - {plr:_POWER_LOCK}",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["power"],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "CO Power"
+      }
+    }
+  }
+}

@@ -1,0 +1,168 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "WTLD"
+   }
+  ],
+  "map": [
+   [0, 1, 1, 1, 2, 2, 2, 2, 1, 0, 0, 1, 1, 1, 1, 1],
+   [3, 0, 3, 3, 0, 0, 1, 1, 1, 0, 3, 3, 1, 1, 1, 0],
+   [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3],
+   [2, 3, 5, 0, 4, 1, 1, 0, 3, 0, 3, 4, 2, 2, 2, 5],
+   [2, 2, 2, 3, 4, 3, 1, 1, 1, 3, 5, 4, 2, 2, 2, 2],
+   [2, 2, 3, 3, 3, 1, 1, 1, 1, 1, 3, 4, 4, 2, 2, 2],
+   [2, 2, 5, 3, 4, 3, 5, 2, 2, 1, 1, 0, 4, 5, 3, 1],
+   [0, 3, 3, 3, 4, 3, 3, 2, 2, 2, 2, 3, 4, 4, 0, 0],
+   [2, 2, 5, 3, 4, 3, 5, 0, 2, 2, 2, 2, 3, 4, 2, 2],
+   [2, 5, 3, 3, 5, 3, 0, 2, 2, 2, 2, 2, 3, 4, 2, 2],
+   [3, 5, 5, 3, 4, 3, 5, 3, 2, 2, 2, 3, 3, 4, 0, 3],
+   [5, 3, 5, 3, 4, 5, 5, 5, 2, 2, 2, 0, 1, 4, 1, 0]
+  ],
+  "props": [],
+  "units": [
+   {
+    "id": 0,
+    "type": "RECN",
+    "x": 11,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "ARTY",
+    "x": 15,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 3,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 5,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "MECH",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "MECH",
+    "x": 6,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "TANK",
+    "x": 12,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "ARTY",
+    "x": 4,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "RECN",
+    "x": 13,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BIKE",
+    "x": 12,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "BIKE",
+    "x": 15,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "TANK",
+    "x": 3,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "TANK",
+    "x": 5,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "RECN",
+    "x": 13,
+    "y": 11,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Freehaven\" (advance_wars_day_of_ruin_campaign.camp/Freehaven.map).",
+   "Original armies: OS, BM",
+   "COs (dropped): CO_BRENNER, CO_BEAST"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Freehaven"
+   }
+  }
+ }
+}

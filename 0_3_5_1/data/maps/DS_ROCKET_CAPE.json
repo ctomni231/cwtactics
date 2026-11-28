@@ -1,0 +1,177 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "REEF"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0],
+   [2, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 0],
+   [2, 2, 2, 1, 3, 2, 1, 2, 2, 1, 2, 3, 1, 2, 2, 0],
+   [2, 2, 2, 1, 2, 2, 1, 3, 2, 1, 2, 2, 1, 2, 2, 0],
+   [2, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 0],
+   [2, 2, 2, 1, 2, 3, 1, 2, 3, 1, 3, 2, 1, 2, 2, 0],
+   [2, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 1, 2, 2, 0],
+   [0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0],
+   [0, 4, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 4, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 0],
+   [4, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0, 4, 0, 4, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 0,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "HQTR",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 2,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 14,
+    "y": 4,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MECH",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 2,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "APCR",
+    "x": 1,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "BCTR",
+    "x": 0,
+    "y": 9,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 4,
+    "type": "BCTR",
+    "x": 1,
+    "y": 9,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 5,
+    "type": "BKBT",
+    "x": 0,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "BKBT",
+    "x": 1,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "BKBT",
+    "x": 2,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "NTNK",
+    "x": 8,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "NTNK",
+    "x": 5,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "NTNK",
+    "x": 11,
+    "y": 3,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Rocket Cape\" (Dual Strike map (mode 9) #32).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Rachel (Blue Moon)",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Rocket Cape",
+    "description": "Dual Strike map (mode 9). Opponents: Rachel (Blue Moon). S-rank: 13 days."
+   }
+  }
+ }
+}

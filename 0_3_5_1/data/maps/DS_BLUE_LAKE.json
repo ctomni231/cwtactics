@@ -1,0 +1,173 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 0, 0],
+   [0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0],
+   [0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 0, 0],
+   [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 2, 0, 1, 0, 0],
+   [0, 1, 0, 1, 0, 1, 3, 2, 2, 2, 2, 2, 0, 1, 0, 0],
+   [0, 1, 0, 1, 0, 3, 2, 2, 2, 2, 2, 2, 0, 1, 0, 0],
+   [0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0],
+   [0, 1, 0, 1, 1, 1, 1, 2, 2, 0, 0, 0, 1, 1, 0, 0],
+   [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 6,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 13,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 0,
+    "y": 10,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "NTNK",
+    "x": 12,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "APCR",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "PRNR",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "PRNR",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "PRNR",
+    "x": 0,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "BMBR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "BKBM",
+    "x": 13,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "ARTY",
+    "x": 9,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "ARTY",
+    "x": 8,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "ARTY",
+    "x": 9,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "ARTY",
+    "x": 8,
+    "y": 6,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Blue Lake\" (Dual Strike map (mode 9) #7).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Sami (Black Hole)",
+   "20 × Pipeseam -> PIPE (not in CWT yet)",
+   "Original colours: Orange Star, Black Hole"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Blue Lake",
+    "description": "Dual Strike map (mode 9). Opponents: Sami (Black Hole). S-rank: 6 days."
+   }
+  }
+ }
+}

@@ -1,0 +1,256 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DUAL_STRIKE_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1],
+   [0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 3, 4, 3, 1, 1],
+   [0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 1, 1, 4, 1, 1, 1],
+   [3, 1, 3, 2, 0, 0, 1, 2, 5, 2, 1, 1, 4, 1, 1, 1],
+   [1, 1, 1, 6, 2, 2, 1, 2, 2, 2, 3, 1, 4, 1, 1, 1],
+   [1, 1, 1, 1, 6, 1, 1, 1, 1, 1, 1, 1, 4, 1, 1, 1],
+   [1, 1, 1, 1, 1, 6, 1, 1, 1, 1, 1, 3, 4, 1, 3, 1],
+   [1, 1, 1, 1, 1, 6, 3, 1, 1, 1, 1, 1, 4, 1, 1, 1],
+   [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 1, 1],
+   [1, 1, 3, 1, 1, 1, 3, 1, 1, 1, 4, 3, 1, 1, 1, 1],
+   [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 11,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 13,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 12,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 11,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 13,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "HQTR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 8,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 10,
+    "y": 8,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "TANK",
+    "x": 11,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "TANK",
+    "x": 13,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 11,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "MECH",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "ARTY",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "AAIR",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "LNDR",
+    "x": 8,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "ARTY",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "APCR",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "TANK",
+    "x": 2,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "APCR",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "MECH",
+    "x": 1,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "RECN",
+    "x": 12,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "RCKT",
+    "x": 0,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "BCTR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "INFT",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "ARTY",
+    "x": 6,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "RECN",
+    "x": 8,
+    "y": 9,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Fog Rolls In\" (advance_wars_dual_strike_campaign/Fog Rolls In.map).",
+   "Original armies: BM, BH",
+   "COs (dropped): CO_SASHA, CO_KOAL"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Fog Rolls In"
+   }
+  }
+ }
+}

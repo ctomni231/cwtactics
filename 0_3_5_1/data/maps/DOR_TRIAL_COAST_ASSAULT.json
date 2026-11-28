@@ -1,0 +1,346 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 8,
+  "height": 6,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "FRST"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0],
+   [1, 1, 1, 1, 1, 1, 1, 1],
+   [2, 2, 2, 2, 2, 2, 2, 2],
+   [0, 0, 0, 0, 0, 0, 0, 0],
+   [3, 0, 3, 0, 0, 0, 3, 0],
+   [0, 4, 0, 0, 4, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "TSPT",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "TSPT",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "TSPT",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "TSPT",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "TSPT",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "TSPT",
+    "x": 5,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "TSPT",
+    "x": 6,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "TSPT",
+    "x": 7,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "FTNK",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "FTNK",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "FTNK",
+    "x": 5,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "INFT",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "INFT",
+    "x": 7,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "GNBT",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "RECN",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "GNBT",
+    "x": 6,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "FGTR",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "FGTR",
+    "x": 6,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CRUS",
+    "x": 4,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "BMBR",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "MECH",
+    "x": 3,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "MECH",
+    "x": 1,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "MECH",
+    "x": 5,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "MECH",
+    "x": 7,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "FTNK",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "FTNK",
+    "x": 3,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "ARTY",
+    "x": 2,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "ARTY",
+    "x": 0,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "ARTY",
+    "x": 6,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "RECN",
+    "x": 5,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "RECN",
+    "x": 1,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "ATNK",
+    "x": 1,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "ATNK",
+    "x": 4,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "TANK",
+    "x": 7,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "APCR",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 17,
+   "days": {
+    "gold": 15,
+    "silver": 17,
+    "bronze": 19,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": []
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Coast Assault\" (Trial #17, file minidday.map).",
+   "P1: (none)",
+   "P2: (none)",
+   "CO names are the European ones the ROM uses",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Coast Assault",
+    "description": "Days of Ruin Trial #17. COs: P1 (none), P2 (none)."
+   }
+  }
+ }
+}

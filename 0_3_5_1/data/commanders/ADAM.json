@@ -1,0 +1,1083 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "ADAM_d2d_ohko_luck",
+        "bucket": "combat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "att",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "condition": "({DMG_MAX} >= {def:_HP})",
+        "valueEffect": "_LUCK",
+        "operation": "set",
+        "amount": "{att:+POS_LUCK} - {att:-NEG_LUCK}",
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "ADAM_d2d_win_tag",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "att",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "condition": "({def:_HP} <= 0)",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_KO"
+      },
+      {
+        "id": "ADAM_d2d_win_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_KO}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ADAM_d2d_win_clear",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_KO}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_KO"
+      },
+      {
+        "id": "ADAM_d2d_boost_clear",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_COP_BOOST}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_COP_BOOST"
+      },
+      {
+        "id": "ADAM_d2d_reanim_clear",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_REANIM}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_REANIM"
+      },
+      {
+        "id": "ADAM_d2d_hp_penalty",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-3 * (10 - ({_HP} / 10 |^))",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ADAM_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ADAM_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_cop_ko_pick",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "condition": "({tgt:_ID} != {att:_ID}) * ({tgt:_LOAD} == -1) * (1 - {tgt:#ADAM_COP_BOOST}) * ({def:_HP} <= 0) * {att:owner}",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "ADAM_COP_BOOST"
+          },
+          {
+            "id": "ADAM_cop_boost_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_COP_BOOST}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_cop_boost_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_COP_BOOST}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ADAM_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "ADAM_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_press_dmg",
+            "bucket": "ADAM_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_acted",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({def:_HP} <= 0)",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_moved",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({def:_HP} <= 0)",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_tag",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({def:_HP} <= 0)",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "ADAM_REANIM"
+          },
+          {
+            "id": "ADAM_scop_reanim_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_REANIM}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_reanim_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_REANIM}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_dmg",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "condition": "({def:_HP} <= 0) * {att:owner}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOSH",
+        "STARS": 1,
+        "value": 0
+      }
+    ],
+    "outlines": [
+      {
+        "valueOwner": "O",
+        "condition": "{tgt:#ADAM_KO} * {tgt:#ADAM_COP_BOOST}",
+        "color": "#90EE90"
+      },
+      {
+        "valueOwner": "O",
+        "condition": "{tgt:#ADAM_KO}",
+        "color": "#80C8FF"
+      },
+      {
+        "valueOwner": "O",
+        "condition": "{tgt:#ADAM_COP_BOOST}",
+        "color": "#FFE040"
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "ELITE_BASE": "RECN",
+    "d2d": [
+      {
+        "id": "ADAM_d2d_ohko_luck",
+        "bucket": "combat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "att",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "condition": "({DMG_MAX} >= {def:_HP})",
+        "valueEffect": "_LUCK",
+        "operation": "set",
+        "amount": "{att:+POS_LUCK} - {att:-NEG_LUCK}",
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "ADAM_d2d_win_tag",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "att",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "condition": "({def:_HP} <= 0)",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_KO"
+      },
+      {
+        "id": "ADAM_d2d_win_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_KO}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ADAM_d2d_win_clear",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_KO}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_KO"
+      },
+      {
+        "id": "ADAM_d2d_boost_clear",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_COP_BOOST}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_COP_BOOST"
+      },
+      {
+        "id": "ADAM_d2d_reanim_clear",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#ADAM_REANIM}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "ADAM_REANIM"
+      },
+      {
+        "id": "ADAM_d2d_hp_penalty",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-3 * (10 - ({_HP} / 10 |^))",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ADAM_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ADAM_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_cop_ko_pick",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "condition": "({tgt:_ID} != {att:_ID}) * ({tgt:_LOAD} == -1) * (1 - {tgt:#ADAM_COP_BOOST}) * ({def:_HP} <= 0) * {att:owner}",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "ADAM_COP_BOOST"
+          },
+          {
+            "id": "ADAM_cop_boost_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_COP_BOOST}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_cop_boost_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_COP_BOOST}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ADAM_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "ADAM_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_press_dmg",
+            "bucket": "ADAM_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_acted",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({def:_HP} <= 0)",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_moved",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({def:_HP} <= 0)",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_tag",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({def:_HP} <= 0)",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "ADAM_REANIM"
+          },
+          {
+            "id": "ADAM_scop_reanim_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_REANIM}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_reanim_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#ADAM_REANIM}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ADAM_scop_ko_dmg",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "condition": "({def:_HP} <= 0) * {att:owner}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      2
+    ],
+    "synergy": [
+      {
+        "co": "KOSH",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "NELL",
+        "STARS": 0,
+        "value": -5
+      },
+      {
+        "co": "JUGG",
+        "value": -5
+      },
+      {
+        "co": "FLAK",
+        "value": -5
+      }
+    ],
+    "outlines": [
+      {
+        "valueOwner": "O",
+        "condition": "{tgt:#ADAM_KO} * {tgt:#ADAM_COP_BOOST}",
+        "color": "#90EE90"
+      },
+      {
+        "valueOwner": "O",
+        "condition": "{tgt:#ADAM_KO}",
+        "color": "#80C8FF"
+      },
+      {
+        "valueOwner": "O",
+        "condition": "{tgt:#ADAM_COP_BOOST}",
+        "color": "#FFE040"
+      }
+    ],
+    "design": {
+      "notes": [
+        {
+          "text": "ADAM_KO units",
+          "sub": [
+            "Have a light blue outline around unit"
+          ]
+        },
+        {
+          "text": "ADAM_COP_BOOST",
+          "sub": [
+            "Have a yellow outline around unit"
+          ]
+        },
+        {
+          "text": "ADAM_KO + ADAM_COP_BOOST",
+          "sub": [
+            "Have a light green outline around unit"
+          ]
+        }
+      ],
+      "lines": {
+        "d2d": [
+          {
+            "text": "Max luck when enemy near death (owned units)",
+            "sub": [
+              "set _LUCK \"{att:+POS_LUCK} - {att:-NEG_LUCK}\""
+            ]
+          },
+          {
+            "text": "-3% attack per HP lost (owned units)",
+            "sub": [
+              "+[-3 * (10 - ({_HP} / 10 |^))]% attack (owned units)"
+            ]
+          },
+          {
+            "text": "+15% defense (owned units with enemy unit KO)",
+            "sub": [
+              "+15% defense (owned ADAM_KO units)"
+            ]
+          }
+        ],
+        "medallion": [
+          {
+            "text": "+15% positive luck (owned units with enemy unit KO while owned medallion is active)",
+            "sub": [
+              "+15% luck (owned ADAM_KO units while medallion is active)"
+            ]
+          }
+        ],
+        "coz": [
+          {
+            "text": "+15% attack (owned veteran+ units with enemy unit KO)",
+            "sub": [
+              "+15% attack (owned ADAM_KO units)"
+            ]
+          }
+        ],
+        "elite": [
+          {
+            "text": "+1 rank up (randomly targeted [0~0] range owned unit after this unit has enemy unit KO)",
+            "sub": [
+              "+1 rank up (owned ADAM_LEADER_BOOST units)"
+            ]
+          }
+        ],
+        "ADAM_cop": [
+          "+20% attack (owned units)",
+          {
+            "text": "+15% attack and +1 move (randomly targeted [0~0] range owned unit after enemy unit KO)",
+            "sub": [
+              "+15% attack (owned ADAM_COP_BOOST units)",
+              "+1 movement (owned ADAM_COP_BOOST units)"
+            ]
+          }
+        ],
+        "ADAM_scop": [
+          "+40% attack (owned units)",
+          "+10% defense (owned units)",
+          "-2 HP damage (randomly targeted [0~0] range enemy unit)",
+          {
+            "text": "Reanimation with -30% attack and -10% defense (owned units with enemy unit KO)",
+            "sub": [
+              "-30% attack (owned ADAM_REANIM units)",
+              "-10% defense (owned ADAM_REANIM units)"
+            ]
+          }
+        ]
+      }
+    },
+    "coz": [
+      {
+        "id": "ADAM_coz_1",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "duration": -1,
+        "condition": "{tgt:#ADAM_KO} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ADAM_medallion_1",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "5 * (10 - ({_HP} / 10 |^))",
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
+      }
+    ],
+    "elite": [
+      {
+        "id": "ADAM_elite_1",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "duration": -1,
+        "condition": "(({count:S:*:near(att,0)} + {count:S:*:near(def,0)}) > 0)",
+        "valueEffect": "_RANK_TEMP",
+        "operation": "add",
+        "amount": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1156-1179",
+    "notes": [
+      "D2D 'max luck OHKO': DMG_MAX (computed readable: the damage formula with max luck against this hit's defender); if it would kill, LUCK is forced to its maximum (combat bucket, priority 10, before the formula).",
+      "D2D +15 def after a kill lasts until Adam's next start of turn (tag ADAM_KO); duration not given.",
+      "D2D '-3 atk per HP lost' is on top of the normal HP scaling, per displayed HP lost.",
+      "COP (user ruling): after a KO by one of his units, one random other owned unit on the map (not loaded, not already boosted; seeded generator) gets ADAM_COP_BOOST: +15 atk +1M until his next Start of Turn, shown with a star on the map. Teammates' units aren't picked.",
+      "SCOP: reanimated units' -30/-10 last until the power ends; which enemy takes the 2 HP is unspecified (random one).",
+      "SCOP per-KO damage condition is {def:_HP} <= 0 (the hit destroyed the defender), because the random target makes {def:...} ambiguous; same meaning as {def:_HP} <= 0.",
+      "Cartesian Cleanup '2dmg per KO' (2026-11-16): the random enemy hit needs the KO to be by Adam's own unit ({att:owner}); before, an enemy destroying one of his units during the power also hit one of the enemy's units."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Adam",
+        "title": "Pin-Point Dexter",
+        "army": "Jade Sun",
+        "bio": "A withdrawn Jade Sun commander who is also an excellent mathmatician. Finds difficulty socializing with others.",
+        "hit": "Vectors",
+        "miss": "Percent Errors",
+        "d2d": "Adam's units get one-hit-kills more often. Units who destroy an enemy recieve a defense boost. However, the attack penalty from lost HP is increased. (Max luck OHKO, +15 def win, -3 atk per HP lost)",
+        "ADAM_cop": "Decimation",
+        "ADAM_cop_desc": "Firepower rises slightly. After one of Adam's units destroys another unit, another allied unit's movement and firepower rises even more. (120/100, +15 atk +1M ally after KO)",
+        "ADAM_scop": "Cartesian Cleanup",
+        "ADAM_scop_desc": "Firepower rises and an enemy unit suffers two HP of damage. Units who destroy can move again although weaker, and an enemy unit suffers two HP of damage. (140/110,reanimation -30 -10 2dmg per KO)",
+        "quotes": {
+          "power": [
+            "Get a hobby? This is my hobby!",
+            "Woo! Watch out for shrapnel!",
+            "Precision pays off!",
+            "As my troops approach their limit...you become insignificant!",
+            "Prepare to have your strategy debunked!",
+            "I'll blind you with science!"
+          ],
+          "victory": [
+            "Call it bad luck, if you must.",
+            "Who said math had no applications in real life?",
+            "Ha! The revenge of the nerds!"
+          ],
+          "defeat": [
+            "It's that stupid bug.",
+            "I've got a System Runtime Error."
+          ],
+          "swap": [
+            "Vector 32 degrees into the wind, velocity at...",
+            "Clean up your shirt! Brush your hair! Let me take care of things!"
+          ]
+        },
+        "elite": "Euler Recon",
+        "medallion": "Calculus",
+        "pair_KOSH": "Geek Out",
+        "pair_NELL": "",
+        "tag_ADAM_KO": "ADAM enemy unit KO",
+        "tag_ADAM_COP_BOOST": "ADAM power boost",
+        "tag_ADAM_REANIM": "ADAM reanimation",
+        "ADAM_d2d_ohko_luck": "max luck (owned units when this attack could KO when attacking)",
+        "ADAM_d2d_hp_penalty": "-3% attack per HP lost (owned units)",
+        "ADAM_coz_1": "",
+        "ADAM_scop_press_dmg": "-2 HP damage (1 random enemy unit)",
+        "ADAM_elite_1": "",
+        "ADAM_scop_press_dmg_target": "one random enemy unit",
+        "ADAM_medallion_1": "+5% attack per HP lost (owned units)"
+      }
+    }
+  }
+}

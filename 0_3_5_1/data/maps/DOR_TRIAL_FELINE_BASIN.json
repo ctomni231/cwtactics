@@ -1,0 +1,217 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 18,
+  "height": 18,
+  "typemap": [
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "WTLD"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0],
+   [0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0],
+   [0, 0, 1, 2, 2, 2, 1, 0, 0, 0, 0, 1, 2, 2, 2, 1, 0, 0],
+   [0, 0, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 3, 2, 2, 0, 0],
+   [0, 0, 2, 4, 4, 3, 4, 4, 3, 3, 4, 4, 3, 4, 4, 2, 0, 0],
+   [0, 0, 2, 4, 4, 4, 4, 4, 0, 0, 4, 4, 4, 4, 4, 2, 0, 0],
+   [0, 1, 2, 3, 4, 4, 4, 0, 0, 0, 0, 4, 4, 4, 3, 2, 1, 0],
+   [1, 1, 2, 3, 3, 1, 1, 3, 5, 5, 3, 1, 1, 3, 3, 2, 1, 1],
+   [1, 1, 3, 3, 2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 3, 3, 1, 1],
+   [1, 1, 2, 3, 3, 1, 1, 3, 5, 5, 3, 1, 1, 3, 3, 2, 1, 1],
+   [0, 1, 2, 4, 4, 4, 4, 0, 0, 0, 0, 4, 4, 4, 4, 2, 1, 0],
+   [0, 0, 2, 2, 1, 4, 4, 4, 4, 4, 4, 4, 4, 1, 2, 2, 0, 0],
+   [0, 0, 0, 2, 2, 2, 2, 1, 3, 3, 1, 2, 2, 2, 2, 0, 0, 0],
+   [0, 0, 0, 1, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 1, 0, 0, 0],
+   [5, 5, 0, 0, 0, 0, 1, 1, 5, 5, 1, 1, 1, 0, 0, 0, 5, 5],
+   [5, 5, 5, 5, 0, 0, 0, 1, 5, 5, 1, 0, 0, 0, 5, 5, 5, 5],
+   [0, 0, 5, 5, 5, 0, 0, 0, 1, 1, 0, 0, 0, 5, 5, 5, 0, 0],
+   [0, 0, 0, 0, 0, 5, 5, 0, 0, 0, 0, 5, 5, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 7,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 10,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 5,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 8,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 9,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 12,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "BASE",
+    "x": 3,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "BASE",
+    "x": 14,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 2,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 3,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "HQTR",
+    "x": 7,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "HQTR",
+    "x": 10,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "BASE",
+    "x": 14,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 15,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "BASE",
+    "x": 3,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "BASE",
+    "x": 14,
+    "y": 9,
+    "owner": 0
+   }
+  ],
+  "units": [],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 3,
+   "days": {
+    "gold": 8,
+    "silver": 10,
+    "bronze": 12,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": [
+      "WILL"
+     ]
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": [
+      "LINN"
+     ]
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Feline Basin\" (Trial #3, file muramatu17.map).",
+   "P1: Ed",
+   "P2: Lin",
+   "CO names are the European ones the ROM uses",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Feline Basin",
+    "description": "Days of Ruin Trial #3. COs: P1 Ed, P2 Lin."
+   }
+  }
+ }
+}

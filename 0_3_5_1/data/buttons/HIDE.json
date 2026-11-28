@@ -1,0 +1,24 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["HIDE"],
+    "scope": "unit",
+    "order": 44,
+    "enabled": "(1 - {src:_ACTED}) * (({src:#DIVE} + {src:#HIDE}) > 0)",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["hide"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Hide",
+        "unhide": "Show",
+        "dive": "Dive",
+        "rise": "Rise"
+      }
+    }
+  }
+}

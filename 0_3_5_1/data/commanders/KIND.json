@@ -1,0 +1,565 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "BCTR",
+    "zone": [
+      0,
+      3
+    ],
+    "elite": [
+      {
+        "id": "KIND_elite_no_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "defense"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({count:S:*:near(att,0)} + {count:S:*:near(def,0)}) > 0)",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "force",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_elite_prnr_grd",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_PRNR_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_elite_prnr_wtr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_PRNR_VS_@WTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_elite_prnr_arm",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_PRNR_VS_@ARM",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_elite_prnr_arl",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_PRNR_VS_@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "set",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_elite_mid_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@ARM",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "KIND_d2d_prop_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 40,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "KIND_medallion_capture_own",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "valueEffect": "+CAPTURE",
+        "operation": "set",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_medallion_capture_enemy",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "valueEffect": "+CAPTURE",
+        "operation": "set",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "KIND_coz_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@CTR} * ({tile:_OWNER} = {tgt:_OWNER}) * {tile:#CITY}",
+        "valueEffect": "_REPAIR_HERE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_coz_resupply",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "resupply"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@CTR} * ({tile:_OWNER} = {tgt:_OWNER}) * {tile:#CITY}",
+        "valueEffect": "_RESUPPLY_HERE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "KIND_coz_per_prop_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{count:O:#@PROP} * 2",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "KIND_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "KIND_cop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KIND_cop_mapdmg",
+            "bucket": "KIND_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -30,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "KIND_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "KIND_scop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 90,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KIND_scop_per_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "{count:O:#@PROP} * 3",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "JUGG",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "KOAL",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EMBE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "HAWK",
+        "value": -10
+      },
+      {
+        "co": "JAKE",
+        "value": -10
+      }
+    ]
+  },
+  "CW": {
+    "type": "commander",
+    "faction": "AV",
+    "d2d": [
+      {
+        "id": "KIND_d2d_prop_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "KIND_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "KIND_cop_mapdmg",
+            "bucket": "KIND_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-30",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "KIND_cop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "KIND_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "KIND_scop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "60",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "KIND_scop_per_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "{count:O:#@PROP} * 3",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JUGG",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "KOAL",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "EMBE",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1711-1740",
+    "notes": [
+      "CWT Elite Leader Unit: Encoded: enemy terrain stars count 0 when this unit attacks (only the defender's tile enters the damage formula). Not encoded: Piperunner attack capabilities (damage table) and mid-air movement 5 (movement group).",
+      "'+3 atk per prop' counts properties she owns and applies to all her units, not only those on properties.",
+      "CWT block: from docs/sources/medallion-edition.md.",
+      "CWT: Source writes the SCOP line as '( +3 / +0 }%': read as +3% attack per owned property for all owned units.",
+      "CWT: Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-22 user review: faction BH for now (the user will balance the factions later); zone [0~3]. Riot Elegance (medallion): her properties need 25 capture points, enemy properties 15 (an untouched property is full at the new maximum; a part-captured one keeps its points). COZ: veteran+ copters (@CTR) repair and resupply on her Cities; +2% attack per owned property for veteran+ units. SCOP +3% per property (as before). Onyx Copter: Piperunner damage against ground, sea, mid-air and low-air units with its rockets, 5 movement as a mid-air unit (@ARM), and enemy terrain stars count as 0 in all its fights (attacking or attacked). Synergy: Koal and Jugger keep +10 (higher than the paste's +5); Hawke -10 and Jake -10 added."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Kindle",
+        "title": "Urban Terror",
+        "army": "Bolt Guard",
+        "bio": "Jugger and Koal's commanding officer. Has a blunt, queen-like personality.",
+        "hit": "Anything chic",
+        "miss": "Anything passe",
+        "d2d": "An upper-crust CO who excels at urban warfare. Firepower of all units increased on properties. (120/100 on props)",
+        "KIND_cop": "Urban Blight",
+        "KIND_cop_desc": "Inflicts three HP of damage to enemy units on properties. Also increases firepower of all units on a property. (2HP dmg on-prop enemies, 150/100 on props)",
+        "KIND_scop": "High Society",
+        "KIND_scop_desc": "The more properties she controls, the more firepower she gains. Also greatly increases firepower of all units on a property. (180/100 on props, +3 atk per prop)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Onyx Copter",
+        "elite_desc": "Piperunner attack (ground, sea, air); mid-air movement 5; enemies it attacks get no terrain stars.",
+        "name": "Kindle",
+        "army": "Bolt Guard",
+        "bio": "Jugger and Koal's commanding officer. Has a blunt, queen-like personality.",
+        "hit": "Anything chic",
+        "miss": "Anything passé",
+        "d2d": "{ +40 / +0 }% (owned units on properties).",
+        "KIND_cop": "Urban Blight",
+        "KIND_cop_desc": "{ +40 / +0 }% (owned units on properties). -3 HP damage (enemy units on properties).",
+        "KIND_scop": "High Society",
+        "KIND_scop_desc": "{ +90 / +0 }% (owned units on properties). { +3 / +0 }% per owned property (owned units).",
+        "quotes": {
+          "power": [
+            "So, you want to see me get serious? Very well! You asked for it!",
+            "Even the prettiest rose has thorns!",
+            "I am Kindle, Gorgeous AND Clever!",
+            "Let us play a more dangerous game, shall we? I grow weary of this.",
+            "Aha ha ha! Beg for mercy, rat!",
+            "Still putting up a fight? Unbelievable!"
+          ],
+          "victory": [
+            "Winning is almost as wonderful as I am. Aha ha ha!",
+            "I won again? This is getting so boring.",
+            "Aha ha ha! Pathetic."
+          ],
+          "defeat": [
+            "Losing to you corn-fed country folk is enough to give me frown lines.",
+            "That was a bit of a disappointment."
+          ],
+          "swap": [
+            "Aha ha ha! It's showtime!",
+            "I suppose we should switch."
+          ],
+          "tag": {
+            "JUGG": [
+              [
+                "KIND: Come on, Jugger. Give me some sugar.",
+                "JUGG: Kindle...beautiful. Kindle...brilliant."
+              ],
+              [
+                "KIND: We won! Aha ha ha! Jugger, bring me some cake!",
+                "JUGG: Kindle eats... too much. Kindle will be...fat..."
+              ]
+            ],
+            "KOAL": [
+              [
+                "KIND: Done? But I haven't even put my makeup on...",
+                "KOAL: Your beauty and power have no equal."
+              ],
+              [
+                "KIND: Ah ha ha! I am perfection itself!",
+                "KOAL: So it would seem."
+              ]
+            ]
+          }
+        },
+        "pair_JUGG": "Fireworks",
+        "pair_KOAL": "Flashpoint",
+        "pair_EMBE": "Fire Starters",
+        "pair_VONB": "Eternal Flame",
+        "medallion": "Riot Elegance"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["LAVA"],
+    "DEF": 0,
+    "STEP": 1,
+    "LEVEL": 30,
+    "VISION": [0, 3],
+    "VISION_TYPE": 0,
+    "COLOR": "#d04020",
+    "hide": [],
+    "COST": {
+      "@INF": -1,
+      "@MEC": -1,
+      "@THR": -1,
+      "@TIR": -1,
+      "@BIK": -1,
+      "@ARL": -1,
+      "@ARM": -1,
+      "@ARH": -1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": -1,
+      "@OOZ": -1
+    },
+    "actions": [],
+    "art": {
+      "color": "D04020",
+      "letter": "Z",
+      "connects": []
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Lava"
+      }
+    }
+  }
+}

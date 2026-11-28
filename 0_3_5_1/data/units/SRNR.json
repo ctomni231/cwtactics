@@ -1,0 +1,52 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["SRNR", "@GRD", "@PIP", "@VEH", "@TRN"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 10000,
+      "at": "@GRD"
+    },
+    "MOVE": 11,
+    "VISION": [-1, 3],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 2,
+    "cargo": ["INFT", "MECH", "TANK", "MDTK", "RECN", "AAIR", "MISS", "ARTY", "RCKT", "APCR", "NTNK", "MTNK", "PRNR"],
+    "weapons": [],
+    "abilities": ["TRAN"],
+    "damage": {
+      "defbase": {
+        "MECH": [55],
+        "TANK": [55],
+        "MDTK": [85],
+        "NTNK": [105],
+        "AAIR": [25],
+        "ARTY": [70],
+        "RCKT": [80],
+        "PRNR": [80],
+        "BSHP": [80],
+        "DSYR": [105],
+        "BCTR": [55],
+        "BMBR": [105],
+        "STLH": [80]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Custom Wars Beta 27"],
+    "notes": ["Ported from Custom Wars Beta 27 (the unit class and BaseDMG.java normal tables); the other CWT units hit it by its defbase."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Shuttlerunner"
+      }
+    }
+  }
+}

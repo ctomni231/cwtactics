@@ -1,0 +1,504 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [
+      {
+        "id": "TALY_d2d_aa_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#AAIR} + {tgt:#MISS} + {tgt:#FGTR} + {tgt:#CRUS} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_d2d_aa_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#AAIR} + {tgt:#MISS} + {tgt:#FGTR} + {tgt:#CRUS} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "TALY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "TALY_cop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{dist(step):A:#@PROP} <= 2",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": "3",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "TALY_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "TALY_scop_mapdmg",
+            "bucket": "TALY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({count:O:*:near(tgt,3)} + {count:F:*:near(tgt,3)}) > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-10 * ((({count:O:*:near(tgt,3)} + {count:F:*:near(tgt,3)}) > 0) + (({count:O:*:near(tgt,2)} + {count:F:*:near(tgt,2)}) > 0) + (({count:O:*:near(tgt,1)} + {count:F:*:near(tgt,1)}) > 0))",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ALXS",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "XAVI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JULI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "ELITE_BASE": "RCKT",
+    "d2d": [
+      {
+        "id": "TALY_d2d_quake_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_QUAK",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_d2d_aa_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_d2d_aa_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_d2d_boarding",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "TALY_medallion_quake",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_WEATHER",
+        "operation": "set",
+        "weather": "QUAK",
+        "strength": "heavy",
+        "days": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "TALY_coz_perfect_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SAM} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "TALY_elite_foot_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@INF",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_elite_mntn_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tile:#MNTN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "TALY_elite_quake_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "defense"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{WEATHER:#QUAK}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "TALY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "TALY_cop_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({dist(step):A:#@PROP} <= 2)",
+            "valueEffect": "_COST[*]",
+            "operation": "set",
+            "amount": 3,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "TALY_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "TALY_scop_dmg_allies_within_3",
+            "bucket": "TALY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "0 - {count:T:*:near(tgt,3)} * (1 * 10)",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TALY_scop_dmg_allies_within_2",
+            "bucket": "TALY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "0 - {count:T:*:near(tgt,2)} * (1 * 10)",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "TALY_scop_dmg_allies_adjacent",
+            "bucket": "TALY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "0 - {count:T:*:near(tgt,1)} * (1 * 10)",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ALXS",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "JULI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "THAN",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EAGL",
+        "value": -10
+      },
+      {
+        "co": "XAVI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1999-2028",
+    "notes": [
+      "'Anti-aerial units' read as AAIR, MISS, FGTR, CRUS; other units that can hit air (e.g. infantry vs copters) are left out.",
+      "SCOP: 3 HP at distance 1 from the nearest owned or teammate unit, 2 HP at 2, 1 HP at 3 (counted with near(tgt,r)).",
+      "'Spaces nearby any property' read as within 2 tiles (circle radius 2) per shorthand.",
+      "2026-11-25 user review (reports/intake/TALY.md): Medallion Twenty Twelve: heavy Earthquake weather for 1 day when she uses a power (bucket powerUsed). D2D: Earthquake immunity; { +20 / +20 }% on owned @SAM units (TALY_d2d_aa_atk / _def: @SAM is AAIR, ACAR, CRUS, FGTR, MISS and ZPLN - the old list was AAIR, MISS, FGTR, CRUS, so the Carrier and the Zeppelin now get it too); +50% boarding cost for her own CO unit (owned player, tagged drawback). COZ: perfect movement for owned @SAM veteran+ units. Terraform: the game's effect kept (entering tiles within 2 of any property costs enemy units 3; the engine's 'step' role, the tile entered, is now set while a movement cost is worked out - before, it was never set and the line raised every enemy cost to 3 everywhere); the paste's '3 movement cost across all passable terrain (enemy units within [0~2] range from any property)' now reads as it. Magnitude Nine: three lines, -1 HP damage per allied unit (owned + teammate) within [1~3], [1~2] and [1~1] of the enemy unit, uncapped (two allies next to it: -6); replaces TALY_scop_mapdmg (which gave at most 1 per ring). Boulder Blaster (elite from RCKT): '@FOT movement' read as foot-soldier movement, the Infantry's @INF movement type (@FOT is a unit type, not a movement type; 'moves as @INF'), -2 movement, +20% attack on Mountains, +20% defense in Earthquake weather. Synergy Von Bolt -10 and Sturm -20 added; the game's entries stay."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Talyx",
+        "title": "Earthen Envoy",
+        "army": "Beige Quantum Commander",
+        "bio": "An aspiring commander who led a great revolution in Black Hole. The creator of Beige Quantum.",
+        "hit": "Geology",
+        "miss": "The Sky",
+        "d2d": "Anti-air units (@SAM) +20% firepower and defense. Her units are immune to earthquakes. Her CO unit costs 50% more to board.",
+        "TALY_cop": "Terraform",
+        "TALY_cop_desc": "Tiles within 2 spaces of any property cost enemy units 3 movement to enter.",
+        "TALY_scop": "Magnitude Nine",
+        "TALY_scop_desc": "Enemy units take 1 HP damage for each allied unit within 3 spaces, 1 more for each within 2, and 1 more for each adjacent.",
+        "quotes": {
+          "power": [
+            "You put up a good fight, but that won't cut it.",
+            "You ready to rumble? I mean that literally, you know.",
+            "I mean that literallyI applaude your skills, but I must win nonetheless.",
+            "Prepare for the true wrath of nature!",
+            "Remember, you brought this upon yourself!",
+            "You messed with me. That was your final mistake."
+          ],
+          "victory": [
+            "Now you know that the forces of nature are unstoppable.",
+            "Well, you look pretty shaken up. My work's done.",
+            "Why, is this a victory I've unearthed?"
+          ],
+          "defeat": [
+            "Even mountains crumble, I suppose.",
+            "The earth shook... the wrong way."
+          ],
+          "swap": [
+            "Why must I waste my time with this?",
+            "Sigh... If I really must."
+          ],
+          "tag": {
+            "ALXS": [
+              [
+                "TALY: That was rough.",
+                "ALXS: Not as rough as diamond, you know, but rough."
+              ],
+              [
+                "TALY: I'm glad you're on our side.",
+                "ALXS: Why, afraid I'd thrash you?"
+              ],
+              [
+                "ALXS: We win! Woo!",
+                "TALY: Are you feeling all right? That didn't sound normal."
+              ],
+              [
+                "ALXS: They broke so easily! Unlike diamonds, you know.",
+                "TALY: Do you ever talk about anything else but diamonds?"
+              ]
+            ],
+            "JULI": [
+              [
+                "TALY: An army, and a society, all in ruin.",
+                "JULI: It was an end they fought towards quite well."
+              ],
+              [
+                "TALY: We have met our objective, at your expense.",
+                "JULI: Consider it an honor to have fallen before us."
+              ],
+              [
+                "JULI: We fight to secure this world for humankind, Talyx.",
+                "TALY: Yes, but we only destroy to reach that end. Seems ironic..."
+              ],
+              [
+                "JULI: Watch them topple like dominoes. Pathetic.",
+                "TALY: I hope this serves as a proficient reminder for them."
+              ]
+            ]
+          }
+        },
+        "pair_ALXS": "Earthen Fusion",
+        "pair_JULI": "Dystopia",
+        "pair_THAN": "Mindquake",
+        "medallion": "Twenty Twelve",
+        "elite": "Boulder Blaster",
+        "elite_desc": "A Rocket that moves on foot with 2 less movement, +20% firepower on mountains and +20% defense in earthquakes."
+      }
+    }
+  }
+}

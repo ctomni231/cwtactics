@@ -1,0 +1,468 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "FALC_d2d_enemy_negluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "FALC_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "FALC_cop_maxluck",
+            "bucket": "combat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_LUCK",
+            "operation": "set",
+            "amount": "{att:+POS_LUCK} - {att:-NEG_LUCK}",
+            "duration": 1,
+            "priority": 10
+          },
+          {
+            "id": "FALC_cop_enemy_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "FALC_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "FALC_scop_mapdmg",
+            "bucket": "FALC_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "FALC_scop_enemy_repaircost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "repair",
+              "cost"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%REPAIR_COST",
+            "operation": "add",
+            "amount": "200",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "FALC_scop_enemy_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "HAWK",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "MELA",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "GRAV",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "FALC_d2d_enemy_negluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "FALC_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "FALC_cop_maxluck",
+            "bucket": "combat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_LUCK",
+            "operation": "set",
+            "amount": "{att:+POS_LUCK} - {att:-NEG_LUCK}",
+            "duration": 1,
+            "priority": 10
+          },
+          {
+            "id": "FALC_cop_enemy_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "FALC_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "FALC_scop_mapdmg",
+            "bucket": "FALC_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "FALC_scop_enemy_repaircost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "repair",
+              "cost"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%REPAIR_COST",
+            "operation": "add",
+            "amount": "200",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "FALC_scop_enemy_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "HAWK",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "GRAV",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "MELA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "DRAK",
+        "value": -10
+      },
+      {
+        "co": "EAGL",
+        "value": -10
+      }
+    ],
+    "medallion": [
+      {
+        "id": "FALC_medallion_enemy_bad_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FALC_medallion_enemy_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "FALC_coz_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "FALC_elite_dive",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "((1 - {tile:#SHOA}))",
+        "operation": "add_tag",
+        "tag": "DIVE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FALC_elite_sea",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "operation": "add_tag",
+        "tag": "@SEA",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FALC_elite_dive_fuel",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "fuel"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "valueEffect": "_FUEL_DAILY",
+        "operation": "add",
+        "amount": 4,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FALC_elite_dive_level",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "valueEffect": "_LEVEL",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "ELITE_BASE": "BKBT"
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1595-1623",
+    "notes": [
+      "'Max luck' (user ruling: the luck roll always gives its maximum): in the combat bucket, before the damage formula, LUCK of his hitting unit is set to its positive luck max minus its negative luck min, the same encoding as Adam's OHKO luck. Previews show that value at every luck level.",
+      "Enemy luck totals (-35%, -15%) read as including the D2D -5.",
+      "'3x enemy repair costs' uses a new unit stat REPAIR_COST (percent of the normal repair cost), +200%.",
+      "CWT intake 2026-11-21 (reports/intake/FALC.md): COP max luck stays on his attacks only (user). Titan: Dive/Rise off shoals, moves as a sea unit while dived; 'can't build when dived' is a general rule (a hidden unit can't Build Temporary or build units), not an action. Medallion +10% enemy bad luck and -10% enemy luck; COZ +20% luck for veterans.",
+      "Titan (2026-11-21, user ruling): dived, it follows the Sub's rules: 4 more fuel a day (FALC_elite_dive_fuel) and 5 firing levels lower (FALC_elite_dive_level), so only units that can hit a dived Sub can hit it."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Falcone",
+        "title": "Dark Seer",
+        "army": "Black Hole Army",
+        "bio": "A lone rebel on Wars World whom suffers from bipolar disorder and is subject to visions. Rose in the shadow of his older brother, Hawke.",
+        "hit": "Visions",
+        "miss": "Failure",
+        "d2d": "Those around Falcone become cursed with bad luck. Enemy units may suddenly deal less damage than expected. (-5% enemy L)",
+        "FALC_cop": "Visionary Calamity",
+        "FALC_cop_desc": "Units deal more damage than expected. Enemy units may suddenly deal even less damage than expected. (Max luck, -35% enemy L)",
+        "FALC_scop": "Disturbing Tumult",
+        "FALC_scop_desc": "All enemy units suffer two HP of damage. Enemy repair costs are tripled. (2MD, 3x enemy repair costs, -15% enemy L)",
+        "quotes": {
+          "power": [
+            "Your fate has been decided.",
+            "Peace is a lie, there is only passion.",
+            "...the visions... are coming.",
+            "I'm having a vision... it foresees death.",
+            "You should watch your back...",
+            "To live... is to die."
+          ],
+          "victory": [
+            "Victory was assured.",
+            "How unlucky for you...",
+            "Had an accident did we?"
+          ],
+          "defeat": [
+            "The visions... lied to me?",
+            "This failure... it will haunt me."
+          ],
+          "swap": [
+            "It's our turn...",
+            "The visions are never gone..."
+          ]
+        },
+        "pair_HAWK": "Birds of Prey",
+        "pair_GRAV": "Debilitate",
+        "pair_MELA": "Omnivore",
+        "medallion": "Future Sight",
+        "elite": "Titan"
+      }
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "IN",
+    "ELITE_BASE": "STLH",
+    "d2d": [
+      {
+        "id": "WAYL_d2d_move_transport",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WAYL_d2d_air_ground_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": "{tile:=DEF} ^^ 0",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "WAYL_medallion_diff_type_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({vs:_TYPE_ID} > 0) * ({vs:_TYPE_ID} != {tgt:_TYPE_ID}))",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "WAYL_coz_air_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 6",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WAYL_coz_air_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 8",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "WAYL_elite_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{att:#@GRD}",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WAYL_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "WAYL_cop_air_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_cop_air_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_cop_move_reanimation_move_only",
+            "bucket": "WAYL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE_ONLY",
+            "operation": "set",
+            "amount": "{_ACTED}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_cop_move_reanimation_moved",
+            "bucket": "WAYL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_cop_move_reanimation_acted",
+            "bucket": "WAYL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WAYL_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "WAYL_scop_air_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_scop_air_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 90,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_scop_move_reanimation_move_only",
+            "bucket": "WAYL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE_ONLY",
+            "operation": "set",
+            "amount": "{_ACTED}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_scop_move_reanimation_moved",
+            "bucket": "WAYL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WAYL_scop_move_reanimation_acted",
+            "bucket": "WAYL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "GREY",
+        "STARS": 1,
+        "value": 10
+      }
+    ]
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: first-strike counters against ground units (COUNTER_FIRST isn't acted on yet, and it can't depend on the attacker as a stat).",
+      "Faction GD is a placeholder: the New Rubinelle Army isn't in data/registry/factions.json; the army name is in text.",
+      "'100% Movement Reanimation' encoded like Ain's limited reanimation: MOVED reset plus tag MOVE_ONLY (move but no actions); the rules must read the tag, and units that already acted (ACTED) still can't move.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/WAYL.md): the whole paste applied. Faction Ivory Nebula (IN, was GD; New Rubinelle Army is the army text). D2D: WAYL_d2d_air_atk / _def (+15 / +20 air) removed; +1 movement for transports kept; his air units get the terrain stars of the tile under them (they have none by default: the tile's DEF added, \"gains ground terrain stars\"). Medallion Evasive Maneuvers: +20% defense (the +0 attack is no line) vs. enemy units of a different unit type: the enemy's unit ID differs from his unit's (Tank vs. Medium Tank counts), only in a fight. COZ: +6% attack and +8% defense base and per rank for air units (unranked 1x .. ace 5x, like Tasha). Tactical Retreat / Bad Company: \"100% Movement Reanimation (owned units)\" = movement reanimation (like Smitan's, run when the power is used): units that already acted may move again, move only; units that hadn't may move and act (replaces the MOVED 0 + MOVE_ONLY tag lines). Bad Company air defense +90 (was +60). Gremlin (elite from STLH): first-strike counterattacks against enemy ground (@GRD) units. Synergy Greyfield Wingmen 1* +10."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Gremlin",
+        "elite_desc": "A Stealth that strikes first when ground units attack it.",
+        "name": "Waylon",
+        "army": "New Rubinelle Army",
+        "bio": "A Rubinelle pilot who fights for nothing but his own pleasure and comfort. Vain and selfish, he rules the skies.",
+        "hit": "Living it up",
+        "miss": "Responsibility",
+        "d2d": "Transports +1 movement. Air units get the terrain stars of the tile under them.",
+        "WAYL_cop": "Tactical Retreat",
+        "WAYL_cop_desc": "{ +10 / +30 }% (owned air units). Units that already acted can move again.",
+        "WAYL_scop": "Bad Company",
+        "WAYL_scop_desc": "{ +20 / +90 }% (owned air units). +2 movement (owned units). Units that already acted can move again.",
+        "quotes": {
+          "power": [
+            "It's time for Waylon to start WHALIN'! That one never gets old.",
+            "I'm over here! C'mon, give me your best shot!",
+            "Did you think you were a match for me? Now THAT'S funny!",
+            "The skies belong to me, brother man!",
+            "Oh, yeah! Hit me!!",
+            "You ain't got a chance! Pack it in while you still can!"
+          ],
+          "victory": [
+            "The end of the world ain't so bad!",
+            "Woooooooo yeah!",
+            "I'm gonna whup up on you, brother!"
+          ],
+          "defeat": [
+            "Aw, man! What a drag!",
+            "Whatever, brother. I'm gonna go party."
+          ],
+          "swap": [
+            "Waylon's in the house!",
+            "Step aside, brother. Let me show you how it's done!"
+          ]
+        },
+        "medallion": "Evasive Maneuvers",
+        "pair_GREY": "Wingmen"
+      }
+    }
+  }
+}

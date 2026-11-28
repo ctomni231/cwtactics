@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["COUN"],
+    "scope": "unit",
+    "order": 35,
+    "enabled": "1 - {src:_ACTED}",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["loadCO"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Load CO",
+        "description": "Puts the CO on board this unit. It becomes the CO unit: rank Veteran, and the CO zone is centred on it. Costs the unit's full build cost times the CO's boarding percent."
+      }
+    }
+  }
+}

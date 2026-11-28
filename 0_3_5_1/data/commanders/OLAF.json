@@ -1,0 +1,469 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BM",
+    "d2d": [
+      {
+        "id": "OLAF_d2d_snow_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#SNOW}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "OLAF_d2d_snow_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_SNOW",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "OLAF_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "OLAF_cop_weather",
+            "bucket": "OLAF_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy",
+            "days": 2
+          }
+        ]
+      },
+      {
+        "id": "OLAF_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "OLAF_scop_weather",
+            "bucket": "OLAF_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy",
+            "days": 2
+          },
+          {
+            "id": "OLAF_scop_damage",
+            "bucket": "OLAF_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ALEX",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "TEMP",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "GRIT",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "AIRA",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "WALT",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "ELITE_BASE": "MDTK",
+    "elite": [
+      {
+        "id": "OLAF_elite_snow_chance",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_WEATHER_CHANCE[SNOW]",
+        "operation": "add",
+        "amount": 7,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "OLAF_elite_pocket",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "pocket"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_OUTER_POCKET",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "OLAF_elite_hidden",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tile:#FRST} + {tile:#REEF} > 0) * {WEATHER:#SNOW}",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "OLAF_d2d_snow_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "IMMUNE_SNOW"
+      },
+      {
+        "id": "OLAF_d2d_snow_penalty",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "drawback",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#RAIN}",
+        "operation": "add_tag",
+        "tag": "PENALTY_SNOW",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "OLAF_medallion_weather_day",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "weather"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_WEATHER_DAYS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "OLAF_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#SNOW}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "OLAF_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "OLAF_cop_weather",
+            "bucket": "OLAF_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy"
+          }
+        ]
+      },
+      {
+        "id": "OLAF_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "OLAF_scop_weather",
+            "bucket": "OLAF_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy"
+          },
+          {
+            "id": "OLAF_scop_damage",
+            "bucket": "OLAF_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "GRIT",
+        "STARS": 1,
+        "value": 15
+      },
+      {
+        "co": "TEMP",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "AIRA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "WALT",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ALEX",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "COLI",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -10
+      },
+      {
+        "co": "LASH",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 328-356",
+    "notes": [
+      "CWT Elite Leader Unit: Encoded: \"[0~0] Pocket CO Zone\" plus \"+1 Pocket CO Zone Range\" as an own pocket of [0~1]. Not encoded: +7% chance of Light Snow (weather chances are match settings, not actions) and the hidden-in-snow stat (no per-unit hiding rule tied to weather).",
+      "Powers add no attack: the firepower rise comes from the D2D's +20 in snow.",
+      "Power snow lasts WEATHER_DAYS; each power adds 1 to WEATHER_DAYS while active ('two days').",
+      "Snow immunity: tag IMMUNE_SNOW on his units, so the Snow file's immune list runs for them (23-weather).",
+      "CWT: Skipped the '[Veteran Medallion Ability - Whiteout]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Snow immunity: tag IMMUNE_SNOW on his units (23-weather).",
+      "CWT: 'Snow statistic penalty in rainy weather' encoded as light snow's stats (2x fuel use, -1 movement) on his units while it rains; heavy snow's terrain costs are not copied.",
+      "CWT: Weather SNOW as in the CW block and docs/21 'Setting weather'. Lasts WEATHER_DAYS (1 round, until Olaf's next turn), no +1.",
+      "2026-11-24 user review: Snow penalty: in Rain his units get Snow's effects (tag PENALTY_SNOW): Light Rain gives Light Snow's, Heavy Rain Heavy Snow's; his Snow immunity doesn't block them. Replaces the old 2x fuel and -1 movement in Rain. Whiteout (medallion): +1 day to the heavy weather he sets (his powers' Snow lasts 2 days). Tundra Tank: +7 to Snow's weight in random weather; [0~1] pocket zone (one line, OUTER_POCKET set 1; was set 0 then +1); hidden on Forest or Reef in Snow. Synergy: Grit's Snow Patrol rises to +15; Colin +5, Von Bolt -10, Sturm -10, Lash -20 added; Temper, Aira, Walter, Alexis stay."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Olaf",
+        "title": "Old Man Winter",
+        "army": "Blue Moon Commander",
+        "bio": "Olaf may be a pompous braggart, but his tactical prowess has earned him the respect of his peers and the admiration of his people.",
+        "hit": "Warm boots",
+        "miss": "Rain clouds",
+        "d2d": "Winter poses no problem for Olaf or his troops. Snow causes his firepower to rise, and his troops can move through it without suffering any penalties.",
+        "OLAF_cop": "Blizzard",
+        "OLAF_cop_desc": "Causes snow to fall for two days, causing firepower to rise.",
+        "OLAF_scop": "Winter Fury",
+        "OLAF_scop_desc": "A mighty blizzard causes two HP of damage to all enemy troops. The snow also causes firepower to rise for two days."
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Tundra Tank",
+        "elite_desc": "Own pocket CO zone of range 0-1; +7% Light Snow chance; hidden in snow on forest or reef.",
+        "name": "Olaf",
+        "army": "Blue Moon Commander",
+        "bio": "Olaf may be a pompous braggart, but his tactical prowess has earned him the respect of his peers and the admiration of his people.",
+        "hit": "Warm Boots",
+        "miss": "Rain Clouds",
+        "d2d": "Immune to snow, but rain hits his units like snow.",
+        "OLAF_cop": "Blizzard",
+        "OLAF_cop_desc": "Causes heavy snow for 1 day.",
+        "OLAF_scop": "Winter Fury",
+        "OLAF_scop_desc": "Causes heavy snow for 1 day and deals 2 HP damage to all enemy units.",
+        "quotes": {
+          "power": [
+            "Oho ho ho.  Do you think your pitiful troops can stand the cold?",
+            "Neither man nor machine can withstand the fury of nature!",
+            "You're going to regret challenging me!",
+            "Let the winds of war bring snow!",
+            "I'll bury you!",
+            "Your weapons are powerless before the might of nature!"
+          ],
+          "victory": [
+            "Olaf's troops know no match!",
+            "I won! ...That is...we won!",
+            "In the end, Olaf stands victorious!"
+          ],
+          "defeat": [
+            "Unbelievable! We've been forced to withdraw? What's going on?",
+            "Next time, I will give them a display of true might! Mark my words!"
+          ],
+          "swap": [
+            "I'll teach you the meaning of power!",
+            "Finally, my turn!"
+          ],
+          "tag": {
+            "GRIT": [
+              [
+                "OLAF: Come on, Grit! Put your heart in it!",
+                "GRIT: Yessir, I'll try that, O Bearded One."
+              ],
+              [
+                "OLAF: Oh, Bluuuuue Moooooon... My home and native land!",
+                "GRIT: ...Does he have to sing every time we win?"
+              ],
+              [
+                "GRIT: Hey, if you want to fight this one, I'll just nap...",
+                "OLAF: Grit! You little...!"
+              ],
+              [
+                "GRIT: If it snows, it's all you.",
+                "OLAF: Snow or rain or sun... I can handle anything!"
+              ]
+            ]
+          }
+        },
+        "pair_GRIT": "Snow Patrol",
+        "pair_TEMP": "Snowball Effect",
+        "pair_AIRA": "Endless Storm",
+        "pair_WALT": "Hoarfrost",
+        "pair_ALEX": "Iron Fist",
+        "medallion": "Whiteout"
+      }
+    }
+  }
+}

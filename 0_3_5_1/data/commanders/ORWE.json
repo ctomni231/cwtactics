@@ -1,0 +1,418 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "ORWE_d2d_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ORWE_d2d_income",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ORWE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ORWE_cop_pierce",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "PIERCE_VISION",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_cop_defense",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_cop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ORWE_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ORWE_scop_pierce",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "PIERCE_VISION",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_scop_defense",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_scop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "force",
+            "amount": 1,
+            "duration": 1,
+            "priority": 90
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "PRNR",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "ORWE_d2d_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ORWE_d2d_income",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ORWE_medallion_enemy_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "cost"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "ORWE_coz_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "ORWE_elite_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "vision"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ORWE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ORWE_cop_vision_type",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_TYPE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_cop_defense",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_cop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ORWE_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ORWE_scop_vision_type",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_TYPE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_scop_defense",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ORWE_scop_enemy_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2166-2183",
+    "notes": [
+      "'Piercing Vision' is a unit capability tag PIERCE_VISION (sees hidden units, e.g. in forests/reefs, inside its vision), as for Sonja.",
+      "Enemy income -10% encoded as %INCOME on enemy properties.",
+      "Additive reading: COP enemy vision is -2 in total (D2D -1 plus COP -1).",
+      "2026-11-24 user review: Faction Orange Star; zone [0~3]. Piercing vision in both powers is now VISION_TYPE 1 ('piercing vision (owned units)', ORWE_cop_vision_type / ORWE_scop_vision_type), replacing the PIERCE_VISION tag lines (same effect). Interception's enemy vision is 'set vision to 1 (enemy units)' (ORWE_scop_enemy_vision, a set, not a force): the base becomes 1 and every add still applies, so bonuses can raise it (and his D2D -1 still counts); replaces the old force-1 ORWE_scop_vision. Sentry Mode (medallion): +10% deployment costs for enemy units. COZ: +1 vision for veteran+ units. Pipeseeker (from PRNR): +3 vision if it waited last turn. Synergy: Von Bolt -10, Sturm -20 added."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Orwell",
+        "bio": "A Black Hole robot prototype remodeled by Andy. Somehow, he's even more troublesome.",
+        "hit": "Doxing",
+        "miss": "Paradoxes",
+        "d2d": "-1 vision (enemy units) -10% income (enemy players)",
+        "ORWE_cop": "Surveillance",
+        "ORWE_cop_desc": "Piercing Vision (owned units) +10 defense (owned units) -1 vision (enemy units)",
+        "ORWE_scop": "Interception",
+        "ORWE_scop_desc": "Piercing Vision (owned units) +20 defense (owned units) Vision is reduced to 1 (enemy units)",
+        "quotes": {
+          "power": [
+            "Ctrl + Alt + Delete...",
+            "Initiating butt-kicking module.",
+            "Maelstrom, come... All who oppose me...destroy!",
+            "APC detected. Entering overdrive.",
+            "Airport data recovered.",
+            "Analysis indicates you suck and I am Andy."
+          ],
+          "victory": [
+            "01100111 01100121 01110111 01110000"
+          ],
+          "defeat": [
+            "ERROR. ERROR. Andy, please fix me.",
+            "System failure. Rebooting..."
+          ],
+          "swap": [
+            "Orwell online.",
+            "Surveillance mode: engaged."
+          ]
+        },
+        "medallion": "Sentry Mode",
+        "elite": "Pipeseeker"
+      }
+    }
+  }
+}

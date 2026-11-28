@@ -1,0 +1,269 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 20,
+  "height": 14,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "RSEA"
+   },
+   {
+    "type": "MIST"
+   }
+  ],
+  "map": [
+   [0, 1, 1, 0, 0, 1, 1, 1, 2, 1, 1, 1, 1, 2, 2, 1, 1, 0, 1, 1],
+   [3, 4, 4, 3, 3, 4, 4, 4, 3, 4, 4, 4, 4, 3, 3, 3, 3, 3, 3, 1],
+   [5, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 1, 1, 1, 1],
+   [3, 3, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 3, 4, 4, 4, 3, 3],
+   [3, 3, 3, 3, 3, 5, 3, 3, 3, 7, 7, 7, 3, 3, 5, 3, 3, 3, 4, 1],
+   [1, 4, 3, 3, 3, 3, 3, 3, 7, 7, 7, 7, 7, 3, 3, 3, 5, 3, 4, 1],
+   [0, 1, 1, 1, 1, 3, 3, 7, 7, 7, 7, 7, 7, 7, 3, 3, 3, 3, 4, 1],
+   [1, 1, 0, 4, 3, 3, 7, 7, 7, 7, 7, 7, 7, 7, 7, 3, 3, 1, 1, 1],
+   [1, 4, 3, 3, 3, 3, 3, 7, 7, 7, 7, 7, 7, 7, 3, 1, 1, 1, 4, 4],
+   [4, 3, 3, 3, 5, 3, 3, 3, 7, 7, 7, 7, 7, 3, 3, 3, 3, 3, 3, 3],
+   [3, 4, 4, 4, 3, 3, 5, 3, 3, 7, 7, 7, 3, 3, 3, 3, 3, 5, 3, 3],
+   [1, 1, 1, 1, 3, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 3, 3, 5],
+   [0, 3, 3, 3, 3, 4, 4, 4, 4, 3, 3, 4, 4, 3, 3, 4, 4, 3, 3, 3],
+   [2, 2, 1, 1, 1, 0, 1, 1, 1, 1, 2, 1, 1, 0, 0, 1, 1, 1, 2, 0]
+  ],
+  "props": [],
+  "units": [
+   {
+    "id": 0,
+    "type": "CRUS",
+    "x": 14,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "BSHP",
+    "x": 17,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "BMBR",
+    "x": 18,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "BCTR",
+    "x": 2,
+    "y": 3,
+    "owner": 2
+   },
+   {
+    "id": 4,
+    "type": "BCTR",
+    "x": 13,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "DUST",
+    "x": 3,
+    "y": 4,
+    "owner": 2
+   },
+   {
+    "id": 6,
+    "type": "GNBT",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "SUBM",
+    "x": 17,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "BCTR",
+    "x": 2,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 9,
+    "type": "BCTR",
+    "x": 2,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "APCR",
+    "x": 0,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "BSHP",
+    "x": 7,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "FGTR",
+    "x": 19,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "SUBM",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "DSYR",
+    "x": 4,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "CRUS",
+    "x": 12,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "DUST",
+    "x": 2,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "LNDR",
+    "x": 3,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "GNBT",
+    "x": 9,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "BSHP",
+    "x": 18,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "CRUS",
+    "x": 6,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "DSYR",
+    "x": 17,
+    "y": 11,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "BSHP",
+    "x": 2,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "CRUS",
+    "x": 4,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "DSYR",
+    "x": 7,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "SUBM",
+    "x": 10,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 26,
+    "type": "APCR",
+    "x": 6,
+    "y": 13,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"History of Hate\" (advance_wars_day_of_ruin_campaign.camp/History of Hate.map).",
+   "2 × Missile Boat (CANNONBOAT) -> GNBT",
+   "Original armies: OS, BM, OS",
+   "COs (dropped): CO_WILL, CO_GAGE, CO_GREYFIELD",
+   "Teams (dropped): 1, 2, 1"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "History of Hate"
+   }
+  }
+ }
+}

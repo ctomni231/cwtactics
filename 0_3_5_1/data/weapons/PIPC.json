@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "weapon",
+    "tags": ["PIPC"],
+    "counters": 1,
+    "splash": null
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Pipe Cannon"
+      }
+    }
+  }
+}

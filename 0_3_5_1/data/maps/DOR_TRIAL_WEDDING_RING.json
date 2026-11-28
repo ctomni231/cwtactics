@@ -1,0 +1,262 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 15,
+  "height": 15,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "BRDG"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 1, 2, 1, 1, 1, 0, 0, 0, 0, 1, 1, 0, 1, 0],
+   [0, 1, 0, 0, 1, 1, 3, 4, 1, 0, 0, 0, 0, 1, 0],
+   [0, 1, 0, 1, 3, 1, 3, 5, 5, 5, 6, 0, 0, 0, 0],
+   [0, 1, 0, 0, 1, 1, 3, 4, 1, 0, 6, 0, 0, 0, 0],
+   [0, 1, 2, 1, 1, 1, 0, 0, 0, 0, 5, 5, 0, 1, 0],
+   [0, 6, 0, 0, 0, 0, 0, 1, 1, 1, 3, 5, 6, 5, 0],
+   [0, 6, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 6, 0],
+   [0, 5, 6, 5, 3, 1, 1, 1, 0, 0, 0, 0, 0, 6, 0],
+   [0, 1, 0, 5, 5, 0, 0, 0, 0, 1, 1, 1, 2, 1, 0],
+   [0, 0, 0, 0, 6, 0, 4, 1, 3, 1, 1, 0, 0, 1, 0],
+   [0, 0, 0, 0, 6, 5, 5, 5, 3, 1, 3, 1, 0, 1, 0],
+   [0, 1, 0, 0, 0, 0, 4, 1, 3, 1, 1, 0, 0, 1, 0],
+   [0, 1, 0, 1, 1, 0, 0, 0, 0, 1, 1, 1, 2, 1, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "APRT",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "TAPT",
+    "x": 11,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 13,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 5,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "HQTR",
+    "x": 3,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "BASE",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 7,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 8,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 9,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 6,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 7,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 8,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 5,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 6,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 7,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 11,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "BASE",
+    "x": 13,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "CITY",
+    "x": 9,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "HQTR",
+    "x": 11,
+    "y": 11,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "CITY",
+    "x": 1,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 21,
+    "type": "TAPT",
+    "x": 3,
+    "y": 13,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "APRT",
+    "x": 13,
+    "y": 13,
+    "owner": 1
+   }
+  ],
+  "units": [],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 24,
+   "days": {
+    "gold": 8,
+    "silver": 10,
+    "bronze": 12,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": []
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Wedding Ring\" (Trial #24, file nakazawa09.map).",
+   "P1: (none)",
+   "P2: (none)",
+   "CO names are the European ones the ROM uses",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Wedding Ring",
+    "description": "Days of Ruin Trial #24. COs: P1 (none), P2 (none)."
+   }
+  }
+ }
+}

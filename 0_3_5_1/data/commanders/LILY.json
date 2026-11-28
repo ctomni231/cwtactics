@@ -1,0 +1,450 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "LILY_d2d_trn_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LILY_d2d_launch_on",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({_LOAD} != -1)",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "LAUNCH"
+      },
+      {
+        "id": "LILY_d2d_launch_off",
+        "bucket": "endTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "LAUNCH"
+      }
+    ],
+    "powers": [
+      {
+        "id": "LILY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "LILY_cop_trn_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TRN}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LILY_cop_cargo_build",
+            "bucket": "LILY_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TRN} * {tgt:#@GRD}",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "BUILD_MECH_IN_CARGO"
+          },
+          {
+            "id": "LILY_cop_mech_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#MECH}",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -66,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "LILY_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "LILY_scop_teleport",
+            "bucket": "LILY_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "percent": 100
+              }
+            },
+            "condition": "{tgt:#@FOT} * ({_LOAD} == -1)",
+            "operation": "MOVE_UNIT",
+            "duration": 0,
+            "priority": 50,
+            "into": "@TRN"
+          },
+          {
+            "id": "LILY_scop_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 150,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LILY_scop_launch",
+            "bucket": "LILY_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT} * ({_LOAD} != -1)",
+            "operation": "add_tag",
+            "duration": 1,
+            "priority": 50,
+            "tag": "LAUNCH"
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "CG",
+    "ELITE_BASE": "ATNK",
+    "d2d": [
+      {
+        "id": "LILY_d2d_trn_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "LILY_d2d_eject",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "operation": "add_tag",
+        "tag": "EJCT_@SLR",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "LILY_medallion_rank",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "medallion",
+          "rank"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "global",
+          "select": {
+            "mode": "random",
+            "count": 1
+          }
+        },
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_RANK",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "LILY_coz_eject",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@TRN}",
+        "operation": "add_tag",
+        "tag": "EJCT",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "LILY_elite_load",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[@FOT]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "LILY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "LILY_cop_trn_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TRN}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LILY_cop_cargo_build",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD} * {tgt:#@TRN}",
+            "valueEffect": "_CARGO_BUILD[@FOT]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LILY_cop_mech_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "cost"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#MECH} * ({tgt:_LOAD} != -1)",
+            "valueEffect": "%COST",
+            "operation": "add",
+            "amount": -66,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "LILY_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "LILY_scop_teleport",
+            "bucket": "LILY_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_LOAD} == -1) * {tgt:#@FOT}",
+            "operation": "MOVE_UNIT",
+            "into": "@TRN",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "LILY_scop_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "LILY_scop_eject",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TRN}",
+            "operation": "add_tag",
+            "tag": "EJCT_@SLR",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "Cargo -> General term for units loaded into a transport",
+        "Teleport -> Has to be into an empty slot of a transport that can hold that unit"
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2228-2245",
+    "notes": [
+      "Launch (unload, then the unloaded unit may still act) is an invented unit tag LAUNCH; 'loaded' is LOAD != -1.",
+      "D2D: the LAUNCH tag is given to units loaded at Start of Turn and removed at End Turn.",
+      "COP mech-in-cargo building is an invented tag BUILD_MECH_IN_CARGO on owned ground transports; the -66% MECH cost is encoded on all owned MECH builds, so the engine must limit it to cargo builds.",
+      "SCOP teleport (user ruling): owned unloaded foot soldiers, taken in a random order (select random 100%), are each put into a random owned @TRN unit that can load them now (MOVE_UNIT 'into'), until no owned transport with room is left for them.",
+      "2026-11-23 user review: faction CG; Miss stays 'Accidents'; SCOP stays 8*. Eject is a button of its own beside Unload (Joey too): her transports may eject soldiers (EJCT_@SLR; the COZ: any cargo of veteran+ transports). Ace of Spades (medallion): +1 rank to 1 random transport at the start of her turn (she must hold the medallion then). COP: her ground transports build Infantry and Mechs inside themselves (CARGO_BUILD[@FOT], no Material), and a Mech built that way costs 66% less (the cost is read on a unit already inside). Royal Flash: her foot soldiers that aren't loaded go into her transports with room; +50% capture rate (paste). The old LAUNCH tags are gone. Elite Leader Rabbit Foot from ATNK: +2 foot-soldier load capacity. Synergy as the paste (same list as Liberty's).",
+      "2026-11-23 user review: synergy is only Von Bolt -10 and Sturm -20 (not Liberty's list)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Lily",
+        "bio": "A mysterious rabbit that appeared one day like magic. Known as the Ace of Spades.",
+        "hit": "Card Games",
+        "miss": "Accidents",
+        "d2d": "-> Launch allows units to unload and act (move, attack, capture, etc. immediately after) +1 movement (owned transport units) Unload is replaced by Launch (owned units in transports start of turn)",
+        "LILY_cop": "Rabbit Math",
+        "LILY_cop_desc": "+1 movement (owned transport units) Can build mechs within load slot for -66% deployment cost (owned ground transport units)",
+        "LILY_scop": "Royal Flash",
+        "LILY_scop_desc": "Teleport random units into transports (owned foot-soldier units) +150% capture rate (owned foot-soldier units) Unload is replaced by Launch (owned foot-soldier units in transports)",
+        "quotes": {
+          "power": [
+            "For my next trick, all your units will disappear!",
+            "Here comes the finale!",
+            "And now to pull a winner out of my hat!",
+            "Saw me in half?! We're not splitting hares!",
+            "Want to see the one where I escape from losing this battle?",
+            "Ten, Jack, Queen, King... And an Ace of Spades!"
+          ],
+          "victory": [
+            "Thank you, thank you! See you next show!"
+          ],
+          "defeat": [
+            "Oops... the trick didn't work.",
+            "Well, that's not how the act was supposed to end..."
+          ],
+          "swap": [
+            "And now, for my next act!",
+            "Pick a card, any card!"
+          ]
+        },
+        "medallion": "Ace of Spades",
+        "elite": "Rabbit Foot"
+      }
+    }
+  }
+}

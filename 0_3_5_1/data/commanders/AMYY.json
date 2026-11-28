@@ -1,0 +1,695 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "AMYY_d2d_hov_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@HVR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "AMYY_d2d_reef_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#CLEAR} * ({tgt:#@WTR} + {tgt:#@HVR} > 0)",
+        "valueEffect": "_COST[REEF]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "AMYY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "AMYY_cop_hov_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@HVR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 5,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_hov_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@HVR}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_hov_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@HVR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_hov_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@HVR}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_enemy_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 5,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "AMYY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "AMYY_scop_no_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "_CAN_COUNTER",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_scop_enemy_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "DRAK",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "WALT",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "ELITE_BASE": "MDTK",
+    "d2d": [
+      {
+        "id": "AMYY_d2d_hov_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FLT}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "AMYY_d2d_reef_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#CLEAR}",
+        "valueEffect": "_COST[REEF]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "AMYY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "AMYY_cop_hov_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FLT}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 5,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_hov_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FLT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_hov_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@FLT} + {tgt:#@VEH} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_hov_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND} * ({tgt:#@VEH} + {tgt:#@FLT} > 0)",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_cop_enemy_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 5,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "AMYY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "AMYY_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FLT}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FLT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@FLT} + {tgt:#@VEH} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND} * ({tgt:#@VEH} + {tgt:#@FLT} > 0)",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_scop_no_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "_CAN_COUNTER",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "AMYY_scop_enemy_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "coz": [
+      {
+        "id": "AMYY_coz_enemy_bad_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(1 - {tgt:#@SLR}) * ({def:_RANK} >= 3)",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "AMYY_medallion_hidden_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#CLEAR}",
+        "valueEffect": "_COST[HIDDEN]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "AMYY_elite_tag_hvr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@HVR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "AMYY_elite_tag_flt",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@FLT",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "AMYY_elite_untag_thr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "remove_tag",
+        "tag": "@THR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "AMYY_elite_untag_tnk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "remove_tag",
+        "tag": "@TNK",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [
+      0,
+      2
+    ],
+    "synergy": [
+      {
+        "co": "DRAK",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "WALT",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JARE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "faction": "JS",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "HAWK",
+        "value": -30
+      }
+    ],
+    "design": {
+      "notes": [
+        "{Synergy} -> Any CO’s under {Faction} give Synergy bonus"
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1008-1032",
+    "notes": [
+      "Reef cost 1 applied only to naval and hover units (ground units can't enter reefs; air already cost 1).",
+      "COP '+10%L' read as all of Amy's units; '-5% enemy L' applied to enemy non-infantry per the description.",
+      "SCOP '0.7x atk' encoded as %ATK add -30 (additive, not a multiplier).",
+      "SCOP text says hovercraft get a firepower boost but gives no number; only the D2D +20 applies (no extra boost encoded).",
+      "CWT intake 2026-11-17 (reports/intake/AMYY.md): hover lines now read @FLT; COP/SCOP defense on @FLT or @VEH; range on indirect @VEH or @FLT units. '-5% luck (enemy units)' kept as the game's +5 bad luck on enemy non-@SLR units (her COP description: enemy non-infantry become unreliable). Hawke -30 synergy kept.",
+      "Medallion 'Perfect Movement on Hidden Tiles': _COST[HIDDEN] set 1, a tile whose terrain hides the unit's group (Forest for ground, Reef for sea). Elite Leader Heavycraft: standing tags +@HVR +@FLT, -@THR -@TNK (moves as hover); 'BCRT movement' (user ruling 2026-11-17) is only the movement type: the Battlecraft's @HVR, which the tag swap gives; no movement point change."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Amy",
+        "title": "Hover Wrath",
+        "army": "Jade Sun",
+        "bio": "The Commander in Chief of Jade Sun. A former physicist who was thrust into war emerging as a hardened naval commander. Intelligent and loyal.",
+        "hit": "Quantum Theory",
+        "miss": "Hawke",
+        "d2d": "Particularly adept with Jade Sun' signature units, she can command hovercraft units at optimal level. Reefs pose no problem for Amy's units. (120/100 hov, 1M cost reefs in clear weather)",
+        "AMYY_cop": "EMP Surge",
+        "AMYY_cop_desc": "Enemy non-infantry units become unreliable. Hovercraft units are strengthened, and they gain one extra movement and extended one range. (125/125 +1M +1R hov, +10%L, -5% enemy L)",
+        "AMYY_scop": "Photon Discharge",
+        "AMYY_scop_desc": "Enemy non-infantry units are weakened and cannot counterattack. Hovercraft units receive a firepower boost. (Enemy non-infs cannot counter and 0.7x atk)",
+        "quotes": {
+          "power": [
+            "EMP? Why, it stands for Electromagnetic Pulse. You'll soon understand.",
+            "Quantum… you probably don’t even know what it means.",
+            "Do you know how much energy splitting of the atom produces? Let’s see.",
+            "Allow me demonstrate how flimsy hovercrafts are not.",
+            "For your sake, I hope your machines are magnetically shielded.",
+            "Without science we wouldn’t be doing what we are now."
+          ],
+          "victory": [
+            "That one was for you Lara.",
+            "Theoretically speaking, it appears you lost.",
+            "For lack of a better word, I feel fully ionised!"
+          ],
+          "defeat": [
+            "What? You've destroyed my high-tech army?",
+            "That's impossible! Nobody can destroy my hovercraft."
+          ],
+          "swap": [
+            "Ok, I’ll put some theory into practice.",
+            "Time to break some bonds."
+          ],
+          "tag": {
+            "DRAK": [
+              [
+                "DRAK: I need to take a nap after that.",
+                "AMYY: You can't be that tired!"
+              ],
+              [
+                "DRAK: The seas are my domain, we make a good team.",
+                "AMYY: We do, our abilities are complementary"
+              ],
+              [
+                "AMYY: I now feel more so in your debt.",
+                "DRAK: Oh you shouldn't, I was just happy to help out, both then and now."
+              ],
+              [
+                "AMYY: I bet you'd love to know the physics of how a boat floats.",
+                "DRAK: Maybe later... I'm tired."
+              ]
+            ],
+            "WALT": [
+              [
+                "WALT: We could gaze for eternity to the end of the Cosmos.",
+                "AMYY: Amazing isn't it? Seemingly into nothingness."
+              ],
+              [
+                "WALT: Our power and skill on the battlefield is simply delectable.",
+                "AMYY: Us as reagents are catalysed by affinity."
+              ],
+              [
+                "AMYY: I know a lot about how explosives work. Do you want me to teach you?",
+                "WALT: I've got twenty years of experience. I don't need tutoring!"
+              ],
+              [
+                "AMYY: The Cosmos cannot descend into atrophy, order must be maintained.",
+                "WALT: Under our enlightened leadership, the Cosmos will never fall!"
+              ]
+            ]
+          }
+        },
+        "elite": "Heavycraft",
+        "medallion": "Quantum Alignment",
+        "pair_DRAK": "Hydration Agents",
+        "pair_WALT": "Cosmology",
+        "pair_JARE": "Atomisation"
+      }
+    }
+  }
+}

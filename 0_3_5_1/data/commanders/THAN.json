@@ -1,0 +1,473 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [
+      {
+        "id": "THAN_d2d_def_v34",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({=VISION_OUT} >= 3) * ({=VISION_OUT} <= 4)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "THAN_d2d_def_v5",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{=VISION_OUT} >= 5",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "THAN_d2d_half_terrain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "0 - {tile:=DEF} * {_HP} / 20",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "THAN_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "THAN_cop_atk_v12",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{=VISION_OUT} <= 2",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "THAN_cop_atk_v34",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({=VISION_OUT} >= 3) * ({=VISION_OUT} <= 4)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "THAN_cop_atk_v5",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{=VISION_OUT} >= 5",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "THAN_cop_vision_guard",
+            "bucket": "THAN_cop",
+            "tags": [
+              "co",
+              "cop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "VISION_GUARD",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "THAN_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "THAN_scop_mapdmg_v34",
+            "bucket": "THAN_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({=VISION_OUT} >= 3) * ({=VISION_OUT} <= 4)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-30",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "THAN_scop_mapdmg_other",
+            "bucket": "THAN_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "1 - (({=VISION_OUT} >= 3) * ({=VISION_OUT} <= 4))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "GRAV",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JULI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "CASS",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "ELITE_BASE": "STLH",
+    "zone": [
+      0,
+      1
+    ],
+    "d2d": [
+      {
+        "id": "THAN_d2d_def_per_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_VISION_OUT} / 2 |_) * 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "THAN_d2d_half_terrain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%TERRAIN_STARS",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "THAN_medallion_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "vision"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "THAN_coz_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "THAN_elite_vision_hidden",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "vision"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_IS_HIDDEN}",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "THAN_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "THAN_cop_mist",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "fog"
+            ],
+            "valueOwner": "A",
+            "targetType": "player",
+            "valueEffect": "_FOG",
+            "operation": "set",
+            "amount": "{FOG} ^^ 2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "THAN_cop_atk_per_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "(({tgt:_VISION_OUT} / 2 |_) + 1) * 10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "THAN_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "THAN_scop_enemy_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "THAN_scop_vision_damage",
+            "bucket": "THAN_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "0 - ({tgt:_VISION_OUT} ^^ 0) * (1 * 10)",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "GRAV",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JULI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "CASS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SONJ",
+        "value": -10
+      },
+      {
+        "co": "AINN",
+        "value": -10
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1937-1966",
+    "notes": [
+      "Vision bands read on the unit's outer vision after modifiers; 'terrain effects halved' encoded as -%DEF of half the star term (stars x HP / 20) on his own units.",
+      "COP defense values (110 for 3-4V, 120 for 5+V) equal the D2D, so only attack is added; the 1-2V band adds +10 attack and no defense.",
+      "COP 'enemies cannot attack unless the unit is within vision range' has no field: encoded as a new unit tag VISION_GUARD on his units, which the Fire targeting rule must test (attack allowed only if the target is within the attacker's vision). The tag is never removed; it needs a lifetime of 1 day.",
+      "SCOP '3-4V = 3MD' read as the enemy unit's own vision; it could instead mean Thanatos's units' vision.",
+      "2026-11-25 user review (reports/intake/THAN.md): zone [0~1]. The vision bands are replaced by the paste's formulas: D2D +10% defense per every 2 vision range (10 * floor(vision / 2), THAN_d2d_def_per_vision; replaces THAN_d2d_def_v34 / _v5) and 0.5x terrain stars (the unit's stars halved after their other changes, rounded down: %TERRAIN_STARS -50, 'halves terrain stars'; THAN_d2d_half_terrain, was -%DEF of half the star term). Medallion Spy Network: +2 vision for ALL units, enemies too (intended). COZ: +2 vision for veteran+ units. Lightning Scythe: 'Heavy Mist of War (1 day)' is plain Mist of War on every player for the power's day (THAN_cop_mist; 'heavy mist of war' is an alias); +10% attack base and per every 2 vision range (10 + 10 * floor(vision / 2), THAN_cop_atk_per_vision; replaces the three bands). THAN_cop_vision_guard (VISION_GUARD, never built in the engine) removed. Counterintelligence: -1 vision on enemy units first (THAN_scop_enemy_vision, a stat for the power's day, active when the damage runs), then -1 HP damage per point of the enemy unit's vision, non-lethal (THAN_scop_vision_damage; replaces the 3 HP / 2 HP bands). Proximity Engine (elite from STLH): +3 vision while hidden ('when hidden' is an alias of 'while hidden'). Synergy Ain -10 (now without the 0 stars); Grave, Talyx, Julia, Cassidy and Sonja stay.",
+      "2026-11-25 (Tondra, Varlot, Velia round): \"while hidden\" now means any hiding (IS_HIDDEN: dived, a hidden Stealth, or hidden by an action such as CLOAK); this unit's line moved from {tgt:_HIDDEN} to {tgt:_IS_HIDDEN} (same in play unless an action hides it). \"while dived\" stays the unit's own dive / hide."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Thanatos",
+        "title": "Reconnaissance",
+        "army": "Beige Quantum Army",
+        "bio": "The cold and unforgiving commander of Beige Quantum intelligence. Does not tolerate failure within his ranks.",
+        "hit": "Obedience",
+        "miss": "Incompetence",
+        "d2d": "Units +10% defense for every 2 vision range. Terrain stars are halved.",
+        "THAN_cop": "Lightning Scythe",
+        "THAN_cop_desc": "Mist of War for a day. Units +10% firepower, plus 10% for every 2 vision range.",
+        "THAN_scop": "Counterintelligence",
+        "THAN_scop_desc": "Enemy units -1 vision, then take 1 HP damage per point of vision they have left.",
+        "quotes": {
+          "power": [
+            "You are operating blind. Prepare for annihilation.",
+            "Your weakness is laid bare before the world.",
+            "The futility of your operation is astounding.",
+            "I shall soon turn your defeat from a probability to a fact.",
+            "Intelligence is always the deciding factor of a battle.",
+            "Your lack of foresight has doomed you."
+          ],
+          "victory": [
+            "I have discovered the truth. Your skills are negligible.",
+            "Your cause was hopeless from the first day. Only Parallel Galaxy will remain.",
+            "Your intelligence was lacking, in more ways than one."
+          ],
+          "defeat": [
+            "It would appear my information was not thorough enough.",
+            "Hmm... I have failed. I will come to understand my failings and crush you next time."
+          ],
+          "swap": [
+            "My data collection is complete. I'll take over now.",
+            "I have mapped their every weakness."
+          ]
+        },
+        "pair_GRAV": "Memento Mori",
+        "pair_TALY": "Mindquake",
+        "pair_JULI": "Thought Police",
+        "pair_CASS": "Decisive Ambush",
+        "medallion": "Spy Network",
+        "elite": "Proximity Engine",
+        "elite_desc": "A Stealth with +3 vision while hidden."
+      }
+    }
+  }
+}

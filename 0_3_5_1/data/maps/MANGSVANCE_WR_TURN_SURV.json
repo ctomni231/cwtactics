@@ -1,0 +1,329 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "MANGSVANCE",
+   "WAR_ROOM"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 15,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 2, 2, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2],
+   [0, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 2],
+   [0, 0, 1, 1, 1, 0, 0, 2, 2, 2, 0, 1, 1, 0, 2],
+   [0, 1, 2, 2, 2, 0, 0, 0, 0, 2, 0, 1, 0, 0, 2],
+   [3, 1, 0, 0, 2, 2, 0, 0, 0, 2, 0, 0, 0, 0, 0],
+   [3, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 0],
+   [3, 0, 0, 1, 1, 0, 0, 2, 2, 2, 0, 1, 0, 0, 0],
+   [0, 2, 2, 0, 0, 2, 0, 3, 3, 2, 2, 1, 0, 0, 0],
+   [2, 2, 0, 0, 1, 0, 2, 3, 0, 2, 0, 1, 0, 0, 0],
+   [0, 0, 1, 1, 1, 0, 2, 3, 0, 0, 1, 1, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 7,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 12,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 1,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 6,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 6,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "HQTR",
+    "x": 8,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 11,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 6,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 4,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 13,
+    "y": 8,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "RECN",
+    "x": 5,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "RECN",
+    "x": 5,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "RECN",
+    "x": 5,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "TANK",
+    "x": 6,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 6,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "TANK",
+    "x": 6,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "TANK",
+    "x": 8,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "TANK",
+    "x": 8,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "TANK",
+    "x": 8,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "RECN",
+    "x": 9,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "RECN",
+    "x": 9,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "RECN",
+    "x": 9,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "INFT",
+    "x": 1,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "INFT",
+    "x": 2,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "INFT",
+    "x": 2,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "INFT",
+    "x": 3,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "INFT",
+    "x": 3,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "INFT",
+    "x": 4,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "INFT",
+    "x": 8,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "INFT",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "INFT",
+    "x": 10,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "INFT",
+    "x": 11,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "INFT",
+    "x": 11,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "INFT",
+    "x": 11,
+    "y": 8,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "MANGSVANCE",
+   "number": 26,
+   "days": {
+    "gold": 44,
+    "silver": 46,
+    "bronze": 48,
+    "source": "GOLD_ONLY"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": [
+      "TOND"
+     ]
+    }
+   ],
+   "parked": true
+  }
+ },
+ "meta": {
+  "auth": [
+   "Mangs"
+  ],
+  "notes": [
+   "Converted from the Mangsvance Wars (AW2 hack) War Room map \"Turn Surv.\" (#26).",
+   "P1: (you pick) (Orange Star)",
+   "P2: Tondra (Blue Moon)",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Turn Surv.",
+    "description": "Mangsvance Wars War Room. Opponents: Tondra (Blue Moon). S-rank: 44 days. Turn Survival: Clear all maps within 64 total turns! For the best score...clear all maps in a total of 45 days.",
+    "rule": "Turn Survival: Clear all maps within 64 total turns! For the best score...clear all maps in a total of 45 days."
+   }
+  }
+ }
+}

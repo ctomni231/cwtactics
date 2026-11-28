@@ -1,0 +1,81 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["NTNK", "@GRD", "@DIR", "@THR", "@VEH", "@TNK"],
+    "HP": 100,
+    "STAR_VALUE": 90,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 22000,
+      "at": "@GRD"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 6
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 105],
+        "MECH": [-1, 95],
+        "BIKE": [-1, 95],
+        "AAIR": [105, 12],
+        "TANK": [85, 12],
+        "ARTY": [105, 55],
+        "BCTR": [-1, 28],
+        "MDTK": [75, 8],
+        "NTNK": [55, 1],
+        "WTNK": [45, 1],
+        "RCKT": [105, 65],
+        "RECN": [105, 50],
+        "FTNK": [105, 45],
+        "ATNK": [45, 1],
+        "MISS": [105, 65],
+        "PRNR": [85, 12],
+        "GNBT": [65],
+        "SUBM": [10],
+        "CRUS": [55],
+        "ACAR": [10],
+        "DSYR": [10],
+        "BSHP": [10],
+        "APCR": [105, 60],
+        "TCTR": [-1, 45],
+        "BKBT": [65],
+        "LNDR": [35],
+        "OOZM": [30, 20],
+        "SRNR": [85, 12]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Neotank"
+      }
+    }
+  }
+}

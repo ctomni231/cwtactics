@@ -1,0 +1,153 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "MANGSVANCE",
+   "WAR_ROOM"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 15,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 1, 1, 1, 2, 1, 1, 0, 0, 3, 2, 2, 2, 2, 2],
+   [0, 1, 0, 3, 3, 3, 3, 3, 3, 3, 2, 1, 2, 2, 2],
+   [3, 4, 3, 3, 2, 3, 1, 2, 1, 2, 2, 0, 0, 0, 2],
+   [1, 2, 1, 1, 1, 3, 3, 2, 2, 2, 2, 1, 2, 1, 2],
+   [1, 1, 1, 2, 5, 1, 4, 2, 2, 2, 2, 2, 2, 2, 2],
+   [1, 1, 1, 1, 5, 1, 3, 3, 1, 1, 3, 3, 4, 3, 3],
+   [2, 1, 5, 5, 5, 2, 1, 3, 3, 3, 3, 1, 1, 1, 1],
+   [1, 1, 1, 1, 1, 1, 3, 3, 1, 2, 1, 0, 1, 1, 2],
+   [1, 1, 1, 2, 1, 1, 3, 1, 0, 2, 1, 2, 2, 0, 1],
+   [2, 1, 2, 2, 1, 1, 3, 1, 2, 1, 1, 1, 2, 1, 1]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 5,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "BASE",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 4,
+    "y": 8,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MDTK",
+    "x": 11,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "MDTK",
+    "x": 11,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "MDTK",
+    "x": 13,
+    "y": 3,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "MANGSVANCE",
+   "number": 25,
+   "days": {
+    "gold": 44,
+    "silver": 46,
+    "bronze": 48,
+    "source": "GOLD_ONLY"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": []
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": [
+      "ITLO"
+     ]
+    }
+   ],
+   "parked": true
+  }
+ },
+ "meta": {
+  "auth": [
+   "Mangs"
+  ],
+  "notes": [
+   "Converted from the Mangsvance Wars (AW2 hack) War Room map \"Money Surv.\" (#25).",
+   "P1: (you pick) (Orange Star)",
+   "P2: Itlog (Blue Moon)",
+   "Original colours: Orange Star, Blue Moon"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Money Surv.",
+    "description": "Mangsvance Wars War Room. Opponents: Itlog (Blue Moon). S-rank: 44 days. Money Survival: Clear all maps with a limited amount of funds! For 100 Speed...clear all maps in a total of 45 days. Power and Technique award 1 point for every 1000 funds remaining.",
+    "rule": "Money Survival: Clear all maps with a limited amount of funds! For 100 Speed...clear all maps in a total of 45 days. Power and Technique award 1 point for every 1000 funds remaining."
+   }
+  }
+ }
+}

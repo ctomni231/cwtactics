@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "com_tower_def",
+    "bucket": "stat",
+    "tags": ["property", "defense"],
+    "valueOwner": "O",
+    "targetType": "unit",
+    "valueEffect": "%DEF",
+    "operation": "add",
+    "amount": 5,
+    "duration": -1,
+    "priority": 50
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["EJCT"],
+    "scope": "unit",
+    "order": 42,
+    "enabled": "(1 - {src:_ACTED}) * ({src:_CARGO} > 0)",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "O"
+    },
+    "buckets": [],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Eject"
+      }
+    }
+  }
+}

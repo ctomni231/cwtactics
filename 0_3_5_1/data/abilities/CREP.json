@@ -1,0 +1,32 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": [],
+    "tags": ["CREP"],
+    "actions": [
+      {
+        "id": "CREP_start_of_turn",
+        "bucket": "startOfTurn",
+        "tags": ["repair", "resupply"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE}) * ({tgt:_CARGO} > 0)",
+        "operation": "ENGINE",
+        "run": "cargo_repair",
+        "duration": -1
+      }
+    ]
+  },
+  "meta": {
+    "notes": [
+      "Cargo care for the Carrier (docs/28-weapons-abilities.md#cargo-care): at its owner's Start of Turn, each loaded unit gets +2 displayed HP (paid like property repair) and full fuel and ammo."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cargo Repair"
+      }
+    }
+  }
+}

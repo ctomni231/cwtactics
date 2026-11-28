@@ -1,0 +1,84 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["WTNK", "@GRD", "@DIR", "@THR", "@VEH", "@TNK"],
+    "HP": 100,
+    "STAR_VALUE": 110,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 28000,
+      "at": "@GRD"
+    },
+    "MOVE": 4,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 3
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 125],
+        "MECH": [-1, 115],
+        "BIKE": [-1, 115],
+        "AAIR": [115, 15],
+        "TANK": [105, 15],
+        "ARTY": [115, 60],
+        "BCTR": [-1, 30],
+        "MDTK": [90, 8],
+        "NTNK": [75, 1],
+        "WTNK": [55, 1],
+        "RCKT": [125, 70],
+        "RECN": [125, 55],
+        "FTNK": [115, 50],
+        "ATNK": [50, 1],
+        "MISS": [125, 70],
+        "PRNR": [105, 15],
+        "GNBT": [70],
+        "SUBM": [15],
+        "CRUS": [60],
+        "ACAR": [15],
+        "DSYR": [15],
+        "BSHP": [15],
+        "APCR": [125, 65],
+        "TCTR": [-1, 50],
+        "BKBT": [70],
+        "LNDR": [40],
+        "OOZM": [35, 20],
+        "SRNR": [105, 15],
+        "ACRT": [125, 70],
+        "BCRT": [125, 70],
+        "MTNK": [65, 1]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "War Tank"
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["LOAD"],
+    "scope": "unit",
+    "order": 40,
+    "enabled": "(1 - {src:_ACTED}) * ({count:O:#TRAN:near(src,0)} > 0)",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "O",
+      "area": "near(src,0)"
+    },
+    "buckets": ["load"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Load"
+      }
+    }
+  }
+}

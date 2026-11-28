@@ -1,0 +1,13 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["HQ_ANY"],
+    "applies": "{count:A:#HQTR} > 0",
+    "condition": "{plr:_HQ_LOST}",
+    "check": ["propertyCaptured"],
+    "outcome": {
+      "units": "destroyed",
+      "properties": "toWinner"
+    }
+  }
+}

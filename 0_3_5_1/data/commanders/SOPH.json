@@ -1,0 +1,411 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [
+      {
+        "id": "SOPH_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{IS_COUNTER}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SOPH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SOPH_cop_invincible",
+            "bucket": "applyDamage",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "condition": "{IS_COUNTER}",
+            "valueEffect": "_DMG",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SOPH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SOPH_scop_strikes",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_STRIKES",
+            "operation": "set",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SOPH_scop_direct",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SOPH_scop_indirect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -25,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MAXX",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "KANB",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "BSHP",
+    "d2d": [
+      {
+        "id": "SOPH_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SOPH_medallion_slr_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SOPH_medallion_slr_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SOPH_coz_slr_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SOPH_coz_slr_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SOPH_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SOPH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SOPH_cop_no_counter",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_CAN_COUNTER",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SOPH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SOPH_scop_strikes",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_DOUBLE_STRIKE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SOPH_scop_direct",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SOPH_scop_indirect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -25,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MAXX",
+        "STARS": 0,
+        "value": 10
+      },
+      {
+        "co": "KANB",
+        "STARS": 0,
+        "value": 10
+      },
+      {
+        "co": "SAMI",
+        "value": 5
+      },
+      {
+        "co": "ARTE",
+        "value": 5
+      },
+      {
+        "co": "COLI",
+        "value": -10
+      },
+      {
+        "co": "ADDE",
+        "value": -20
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 185-210",
+    "notes": [
+      "'Enemy counterattacks' use IS_COUNTER: the D2D defense and the COP immunity apply to the counter hit Sophie's attacking unit receives (IS_COUNTER 1).",
+      "SCOP double strike uses a new unit variable STRIKES (strikes per attack order); the spec mentions 'a fire counter' without naming it.",
+      "SCOP: does the second strike also draw a counterattack? Not stated.",
+      "2026-11-25 user review (reports/intake/SOPH.md): Medallion War Torn: soldiers +1 movement and +25% capture rate. D2D: +20% defense during her own turn ('during owner's turn', replaces the IS_COUNTER condition: in effect the same, the defense on counterattacks against her attacks; key kept). COZ: veteran+ soldiers +25% attack and +25% capture rate. COP Sudden Strike: 'Counterattack disabled (enemy units)' replaces SOPH_cop_invincible (renamed SOPH_cop_no_counter): the old line set the counterattack's damage to 0 on her units (enemies still countered, for 0, and on-counter effects still ran); now enemy units don't counterattack at all. SCOP: 'Double-strike (owned units)' (DOUBLE_STRIKE) replaces _STRIKES 2, which the engine never read (the SCOP's double strike did nothing before); -15%/-25% kept. Dreadnaught (elite from BSHP): +3 range if it waited last turn. Synergy Von Bolt -10, Sturm -20 added; the rest kept."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sophie",
+        "title": "Perfection Personified",
+        "army": "Orange Star Army",
+        "bio": "A skilled veteran that demands precision from her soldiers. She is small but feisty.",
+        "hit": "Mail Call",
+        "miss": "Mess Hall",
+        "d2d": "Units +20% defense during her turn.",
+        "SOPH_cop": "Sudden Strike",
+        "SOPH_cop_desc": "Enemy units can't counterattack.",
+        "SOPH_scop": "Total War",
+        "SOPH_scop_desc": "Units strike twice when they attack. Direct units -15% and indirect units -25% firepower.",
+        "quotes": {
+          "power": [
+            "Get your butts in gear troops! The bad guys are not going to wait all day for us!",
+            "Give’em lead men!",
+            "It’s time to prove that we are made of the right stuff!",
+            "War ain't no picnic soldier! You have to put in 110% if you want to survive!",
+            "All right, move out and try not to get yourselves killed!",
+            "I expect nothing but the best!"
+          ],
+          "victory": [
+            "Hoorah! The day is done and the battle is won!",
+            "That showed them!",
+            "We are the finest fighting force in the world!"
+          ],
+          "defeat": [
+            "I thought my troops would be tougher.",
+            "My soldiers lost. I can't be proud of them."
+          ],
+          "swap": [
+            "I won't let you down!",
+            "I am assuming command"
+          ]
+        },
+        "pair_MAXX": "Show of Strength",
+        "pair_KANB": "Call of Duty",
+        "medallion": "War Torn",
+        "elite": "Dreadnaught",
+        "elite_desc": "A Battleship with +3 range if it waited last turn."
+      }
+    }
+  }
+}

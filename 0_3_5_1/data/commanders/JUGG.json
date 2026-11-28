@@ -1,0 +1,443 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "TANK",
+    "elite": [
+      {
+        "id": "JUGG_elite_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JUGG_elite_heal",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JUGG_medallion_flip",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{plr:_POWER_ON}",
+        "valueEffect": "_LUCK_FLIP",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JUGG_medallion_hide_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_HIDE_HP",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JUGG_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "{tgt:+NEG_LUCK}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "JUGG_d2d_posluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JUGG_d2d_negluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JUGG_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JUGG_cop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JUGG_cop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JUGG_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "JUGG_scop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 65,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JUGG_scop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOAL",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "KIND",
+        "STARS": 1,
+        "value": 10
+      }
+    ]
+  },
+  "CW": {
+    "type": "commander",
+    "faction": "AV",
+    "d2d": [
+      {
+        "id": "JUGG_d2d_posluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": "30",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JUGG_d2d_negluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "15",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JUGG_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JUGG_cop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": "25",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JUGG_cop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JUGG_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "JUGG_scop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": "65",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JUGG_scop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOAL",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "KIND",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1624-1651",
+    "notes": [
+      "CWT Elite Leader Unit: First strike is written as COUNTER_FIRST 1 (like Sonja's powers); the engine doesn't act on COUNTER_FIRST yet.",
+      "Luck values read as totals including the D2D.",
+      "CWT block: from docs/sources/medallion-edition.md.",
+      "CWT: '+N% maximum luck' = +N max positive luck; '-N% minimum luck' = +N max negative luck (as in the CW block).",
+      "CWT: Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-22 user review: faction BH, SCOP 7*. Encryption Singularity (medallion): during his powers the bad-luck roll is added to damage instead of taken away (LUCK_FLIP); his units' HP is hidden. COZ: veteran+ units add their maximum bad luck to their defense. Auto Tank heals 1 HP at the start of his turn ('start of day'). Synergy: Koal 2* (paste); Kindle stays +10 (higher than the paste's +5)."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Jugger",
+        "title": "I, Robot",
+        "army": "Bolt Guard",
+        "bio": "A robot-like commander with the Black Hole army. No one knows his true identity!",
+        "hit": "Energy",
+        "miss": "Static electricity",
+        "d2d": "Units may suddenly deal more damage than expected, but units' firepower might drop instead. (+30%/-15%L)",
+        "JUGG_cop": "Overclock",
+        "JUGG_cop_desc": "Increases dispersion of firepower. There is a chance he might get a stronger blow, but firepower might unexpectedly drop instead. (+55%/-25%L)",
+        "JUGG_scop": "System Crash",
+        "JUGG_scop_desc": "Greatly increases dispersion of firepower. There is a chance he might get a super strong blow, but firepower might unexpectedly drop instead. (+95%/-35%L)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Auto Tank",
+        "elite_desc": "First-strike counterattacks; +1 HP at the start of your turn.",
+        "name": "Jugger",
+        "army": "Bolt Guard",
+        "bio": "A robot-like commander with the Black Hole army. No one knows his true identity!",
+        "hit": "Energy",
+        "miss": "Static Electricity",
+        "d2d": "+20% maximum luck, -15% minimum luck (owned units).",
+        "JUGG_cop": "Overclock",
+        "JUGG_cop_desc": "+25% maximum luck, -10% minimum luck (owned units).",
+        "JUGG_scop": "System Crash",
+        "JUGG_scop_desc": "+65% maximum luck, -30% minimum luck (owned units).",
+        "quotes": {
+          "power": [
+            "Enemy: Prepare for mega hurtz.",
+            "Memory: upgraded. Shell: shined. Ready to uh...roll.",
+            "Enemy system purge initiated...",
+            "Blue screen of death!",
+            "Crushware loaded...",
+            "Approaching system meltdown."
+          ],
+          "victory": [
+            "Victory; downloading party hat.",
+            "Victory dance initiated.",
+            "Jugger; superior. Enemy; lame."
+          ],
+          "defeat": [
+            "Critical Error: Does not compute.",
+            "Victory impossible! Units overwhelmed. Jugger must... Control-Alt-Delete."
+          ],
+          "swap": [
+            "All systems, go.",
+            "Jugger rebooted. Ready to smash."
+          ],
+          "tag": {
+            "KOAL": [
+              [
+                "JUGG: Preparing for battles... Processing... Processing...",
+                "KOAL: Very well. The next one can be yours, too."
+              ],
+              [
+                "JUGG: Shutting down... Zzzz... Zzzz... Mommy...?",
+                "KOAL: Are you OK, Jugger?"
+              ]
+            ],
+            "KIND": [
+              [
+                "JUGG: Ready for... battle. Must go...all out.",
+                "KIND: Jugger, darling, relax. You're far too serious."
+              ],
+              [
+                "JUGG: Jugger...wins. Kindle...wins. Initiating flexing.",
+                "KIND: Aha ha ha! It was all thanks to me!"
+              ]
+            ]
+          }
+        },
+        "pair_KOAL": "Power Surge",
+        "pair_KIND": "Fireworks",
+        "medallion": "Encryption Singularity"
+      }
+    }
+  }
+}

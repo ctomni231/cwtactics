@@ -1,0 +1,333 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "MIRV_d2d_full_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def:_HP} > 90",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MIRV_cop",
+        "kind": "cop",
+        "STARS": 1,
+        "actions": [
+          {
+            "id": "MIRV_cop_strike",
+            "bucket": "MIRV_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -90,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MIRV_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "MIRV_scop_full_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:_HP} > 90",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MIRV_scop_damage",
+            "bucket": "MIRV_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{_HP} <= 90",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "SC",
+    "ELITE_BASE": "WTNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "MIRV_d2d_full_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({def:_HP} / 10 |^) > 9)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MIRV_medallion_enemy_heal_paid",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "medallion",
+          "heal"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_HEAL_PAID",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MIRV_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (({def:_HP} / 10 |^) > 9)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MIRV_elite_fire_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_FIRE_HP",
+        "operation": "set",
+        "amount": "{+HP}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MIRV_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MIRV_cop",
+        "kind": "cop",
+        "STARS": 1,
+        "actions": [
+          {
+            "id": "MIRV_cop_strike",
+            "bucket": "MIRV_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -90,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MIRV_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "MIRV_scop_full_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(({def:_HP} / 10 |^) > 9)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MIRV_scop_damage",
+            "bucket": "MIRV_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_HP} / 10 |^) < 10)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2147-2160",
+    "notes": [
+      "The powers have no COP/SCOP labels; Utopia Strike (1*) is read as the COP and Dead Perfect (5*) as the SCOP.",
+      "'10HP units' read as displayed 10 HP (true HP above 90), and as the enemy unit being hit.",
+      "COP strike picks one random enemy unit anywhere (fog ignored), non-lethal 9 HP.",
+      "2026-11-23 user review: faction Silver Climate (was GD). 'vs. enemy units > 9 HP' reads the enemy's HP ({def:_HP}), whether her unit attacks or counters (reader fix). Ameliorate (medallion): enemy units heal 1 HP at the start of her turn, paid by their owner, so they are at full HP when she attacks. Dead Perfect: -2 HP to enemy units under 10 HP (the paste's wording). Pinnacle from WTNK (the paste wrote WRTK): full firepower at any HP, +1 movement. Synergy: Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mirvana",
+        "hit": "Perfection",
+        "miss": "Errors",
+        "d2d": "120/100 vs. 10HP units",
+        "MIRV_cop": "Utopia Strike",
+        "MIRV_cop_desc": "Randomly strike a single enemy unit for 9HP damage",
+        "MIRV_scop": "Dead Perfect",
+        "MIRV_scop_desc": "+40% firepower vs. 10HP enemy units 2HP damage (enemy units less than 10HP)",
+        "quotes": {
+          "power": [
+            "Perfection demands precision.",
+            "Errors will be corrected.",
+            "One flawless strike. That is all it takes.",
+            "Imperfect units have no place on my battlefield.",
+            "Only perfection survives.",
+            "You are a flaw. I will remove you."
+          ],
+          "victory": [
+            "Flawless.",
+            "As expected. No errors.",
+            "Perfection achieved."
+          ],
+          "defeat": [
+            "An error...? Impossible.",
+            "Recalculate. This cannot be."
+          ],
+          "swap": [
+            "Allow me to correct this.",
+            "Your strategy has errors. Step aside."
+          ]
+        },
+        "bio": "A woman who despises perfection. She is a skilled tactican, but went completely insane looking for utopia where all people can get along. Now, her only goal is defeating the enemy as quickly as possible.",
+        "medallion": "Ameliorate",
+        "elite": "Pinnacle"
+      }
+    }
+  }
+}

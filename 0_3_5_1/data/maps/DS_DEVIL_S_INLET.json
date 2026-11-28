@@ -1,0 +1,293 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "BRDG"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 2, 2, 2],
+   [0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2],
+   [0, 0, 0, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 1, 2],
+   [2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 3, 2],
+   [2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 3, 2],
+   [2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 3, 2],
+   [2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2],
+   [2, 0, 0, 0, 0, 0, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2],
+   [2, 3, 2, 2, 2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2],
+   [2, 3, 2, 2, 2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2],
+   [0, 0, 2, 2, 0, 0, 0, 2, 2, 0, 0, 0, 2, 0, 0, 0],
+   [0, 0, 2, 2, 0, 0, 0, 2, 2, 0, 0, 0, 2, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 0,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 2,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 1,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 0,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 2,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 5,
+    "type": "CMTR",
+    "x": 6,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CMTR",
+    "x": 8,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CMTR",
+    "x": 2,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CMTR",
+    "x": 4,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 13,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 15,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "HQTR",
+    "x": 0,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "BASE",
+    "x": 1,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "CMTR",
+    "x": 4,
+    "y": 11,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "APRT",
+    "x": 5,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "BASE",
+    "x": 10,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "HQTR",
+    "x": 14,
+    "y": 11,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "TANK",
+    "x": 14,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "TANK",
+    "x": 14,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "TANK",
+    "x": 14,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "ARTY",
+    "x": 14,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "ARTY",
+    "x": 14,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "ARTY",
+    "x": 14,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "ARTY",
+    "x": 14,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "TANK",
+    "x": 9,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 8,
+    "type": "TANK",
+    "x": 7,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 9,
+    "type": "TANK",
+    "x": 5,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 10,
+    "type": "TANK",
+    "x": 3,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 11,
+    "type": "AAIR",
+    "x": 10,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 12,
+    "type": "AAIR",
+    "x": 8,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 13,
+    "type": "AAIR",
+    "x": 6,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 14,
+    "type": "AAIR",
+    "x": 4,
+    "y": 0,
+    "owner": 2
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Devil's Inlet\" (Dual Strike map (mode 9) #23).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Kanbei (Blue Moon)",
+   "P3: Sami (Green Earth)",
+   "7 × Missile Silo -> PLIN (not in CWT yet)",
+   "Original colours: Orange Star, Blue Moon, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Devil's Inlet",
+    "description": "Dual Strike map (mode 9). Opponents: Kanbei (Blue Moon), Sami (Green Earth). S-rank: 15 days."
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["UNITS_ALL"],
+    "applies": "1",
+    "condition": "{plr:_HAD_UNITS} * ({plr:_UNITS_OWNED} = 0)",
+    "check": ["unitDestroyed", "endTurn"],
+    "outcome": {
+      "properties": "neutral"
+    }
+  }
+}

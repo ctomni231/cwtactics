@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["MINE"],
+    "scope": "unit",
+    "order": 48,
+    "enabled": "1 - {src:_ACTED}",
+    "target": {
+      "kind": "tile",
+      "area": "near(src,1)"
+    },
+    "buckets": ["mine"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mine",
+        "description": "Lays a hidden mine on an empty tile next to this unit. An enemy unit that runs over it takes 3 HP of damage and carries on; air units pass safely. Enemy Recons and Gunboats moving next to it destroy it."
+      }
+    }
+  }
+}

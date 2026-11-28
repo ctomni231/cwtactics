@@ -1,0 +1,222 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 1, 1, 2, 1, 1, 1, 2, 1, 1, 0, 0, 0, 0],
+   [0, 0, 1, 3, 3, 2, 3, 3, 3, 2, 3, 3, 1, 0, 0, 0],
+   [0, 1, 3, 3, 2, 4, 2, 2, 4, 2, 4, 3, 3, 1, 0, 0],
+   [0, 2, 2, 2, 4, 2, 5, 5, 5, 2, 2, 2, 2, 2, 0, 0],
+   [0, 1, 3, 2, 2, 2, 5, 5, 5, 2, 2, 2, 3, 1, 0, 0],
+   [0, 1, 3, 2, 2, 2, 5, 5, 5, 2, 2, 2, 3, 1, 0, 0],
+   [0, 2, 2, 4, 2, 2, 5, 5, 5, 2, 2, 4, 2, 2, 0, 0],
+   [0, 1, 3, 3, 4, 2, 2, 4, 2, 2, 4, 3, 3, 1, 0, 0],
+   [0, 0, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 11,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 3,
+    "y": 6,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MECH",
+    "x": 4,
+    "y": 4,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 4,
+    "y": 6,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 2,
+    "type": "MECH",
+    "x": 6,
+    "y": 8,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 3,
+    "type": "MECH",
+    "x": 8,
+    "y": 8,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 4,
+    "type": "MECH",
+    "x": 10,
+    "y": 6,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 5,
+    "type": "MECH",
+    "x": 10,
+    "y": 4,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 6,
+    "type": "MECH",
+    "x": 5,
+    "y": 7,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 7,
+    "type": "MECH",
+    "x": 9,
+    "y": 7,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 8,
+    "type": "MECH",
+    "x": 5,
+    "y": 3,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 9,
+    "type": "MECH",
+    "x": 9,
+    "y": 3,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 10,
+    "type": "MECH",
+    "x": 6,
+    "y": 4,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 11,
+    "type": "MECH",
+    "x": 8,
+    "y": 4,
+    "owner": 0,
+    "HP": 40
+   },
+   {
+    "id": 12,
+    "type": "MECH",
+    "x": 7,
+    "y": 8,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 13,
+    "type": "MECH",
+    "x": 4,
+    "y": 5,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 14,
+    "type": "MECH",
+    "x": 10,
+    "y": 5,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 15,
+    "type": "MECH",
+    "x": 7,
+    "y": 5,
+    "owner": 0,
+    "HP": 30
+   },
+   {
+    "id": 16,
+    "type": "NTNK",
+    "x": 7,
+    "y": 6,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Bundle City\" (Dual Strike map (mode 9) #1).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Lash (Black Hole)",
+   "Original colours: Orange Star, Black Hole"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Bundle City",
+    "description": "Dual Strike map (mode 9). Opponents: Lash (Black Hole). S-rank: 2 days."
+   }
+  }
+ }
+}

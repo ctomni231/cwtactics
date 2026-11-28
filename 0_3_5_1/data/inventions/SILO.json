@@ -1,0 +1,62 @@
+{
+  "CWT": {
+    "type": "invention",
+    "tags": ["SILO"],
+    "DEF": 1,
+    "STEP": 1,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COST": {
+      "@INF": 1,
+      "@MEC": 1,
+      "@THR": 1,
+      "@TIR": 2,
+      "@BIK": 1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": 1,
+      "@OOZ": 1
+    },
+    "launched": "PLTF",
+    "actions": [
+      {
+        "id": "SILO_missile",
+        "bucket": "launch",
+        "tags": ["damage", "nonlethal"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "chosen",
+          "expansion": "mask",
+          "mask": [[1, 1], [1, 1]],
+          "maskCenter": [0, 0],
+          "level": "perfect"
+        },
+        "condition": "{tgt:_LOAD} == -1",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "notes": [
+      "Launch (docs/20-inventions.md#missile-silo): an infantry or mech unit on the Silo aims anywhere; the missile hits every unit in the 2x2 block from the aimed tile (right and down), own units too, for 3 HP (30), non-lethal. Then the Silo becomes PLTF.",
+      "DEF, STEP, VISION and COST copy Plain; inventions don't replace the terrain's values in the engine yet."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Missile Silo",
+        "description": "An infantry or mech unit here can launch its missile once: 3 HP of non-lethal damage to every unit in a 2x2 block anywhere on the map."
+      }
+    }
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BQ",
+    "d2d": [
+      {
+        "id": "XAVI_d2d_terrain_dmg",
+        "bucket": "applyDamage",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_DMG",
+        "operation": "add",
+        "amount": "0 - {tile:=DEF} * 2.5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "XAVI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "XAVI_cop_minluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "-POS_LUCK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "XAVI_cop_maxluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "XAVI_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "XAVI_scop_afterimage",
+            "bucket": "unitMoved",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "src",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "condition": "1 - {tgt:#XAVI_IMAGE}",
+            "valueEffect": "_HP",
+            "operation": "SPAWN",
+            "amount": "{_HP}",
+            "duration": 1,
+            "spawn": {
+              "copyOf": "tgt",
+              "at": "moveStart",
+              "lifetime": 1,
+              "tags": [
+                "XAVI_IMAGE"
+              ],
+              "vars": {
+                "_ACTED": 0,
+                "_MOVED": 0
+              }
+            },
+            "priority": 50
+          },
+          {
+            "id": "XAVI_scop_image_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#XAVI_IMAGE}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "XAVI_scop_image_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#XAVI_IMAGE}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "MINA",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "CASS",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "LEVE",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "ELITE_BASE": "WTNK",
+    "d2d": [
+      {
+        "id": "XAVI_d2d_star_dmg",
+        "bucket": "preCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "target": {
+          "center": "def",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "condition": "({plr:_ID} = {ACTIVE}) * {vs:owner}",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": "0 - ({tgt:_TERRAIN_STARS} / 2 |_) * (0.5 * 10)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "XAVI_medallion_bad_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "({plr:_ID} = {ACTIVE}) * {vs:owner}",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "{tgt:_TERRAIN_STARS} * 2.5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "XAVI_coz_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": "{def:_TERRAIN_STARS} * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "XAVI_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "XAVI_elite_cloak",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "XAVI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "XAVI_cop_dmg",
+            "bucket": "preCombat",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({plr:_ID} = {ACTIVE}) * {vs:owner}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "XAVI_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "XAVI_scop_afterimage",
+            "bucket": "unitMoved",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "tgt",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "(1 - ({tgt:_TRAPPED} > 0)) * (1 - {tgt:#AFTERIMAGE})",
+            "operation": "SPAWN",
+            "duration": 1,
+            "priority": 50,
+            "spawn": {
+              "copyOf": "tgt",
+              "at": "moveStart",
+              "lifetime": 1,
+              "tags": [
+                "AFTERIMAGE",
+                "NO_JOIN"
+              ],
+              "vars": {
+                "_ACTED": 0,
+                "_MOVED": 0,
+                "_AMMO[1]": 1
+              }
+            }
+          },
+          {
+            "id": "XAVI_scop_afterimage_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#AFTERIMAGE}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "XAVI_scop_afterimage_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#AFTERIMAGE}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "MINA",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "CASS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "GRAV",
+        "value": -15
+      },
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "LEVE",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "DRED",
+        "value": 5
+      }
+    ],
+    "design": {
+      "notes": [
+        {
+          "text": "{ -20 / -30 }% spawned active afterimage in initial spot for 1 day (owned non-trapped non-afterimage units after move action)",
+          "sub": [
+            "HP copied from source unit",
+            "1 ammo primary weapon",
+            "Can’t join",
+            "Visually: Have a light blue outline and are 50% opaque"
+          ]
+        }
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1907-1936",
+    "notes": [
+      "D2D: -2.5 DMG per terrain star of the tile under the hit unit, in applyDamage; this assumes tgt is Xavier's defending unit (valueOwner O).",
+      "'+20% guaranteed luck' read as +20 to both min and max positive luck.",
+      "SCOP after-images: SPAWN in unitMoved of a copy (type, HP, fuel, ammo) at the tile the unit left (spawn.copyOf tgt, at moveStart), tagged XAVI_IMAGE; nothing is made when the unit didn't leave its tile. '80/70' read as the copy fighting at 80% attack / 70% defense (-20 / -30 on XAVI_IMAGE units while the power lasts; the default power boost adds on top, as for every CW power). 'Able to take orders': copies can move and act the turn they appear; copies leave no copies of their own. Lifetime 1 (removed at his next Start of Turn).",
+      "2026-11-25 user review (reports/intake/XAVI.md): the whole paste applied; the old notes on the -2.5 DMG per star D2D, the \"+20% guaranteed luck\" COP and the 80/70 copies no longer hold. D2D: \"-0.5 HP damage per 2 terrain stars (enemy pre-combat units)\" = when one of his units attacks on his turn, the defender takes 0.5 HP non-lethal damage per full 2 terrain stars of its tile before the hit (preCombat, target def, \"{vs:owner}\" and \"during owned player turn\"; replaces XAVI_d2d_terrain_dmg). Medallion Virtual Dominance: \"+2.5 bad luck per terrain star (enemy pre-combat units)\" = enemy units fighting back against his attacks get +2.5 bad luck per star of their own tile (a stat while they counterattack on his turn). COZ: \"+5 luck per enemy terrain star (owned veteran+ units)\" = +5 luck per star of the defender's tile. Phasing Charge: 2 HP non-lethal damage before the hit to enemy units his units attack on his turn (replaces XAVI_cop_minluck / _maxluck). Reality Minus: after a move action each owned unit that was not trapped and is not itself an afterimage leaves an active afterimage (tags AFTERIMAGE and NO_JOIN; was XAVI_IMAGE) where it started: it can act at once, copies HP, has 1 primary ammo, fights at -20% attack / -30% defense and vanishes at his next Start of Turn; \"visually: light blue outline, 50% opaque\" is a design line. Illusionist (elite from WTNK): double-strike, hidden. Synergy Von Bolt -10, Sturm -20 added and Dreadnaught +5 (DRED, added the same day)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Xavier",
+        "title": "Reality Virtual",
+        "army": "Beige Quantum Army",
+        "bio": "Fulfills his duties without second thought or consideration of the after-effects of his actions. Wears a pair of fake claws.",
+        "hit": "Uncertainty",
+        "miss": "Definitives",
+        "d2d": "Enemy units his units attack take 0.5 HP damage before the hit for every 2 terrain stars of their tile.",
+        "XAVI_cop": "Phasing Charge",
+        "XAVI_cop_desc": "Enemy units his units attack take 2 HP damage before the hit.",
+        "XAVI_scop": "Reality Minus",
+        "XAVI_scop_desc": "Each unit that moves leaves an afterimage where it started: it can act at once, has the unit's HP and 1 primary ammo, fights at { -20 / -30 }%, can't join and vanishes at the start of his next turn.",
+        "quotes": {
+          "power": [
+            "You know, the laws of physics are made to be broken. Observe.",
+            "You might say I'm a rather.. twisted individual.",
+            "Reality is only trivial. Watch and learn.",
+            "Allow me to reprimand, for your atrocious command.",
+            "I'm sure you'll get quite a scare out of this!",
+            "Are you sure of the truth in what you see?"
+          ],
+          "victory": [
+            "... I must return to my work now.",
+            "See, this is reality. You never stood a chance.",
+            "You are intellectually inferior to me. Simple as that."
+          ],
+          "defeat": [
+            "No matter. My mind was simply elsewhere.",
+            "I'd feel bad if this was actually your win, not some fluke."
+          ],
+          "swap": [
+            "Move over, I'll give it a shot.",
+            "Couldn't handle them, eh?"
+          ],
+          "tag": {
+            "MINA": [
+              [
+                "XAVI: Why do you not fight that which is controlling you?",
+                "MINA: Quit speaking nonsense. We have work to do."
+              ],
+              [
+                "XAVI: Mina, may I ask, what are you really like?",
+                "MINA: I'd be happy to ... Enough talk. Be silent."
+              ],
+              [
+                "MINA: Your performance was satisfactory. Continue with it.",
+                "XAVI: That's all you have to say after that? What ARE you?"
+              ],
+              [
+                "MINA: Be silent, you. Not a word about me.",
+                "XAVI: Don't deny the truth, Mina. It only makes it worse."
+              ]
+            ],
+            "CASS": [
+              [
+                "XAVI: The enemy's static friction coefficient was far too low.",
+                "CASS: The battle played out just as I calculated."
+              ],
+              [
+                "XAVI: Simpler designs are inevitably more effective.",
+                "CASS: What is unnecessary only gets in the way."
+              ],
+              [
+                "CASS: How long before Dark Matter has no more use for us?",
+                "XAVI: They're not using me. I'm using them."
+              ],
+              [
+                "CASS: Sad, isn't it? They put no real thought into their strategy.",
+                "XAVI: Exactly. We defy reality, while they just deny reality."
+              ]
+            ]
+          }
+        },
+        "pair_MINA": "Kaleidoscope",
+        "pair_CASS": "Hidden Agendas",
+        "pair_TALY": "Wormhole",
+        "medallion": "Virtual Dominance",
+        "elite": "Illusionist",
+        "elite_desc": "A War Tank that strikes twice and stays hidden."
+      }
+    }
+  }
+}

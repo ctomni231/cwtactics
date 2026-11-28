@@ -1,0 +1,55 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["ACAR", "@WTR", "@IND", "@SEA", "@SHP", "@CAR", "@TRN", "@SAM"],
+    "HP": 100,
+    "STAR_VALUE": 110,
+    "MATERIAL": 4,
+    "UNIT_BUILD": { "SEAP": 1 },
+    "build": {
+      "COST": 30000,
+      "at": "@WTR"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 4],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 2,
+    "cargo": ["@SKY"],
+    "weapons": [
+      {
+        "id": "AAMS",
+        "type": "I",
+        "RANGE": [3, 8],
+        "LEVELS": [40, 60],
+        "AMMO": 6
+      }
+    ],
+    "abilities": ["TRAN", "CREP"],
+    "damage": {
+      "atkbase": {
+        "BCTR": [120],
+        "BMBR": [100],
+        "DUST": [120],
+        "FGTR": [100],
+        "STLH": [100],
+        "BKBM": [120],
+        "SEAP": [120],
+        "TCTR": [120]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Carrier"
+      }
+    }
+  }
+}

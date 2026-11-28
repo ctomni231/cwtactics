@@ -1,0 +1,308 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "PIPE"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0],
+   [1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2],
+   [1, 1, 1, 1, 1, 1, 1, 2, 2, 3, 3, 3, 3, 1, 1, 1],
+   [0, 1, 1, 1, 1, 1, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4],
+   [0, 4, 4, 4, 4, 4, 4, 4, 4, 4, 0, 1, 1, 1, 1, 1],
+   [0, 4, 4, 5, 4, 4, 4, 4, 0, 1, 1, 1, 1, 1, 1, 1],
+   [0, 0, 4, 4, 4, 4, 6, 6, 6, 6, 6, 1, 1, 1, 1, 1],
+   [0, 0, 0, 4, 4, 0, 0, 0, 0, 1, 6, 1, 1, 1, 1, 1],
+   [0, 0, 0, 4, 1, 0, 6, 6, 0, 0, 6, 6, 6, 1, 1, 1],
+   [1, 0, 0, 4, 1, 1, 1, 6, 0, 0, 1, 1, 1, 1, 1, 1],
+   [0, 0, 0, 4, 0, 1, 1, 6, 0, 1, 0, 1, 1, 1, 1, 1],
+   [0, 0, 0, 4, 0, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 5,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 7,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 4,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 6,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "HQTR",
+    "x": 14,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 3,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 5,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 7,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "PORT",
+    "x": 13,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "CMTR",
+    "x": 10,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CMTR",
+    "x": 12,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CMTR",
+    "x": 14,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CMTR",
+    "x": 11,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "BASE",
+    "x": 12,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "CMTR",
+    "x": 13,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "BASE",
+    "x": 14,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "HQTR",
+    "x": 0,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 19,
+    "type": "HQTR",
+    "x": 6,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "CMTR",
+    "x": 10,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 21,
+    "type": "CMTR",
+    "x": 12,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 22,
+    "type": "CMTR",
+    "x": 14,
+    "y": 9,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "TANK",
+    "x": 13,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "NTNK",
+    "x": 13,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 5,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "MDTK",
+    "x": 6,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "MTNK",
+    "x": 6,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "ARTY",
+    "x": 5,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "NTNK",
+    "x": 0,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 7,
+    "type": "MTNK",
+    "x": 0,
+    "y": 10,
+    "owner": 2
+   },
+   {
+    "id": 8,
+    "type": "ARTY",
+    "x": 1,
+    "y": 10,
+    "owner": 2
+   },
+   {
+    "id": 9,
+    "type": "RCKT",
+    "x": 1,
+    "y": 9,
+    "owner": 2
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Coil Range\" (Dual Strike map (mode 9) #8).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Jess (Blue Moon)",
+   "P3: Grimm (Green Earth)",
+   "Original colours: Orange Star, Blue Moon, Green Earth"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Coil Range",
+    "description": "Dual Strike map (mode 9). Opponents: Jess (Blue Moon), Grimm (Green Earth). S-rank: 12 days."
+   }
+  }
+ }
+}

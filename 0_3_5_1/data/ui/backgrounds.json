@@ -1,0 +1,105 @@
+{
+  "type": "backgrounds",
+  "backgrounds": [
+    {
+      "id": "CWARTEA-MK",
+      "file": "backgrounds/cwartea-mk.png",
+      "credit": "Destin Artea"
+    },
+    {
+      "id": "CWARTEA1",
+      "file": "backgrounds/cwartea1.png",
+      "credit": "Destin Artea"
+    },
+    {
+      "id": "CWGAME1",
+      "file": "backgrounds/cwgame1.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWGAME2",
+      "file": "backgrounds/cwgame2.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWKOSH1",
+      "file": "backgrounds/cwkosh1.png",
+      "credit": "Kosheh"
+    },
+    {
+      "id": "CWKOSH2",
+      "file": "backgrounds/cwkosh2.png",
+      "credit": "Kosheh"
+    },
+    {
+      "id": "CWKOSH3",
+      "file": "backgrounds/cwkosh3.png",
+      "credit": "Kosheh"
+    },
+    {
+      "id": "CWKOSH4",
+      "file": "backgrounds/cwkosh4.png",
+      "credit": "Kosheh"
+    },
+    {
+      "id": "CWMAP",
+      "file": "backgrounds/cwmap.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWTITLE1",
+      "file": "backgrounds/cwtitle1.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWTITLE2",
+      "file": "backgrounds/cwtitle2.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWTITLE3",
+      "file": "backgrounds/cwtitle3.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWXLOADING",
+      "file": "backgrounds/cwxloading.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CWXTITLE",
+      "file": "backgrounds/cwxtitle.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CRWGAME1",
+      "file": "backgrounds/crwgame1.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "CRWGAME2",
+      "file": "backgrounds/crwgame2.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "DAY",
+      "file": "backgrounds/day.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "LIGHTING_BOLT",
+      "file": "backgrounds/lighting-bolt.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "NIGHT",
+      "file": "backgrounds/night.png",
+      "credit": "Custom Wars community"
+    },
+    {
+      "id": "THEGREATOWL",
+      "file": "backgrounds/thegreatowl.png",
+      "credit": "TheGreatOwl"
+    }
+  ]
+}

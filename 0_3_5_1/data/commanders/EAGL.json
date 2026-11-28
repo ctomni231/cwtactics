@@ -1,0 +1,498 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      { "id": "EAGL_d2d_air_atk", "bucket": "stat", "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O", "targetType": "unit", "condition": "{tgt:#@SKY}",
+        "valueEffect": "%ATK", "operation": "add", "amount": "20", "duration": -1, "priority": 50 },
+      { "id": "EAGL_d2d_air_fuel", "bucket": "stat", "tags": ["co", "d2d", "fuel"],
+        "valueOwner": "O", "targetType": "unit", "condition": "{tgt:#@SKY}",
+        "valueEffect": "_FUEL_DAILY", "operation": "add", "amount": "-2", "duration": -1, "priority": 50 },
+      { "id": "EAGL_d2d_naval_atk", "bucket": "stat", "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O", "targetType": "unit", "condition": "{tgt:#@WTR}",
+        "valueEffect": "%ATK", "operation": "add", "amount": "-10", "duration": -1, "priority": 50 }
+    ],
+    "powers": [
+      { "id": "EAGL_cop", "kind": "cop", "STARS": 5, "actions": [
+        { "id": "EAGL_cop_reanimate_acted", "bucket": "EAGL_cop", "tags": ["co", "cop", "movement"],
+          "valueOwner": "O", "targetType": "unit", "condition": "1 - {tgt:#@SLR}",
+          "valueEffect": "_ACTED", "operation": "set", "amount": "0", "duration": 0, "priority": 50 },
+        { "id": "EAGL_cop_reanimate_moved", "bucket": "EAGL_cop", "tags": ["co", "cop", "movement"],
+          "valueOwner": "O", "targetType": "unit", "condition": "1 - {tgt:#@SLR}",
+          "valueEffect": "_MOVED", "operation": "set", "amount": "0", "duration": 0, "priority": 50 },
+        { "id": "EAGL_cop_atk_penalty", "bucket": "stat", "tags": ["co", "cop", "attack"],
+          "valueOwner": "O", "targetType": "unit",
+          "valueEffect": "%ATK", "operation": "add", "amount": "-30", "duration": 1, "priority": 50 },
+        { "id": "EAGL_cop_def_penalty", "bucket": "stat", "tags": ["co", "cop", "defense"],
+          "valueOwner": "O", "targetType": "unit",
+          "valueEffect": "%DEF", "operation": "add", "amount": "-30", "duration": 1, "priority": 50 }
+      ] },
+      { "id": "EAGL_scop", "kind": "scop", "STARS": 9, "actions": [
+        { "id": "EAGL_scop_reanimate_acted", "bucket": "EAGL_scop", "tags": ["co", "scop", "movement"],
+          "valueOwner": "O", "targetType": "unit", "condition": "1 - {tgt:#@SLR}",
+          "valueEffect": "_ACTED", "operation": "set", "amount": "0", "duration": 0, "priority": 50 },
+        { "id": "EAGL_scop_reanimate_moved", "bucket": "EAGL_scop", "tags": ["co", "scop", "movement"],
+          "valueOwner": "O", "targetType": "unit", "condition": "1 - {tgt:#@SLR}",
+          "valueEffect": "_MOVED", "operation": "set", "amount": "0", "duration": 0, "priority": 50 }
+      ] }
+    ],
+    "synergy": [
+      {
+        "co": "SAMI",
+        "STARS": 3,
+        "value": 0
+      },
+      {
+        "co": "DRAK",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ANDY",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "PETE",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "SMIT",
+        "STARS": 2,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "STLH",
+    "d2d": [
+      {
+        "id": "EAGL_d2d_air_atk",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_d2d_air_def",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "defense"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_d2d_air_fuel",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "fuel"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "_FUEL_DAILY",
+        "operation": "add",
+        "amount": -2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_d2d_naval_atk",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "EAGL_cop",
+        "kind": "cop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "EAGL_cop_air_atk",
+            "bucket": "stat",
+            "tags": ["co", "cop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_cop_air_def",
+            "bucket": "stat",
+            "tags": ["co", "cop", "defense"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_cop_reanimate_acted",
+            "bucket": "EAGL_cop",
+            "tags": ["co", "cop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_cop_reanimate_moved",
+            "bucket": "EAGL_cop",
+            "tags": ["co", "cop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_cop_reanimated_atk",
+            "bucket": "stat",
+            "tags": ["co", "cop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#REANIMATED} * {tgt:#@SKY}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_cop_reanimated_def",
+            "bucket": "stat",
+            "tags": ["co", "cop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#REANIMATED} * {tgt:#@SKY}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "EAGL_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "EAGL_scop_air_atk",
+            "bucket": "stat",
+            "tags": ["co", "scop", "attack"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 15,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_scop_air_def",
+            "bucket": "stat",
+            "tags": ["co", "scop", "defense"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SKY}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_scop_reanimate_acted",
+            "bucket": "EAGL_scop",
+            "tags": ["co", "scop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_scop_reanimate_moved",
+            "bucket": "EAGL_scop",
+            "tags": ["co", "scop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@SLR}",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_scop_reanimated_atk",
+            "bucket": "stat",
+            "tags": ["co", "scop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#REANIMATED} * (1 - {tgt:#@SLR})",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "EAGL_scop_reanimated_def",
+            "bucket": "stat",
+            "tags": ["co", "scop"],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#REANIMATED} * (1 - {tgt:#@SLR})",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ANDY",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "SAMI",
+        "STARS": 3,
+        "value": 20
+      },
+      {
+        "co": "DRAK",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "PETE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "LASH",
+        "value": -10
+      },
+      {
+        "co": "HAWK",
+        "value": -30
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "JESS",
+        "value": 10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "EAGL_medallion_reanimated_atk",
+        "bucket": "stat",
+        "tags": ["co", "medallion"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#REANIMATED} * {plr:_POWER_ON}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_medallion_reanimated_def",
+        "bucket": "stat",
+        "tags": ["co", "medallion"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#REANIMATED} * {plr:_POWER_ON}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "EAGL_coz_no_counter",
+        "bucket": "stat",
+        "tags": ["co", "coz"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@SKY}",
+        "valueEffect": "_NO_ENEMY_COUNTER",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_coz_no_drain",
+        "bucket": "stat",
+        "tags": ["co", "coz", "fuel"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_FUEL_DAILY",
+        "operation": "force",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "EAGL_elite_shadow",
+        "bucket": "stat",
+        "tags": ["co", "leader"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_IS_HIDDEN}",
+        "operation": "add_tag",
+        "tag": "SHADOW",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_elite_range",
+        "bucket": "stat",
+        "tags": ["co", "leader"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[1]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "EAGL_elite_ballistic",
+        "bucket": "stat",
+        "tags": ["co", "leader"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@BAL",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [0, 0]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 559-589",
+    "notes": ["CWT Elite Leader Unit: Not encoded: Shadow (moving through enemy units while hidden) and a [0~2] ballistic primary weapon: no movement rule for passing enemies, and actions can't change a weapon's kind.", "Lightning Drive totals 90/70 air, 60/70 navy, 70/70 land all equal D2D - 30/30, so one -30/-30 action covers all owned units (infantry included).", "'Non-infantry' read as excluding @SLR foot soldiers (Infantry, Mech, Bike, Sniper); confirm whether Bikes should be refreshed.", "Reanimation is encoded as resetting ACTED and MOVED on all non-foot units (also units that had not acted yet, which is harmless).", "Fuel saving modelled as a standing stat modifier on FUEL_DAILY (-2); clamping at 0 is left to the variable's min.", "CWT: Skipped the '[Veteran Medallion Ability - Lightning Spark]' line (Flash Medallion not built).", "CWT: COZ abilities and range and synergy are not encoded yet.", "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).", "CWT: Reanimation: units that had acted get the marker tag EAGL_REANIMATED, have ACTED/MOVED reset, and get -50% firepower and defense while the power lasts ('50% firepower and defense').", "CWT: 'Air' = @SKY, 'sea' = @WTR, 'non-soldier' = not @SLR.", "CWT intake 2026-11-20 (reports/intake/EAGL.md): zone [0~0]. D2D '-2 less daily fuel' = air units burn 2 less fuel a day (written back as '+2 daily fuel'). Powers: reanimation of his air units (SCOP: non-soldier units) with -50% attack and defense for the units that had acted (the engine tags a unit an action lets act again REANIMATED until its owner's next turn); the medallion gives reanimated units +50%/+50% during his powers (full strength). Replaces the EAGL_REANIMATED mark actions.", "COZ: enemies can't counterattack his veteran air units (NO_ENEMY_COUNTER on his unit); veterans have no daily fuel drain. Spirit: phases through enemy units while hidden (SHADOW; stopping on a hidden enemy sends it back to the last free tile), primary range up to 2 and ballistic. Synergy merged, the stronger on a conflict: Jess +10, 'Airlift'; Pete kept.", "2026-11-25 (Tondra, Varlot, Velia round): \"while hidden\" now means any hiding (IS_HIDDEN: dived, a hidden Stealth, or hidden by an action such as CLOAK); this unit's line moved from {tgt:_HIDDEN} to {tgt:_IS_HIDDEN} (same in play unless an action hides it). \"while dived\" stays the unit's own dive / hide."],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Eagle",
+        "title": "Prince of the Skies",
+        "army": "Green Earth Army",
+        "bio": "Green Earth's daring pilot hero. Joined the air force to honor his father's legacy.",
+        "hit": "Lucky goggles",
+        "miss": "Swimming",
+        "d2d": "Air units use less fuel and have superior firepower. Naval units have weaker firepower. (120/100 -2 fuel aircrafts, 90/100 naval)",
+        "EAGL_cop": "Lightning Drive",
+        "EAGL_cop_desc": "All non-infantry units that have already carried out orders may move again, but their firepower and defense is reduced. (Non-inf reanimation, 90/70 air, 60/70 navy, 70/70 land)",
+        "EAGL_scop": "Lightning Strike",
+        "EAGL_scop_desc": "All non-infantry units that have already carried out orders may move again. (Non-inf reanimation)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Spirit",
+        "elite_desc": "Shadow: passes through enemy units while hidden; primary weapon range 0-2 (ballistic).",
+        "name": "Eagle",
+        "army": "Green Earth Army",
+        "bio": "Green Earth's daring pilot hero. Joined the air force to honor his father's legacy.",
+        "hit": "Lucky Goggles",
+        "miss": "Swimming",
+        "d2d": "Air units +15% firepower, +10% defense and use 2 less fuel a day. Naval units -30% firepower.",
+        "EAGL_cop": "Lightning Drive",
+        "EAGL_cop_desc": "Air units +15% firepower and +10% defense. Air units that have acted can move again at 50% firepower and defense.",
+        "EAGL_scop": "Lightning Strike",
+        "EAGL_scop_desc": "Air units +15% firepower and +10% defense. Non-soldier units that have acted can move again at 50% firepower and defense.",
+        "quotes": {
+          "power": ["Checkmate!", "All units, ready for attack! Don't even give them time for regret!", "Do you think you can keep up?", "The Eagle soars above you!", "I have no interest in underlings. Begone!", "I've caught you with your guard down!"],
+          "victory": ["Hmph! As expected!", "Where's the challenge in that?", "Another victory! Was there ever any doubt?"],
+          "defeat": ["This is what happens when you lose focus!", "Impossible! I'm getting angrier by the moment!"],
+          "swap": ["Do you really want to challenge me?", "You're wastin' my time!"],
+          "tag": {
+            "ANDY": [
+              ["EAGL: This ends here!", "ANDY: You're as strong as ever, Eagle."],
+              ["EAGL: Someday, Andy, you and I should have a skirmish!", "ANDY: Go ahead--I'll win that one, too!"]
+            ],
+            "SAMI": [
+              ["EAGL: You stay here where it's safe. I've got this one.", "SAMI: Hey, I'm a CO, too! Don't be a jerk!"],
+              ["EAGL: Our victory is secured.", "SAMI: Ha! That's my Eagle!"]
+            ],
+            "DRAK": [
+              ["EAGL: You can take the next battle, Drake.", "DRAK: Maybe we'll fight on an ocean..."],
+              ["EAGL: This is the power of Green Earth!", "DRAK: That's right! Don't make us mad!"]
+            ]
+          }
+        },
+        "pair_ANDY": "Airlift",
+        "pair_SAMI": "Earth and Sky",
+        "pair_DRAK": "Stormwatch",
+        "pair_PETE": "Sky Tactics",
+        "medallion": "Lightning Spark"
+      }
+    }
+  }
+}

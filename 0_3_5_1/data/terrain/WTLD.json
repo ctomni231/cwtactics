@@ -1,0 +1,45 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["WTLD", "@NATURE"],
+    "DEF": 2,
+    "STEP": 1,
+    "LEVEL": 30,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#a08060",
+    "hide": [],
+    "COST": {
+      "@INF": 1,
+      "@MEC": 1,
+      "@THR": 2,
+      "@TIR": 3,
+      "@BIK": 3,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": 4,
+      "@OOZ": 1
+    },
+    "actions": [],
+    "art": {
+      "color": "A08060",
+      "letter": "L",
+      "connects": []
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Wasteland"
+      }
+    }
+  }
+}

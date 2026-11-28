@@ -1,0 +1,57 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["MNTN", "@NATURE"],
+    "DEF": 4,
+    "STEP": 1,
+    "LEVEL": 35,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#d0e860",
+    "hide": [],
+    "COST": {
+      "@INF": 2,
+      "@MEC": 1,
+      "@THR": -1,
+      "@TIR": -1,
+      "@BIK": -1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": -1,
+      "@OOZ": 1
+    },
+    "actions": [
+      {
+        "id": "MNTN_soldier_vision",
+        "bucket": "stat",
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1
+      }
+    ],
+    "art": {
+      "color": "8B6B4A",
+      "letter": "M",
+      "connects": []
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mountain"
+      }
+    }
+  }
+}

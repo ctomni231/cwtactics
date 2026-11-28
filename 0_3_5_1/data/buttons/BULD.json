@@ -1,0 +1,26 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": [
+      "BULD"
+    ],
+    "scope": "property",
+    "order": 10,
+    "enabled": "({src:_OWNER} = {plr:_ID}) + ({src:_BUILD_ENEMY} > 0)",
+    "target": {
+      "kind": "unitType"
+    },
+    "buckets": [
+      "build",
+      "unitBuilt"
+    ],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Build"
+      }
+    }
+  }
+}

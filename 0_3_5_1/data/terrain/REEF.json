@@ -1,0 +1,45 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["REEF", "@H2O", "@NATURE"],
+    "DEF": 1,
+    "STEP": -1,
+    "LEVEL": 10,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#7058f8",
+    "hide": ["@WTR"],
+    "COST": {
+      "@INF": -1,
+      "@MEC": -1,
+      "@THR": -1,
+      "@TIR": -1,
+      "@BIK": -1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": 2,
+      "@SEA": 2,
+      "@PIP": -1,
+      "@HVR": 3,
+      "@OOZ": -1
+    },
+    "actions": [],
+    "art": {
+      "color": "3A7FA8",
+      "letter": "S",
+      "connects": ["S"]
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Reef"
+      }
+    }
+  }
+}

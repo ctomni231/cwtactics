@@ -1,0 +1,753 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "NE",
+    "d2d": [
+      {
+        "id": "VARL_d2d_income_cut",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds",
+          "capture"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "condition": "{_CAPTURE} < {+CAPTURE}",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": "0 - ({+CAPTURE} - {_CAPTURE}) * 100 / {+CAPTURE}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_d2d_income_taken",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds",
+          "capture"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "valueEffect": "_INCOME_TAKEN",
+        "operation": "set",
+        "amount": "{d=INCOME} * ({+CAPTURE} - {_CAPTURE}) / {+CAPTURE}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_d2d_resupply_ammo",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_d2d_resupply_fuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "fuel"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "VARL_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "VARL_cop_cp_loss",
+            "bucket": "VARL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "capture"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_CAPTURE",
+            "operation": "add",
+            "amount": "-5",
+            "duration": 0,
+            "priority": 40
+          },
+          {
+            "id": "VARL_cop_steal_income",
+            "bucket": "VARL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "{sum:E:=INCOME_TAKEN}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "VARL_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "VARL_scop_overheal",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_OVERHEAL",
+            "operation": "set",
+            "amount": "({_HP} + 40 - {+HP}) ^^ 0",
+            "duration": 0,
+            "priority": 40
+          },
+          {
+            "id": "VARL_scop_heal",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "40",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_overheal_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "{_OVERHEAL}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_resupply_ammo",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{_AMMO} >= 0",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_resupply_fuel",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_heal_cost_reset",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HEAL_COST",
+            "operation": "set",
+            "amount": "0",
+            "duration": 0,
+            "priority": 30
+          },
+          {
+            "id": "VARL_scop_pay_half",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - {sum:O:_HEAL_COST} / 2",
+            "duration": 0,
+            "priority": 60
+          },
+          {
+            "id": "VARL_scop_enemies_pay_half",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - {sum:O:_HEAL_COST} / 2 / {ENEMIES}",
+            "duration": 0,
+            "priority": 60
+          },
+          {
+            "id": "VARL_scop_enemy_no_repair",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "repair"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_REPAIR",
+            "operation": "set",
+            "amount": "0",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_enemy_no_resupply",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "ammo",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%RESUPPLY",
+            "operation": "add",
+            "amount": "-100",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "LEVE",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "KIND",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "CASS",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "EDWA",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "NE",
+    "ELITE_BASE": "APCR",
+    "d2d": [
+      {
+        "id": "VARL_d2d_income_cut",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds",
+          "capture"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": "(({tgt:+CAPTURE} - {tgt:_CAPTURE}) ^^ 0) * -5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_d2d_resupply_ammo",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "ammo"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_d2d_resupply_fuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d",
+          "fuel"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "VARL_medallion_max_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "valueEffect": "+CAPTURE",
+        "operation": "add",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_medallion_capture_rate",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:_CAPTURING}",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "VARL_coz_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:_CAPTURING} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_CAPTURE_PLUS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VARL_coz_build",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_BUILD_LEFT} > 0) * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_BUILD_PLUS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "VARL_elite_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "capture"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "CAPT",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "VARL_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "VARL_cop_cp_loss",
+            "bucket": "VARL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "capture"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_CAPTURE",
+            "operation": "add",
+            "amount": -5,
+            "duration": 0,
+            "priority": 40
+          },
+          {
+            "id": "VARL_cop_steal_income",
+            "bucket": "VARL_cop",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_GAIN_FUNDS",
+            "operation": "add",
+            "amount": "{d=INCOME} * (({tgt:+CAPTURE} - {tgt:_CAPTURE}) ^^ 0) * 5 / 100 |_",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "VARL_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "VARL_scop_enemy_debt",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_DEBT_LIMIT",
+            "operation": "set",
+            "amount": 9999999,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_max_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_heal",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 40,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "VARL_scop_heal_cost",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HEAL_COST",
+            "operation": "set",
+            "amount": "(({tgt:_HP} - {tgt:d+HP}) ^^ 0) * {tgt:d_COST} / 100 |_",
+            "duration": 0,
+            "priority": 55
+          },
+          {
+            "id": "VARL_scop_pay_half",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - {sum:O:_HEAL_COST} / 2",
+            "duration": 0,
+            "priority": 60
+          },
+          {
+            "id": "VARL_scop_enemies_pay_half",
+            "bucket": "VARL_scop",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - {sum:O:_HEAL_COST} / 2 / {ENEMIES}",
+            "duration": 0,
+            "priority": 60
+          },
+          {
+            "id": "VARL_scop_enemy_no_service",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "repair",
+              "resupply"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "operation": "add_tag",
+            "tag": "NO_SERVICE",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "LEVE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "KIND",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "CASS",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "EDWA",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "ZAND",
+        "value": -20
+      },
+      {
+        "co": "AINN",
+        "value": -30
+      }
+    ],
+    "design": {
+      "notes": [
+        "Phrase: -5% income per capture point lost (each enemy property): \"Each\" means every object is counted on its own, and it isn’t a global effect",
+        "Phrase: Repair and Resupply disabled (enemy player): this disables repair and resupply actions completely"
+      ],
+      "lines": {
+        "synergy": [
+          "Dreadnaught: Villiony Victorious [2*] +15"
+        ]
+      }
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2086-2115",
+    "notes": [
+      "D2D 'reduces income from prop = CP': read as an enemy property paying income in proportion to its remaining capture points (income x current CP / max CP: each lost CP of 20 = -5% income).",
+      "D2D global resupply encoded as a startOfTurn ammo/fuel refill on any property tile (own properties already resupply).",
+      "COP (user ruling, revised): he gains, from each enemy property, income x (CP taken / max CP), CP taken = max CP - current CP. The COP's own -5 CP is applied first (priority 40), then he is paid (priority 50), so an uncontested 20/20 property drops to 15/20 and pays 25%, and one an infantry has brought to 10/20 drops to 5/20 and pays 75%. Encoded with the property stat INCOME_TAKEN, which his D2D sets on every enemy property to {d=INCOME} x taken / max (base income, so other income modifiers do not count), summed by {sum:E:=INCOME_TAKEN}.",
+      "SCOP overheal: new unit state OVERHEAL holds the HP the +4 HP heal would exceed max (true HP, so +10 attack per displayed HP); set before the heal.",
+      "SCOP cost (user ruling): the +4 HP heal is paid half by Varlot and half by his enemies, split evenly ({ENEMIES}); anyone may go into debt. HEAL_COST is zeroed on his units first (priority 30) so only this heal counts; after the heal (priority 60) he pays {sum:O:_HEAL_COST} / 2 and each enemy {sum:O:_HEAL_COST} / 2 / {ENEMIES} (10% of build cost per displayed HP healed).",
+      "SCOP 'no resupplies' read as enemies unable to resupply (RESUPPLY -100%) and 'cannot repair' as enemy properties' REPAIR set to 0; his own units are fully resupplied.",
+      "2026-11-25 user review (reports/intake/VARL.md): the whole paste applied (\"Veteran Medallion Ability\" is the medallion). D2D: \"-5% income per capture point lost (each enemy property)\": each enemy property pays 5% less income for each capture point it is missing (its own points, not a global cut; replaces the share-of-max reading, VARL_d2d_income_cut kept). Resupply on any property kept. A property's capture points now read full at its current maximum (as Capture counts them), so the medallion's +5 max doesn't count as 5 lost. Medallion Metropolis: +5 max capture points on every property (all players'), +50% capture rate for his capturing units. COZ: +1 capture point per press for capturing veteran+ units; +1 build point per press for building veteran+ units (BUILD_PLUS: a 10 HP APC Rig builds 11 points, a 1 HP one 2; \"building\" = a temporary building in progress, BUILD_LEFT > 0, from the first press). \"Capturing\" now counts on the first Capture press too (the capturer is set before the points are worked out). Acquisition: -5 capture points on enemy properties (40 priority, as before), then he gains 5% of each enemy property's base income per capture point it is missing (GAIN_FUNDS on the property pays the power's owner; replaces the INCOME_TAKEN share, VARL_d2d_income_taken removed). Hostile Takeover: enemy players may spend down to -9999999G for the day (DEBT_LIMIT); +4 HP overheal (max HP +4 for the day and a +4 HP heal); the cost of each unit's HP over 10 after the heal (10% of its base cost per HP, VARL_scop_heal_cost, 55 priority) is paid half by him and half split evenly among the enemy players, debt allowed (pay-half lines kept); \"Repair and Resupply disabled (enemy player)\" is NO_SERVICE on every enemy unit: no repair or resupply from properties or units. Removed: the +overheal% attack line, his ammo/fuel resupply, OVERHEAL and the HEAL_COST reset, and the old enemy REPAIR 0 / RESUPPLY -100% lines. Safe Deposit (elite from APCR): can capture. Synergy: Kindle, Cassidy, Edward 1* +5 (were 0), Levenworth 1* +10 kept, Zandra -20, Ain -30; Dreadnaught (no CO file) is a design line."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Varlot",
+        "title": "Unscrupulous Mogul",
+        "army": "Noir Enigma",
+        "bio": "The ruthless financial backer of Beige Quantum, Varlot stands at the top of Noir Enigma, profiting over the relentless tide of battle.",
+        "hit": "Caviar",
+        "miss": "Ethics",
+        "d2d": "Each enemy property pays 5% less income for every capture point it is missing. His units are resupplied on any property.",
+        "VARL_cop": "Acquisition",
+        "VARL_cop_desc": "Enemy properties lose 5 capture points. He gains 5% of each enemy property's income for every capture point it is missing.",
+        "VARL_scop": "Hostile Takeover",
+        "VARL_scop_desc": "Enemies can go up to 9999999G into debt. Units +4 HP overheal; the value of the HP above 10 is paid half by him and half by his enemies, split evenly. Enemy units can't be repaired or resupplied.",
+        "quotes": {
+          "power": [
+            "Move out!",
+            "Attack!",
+            "Forward march!",
+            "Onward to victory!",
+            "Never surrender!",
+            "Push forward!"
+          ],
+          "victory": [
+            "Mission complete.",
+            "Another day, another battle won.",
+            "Maybe I'll be up for promotion soon..."
+          ],
+          "defeat": [
+            "Even while paying my repair costs, I lost?",
+            "No! I've lost everything. All my money."
+          ],
+          "swap": [
+            "I won't let you down!",
+            "I am assuming command"
+          ],
+          "tag": {
+            "CASS": [
+              [
+                "VARL: Truly, money can buy everything.",
+                "CASS: Even victory, it would seem..."
+              ],
+              [
+                "VARL: Showing mercy is a sign of weakness.",
+                "CASS: But brutality gains you no popular support..."
+              ],
+              [
+                "CASS: I wish we didn't have to fight this battle...",
+                "VARL: Indeed. We would have saved resources if they'd just surrended."
+              ],
+              [
+                "CASS: Reliability is my top priority!",
+                "VARL: To take a chance is to risk your assets."
+              ]
+            ],
+            "KIND": [
+              [
+                "VARL: We disposed of them like the trash they were.",
+                "KIND: Did you really think they could match MY high class power?"
+              ],
+              [
+                "VARL: Truly, not everyone is born equal.",
+                "KIND: The world is meant to be for people like us, not the uncultured scum!"
+              ],
+              [
+                "KIND: Kwahaha! They came at us like moths to a flame!",
+                "VARL: And were burned just as thoroughly."
+              ],
+              [
+                "KIND: Your money can buy anything I need!",
+                "VARL: Are you trying to flatter me into letting you claim victory again?"
+              ]
+            ]
+          }
+        },
+        "pair_LEVE": "Budget Concerns",
+        "medallion": "Metropolis",
+        "elite": "Safe Deposit",
+        "elite_desc": "An APC Rig that can capture.",
+        "pair_KIND": "Supply and Demand",
+        "pair_CASS": "Strictly Business",
+        "pair_EDWA": "Shadow Monopoly"
+      }
+    }
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "RF",
+    "ELITE_BASE": "BIKE",
+    "d2d": [
+      {
+        "id": "WILL_d2d_dirgrd_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_d2d_dirgrd_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "WILL_medallion_secondary_first",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({tgt:_RANK} >= 3) + {tgt:#ELITE} > 0)",
+        "valueEffect": "_SECONDARY_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "WILL_coz_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * (({att:_RANK} >= 3) + {att:#ELITE} > 0)",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 6",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 8",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "WILL_elite_dust_low_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_DUST_VS_@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_elite_dust_mid_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_DUST_VS_@ARM",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_elite_resupply_fuel",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "resupply"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "((({tile:_OWNER} < 0) + ({tile:_AS_NEUTRAL} * {count:E:#@PROP:near(tgt,0)})) > 0) * {tile:#@PROP}",
+        "valueEffect": "_FUEL",
+        "operation": "set",
+        "amount": "{+FUEL}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_elite_resupply_ammo",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "resupply"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "((({tile:_OWNER} < 0) + ({tile:_AS_NEUTRAL} * {count:E:#@PROP:near(tgt,0)})) > 0) * {tile:#@PROP}",
+        "valueEffect": "_AMMO[*]",
+        "operation": "set",
+        "amount": "{d_AMMO}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WILL_elite_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "capture"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "((({tile:_OWNER} < 0) + ({tile:_AS_NEUTRAL} * {count:E:#@PROP:near(tgt,0)})) > 0) * {tile:#@PROP}",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WILL_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "WILL_cop_enemy_primary",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_RANK} >= 3) + {tgt:#ELITE} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "-25 * ({FIRING_SLOT} = 1)",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WILL_cop_dirgrd_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WILL_cop_dirgrd_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 5,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WILL_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WILL_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "WILL_scop_enemy_primary",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(({tgt:_RANK} >= 3) + {tgt:#ELITE} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "-50 * ({FIRING_SLOT} = 1)",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WILL_scop_dirgrd_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WILL_scop_dirgrd_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WILL_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "BREN",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ISAB",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "TASH",
+        "STARS": 2,
+        "value": 10
+      }
+    ]
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: Duster low/mid-air damage (damage table), resupply on neutral properties and +100% capture rate on neutral properties (the property under a unit can't be read in a unit formula).",
+      "Faction GD is a placeholder: the 12th Battalion isn't in data/registry/factions.json; the army name is in text.",
+      "'Enemy ranked or elite leader units' = enemy units with RANK > 0 or Elite Leader Units (ELITE tag).",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/WILL.md): the whole paste applied; the old \"not encoded\" elite note and the \"ranked or elite\" reading no longer hold. Faction Red Fire (RF, was GD; the 12th Battalion is the army text). \"Direct ground units\" = @DIR @GRD. Medallion Sunrise: \"Secondary Weapons have priority (enemy veteran+ or elite leader units)\" = those enemy units fire their secondary weapon whenever it can hit the target, in attacks and counterattacks (SECONDARY_FIRST; \"elite leader\" is the new bracket word for a CO's Elite Leader Unit, ELITE, and \"veteran+ or elite leader\" is either). COZ: first-strike counterattacks for his veteran+ units against enemy veteran+ or Elite Leader units; +6% attack and +8% defense base and per rank for @DIR @GRD units (unranked 1x .. ace 5x, like Waylon). Rally Cry / Last Stand: \"-25% / -50% primary weapon damage (enemy veteran+ or elite leader units)\" = their primary weapon's attack -25 / -50 (%ATK while the primary fires, FIRING_SLOT 1; the secondary is unaffected, which pairs with Sunrise; replaces WILL_cop_ranked_atk / WILL_scop_ranked_atk, which cut every attack of ranked or elite units); { +10 / +5 }% and +1 movement, { +20 / +10 }% and +2 movement for direct ground units kept. Scavenger (elite from BIKE): its primary weapon gets the Duster's damage and firing levels against low-air and mid-air units (PRIMARY_AS_DUST_VS_@ARL / _@ARM); resupplied (fuel and ammo) at the start of his turn on a neutral property; +100% capture rate on neutral properties. Synergy Brenner Mentorship 1* +10, Isabella Morning Bloom 2* +20, Tasha New Era 2* +10."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Scavenger",
+        "elite_desc": "A Bike that fires the Duster's machine gun at low-air and mid-air units; resupplied at the start of turn and +100% capture rate on neutral properties.",
+        "name": "Will",
+        "army": "12th Battalion",
+        "bio": "A former Rubinelle cadet who survived the meteor strikes and joined the 12th Battalion after Brenner saved him. He looks up to Brenner and fights to protect the people left behind.",
+        "hit": "Hope",
+        "miss": "Giving Up",
+        "d2d": "{ +15 / +5 }% (owned direct ground units).",
+        "WILL_cop": "Rally Cry",
+        "WILL_cop_desc": "Enemy veteran+ and Elite Leader units deal 25% less damage with their primary weapons. { +10 / +5 }% and +1 movement (owned direct ground units).",
+        "WILL_scop": "Last Stand",
+        "WILL_scop_desc": "Enemy veteran+ and Elite Leader units deal 50% less damage with their primary weapons. { +20 / +10 }% and +2 movement (owned direct ground units).",
+        "quotes": {
+          "power": [
+            "I will never give up!",
+            "The captain saved my life. I can't waste it...",
+            "This is our chance! All units, move out!",
+            "All units, attack speed!",
+            "It's now or never!",
+            "We have to win! We have to survive!"
+          ],
+          "victory": [
+            "Is everyone OK?",
+            "Never give up!",
+            "I...I won."
+          ],
+          "defeat": [
+            "I... I won't give up! Not ever!",
+            "I'm sorry, Captain..."
+          ],
+          "swap": [
+            "I'll do my best!",
+            "Leave it to me!"
+          ]
+        },
+        "medallion": "Sunrise",
+        "pair_BREN": "Mentorship",
+        "pair_ISAB": "Morning Bloom",
+        "pair_TASH": "New Era"
+      }
+    }
+  }
+}

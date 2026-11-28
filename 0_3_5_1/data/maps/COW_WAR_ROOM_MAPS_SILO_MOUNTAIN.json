@@ -1,0 +1,200 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "WAR_ROOM_MAPS"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 2, 3, 3, 4, 1, 0, 0],
+   [0, 0, 0, 3, 3, 0, 2, 0, 0, 0],
+   [0, 0, 0, 3, 2, 2, 3, 0, 0, 0],
+   [0, 5, 0, 2, 0, 0, 3, 0, 0, 0],
+   [0, 5, 2, 2, 2, 3, 4, 0, 5, 0],
+   [0, 5, 0, 0, 2, 3, 0, 0, 5, 0],
+   [2, 5, 0, 3, 0, 0, 0, 0, 5, 2],
+   [1, 5, 5, 3, 3, 4, 0, 0, 5, 2],
+   [2, 0, 5, 5, 5, 5, 5, 5, 5, 1],
+   [0, 0, 2, 2, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "SILO",
+    "x": 1,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 5,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 7,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 9,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "BASE",
+    "x": 1,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 9,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 2,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 4,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 5,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "BASE",
+    "x": 8,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 0,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 3,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 7,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 1,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 5,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "APRT",
+    "x": 7,
+    "y": 9,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "RCKT",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Commander Wars"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"SILO MOUNTAIN\" (war_room_maps/SILO MOUNTAIN.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "SILO MOUNTAIN"
+   }
+  }
+ }
+}

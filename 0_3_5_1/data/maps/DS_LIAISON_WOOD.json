@@ -1,0 +1,152 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PIPE"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0],
+   [0, 2, 3, 3, 2, 3, 3, 2, 3, 2, 0, 0, 0, 0, 0, 0],
+   [0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [4, 2, 2, 4, 5, 5, 4, 5, 4, 5, 2, 2, 4, 4, 4, 2],
+   [2, 2, 2, 2, 4, 6, 6, 6, 6, 6, 6, 6, 2, 4, 2, 6],
+   [4, 2, 2, 2, 4, 5, 5, 4, 5, 5, 4, 5, 4, 4, 4, 2],
+   [0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 7, 7, 7, 7, 0],
+   [0, 2, 3, 3, 2, 3, 3, 2, 3, 2, 3, 7, 7, 7, 7, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 7, 7, 7, 0],
+   [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 7, 7, 7, 7, 0],
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CMTR",
+    "x": 1,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 14,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 1,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CMTR",
+    "x": 1,
+    "y": 8,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MDTK",
+    "x": 2,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "NTNK",
+    "x": 14,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "NTNK",
+    "x": 14,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "NTNK",
+    "x": 14,
+    "y": 5,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Liaison Wood\" (Dual Strike map (mode 9) #4).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Sensei (Green Earth)",
+   "5 × Missile Silo -> PLIN (not in CWT yet)",
+   "14 × Black Hole invention tile -> PIPE (not in CWT yet)",
+   "1 × Black Factory -> PIPE (not in CWT yet)",
+   "Original colours: Orange Star, Green Earth, slot 3"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Liaison Wood",
+    "description": "Dual Strike map (mode 9). Opponents: Sensei (Green Earth). S-rank: 6 days."
+   }
+  }
+ }
+}

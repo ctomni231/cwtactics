@@ -1,0 +1,386 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 22,
+  "height": 13,
+  "typemap": [
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "SEAS"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 1, 2, 2, 0, 0, 1, 1],
+   [0, 2, 2, 2, 2, 2, 2, 2, 2, 0, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 0, 0],
+   [2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3],
+   [1, 2, 2, 3, 2, 2, 1, 0, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2, 3, 1],
+   [1, 2, 2, 3, 2, 1, 4, 4, 4, 2, 2, 2, 4, 2, 3, 2, 2, 2, 3, 3, 3, 2],
+   [2, 2, 2, 3, 2, 2, 2, 4, 4, 4, 4, 4, 4, 2, 3, 2, 1, 2, 2, 2, 2, 2],
+   [2, 2, 2, 3, 2, 2, 2, 0, 4, 4, 4, 4, 2, 2, 3, 2, 1, 2, 2, 2, 2, 2],
+   [2, 2, 2, 3, 2, 2, 0, 2, 2, 2, 2, 2, 1, 0, 3, 2, 0, 1, 1, 2, 2, 2],
+   [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 0],
+   [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2, 2, 2, 2, 1],
+   [2, 2, 2, 2, 4, 2, 2, 0, 1, 1, 2, 2, 3, 0, 2, 2, 2, 2, 2, 2, 2, 1],
+   [0, 2, 2, 4, 4, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 2],
+   [0, 1, 4, 4, 4, 1, 1, 0, 2, 2, 2, 2, 2, 2, 1, 1, 2, 2, 0, 3, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 4,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 8,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 12,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 16,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 19,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 4,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "HQTR",
+    "x": 19,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 2,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 15,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 0,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "HQTR",
+    "x": 1,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "BASE",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 4,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 9,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 10,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 1,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 3,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 5,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "CITY",
+    "x": 15,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 19,
+    "type": "CITY",
+    "x": 18,
+    "y": 10,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "BMBR",
+    "x": 18,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "TANK",
+    "x": 15,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "DUST",
+    "x": 17,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "RECN",
+    "x": 3,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "DUST",
+    "x": 21,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "AAIR",
+    "x": 3,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "MISS",
+    "x": 4,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "BMBR",
+    "x": 9,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BCTR",
+    "x": 0,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "BIKE",
+    "x": 2,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "FGTR",
+    "x": 5,
+    "y": 6,
+    "owner": 2
+   },
+   {
+    "id": 12,
+    "type": "RCKT",
+    "x": 17,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "FGTR",
+    "x": 20,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "TANK",
+    "x": 1,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "MECH",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "MISS",
+    "x": 6,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "DUST",
+    "x": 8,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "MECH",
+    "x": 18,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "AAIR",
+    "x": 6,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "RECN",
+    "x": 15,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "BMBR",
+    "x": 21,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "ARTY",
+    "x": 1,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "INFT",
+    "x": 5,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "FGTR",
+    "x": 16,
+    "y": 11,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"A Kind of Home\" (advance_wars_day_of_ruin_campaign.camp/A Kind of Home.map).",
+   "20 × Waste (WASTE) -> PLIN",
+   "Original armies: OS, BM, OS",
+   "COs (dropped): CO_BRENNER, CO_TASHA, CO_WAYLON",
+   "Teams (dropped): 1, 2, 1"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "A Kind of Home"
+   }
+  }
+ }
+}

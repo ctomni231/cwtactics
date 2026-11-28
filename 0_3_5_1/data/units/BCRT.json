@@ -1,0 +1,114 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["BCRT", "@GRD", "@DIR", "@HVR", "@VEH", "@FLT"],
+    "HP": 100,
+    "STAR_VALUE": 60,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 10000,
+      "at": "@GRD",
+      "condition": "{count:O:#PORT} + {count:O:#TSPT}",
+      "needs": ["PORT"]
+    },
+    "MOVE": 5,
+    "VISION": [-1, 3],
+    "VISION_TYPE": 0,
+    "FUEL": 70,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 9
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 85],
+        "MECH": [-1, 75],
+        "TANK": [95, 6],
+        "MDTK": [75, 1],
+        "RECN": [95, 35],
+        "AAIR": [95, 5],
+        "MISS": [80, 25],
+        "ARTY": [80, 35],
+        "RCKT": [80, 45],
+        "APCR": [95, 35],
+        "LNDR": [50],
+        "CRUS": [35],
+        "SUBM": [35],
+        "BSHP": [15],
+        "TCTR": [-1, 35],
+        "BCTR": [-1, 8],
+        "NTNK": [55, 1],
+        "MTNK": [30, 1],
+        "PRNR": [70, 6],
+        "BKBT": [50],
+        "ACAR": [15],
+        "BCRT": [95, 35],
+        "ACRT": [95, 35],
+        "SRNR": [95, 6],
+        "DSYR": [35],
+        "OOZM": [30, 20],
+        "BIKE": [-1, 75],
+        "FTNK": [95, 35],
+        "ATNK": [55, 30],
+        "WTNK": [45, 1],
+        "GNBT": [50]
+      },
+      "defbase": {
+        "INFT": [25],
+        "MECH": [65, 35],
+        "BIKE": [35],
+        "TANK": [65, 35],
+        "MDTK": [95, 45],
+        "NTNK": [125, 65],
+        "RECN": [35],
+        "AAIR": [55],
+        "ARTY": [80],
+        "RCKT": [85],
+        "PRNR": [85],
+        "CRUS": [65],
+        "BSHP": [95],
+        "DSYR": [95],
+        "BCTR": [65, 35],
+        "BMBR": [105],
+        "STLH": [85],
+        "GNBT": [-1, 35]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "GNBT": [50]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Custom Wars Beta 27"],
+    "notes": ["Ported from Custom Wars Beta 27 (the unit class and BaseDMG.java normal tables); the other CWT units hit it by its defbase."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Battlecraft"
+      }
+    }
+  }
+}

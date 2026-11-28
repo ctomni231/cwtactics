@@ -1,0 +1,515 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "MILO_d2d_tire_a_add",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@THR}",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 40,
+        "tag": "@TIR"
+      },
+      {
+        "id": "MILO_d2d_tread_remove",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@THR}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 45,
+        "tag": "@THR"
+      },
+      {
+        "id": "MILO_d2d_tt_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} + {tgt:#@THR} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILO_d2d_tt_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} + {tgt:#@THR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MILO_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MILO_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILO_cop_move_heal",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "{_TILES_MOVED} * 2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MILO_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MILO_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILO_scop_move_heal",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "{_TILES_MOVED} * 4",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILO_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BD",
+    "ELITE_BASE": "BIKE",
+    "d2d": [
+      {
+        "id": "MILO_d2d_tire_a_add",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@THR}",
+        "operation": "add_tag",
+        "tag": "@TIR",
+        "duration": -1,
+        "priority": 40
+      },
+      {
+        "id": "MILO_d2d_tread_remove",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@THR}",
+        "operation": "remove_tag",
+        "tag": "@THR",
+        "duration": -1,
+        "priority": 45
+      },
+      {
+        "id": "MILO_d2d_tt_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} + {tgt:#@THR} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILO_d2d_tt_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} + {tgt:#@THR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILO_d2d_free_boarding",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "commander",
+        "valueEffect": "_BOARDING",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MILO_medallion_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@TIR} + {tgt:#@BIK} + {tgt:#@THR} > 0)",
+        "valueEffect": "_COST[*]",
+        "operation": "add",
+        "amount": -2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MILO_coz_move_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tgt:_TILES_MOVED} * 3",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MILO_elite_aair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "OFFENSE_AS_AAIR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILO_elite_reanimate_acted",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_ACTED",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILO_elite_reanimate_moved",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVED",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MILO_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MILO_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILO_cop_move_heal",
+            "bucket": "preCombat",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "{tgt:_TILES_MOVED} * (0.2 * 10)",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MILO_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MILO_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILO_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILO_scop_move_heal",
+            "bucket": "preCombat",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "{tgt:_TILES_MOVED} * (0.4 * 10)",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "DRKV",
+        "STARS": 2,
+        "value": 15
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2602-2619",
+    "notes": [
+      "Tread units move as Tire-A: add_tag @TIR then remove_tag @THR (the +2 move/+10 attack test also accepts @THR in case tags are rebuilt). 'Tires' read as both Tire-A and Tire-B.",
+      "'+0.2 HP per movement (owned attacking units)' read as a heal of 2 true HP per tile moved, after combat, for the unit that started the fight (postCombat target att, assuming postCombat keeps the first strike's roles).",
+      "2026-11-23 user review: faction Brown Desert. Free boarding cost (owned commanders: BOARDING 0%). Dirtbag Heaven (medallion): -2 movement cost for tire, bike and tread units. COZ: +3% attack per tile moved this turn (veteran+). Powers: +0.2 / +0.4 HP per tile moved, healed before his unit attacks (bucket preCombat, 'before attacking'; was after combat). Painbringer from BIKE: attacks as an Anti-Air (its damage and firing levels: OFFENSE_AS_AAIR), and can move and act again when he uses a power. Synergy: Drakov, Roadhogs 2* +15."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Milord"
+      }
+    },
+    "CWT": {
+      "en": {
+        "name": "Motorlord",
+        "bio": "A mercenary lord whose army keeps on the move. Known for his ability to repair anything.",
+        "hit": "Junkyards",
+        "miss": "Breakdowns",
+        "d2d": "TIRE A Movement (owned tread units) +2 movement (owned tires and tread units) +10% attack (owned tires and tread units)",
+        "MILO_cop": "Mud Riders",
+        "MILO_cop_desc": "+1 movement (owned units) +0.2 HP per movement (owned attacking units)",
+        "MILO_scop": "Mud Kings",
+        "MILO_scop_desc": "+1 movement (owned units) +30% attack (owned units) +0.4 HP per movement (owned attacking units)",
+        "quotes": {
+          "power": [
+            "Ridin' through this world, all alone.",
+            "The crow flies straight, a perfect line.",
+            "This life is short, baby, that's a fact.",
+            "Gotta raise some hell, before they take you down."
+          ],
+          "victory": [
+            "Gotta live this life, till you die, yeah."
+          ],
+          "defeat": [
+            "End of the road, baby...",
+            "Broke down on the highway, all alone."
+          ],
+          "swap": [
+            "Fire up the engines. We ride.",
+            "Hit the road, boys!"
+          ]
+        },
+        "medallion": "Dirtbag Heaven",
+        "elite": "Painbringer",
+        "pair_DRKV": "Roadhogs"
+      }
+    }
+  }
+}

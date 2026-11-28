@@ -1,0 +1,85 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["FTNK", "@GRD", "@DIR", "@THR", "@VEH", "@RCN", "@TNK"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 5000,
+      "at": "@GRD"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 60,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MRTR",
+        "type": "I",
+        "RANGE": [0, 5],
+        "LEVELS": [5, 100],
+        "AMMO": 3,
+        "button": "FLRE"
+      },
+      {
+        "id": "NPLM",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 120],
+        "MECH": [-1, 110],
+        "BIKE": [-1, 110],
+        "AAIR": [-1, 45],
+        "TANK": [-1, 10],
+        "ARTY": [-1, 45],
+        "MDTK": [-1, 10],
+        "NTNK": [-1, 5],
+        "WTNK": [-1, 5],
+        "RCKT": [-1, 55],
+        "RECN": [-1, 60],
+        "FTNK": [-1, 50],
+        "ATNK": [-1, 25],
+        "MISS": [-1, 55],
+        "PRNR": [-1, 15],
+        "GNBT": [-1, 15],
+        "SUBM": [-1, 1],
+        "CRUS": [-1, 10],
+        "ACAR": [-1, 1],
+        "DSYR": [-1, 1],
+        "BSHP": [-1, 1],
+        "APCR": [-1, 45],
+        "BKBT": [-1, 15],
+        "LNDR": [-1, 5],
+        "OOZM": [-1, 35],
+        "ACRT": [-1, 35],
+        "BCRT": [-1, 35],
+        "SRNR": [-1, 15],
+        "MTNK": [-1, 1],
+        "TCTR": [-1, 35],
+        "BCTR": [-1, 18]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Flame Tank"
+      }
+    }
+  }
+}

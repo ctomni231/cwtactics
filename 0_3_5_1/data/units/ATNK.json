@@ -1,0 +1,69 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["ATNK", "@GRD", "@IND", "@BIK", "@VEH"],
+    "HP": 100,
+    "STAR_VALUE": 60,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 11000,
+      "at": "@GRD"
+    },
+    "MOVE": 4,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "FLAK",
+        "type": "I",
+        "RANGE": [1, 3],
+        "LEVELS": [15, 40],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [75],
+        "MECH": [65],
+        "BIKE": [65],
+        "AAIR": [75],
+        "TANK": [75],
+        "ARTY": [65],
+        "BCTR": [45],
+        "MDTK": [65],
+        "NTNK": [55],
+        "WTNK": [45],
+        "RCKT": [70],
+        "RECN": [80],
+        "FTNK": [80],
+        "ATNK": [45],
+        "MISS": [70],
+        "PRNR": [75],
+        "APCR": [65],
+        "TCTR": [55],
+        "OOZM": [5],
+        "SRNR": [75],
+        "ACRT": [65],
+        "BCRT": [65],
+        "MTNK": [45]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Anti-Tank"
+      }
+    }
+  }
+}

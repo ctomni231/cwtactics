@@ -1,0 +1,193 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["SNOW", "weather", "RANDOM_WEATHER"],
+    "light": [
+      {
+        "id": "SNOW_fuel_x2",
+        "bucket": "stat",
+        "tags": ["weather", "fuel"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "%FUEL",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_move_minus1",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "heavy": [
+      {
+        "id": "SNOW_cost_nature_INF",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@INF]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_nature_THR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@THR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_nature_TIR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@TIR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_nature_BIK",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@BIK]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_nature_PIP",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@PIP]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_nature_HVR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@HVR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_nature_OOZ",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@OOZ]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_air_sea_ARL",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_COST[@ARL]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_air_sea_ARM",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_COST[@ARM]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_air_sea_ARH",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_COST[@ARH]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_air_sea_SEA",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_COST[@SEA]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SNOW_cost_air_sea_LDR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "valueEffect": "_COST[@LDR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "immune": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Snow"
+      }
+    }
+  }
+}

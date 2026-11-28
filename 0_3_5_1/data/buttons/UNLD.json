@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["UNLD"],
+    "scope": "unit",
+    "order": 41,
+    "enabled": "(1 - {src:_ACTED}) * {src:#TRAN} * ({src:_CARGO} > 0)",
+    "target": {
+      "kind": "tile",
+      "area": "near(src,1)"
+    },
+    "buckets": ["unload"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Unload"
+      }
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "DEEJ_d2d_ira_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#INFT} + {tgt:#RECN} + {tgt:#ARTY} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_ira_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#INFT} + {tgt:#RECN} + {tgt:#ARTY} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_rt_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#RECN} + {tgt:#@TRN} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_rt_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#RECN} + {tgt:#@TRN} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_weak",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#MECH} + {tgt:#NTNK} + {tgt:#RCKT} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "DEEJ_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "DEEJ_cop_inft_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#INFT}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "DEEJ_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "DEEJ_scop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COUNTER_FIRST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DEEJ_scop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DEEJ_scop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JA",
+    "d2d": [
+      {
+        "id": "DEEJ_d2d_ira_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#INFT} + {tgt:#RECN} + {tgt:#ARTY} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_ira_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#INFT} + {tgt:#RECN} + {tgt:#ARTY} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_rt_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#RECN} + {tgt:#@TRN} > 0)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_rt_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#RECN} + {tgt:#@TRN} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DEEJ_d2d_weak",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#MECH} + {tgt:#NTNK} + {tgt:#RCKT} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "DEEJ_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "DEEJ_cop_inft_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#INFT}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "DEEJ_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "DEEJ_scop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COUNTER_FIRST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DEEJ_scop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DEEJ_scop_vision",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "vision"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_VISION_OUT",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "medallion": [
+      {
+        "id": "DEEJ_medallion_load",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_LOAD_CAP[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "DEEJ_coz_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#INFT} + {tgt:#RECN} + {tgt:#ARTY} > 0) * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "DEEJ_elite_detection",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_DETECTOR",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "ELITE_BASE": "RECN",
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2410-2427",
+    "notes": [
+      "Additive reading: RECN gets +10/+20 (both D2D lines apply).",
+      "CWT intake 2026-11-20 (reports/intake/DEEJ.md): faction JA (paste). Banger: +1 load capacity for each kind a transport already carries (LOAD_CAP[*]). COZ: +1 movement for his INFT, RECN and ARTY veterans. Oracle: detection vision: hidden enemy units inside its own vision are detected (shown as static) even when the match's detection setting is off (DETECTOR). Synergy Von Bolt -10 and Sturm -20 added."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Deejus",
+        "bio": "He's here to teach you how to play properly. This match gonna be a B-B-B-B-B-B-BANGER!",
+        "hit": "Good Plays",
+        "miss": "Bad Plays",
+        "d2d": "(+10/+10) (owned INFT, RECN and ARTY units) +1 movement (owned RECN and transport units) +10% defense (owned RECN and transport units) -30% attack (owned MECH, NTNK and RCKT units)",
+        "DEEJ_cop": "Infantry Wall",
+        "DEEJ_cop_desc": "+40% defense (owned INFT units)",
+        "DEEJ_scop": "Move Planner",
+        "DEEJ_scop_desc": "First strike counterattacks (owned units) +50% positive luck (owned units) +1 vision (owned units)",
+        "quotes": {
+          "power": [
+            "You're about to get dunked on.",
+            "Do you even watch my videos?",
+            "You just commited a cardinal sin.",
+            "Boosh. Ya'll units about to go skeddaddle.",
+            "Stop donating, I'm not reading your stupid messages.",
+            "Get past this wall, I dare you!"
+          ],
+          "victory": [
+            "You win a Best Buy Gift Card!"
+          ],
+          "defeat": [
+            "Chat, we don't talk about this one.",
+            "That's... that's a throw. Clip it and delete it."
+          ],
+          "swap": [
+            "All right, chat, watch how it's done.",
+            "Hands off the keyboard. Let me show you."
+          ]
+        },
+        "medallion": "Banger",
+        "elite": "Oracle"
+      }
+    }
+  }
+}

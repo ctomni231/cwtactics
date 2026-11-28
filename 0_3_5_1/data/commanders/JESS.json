@@ -1,0 +1,615 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "JESS_d2d_veh_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@VEH}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JESS_d2d_air_sea_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JESS_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JESS_cop_veh_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_cop_veh_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_cop_refuel",
+            "bucket": "JESS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JESS_cop_rearm",
+            "bucket": "JESS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JESS_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JESS_scop_veh_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "40",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_scop_veh_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_scop_refuel",
+            "bucket": "JESS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JESS_scop_rearm",
+            "bucket": "JESS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "JAKE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JAVI",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JOEY",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "TANK",
+    "zone": [
+      0,
+      3
+    ],
+    "elite": [
+      {
+        "id": "JESS_elite_atnk_ground",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_ATNK_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JESS_elite_atnk_low_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_ATNK_VS_@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JESS_elite_fuel_drain",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "leader",
+          "fuel"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({count:S:*:near(att,0)} * ({tgt:_ID} = {def:_ID}) + {count:S:*:near(def,0)} * ({tgt:_ID} = {att:_ID})) > 0)",
+        "valueEffect": "_FUEL",
+        "operation": "add",
+        "amount": "0 - ({tgt:_FUEL} * 50 / 100 |_)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JESS_medallion_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@VEH}",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JESS_coz_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@VEH} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "JESS_d2d_vehicle_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@VEH}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JESS_d2d_other_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@SKY} + {tgt:#@WTR} + {tgt:#@SLR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JESS_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JESS_cop_vehicle_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_cop_refuel",
+            "bucket": "JESS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JESS_cop_rearm",
+            "bucket": "JESS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JESS_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JESS_scop_vehicle_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JESS_scop_refuel",
+            "bucket": "JESS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{+FUEL}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JESS_scop_rearm",
+            "bucket": "JESS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{d_AMMO}",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "JAKE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JAVI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JOEY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EAGL",
+        "value": 5
+      },
+      {
+        "co": "DRAK",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 619-647",
+    "notes": [
+      "CWT Elite Leader Unit: Encoded: Fuel Drain halves the enemy's fuel after any fight it is in (attacking or attacked). Not encoded: the Anti-Tank primary weapon replacing the Tank's (weapons can't be swapped).",
+      "'Vehicular units' mapped to group @VEH (includes artillery, rockets, missiles, piperunners, anti-tanks and hovercraft).",
+      "CWT: The '[Veteran Medallion Ability - Sixth Gear]' line is the `medallion` list (active while the player holds the Flash Medallion; 'veteran units' = RANK 3 or more).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "CWT: 'Vehicle' = @VEH.",
+      "2026-11-22 user review: zone [0~3]; Sixth Gear (medallion): perfect movement for her vehicles (cost 1 on every tile they can enter). The old medallion line (+1 movement for veteran+ vehicles) is the COZ line. Tank Hunter: the Tank's primary weapon uses Anti-Tank damage against ground and low-air units (the Tank's range stays); Fuel Drain halves the fuel of the enemy it fights, attacking or defending. Synergy: Eagle +5, Drake +5, Von Bolt -10, Sturm -20 added; Joey kept."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Jess",
+        "title": "Jeanne D’Tank",
+        "army": "Green Earth Army",
+        "bio": "A gallant tank-driving commander who fought her way to the top. Often argues with Eagle.",
+        "hit": "Dandelions",
+        "miss": "Unfit COs",
+        "d2d": "Vehicular units have superior firepower. Air and naval units are comparatively weak. (110/100 veh, 90/100 air/navy)",
+        "JESS_cop": "Turbo Charge",
+        "JESS_cop_desc": "Movement range of vehicles increases by one space and their firepower increases. All units' fuel and ammunition supplies are replenished. (130/100 +1M veh, resupply)",
+        "JESS_scop": "Overdrive",
+        "JESS_scop_desc": "Movement range of vehicles increases by two spaces and their firepower greatly increases. All units' fuel and ammunition supplies are replenished. (150/100 +2M veh, resupply)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Tank Hunter",
+        "elite_desc": "Anti-Tank primary weapon (ground and low air); 50% Fuel Drain: halves the fuel of enemies it fights.",
+        "name": "Jess",
+        "army": "Green Earth Army",
+        "bio": "A gallant tank-driving commander who fought her way to the top. Often argues with Eagle.",
+        "hit": "Dandelions",
+        "miss": "Unfit Commanders",
+        "d2d": "Vehicles +20% firepower. Sea, air and soldier units -10% firepower.",
+        "JESS_cop": "Turbo Charge",
+        "JESS_cop_desc": "Vehicles +20% firepower and +1 movement. All units are fully resupplied.",
+        "JESS_scop": "Overdrive",
+        "JESS_scop_desc": "Vehicles +40% firepower and +2 movement. All units are fully resupplied.",
+        "quotes": {
+          "power": [
+            "Battle should never be taken lightly. I always give 100%! Always!!!",
+            "I won't let this chance pass me by!",
+            "Weakness has no place on the battlefield!",
+            "Here's my chance...",
+            "Time to turn the tables...",
+            "I've been waiting for this moment!"
+          ],
+          "victory": [
+            "This battle will advance my tactical research...",
+            "Looks like I survived another day.",
+            "We made it... I'm glad that's done."
+          ],
+          "defeat": [
+            "This is looking grim...",
+            "It was inevitable under these conditions."
+          ],
+          "swap": [
+            "Let's switch now. It's for the best.",
+            "Just another CO? Guess again!"
+          ],
+          "tag": {
+            "JAKE": [
+              [
+                "JESS: We're the best team ever for tank battles.",
+                "JAKE: It's true. No one can match us."
+              ],
+              [
+                "JESS: I see... Results improve depending on your partner...",
+                "JAKE: Yea, you're bomb, Jess."
+              ]
+            ],
+            "JAVI": [
+              [
+                "JESS: Our chemistry is pretty good, eh, 'Stache?",
+                "JAVI: She loves me! Ah..."
+              ],
+              [
+                "JESS: The enemy is no more. Let us move on.",
+                "JAVI: How can one remain so cool in the heat of victory?"
+              ]
+            ]
+          }
+        },
+        "pair_JAKE": "Heavy Metal",
+        "pair_JAVI": "Green Flash",
+        "pair_JOEY": "Endless Strike",
+        "medallion": "Sixth Gear"
+      }
+    }
+  }
+}

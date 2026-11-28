@@ -1,0 +1,115 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "TANK",
+    "tags": ["MTNK", "@GRD", "@DIR", "@THR", "@VEH", "@TNK"],
+    "HP": 100,
+    "STAR_VALUE": 110,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 28000,
+      "at": "@GRD",
+      "condition": "{count:O:#CO_UNIT}",
+      "needs": ["CO_UNIT"],
+      "coUnit": 1
+    },
+    "MOVE": 4,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 3
+      },
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [-1, 135],
+        "MECH": [-1, 125],
+        "TANK": [85, 10],
+        "MDTK": [55, 1],
+        "RECN": [105, 65],
+        "AAIR": [105, 17],
+        "MISS": [105, 55],
+        "ARTY": [105, 65],
+        "RCKT": [105, 75],
+        "APCR": [105, 65],
+        "LNDR": [35],
+        "CRUS": [30],
+        "SUBM": [10],
+        "BSHP": [10],
+        "TCTR": [-1, 55],
+        "BCTR": [-1, 22],
+        "NTNK": [45, 1],
+        "MTNK": [55, 1],
+        "PRNR": [85, 10],
+        "BKBT": [115],
+        "ACAR": [10],
+        "BCRT": [125, 75],
+        "ACRT": [125, 75],
+        "SRNR": [85, 10],
+        "DSYR": [25],
+        "OOZM": [30, 30],
+        "BIKE": [-1, 125],
+        "FTNK": [105, 65],
+        "ATNK": [55, 1],
+        "WTNK": [40, 1],
+        "GNBT": [115]
+      },
+      "defbase": {
+        "INFT": [1],
+        "MECH": [5, 1],
+        "BIKE": [1],
+        "TANK": [10, 1],
+        "MDTK": [25, 1],
+        "NTNK": [40, 1],
+        "RECN": [1],
+        "AAIR": [1],
+        "ARTY": [20],
+        "RCKT": [35],
+        "PRNR": [25],
+        "BSHP": [25],
+        "DSYR": [25],
+        "BCTR": [10, 1],
+        "BMBR": [35],
+        "STLH": [15],
+        "GNBT": [-1, 1]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "BKBT": [115],
+        "GNBT": [115]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Custom Wars Beta 27"],
+    "notes": ["Ported from Custom Wars Beta 27 (the unit class and BaseDMG.java normal tables); the other CWT units hit it by its defbase."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mega Tank"
+      }
+    }
+  }
+}

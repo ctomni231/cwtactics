@@ -1,0 +1,47 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["SPYP", "@SKY", "@ARH", "@PLN", "@RCN"],
+    "HP": 100,
+    "STAR_VALUE": 110,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 15000,
+      "at": "@SKY",
+      "condition": "{count:O:#RADR} * ({count:O:#APRT} + {count:O:#TAPT})",
+      "needs": ["RADR", "APRT"]
+    },
+    "MOVE": 8,
+    "VISION": [-1, 7],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [],
+    "abilities": [],
+    "damage": {
+      "defbase": {
+        "AAIR": [45],
+        "MISS": [65],
+        "PRNR": [45],
+        "ACAR": [65],
+        "FGTR": [65],
+        "STLH": [45]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Custom Wars Beta 27"],
+    "notes": ["Ported from Custom Wars Beta 27 (the unit class and BaseDMG.java normal tables); the other CWT units hit it by its defbase."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Spyplane"
+      }
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "UW",
+    "ELITE_BASE": "SEAP",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "MILE_d2d_decoy",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_DECOY",
+        "operation": "set",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILE_d2d_decoy_days",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_DECOY_DAYS",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILE_d2d_hidden",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#MILE_HIDE}",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MILE_medallion_decoy_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#DECOY}",
+        "valueEffect": "_MOVE",
+        "operation": "set",
+        "amount": "{_MOVE} * 2",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MILE_coz_decoy_hide",
+        "bucket": "decoy",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#DECOY}",
+        "operation": "add_tag",
+        "tag": "MILE_HIDE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILE_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - {tgt:#@FOT}) * ({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MILE_elite_free_decoy",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_DECOY_FREE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MILE_elite_two_decoys",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_DECOY_MAX",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MILE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "MILE_cop_swap",
+            "bucket": "MILE_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "S",
+            "targetType": "player",
+            "operation": "SWAP_UNITS",
+            "picks": 2,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MILE_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "MILE_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "1 - {tgt:#@FOT}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILE_scop_max_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MILE_scop_heal",
+            "bucket": "MILE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 60
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "XAVI",
+        "STARS": 2,
+        "value": 15
+      }
+    ],
+    "design": {
+      "notes": [
+        "Decoy: 10% deployment cost; a copy that can only move and wait; lasts 2 days or until popped (targeted or trapped); the enemy unit still uses its action",
+        "Phrase: {+/-}N HP Overheal (raises / lowers max HP by N, +/-N HP heal)"
+      ]
+    }
+  },
+  "meta": {
+    "source": "user brief",
+    "notes": [
+      "Decoy: the D2D sets the player's DECOY to 10, which switches on the Decoy button (DECY) for his units: after moving, a unit places a copy of itself (type, HP, fuel, ammo) on an empty tile next to it that it could move onto, for DECOY% of its COST. That uses the unit's action; the decoy can't act until next turn.",
+      "A decoy carries the DECOY tag: it can only Move and Wait, and it is destroyed as soon as it is attacked (no damage roll, no counter, no meter charge, no rank). Other damage (missiles, weather) hits it normally. Enemies see it as a normal unit. A decoy lasts 2 days (DECOY_DAYS): it is removed at the start of his second turn after it was placed.",
+      "COP: the player picks two of his units (not loaded) and they swap tiles; it does nothing if either can't stand on the other's tile. The AI swaps the pair that gains the most progress (docs/29-ai.md#co-powers).",
+      "SCOP: max HP 130 while it lasts, then +30 HP to his units (so a full unit reaches 130).",
+      "Faction UW as given. The CWT rules file adds the power boost, so it is not repeated here.",
+      "2026-11-23 user review: Decoys copy the unit's rank too. COZ: a decoy placed by a veteran+ unit in his zone gets MILE_HIDE (bucket decoy) and is hidden like a dived unit (D2D 'hidden (owned MILE_HIDE units)'): enemies see it only next to it. Mirror Image (medallion): decoys move 2x. Hologram Tactics: 'swap places' (two picked units trade tiles). Amped up: +20% (was +30); +3 HP overheal is written as two lines (+3 max HP, +3 HP heal). Duplicator from SEAP: its first decoy each turn doesn't end its turn, and it can place 2 decoys per turn. Synergy: Xavier, Quark System 2* +15."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Miles",
+        "bio": "Xavier's twin brother. He worked behind the scenes of his brother to perfect the cloning technology. He became a commander to show the world which one is the better twin",
+        "hit": "Quantum Dimensions",
+        "miss": "Dark Rooms",
+        "d2d": "Units can place a decoy of themselves on a free tile next to them for 10% of their cost, using their action. Decoys can only move and wait, last 2 days, and are destroyed as soon as they are attacked.",
+        "MILE_cop": "Hologram Tactics",
+        "MILE_cop_desc": "Pick two of your units: they swap places.",
+        "MILE_scop": "Amped up",
+        "MILE_scop_desc": "+30 attack (owned non-foot units). Max HP rises to 130 and units heal +3 HP.",
+        "quotes": {
+          "power": [
+            "Now you see them... now you don't!",
+            "Which one's the real one? Take a guess!",
+            "Quantum entanglement in action!",
+            "Every position is possible until you look.",
+            "Amplifying the field! Brace yourselves!",
+            "Reality is more flexible than you think."
+          ],
+          "victory": [
+            "The probability of your victory has collapsed to zero.",
+            "You were fighting a hologram the whole time!",
+            "Fascinating results. Let's run it again!"
+          ],
+          "defeat": [
+            "That's not the outcome I calculated...",
+            "Somebody turn on the lights... I hate the dark."
+          ],
+          "swap": [
+            "Swapping in!",
+            "Let me shift a few dimensions."
+          ]
+        },
+        "medallion": "Mirror Image",
+        "elite": "Duplicator",
+        "pair_XAVI": "Quark System"
+      }
+    }
+  }
+}

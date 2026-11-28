@@ -1,0 +1,45 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["SWMP", "@NATURE", "@H2O"],
+    "DEF": 2,
+    "STEP": 0,
+    "LEVEL": 15,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#507050",
+    "hide": ["@GRD", "@WTR"],
+    "COST": {
+      "@INF": 2,
+      "@MEC": 2,
+      "@THR": 3,
+      "@TIR": 4,
+      "@BIK": 4,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": 2,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": 4,
+      "@OOZ": 1
+    },
+    "actions": [],
+    "art": {
+      "color": "507050",
+      "letter": "L",
+      "connects": []
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Swamp"
+      }
+    }
+  }
+}

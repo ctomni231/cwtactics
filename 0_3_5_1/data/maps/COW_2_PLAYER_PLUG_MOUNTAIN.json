@@ -1,0 +1,110 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "2_PLAYER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 8,
+  "height": 6,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 1],
+   [0, 0, 1, 0, 0, 1, 0, 0],
+   [0, 0, 2, 0, 1, 2, 0, 0],
+   [0, 0, 2, 1, 0, 2, 0, 0],
+   [0, 0, 1, 0, 0, 1, 0, 0],
+   [1, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "BASE",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 3,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 4,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "BASE",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "HQTR",
+    "x": 7,
+    "y": 5,
+    "owner": 1
+   }
+  ],
+  "units": []
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Plug Mountain\" (2_player/Plug Mountain.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Plug Mountain",
+    "description": "A 1v1 map ported from Days of Ruin"
+   }
+  }
+ }
+}

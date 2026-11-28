@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["ELUP"],
+    "scope": "unit",
+    "order": 36,
+    "enabled": "1 - {src:_ACTED}",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["upgrade"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Upgrade",
+        "description": "Upgrades this unit to the CO's Elite Leader Unit in its place, for half the unit's full cost. Needs the CO unit on the field and fewer than 4 elite units."
+      }
+    }
+  }
+}

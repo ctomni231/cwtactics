@@ -1,0 +1,66 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "INFT",
+    "tags": ["BIKE", "@GRD", "@DIR", "@BIK", "@SLR", "@VEH"],
+    "HP": 100,
+    "STAR_VALUE": 20,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 2500,
+      "at": "@GRD"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 70,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 40],
+        "AMMO": -1
+      }
+    ],
+    "abilities": ["CAPT"],
+    "damage": {
+      "atkbase": {
+        "INFT": [65],
+        "MECH": [55],
+        "BIKE": [55],
+        "AAIR": [8],
+        "TANK": [8],
+        "ARTY": [25],
+        "BCTR": [12],
+        "MDTK": [5],
+        "NTNK": [1],
+        "WTNK": [1],
+        "RCKT": [35],
+        "RECN": [18],
+        "FTNK": [15],
+        "ATNK": [35],
+        "MISS": [35],
+        "PRNR": [8],
+        "APCR": [30],
+        "TCTR": [35],
+        "OOZM": [20],
+        "SRNR": [8]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Bike"
+      }
+    }
+  }
+}

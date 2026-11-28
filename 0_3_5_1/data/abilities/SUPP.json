@@ -1,0 +1,33 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": [
+      "SUPP"
+    ],
+    "tags": [
+      "SUPP"
+    ],
+    "actions": [
+      {
+        "id": "SUPP_start_of_turn",
+        "bucket": "startOfTurn",
+        "tags": [
+          "resupply"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_OWNER} = {ACTIVE}",
+        "operation": "ENGINE",
+        "run": "supply_adjacent",
+        "duration": -1
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Supply"
+      }
+    }
+  }
+}

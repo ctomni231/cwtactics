@@ -1,0 +1,1006 @@
+{
+  "type": "charms",
+  "sheet": "Force Rank",
+  "meta": {
+    "sources": [
+      "cwtitems/forceranks.txt (Set A, X-Menu: positive; Set B, Y-Menu: negative)",
+      "cwtitems/Force Ranks.htm (Advance Wars: Dual Strike FAQ v.3 by locke411, #9 Force Rank Abilities; GNU FDL)"
+    ],
+    "notes": [
+      "Handicap charms for game slots (user request 2026-11-16); how they work is not decided yet, so the game doesn't load this file.",
+      "level: \"1\"-\"9\" or \"*\" as the source gives it; null for Random Bonus / Random Penalty (listed after Rank * with no rank).",
+      "A key seen before gets \" Extra\" (duplicateOf names the first); note holds the source's own ^…^ gap remarks."
+    ]
+  },
+  "charms": [
+    {
+      "key": "Bruiser",
+      "effect": "+5% Direct Attack",
+      "level": "1",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Brawler",
+      "effect": "+10% Direct Attack",
+      "level": "1",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sharpshooter",
+      "effect": "+5% Indirect Attack",
+      "level": "1",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sniper",
+      "effect": "+10% Indirect Attack",
+      "level": "1",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "APC Boost",
+      "effect": "+1 Transport Movement",
+      "level": "1",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Pure Power",
+      "effect": "+10% Attack,-10% Power Charge Speed",
+      "level": "1",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Slam Guard",
+      "effect": "+5% Direct Defence",
+      "level": "2",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Slam Shield",
+      "effect": "+10% Direct Defence",
+      "level": "2",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Snipe Guard",
+      "effect": "+5% Indirect Defence",
+      "level": "2",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Snipe Shield",
+      "effect": "+10% Indirect Defence",
+      "level": "2",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "APC Guard",
+      "effect": "+20% Transport Defence",
+      "level": "2",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "True Grit",
+      "effect": "+10% Defence,-10% Power Charge Speed",
+      "level": "2",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Teamwork",
+      "effect": "+5% Tag CO's Attack",
+      "level": "3",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Synergy",
+      "effect": "+10% Tag CO's Attack",
+      "level": "3",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Bodyguard",
+      "effect": "+10% Tag CO's Defence",
+      "level": "3",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Luck",
+      "effect": "+10% Maximum Luck Roll",
+      "level": "3",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Star Power",
+      "effect": "+20% Power Charge Speed",
+      "level": "3",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Revenge",
+      "effect": "+25% Counter-attack Attack",
+      "level": "3",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Road Rage",
+      "effect": "+10% Road Attack",
+      "level": "4",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Ranger",
+      "effect": "+10% Forest Attack",
+      "level": "4",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Urban Fighter",
+      "effect": "+10% City Attack",
+      "level": "4",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Mountaineer",
+      "effect": "+10% Mountain Attack",
+      "level": "4",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Seamanship",
+      "effect": "+10% Sea Attack",
+      "level": "4",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Terrain Star",
+      "effect": "+5% Attack per Terran Star (Lash's Skill)",
+      "level": "4",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Backstab",
+      "effect": "+20% Dived/Stealthed Unit Attack",
+      "level": "5",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "High and Dry",
+      "effect": "+20% Rain Attack",
+      "level": "5",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Icebreaker",
+      "effect": "+20% Snow Attack",
+      "level": "5",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sand Scorpion",
+      "effect": "+20% Sandstorm Attack",
+      "level": "5",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Prairie Dog",
+      "effect": "Movement Cost = 1 on Plains",
+      "level": "5",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Pathfinder",
+      "effect": "Movement Cost = 1 on Forests",
+      "level": "5",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Scout",
+      "effect": "+1 Vision",
+      "level": "6",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Eagle Eye",
+      "effect": "+2 Vision",
+      "level": "6",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Mechanic",
+      "effect": "+1 Repair",
+      "level": "6",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Gear Head",
+      "effect": "+2 Repair",
+      "level": "6",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Invader",
+      "effect": "+1 Capture",
+      "level": "6",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Conqueror",
+      "effect": "+2 Capture",
+      "level": "6",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sneaky",
+      "effect": "-1 Dived/Stealthed Fuel Cost",
+      "level": "7",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Stealthy",
+      "effect": "-2 Dived/Stealthed Fuel Cost",
+      "level": "7",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Fire Sale",
+      "effect": "-5% Unit Price",
+      "level": "7",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sale Price",
+      "effect": "-10% Unit Price",
+      "level": "7",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Combat Pay",
+      "effect": "2% of Damage converted to Funds",
+      "level": "7",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Gold Rush",
+      "effect": "+100G Income for Properties",
+      "level": "7",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Commando",
+      "effect": "+5 to Infantry/Mech's base damage for all damage greater than 1%",
+      "level": "8",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Tank Ops",
+      "effect": "+5 to Tank Class Units' base damage for all damage greater than 1%",
+      "level": "8",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Smokescreen",
+      "effect": "+5 to Indirect Ground Units' base damage for all damage greater than 1%",
+      "level": "8",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Ace Pilots",
+      "effect": "+5 to Aircraft units' base damage for all damage greater than 1%",
+      "level": "8",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Admiral",
+      "effect": "+5 to Naval units' base damage for all damage greater than 1%",
+      "level": "8",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Espionage",
+      "effect": "-1 to Enemy Terrain Defence",
+      "level": "8",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Tower Power",
+      "effect": "+5% Attack per Communications Tower",
+      "level": "9",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Cover Identity",
+      "effect": "Hidden HP",
+      "level": "9",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Speed Demon",
+      "effect": "+1 Movement during COP, +2 during SCOP",
+      "level": "9",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Rain Dance",
+      "effect": "Invokes Rain for one turn when activating COP or SCOP",
+      "level": "9",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Flurry",
+      "effect": "Invokes Snow for one turn when activating COP or SCOP",
+      "level": "9",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Desert Lord",
+      "effect": "Invokes Sandstorm for one turn when activating COP or SCOP",
+      "level": "9",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Mistwalker",
+      "effect": "Counter-attack prior to enemy attacks during SCOP",
+      "level": "*",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Soul of Hachi",
+      "effect": "Build ground units from allied cities during SCOP",
+      "level": "*",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Trick Shot",
+      "effect": "+1 Indirect Range during COP, +2 during SCOP",
+      "level": "*",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Helipad",
+      "effect": "Build Battle Copters from Allied Bases during COP or SCOP*1",
+      "level": "*",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Empowerer",
+      "effect": "Doubles the effect of all equipped skills",
+      "level": "*",
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Random Bonus",
+      "effect": "Selects a Random Bonus from the list of beneficial skills",
+      "level": null,
+      "set": "positive",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Softie",
+      "effect": "-10% Direct Attack",
+      "level": "1",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Glass Eyes",
+      "effect": "-10% Indirect Attack",
+      "level": "1",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Underpowered",
+      "effect": "-10% Attack, +10% Power Charge Speed",
+      "level": "1",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Flat Tires",
+      "effect": "-1 Transport Movement",
+      "level": "1",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Flimsy",
+      "effect": "-10% Defence, +10% Power Charge Speed",
+      "level": "2",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Glass Jaw",
+      "effect": "-10% Direct Defence",
+      "level": "2",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Unusual Hat",
+      "effect": "-10% Indirect Defence",
+      "level": "2",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Classic APC",
+      "effect": "-20% Transport Defence",
+      "level": "2",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Null Luck",
+      "effect": "-10% Maximum Luck Roll",
+      "level": "3",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Star Drain",
+      "effect": "-20% Power Charge Speed",
+      "level": "3",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Cursed",
+      "effect": "+10% Minimum Luck Roll",
+      "level": "3",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Enflakenator",
+      "effect": "+15%/+10% Max/Min Luck Roll, 2x Effect during COP, 3x Effect during SCOP",
+      "level": "3",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Surrender",
+      "effect": "-25% Counter-attack Attack",
+      "level": "3",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Drunk Driver",
+      "effect": "-10% Road Attack",
+      "level": "4",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sickly",
+      "effect": "-10% Forest Attack",
+      "level": "4",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Country Hick",
+      "effect": "-10% City Attack",
+      "level": "4",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "No Sherpa",
+      "effect": "-10% Mountain Attack",
+      "level": "4",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Seasick",
+      "effect": "-10% Sea Attack",
+      "level": "4",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Frostbitten",
+      "effect": "-20% Snow Attack",
+      "level": "5",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sopping Wet",
+      "effect": "-20% Rain Attack",
+      "level": "5",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Sandy Eyes",
+      "effect": "-20% Sandstorm Attack",
+      "level": "5",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Facestab",
+      "effect": "-20% Dived/Stealthed Unit Attack",
+      "level": "5",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Light Mist",
+      "effect": "-1 Vision",
+      "level": "6",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Duct Tape",
+      "effect": "-1 Repair",
+      "level": "6",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Hippy",
+      "effect": "-1 Capture",
+      "level": "6",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Pacifist",
+      "effect": "-2 Capture",
+      "level": "6",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Income Tax",
+      "effect": "-100G Income from Properties",
+      "level": "7",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Tax Hike",
+      "effect": "+10% Unit Cost",
+      "level": "7",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Reparations",
+      "effect": "2% of Damage is lost as funds",
+      "level": "7",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Banshee",
+      "effect": "+2 Dived/Stealthed fuel cost",
+      "level": "7",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Intel Leak",
+      "effect": "+1 Enemy Terrain Stars",
+      "level": "8",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Signal Loss",
+      "effect": "-5% Attack per Communications Tower",
+      "level": "9",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Stumbler",
+      "effect": "-1 Movement during COP, -2 during SCOP",
+      "level": "9",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Missile Guard",
+      "effect": "-1 Damage from Silos and Covering Fire",
+      "level": "*",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Cannon Guard",
+      "effect": "-2 Damamge from Black Hole Cannons",
+      "level": "*",
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Empowerer Extra",
+      "effect": "Doubles the effect of all equipped skills",
+      "level": "*",
+      "set": "negative",
+      "source": "forceranks.txt",
+      "duplicateOf": "Empowerer"
+    },
+    {
+      "key": "Random Penalty",
+      "effect": "Selects a Random Penalty from the list of handicap skills",
+      "level": null,
+      "set": "negative",
+      "source": "forceranks.txt"
+    },
+    {
+      "key": "Lucky",
+      "effect": "Become luckier, more likely to do +1 HP damage",
+      "level": "1",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "note": "Get probabilities for lucky"
+    },
+    {
+      "key": "Pay Off",
+      "effect": "Gain money when damaged",
+      "level": "1",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "note": "find exact amount"
+    },
+    {
+      "key": "Snipe",
+      "effect": "Indirect attacks do +5% damage",
+      "level": "1",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Snipe Guard Extra",
+      "effect": "All units get +8% defense from indirect attacks",
+      "level": "1",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "duplicateOf": "Snipe Guard"
+    },
+    {
+      "key": "Tackle",
+      "effect": "Direct attacks do +5% damage",
+      "level": "1",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Tackle Guard",
+      "effect": "All units get +8% defense from direct attacks",
+      "level": "1",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Hide",
+      "effect": "Daily fuel cost -1 for hidden stealths and subs",
+      "level": "2",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Power of Tower",
+      "effect": "Towers' attack bonus now gives +5% extra to attack",
+      "level": "2",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Transguard",
+      "effect": "Transport type units get +10% defense from all attacks",
+      "level": "2",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Domino (Sami) March",
+      "effect": "Infantry and mechs get a +1 bonus to their capture rate; This bonus is factore in AFTER Sami's 50% capturing bonus",
+      "level": "3",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Price Down",
+      "effect": "Cost of units decreases by 5%",
+      "level": "3",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Repair Plus",
+      "effect": "Repairs heal +1 HP per day, costs increase proportionately",
+      "level": "3",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Support Star",
+      "effect": "After a CO tag, all units get +8% to attack",
+      "level": "3",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "View Plus",
+      "effect": "All units get +1 to their vision range",
+      "level": "3",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "City Star",
+      "effect": "All units on cities get +10% to attack",
+      "level": "4",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Forest Star",
+      "effect": "All units on forests get +10% to attack",
+      "level": "4",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Hide Star",
+      "effect": "All hidden units (subs and stealth when hidden) get +15% to attack",
+      "level": "4",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Marine Star",
+      "effect": "All sea units get +10% to attack",
+      "level": "4",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Mountain Star",
+      "effect": "All units on mountains get +10% to attack",
+      "level": "4",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Road Star",
+      "effect": "All units on roads get +10% to attack",
+      "level": "4",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Cannon Guard Extra",
+      "effect": "Black Cannons and Mini Cannons do -2 HP damage to all units",
+      "level": "5",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "duplicateOf": "Cannon Guard"
+    },
+    {
+      "key": "Missile Guard Extra",
+      "effect": "Missiles (from Missile Silos) do -1 HP damage to all units",
+      "level": "5",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "duplicateOf": "Missile Guard"
+    },
+    {
+      "key": "Store Guage",
+      "effect": "CO Gauge (Break Gauge) fills faster",
+      "level": "5",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "note": "Get exact amount"
+    },
+    {
+      "key": "Trans Move",
+      "effect": "Transport units get +1 movement points",
+      "level": "5",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Field Free",
+      "effect": "All units have a movement cost of 1 in plains",
+      "level": "6",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Forest Free",
+      "effect": "All units have a movement cost of 1 in forests",
+      "level": "6",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Gold",
+      "effect": "Each property you control gives +10% money (1100 in default mode)",
+      "level": "6",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Hide 2",
+      "effect": "Daily fuel cost -1 for hidden stealths and subs",
+      "level": "6",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Support Guard",
+      "effect": "During CO tag abilities all units get +10% to defense",
+      "level": "6",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "note": "Check to ensure"
+    },
+    {
+      "key": "Rain Star",
+      "effect": "When it is raining, all units get +20% to attack",
+      "level": "7",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Snow Star",
+      "effect": "When it is snowing, all units get +20% to attack",
+      "level": "7",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Storm Star",
+      "effect": "When there is a sandstorm, all units get +20% to attack",
+      "level": "7",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Snipe 2",
+      "effect": "Indirect attacks do +8% damage",
+      "level": "8",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Snipe Guard 2",
+      "effect": "All units get +12% defense from indirect attacks",
+      "level": "8",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Tackle 2",
+      "effect": "Direct attacks do +8% damage",
+      "level": "8",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Tackle Guard 2",
+      "effect": "All units get +12% defense from direct attacks",
+      "level": "8",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Price Down 2",
+      "effect": "Cost of units decreases by 8%",
+      "level": "9",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Support Star 2",
+      "effect": "After a CO tag, all units get +8% to attack",
+      "level": "9",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Asuka (Sonja) No See",
+      "effect": "Units become hidden during Special Break and SCO Powers",
+      "level": "*",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Domino (Sami) March 2",
+      "effect": "Infantry and mechs get a +2 bonus to their capture rate; This bonus is factore in AFTER Sami's 50% capturing bonus",
+      "level": "*",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Repair Plus 2",
+      "effect": "Repairs heal +2 HP per day, costs increase proportionately",
+      "level": "*",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    },
+    {
+      "key": "Soul of Hachi Extra",
+      "effect": "Units can be deployed from cities during Special Break and SCO Powers",
+      "level": "*",
+      "set": "positive",
+      "source": "Force Ranks.htm",
+      "duplicateOf": "Soul of Hachi"
+    },
+    {
+      "key": "View Plus 2",
+      "effect": "All units get +2 to their vision range",
+      "level": "*",
+      "set": "positive",
+      "source": "Force Ranks.htm"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["DELE"],
+    "scope": "unit",
+    "order": 95,
+    "enabled": "((1 - {src:_ACTED}) + {src:_DELETE_ACTED} > 0)",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["delete", "unitDestroyed"],
+    "endsAction": false
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Delete"
+      }
+    }
+  }
+}

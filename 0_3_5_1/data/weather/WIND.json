@@ -1,0 +1,83 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["WIND", "weather", "RANDOM_WEATHER_IF_ALLOWED"],
+    "light": [
+      {
+        "id": "WIND_move_ground",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@GRD}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WIND_move_naval",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "heavy": [
+      {
+        "id": "WIND_move_ground_heavy",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@GRD}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WIND_move_naval_heavy",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WIND_air_def",
+        "bucket": "stat",
+        "tags": ["weather", "defense"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "immune": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Windstorm"
+      }
+    }
+  }
+}

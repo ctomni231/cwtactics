@@ -1,0 +1,277 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "ENIA_d2d_half_terrain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{att:owner} * ({att.tile:=DEF} < {tile:=DEF})",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "0 - {tile:=DEF} * {_HP} / 20",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ENIA_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "ENIA_cop_no_terrain",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "0 - {tile:=DEF} * {_HP} / 10 + ({att:owner} * ({att.tile:=DEF} < {tile:=DEF})) * {tile:=DEF} * {_HP} / 20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ENIA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ENIA_scop_surround_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "0 - 5 * ({sum:A:=DEF:near(tgt,1)} - {tile:=DEF})",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ENIA_scop_double_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{_COST[*]} > 0",
+            "valueEffect": "_COST[*]",
+            "operation": "add",
+            "amount": "{_COST[*]}",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "ENIA_d2d_half_terrain",
+        "bucket": "stat",
+        "tags": ["co", "d2d", "defense"],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "({vs:_TERRAIN_STARS} > {tgt:_TERRAIN_STARS})",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "0 - {tgt:_TERRAIN_STARS} * {tgt:_HP} / 10 * 0.5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ENIA_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "ENIA_cop_no_terrain",
+            "bucket": "stat",
+            "tags": ["co", "cop", "defense"],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_TERRAIN_STARS",
+            "operation": "force",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ENIA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ENIA_scop_surround_def",
+            "bucket": "stat",
+            "tags": ["co", "scop", "defense"],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "0 - ({sum:A:=DEF:near(tgt,1)} - {tile:=DEF}) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ENIA_scop_double_movecost",
+            "bucket": "stat",
+            "tags": ["co", "scop", "movement"],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%COST[*]",
+            "operation": "add",
+            "amount": 100,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "JARE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "KOSH",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ENIA_medallion_stars",
+        "bucket": "stat",
+        "tags": ["co", "medallion"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "1 - {tgt:#@SKY}",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "ENIA_coz_star_atk",
+        "bucket": "stat",
+        "tags": ["co", "coz", "attack"],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({vs:_TERRAIN_STARS} < {tgt:_TERRAIN_STARS})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tgt:_TERRAIN_STARS} * {tgt:_HP} / 10 * 2",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "ENIA_elite_incendiary",
+        "bucket": "stat",
+        "tags": ["co", "leader"],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_INCENDIARY",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [0, 3],
+    "ELITE_BASE": "BSHP"
+  },
+  "meta": {
+    "source": "OtherCCO2.txt lines 1-21",
+    "notes": ["Theme 'Manic Microcosm by Retsej' has no text field; not stored.", "Power bar 2 small + 4 big stars: COP 2, SCOP 6.", "Removing terrain defence is written as -%DEF equal to the stars' share of the damage formula (S x HP / 10); half = / 20, as in THAN.", "D2D: the attacker's tile is read with new syntax {att.tile:=DEF} ({tile:=DEF} = the defender's tile). Applies on Eniac's counterattacks too; {att:owner} limits it to Eniac's own hits.", "COP 'stars disabled' cancels the full stars; the formula gives back the D2D half so they're not removed 1.5x. Applies to all enemy defenders, not only vs Eniac.", "SCOP 'terrain around the unit' = the 4 orthogonal neighbours (example: four forests = 40%), via {sum:A:=DEF:near(tgt,1)} minus the unit's own tile; needs sum to take an area and read terrain only.", "SCOP doubled movement cost lasts until Eniac's next turn (covers the enemy turn); impassable tiles stay impassable.", "CWT intake 2026-11-21 (reports/intake/ENIA.md): zone [0~3], Enterprise from BSHP. A terrain star is normally worth 1% defense per HP: enemies fighting his units that stand on more stars get theirs at half (-0.5% defense per star of their own tile per HP); his veterans in the zone get +2% attack per star of their own tile per HP vs. enemies on fewer stars (user ruling). COP: enemy terrain stars are 0. SCOP: -5% defense per terrain star of the tiles next to the enemy, and 2x movement costs. Synergy Von Bolt -10, Sturm -20 added."]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Eniac Green"
+      }
+    },
+    "CWT": {
+      "en": {
+        "name": "Eniac",
+        "title": "Didn't Survive A Revote",
+        "army": "Jade Sun",
+        "bio": "A computer hardware genius that was rescued by Jared from Black Hole. He now fights for the army that saved him.",
+        "hit": "Promotions, Programming",
+        "miss": "Viruses, Potato Peeling",
+        "d2d": "If Eniac attacks an enemy unit from a terrain that has less stars than the one he is attacking, the enemy loses half of their terrain defence.",
+        "ENIA_cop": "Reverse Surge",
+        "ENIA_cop_desc": "Eniac can pierce through terrain defence. Defense stars for enemy units are disabled.",
+        "ENIA_scop": "Server Crash",
+        "ENIA_scop_desc": "The enemy's units lose 5% defense for each terrain star for the terrain around the unit (a tank surround by four forests would lose 40% defense). Also, the movement points on all terrain are doubled for the enemy on their turn.",
+        "quotes": {
+          "power": ["Can you survive against technology?", "Let’s defragment this battlefield!", "How will you cope without your defenses?", "People always bet on an underdog...", "It's your biggest advantage, as well as your weakness.", "Troops! Attack their shelter!"],
+          "victory": ["Did your hard-drive melt or what?", "You should probably delete Suck.dat... yeah.", "Finally! I can get back to that coding..."],
+          "defeat": ["Wait, what the hell?", "Should have seen that..."],
+          "swap": ["So that's what alt+tab does...", "It comes down to me and you now!"],
+          "tag": {
+            "JARE": [
+              ["JARE: I think our job's done here...", "ENIA: Not yet - we should format their hard drives too!"],
+              ["ENIA: Wait, why won't my computer boot up?", "JARE: Oh yeah, about that..."],
+              ["JARE: Ooh, matches...", "ENIA: Not the couch!"],
+              ["ENIA: Enemy.exe goes to the Recycle Bin, right?", "JARE: Yeah, and let's move ownage.html to our Favorites."]
+            ],
+            "KOSH": [
+              ["KOSH: SORRY Eniac, BUT THE PRINCESS IS IN ANOTHER CASTLE !", "ENIA: W-what?"],
+              ["ENIA: That battle was easy!", "KOSH: That was er... only the first wave..."],
+              ["KOSH: It's about time we finally encountered the enemy. Prepare to battle!", "ENIA: Koshi - Koshi! We uhh...we just beat them..."],
+              ["KOSH: This battle has been done and won! Onward we march!", "ENIA: Koshi, the road to victory is uh...the other way."]
+            ]
+          }
+        },
+        "pair_JARE": "Fire and Thunder",
+        "pair_KOSH": "Hard Drive",
+        "medallion": "Current",
+        "elite": "Enterprise"
+      }
+    }
+  }
+}

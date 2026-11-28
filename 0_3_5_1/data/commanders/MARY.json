@@ -1,0 +1,779 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "AB",
+    "d2d": [
+      {
+        "id": "MARY_d2d_mark",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "repair"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "target": {
+          "center": "def",
+          "expansion": "circle",
+          "radius": 0
+        },
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "MARY_MARK"
+      },
+      {
+        "id": "MARY_d2d_no_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "repair"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{tgt:#MARY_MARK}",
+        "valueEffect": "_REPAIR_PCT",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_unmark",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{tgt:#MARY_MARK}",
+        "operation": "remove_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "MARY_MARK"
+      },
+      {
+        "id": "MARY_d2d_kill_prop",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "A",
+        "targetType": "property",
+        "target": {
+          "center": "def",
+          "expansion": "circle",
+          "radius": 0
+        },
+        "condition": "{def:_HP} <= 0",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "MARY_KILL"
+      },
+      {
+        "id": "MARY_d2d_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#MARY_KILL}",
+        "valueEffect": "_CAPTURE_RATE",
+        "operation": "add",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MARY_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "MARY_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_no_terrain",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "condition": "{count:E:*:near(tgt,0)} > 0",
+            "valueEffect": "_DEF",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_no_repair",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "repair"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_REPAIR_PCT",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_no_build",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "operation": "add",
+            "amount": 0,
+            "duration": 1,
+            "priority": 10,
+            "disable": {
+              "tags": [
+                "build"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "MARY_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MARY_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_reverse_terrain",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "condition": "{count:E:*:near(tgt,0)} > 0",
+            "valueEffect": "_DEF",
+            "operation": "set",
+            "amount": "0 - {d_DEF}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_capture_mult",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_capture_extra",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#MARY_KILL}",
+            "valueEffect": "_CAPTURE_RATE",
+            "operation": "add",
+            "amount": 5,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOAL",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ERIC",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "AB",
+    "ELITE_BASE": "AAIR",
+    "d2d": [
+      {
+        "id": "MARY_d2d_mark",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{vs:owner}",
+        "operation": "add_tag",
+        "tag": "MARY_MARK",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_enemy_no_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{tgt:#MARY_MARK}",
+        "valueEffect": "_NO_REPAIR",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_unmark",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "operation": "remove_tag",
+        "tag": "MARY_MARK",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_ko_mark",
+        "bucket": "ko",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "condition": "(({tgt:_DIST_SRC} == 0) * ({count:E:*:near(src,0)} > 0))",
+        "operation": "add_tag",
+        "tag": "MARY_KO",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_capture_points",
+        "bucket": "ko",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "condition": "(({tgt:_DIST_SRC} == 0) * ({count:E:*:near(src,0)} > 0))",
+        "valueEffect": "_CAPTURE",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_max_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "condition": "{tgt:#MARY_KO}",
+        "valueEffect": "+CAPTURE",
+        "operation": "add",
+        "amount": -5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_ko_unmark",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "operation": "remove_tag",
+        "tag": "MARY_KO",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MARY_d2d_ko2_unmark",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "E",
+        "targetType": "property",
+        "operation": "remove_tag",
+        "tag": "MARY_KO2",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MARY_medallion_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": "{tgt:_RANK} * 25",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MARY_coz_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": "{tgt:_RANK} * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MARY_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MARY_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "MARY_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_neg_stars",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_NEG_STARS",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_enemy_no_build",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "valueEffect": "_NO_BUILD",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_cop_enemy_no_repair",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_NO_REPAIR",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MARY_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MARY_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_neg_stars",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_NEG_STARS",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_ko_mark",
+            "bucket": "ko",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "condition": "(({tgt:_DIST_SRC} == 0) * ({count:E:*:near(src,0)} > 0))",
+            "operation": "add_tag",
+            "tag": "MARY_KO2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_capture_points",
+            "bucket": "ko",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "condition": "(({tgt:_DIST_SRC} == 0) * ({count:E:*:near(src,0)} > 0))",
+            "valueEffect": "_CAPTURE",
+            "operation": "add",
+            "amount": -5,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_max_capture",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "condition": "{tgt:#MARY_KO2}",
+            "valueEffect": "+CAPTURE",
+            "operation": "add",
+            "amount": -5,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MARY_scop_capture_mult",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR}",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KOAL",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ERIC",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "Negative Terrain Stars (-1x terrain stars)",
+        "Build cancelled",
+        "Repairs cancelled"
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1417-1441",
+    "notes": [
+      "D2D 'cannot be repaired': units Mary hits are tagged MARY_MARK until the enemy's next start of turn (covers one repair); real duration unstated.",
+      "D2D '+5 capture': the property where Mary destroyed an enemy is tagged MARY_KILL (permanent); +5 read as capture points per capture action.",
+      "COP/SCOP terrain effects change the terrain stars (_DEF) of tiles holding an enemy unit; the SCOP sets them to minus their default stars, so terrain DEF needs a min below 0. Applied to all enemy units, not only when fighting Mary.",
+      "COP 'cannot deploy' = disable of enemy actions tagged 'build' (as Earthquake does); 'cannot repair' read as enemy repair 0 (the description says repair, shorthand only deploy).",
+      "SCOP '1.5x capturing' read as %CAPTURE_RATE +50; '+10 D2D capture' = +5 more on top of the D2D +5.",
+      "2026-11-23 user review: the paste replaces the old lines (marks, kill property, +5 capture). D2D: an enemy unit that fought her units can't be repaired until her next turn (tag MARY_MARK, removed at her start of turn: a trigger's stat change only lasts while the trigger runs, so 'until next turn' is a mark). When an enemy unit is destroyed on an enemy property (bucket ko, words 'with enemy KO unit' = the property under the destroyed unit), that property loses 5 capture points (progress, stays) and is marked MARY_KO: -5 max capture points until her next turn; the SCOP does it again (MARY_KO2), so -10 / -10 during it. Shirley Temple (medallion): +25% counterattack per rank. COZ: +5 luck per rank. Powers: '-1x terrain stars' = enemy stars count negative (-10% defense each; skulls on the battle screen). SCOP capture +50% for soldiers only. Arnold Palmer from AAIR: double-strike on her turn. Synergy keeps Koal and Eric, adds Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mary",
+        "title": "Bloody Mary",
+        "army": "Amber Blaze Mercenary",
+        "bio": "A ruthless commander recruited into the Amber Blaze Mercenaries by Eric.",
+        "hit": "Cocktails",
+        "miss": "Excuses",
+        "d2d": "Units attacked by Mary cannot be repaired. She also captures properties faster after destroying a enemy on that property. (No repairs, +5 capture on said properties)",
+        "MARY_cop": "Highway of Pain",
+        "MARY_cop_desc": "Units negates enemy terrain effects and cannot deploy or repair units. Her offensive tactics increase her offensive, however her defense is reduced. (110/90, enemy cannot deploy)",
+        "MARY_scop": "Bloody Mary",
+        "MARY_scop_desc": "Enemy terrain effects decrease defense instead of increasing. Firepower rises, but defense is reduced. (Def star effect reversed 1.5x capturing. +10 D2D capture, 130/90)",
+        "quotes": {
+          "power": [
+            "Keep marching guys, the victory is close!",
+            "No pain! NO GLORY!",
+            "A drop of blood is a drop of effort...you must be proud of your troops.",
+            "People call me Bloody Mary....and no, you can't drink me.",
+            "We will fight until your last soldier is dead!",
+            "I am a soldier, I fight where I am told, and I win where I fight."
+          ],
+          "victory": [
+            "Heh, looks like all my effort paid off in the end",
+            "Lets go, people. Lets have a drink to celebrate this victory.",
+            "All right troops, now you can rest, your job here is done."
+          ],
+          "defeat": [
+            "You've defeated me. Do what you need to do.",
+            "I lost. It's all my fault."
+          ],
+          "swap": [
+            "*sigh* I have no regrets. Good job defeating me",
+            "Oh well...back to intensive training, boys. And try not to call for mommy this time."
+          ],
+          "tag": {
+            "KOAL": [
+              [
+                "KOAL: Don't ever feel any pity of your opponent!",
+                "MARY: I won't! Pain glorifies a man."
+              ],
+              [
+                "MARY: Are you some kind of Kabuki?",
+                "KOAL: Quiet! Nobody needs to know that!"
+              ],
+              [
+                "KOAL: Hah! No one is faster than me!",
+                "MARY: Caught you! Your turn, now."
+              ],
+              [
+                "MARY: Who would win: the stronger, the faster or the smarter?",
+                "KOAL: Me, of course."
+              ]
+            ]
+          }
+        },
+        "pair_KOAL": "Paths of Blood",
+        "pair_ERIC": "Hands of the Underworld",
+        "medallion": "Shirley Temple",
+        "elite": "Arnold Palmer"
+      }
+    }
+  }
+}

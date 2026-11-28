@@ -1,0 +1,645 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "SISU_d2d_snow_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_SNOW",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_d2d_ind_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_d2d_forest_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#FRST}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_d2d_dir_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SISU_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SISU_cop_weather",
+            "bucket": "SISU_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy"
+          },
+          {
+            "id": "SISU_cop_ind_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_cop_forest_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#FRST}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_cop_forest_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COST[FRST]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_cop_mntn_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_COST[MNTN]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SISU_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SISU_scop_weather",
+            "bucket": "SISU_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy"
+          },
+          {
+            "id": "SISU_scop_forest_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#FRST}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#MECH} + {tgt:#@IND} > 0)",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "RC",
+    "ELITE_BASE": "MECH",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "SISU_d2d_snow_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_SNOW",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_d2d_ind_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_d2d_forest_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#FRST}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_d2d_dir_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SISU_medallion_hidden_forest",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#FRST}",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_medallion_hidden_mountain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#MNTN}",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SISU_coz_mech_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#MECH} * ({tgt:_RANK} >= 3) * {tile:#MNTN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_coz_ind_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND} * ({tgt:_RANK} >= 3) * {tile:#FRST}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SISU_elite_ftnk_vs_grd",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_FTNK_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_elite_ftnk_vs_arl",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_FTNK_VS_@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SISU_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "RANGE_IS_VISION",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SISU_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SISU_cop_weather",
+            "bucket": "SISU_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy"
+          },
+          {
+            "id": "SISU_cop_ind_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_cop_forest_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#FRST}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_cop_forest_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COST[FRST]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_cop_mntn_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@GRD}",
+            "valueEffect": "_COST[MNTN]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SISU_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SISU_scop_weather",
+            "bucket": "SISU_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "SNOW",
+            "strength": "heavy"
+          },
+          {
+            "id": "SISU_scop_forest_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#FRST}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SISU_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#MECH} + {tgt:#@IND} > 0)",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2488-2509",
+    "notes": [
+      "Snow immunity: tag IMMUNE_SNOW on her units, so the Snow file's immune list runs for them (23-weather). Power snow lasts WEATHER_DAYS (1 day by default).",
+      "COP -1 FRST cost can make forests cost 0 for foot units (cost 1); 0-cost tiles use no fuel. Should it floor at 1?",
+      "COP MNTN cost 1 for ground units makes mountains passable for vehicles; probably intended only to lower cost where passable.",
+      "SCOP +1 range on MECH makes mechs fire at range 1-2.",
+      "2026-11-25 user review (reports/intake/SISU.md): faction Rose Crater (RC), zone [0~3]. Medallion Hideaway: her units on forests and mountains are hidden (_CLOAK). COZ: veteran+ Mechs on mountains +30% attack, veteran+ indirect units on forests +30% defense. Deadshot (elite from MECH): the Flame Tank's damage against @GRD and @ARL units, +1 movement, and 'firing range equal to vision range' (tag RANGE_IS_VISION): every weapon's range is [1~its current vision, bonuses included] and it fires as indirect (not after moving) but counterattacks adjacent attackers, like the Anti-Tank. It keeps its own group tags (@DIR, not @IND), so her indirect bonuses don't apply and the -20% direct defense does. Synergy Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sisu",
+        "bio": "A deadly sniper whose allegiance, motives, and facial features cannot be known.",
+        "hit": "Your Face",
+        "miss": "Never",
+        "d2d": "Snow immunity +30% attack (owned indirect units) +20% attack (owned units on FRST tiles) -20% defense (owned direct units)",
+        "SISU_cop": "Take Cover",
+        "SISU_cop_desc": "Snow weather (1 day) +2 movement (owned indirect units) +10% defense (owned units on FRST tiles) -1 FRST movement cost (owned units) MNTN movement cost 1 (owned ground units)",
+        "SISU_scop": "White Death",
+        "SISU_scop_desc": "Snow weather (1 day) +40% attack (owned units on FRST tiles) +1 outer range (owned MECH and indirect units)",
+        "quotes": {
+          "power": [
+            "Patience is the key to victory.",
+            "Do not ever give your position away to the enemy.",
+            "I stopped counting after 505...",
+            "None of my enemies saw it coming. You won't, either.",
+            "If I feel anything when I shoot people? Yeah, the recoil.",
+            "I only do my duty, and what I am told to do as well as I can."
+          ],
+          "victory": [
+            "They still haven't caught me."
+          ],
+          "defeat": [
+            "They found me. That hasn't happened in a long time.",
+            "Position compromised. Withdrawing."
+          ],
+          "swap": [
+            "Moving into position.",
+            "Stay quiet. I'll handle this."
+          ]
+        },
+        "medallion": "Hideaway",
+        "elite": "Deadshot",
+        "elite_desc": "A Mech with the Flame Tank's damage against ground and low-air units and +1 movement. It fires as an indirect unit as far as it can see."
+      }
+    }
+  }
+}

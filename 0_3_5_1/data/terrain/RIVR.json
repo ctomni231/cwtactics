@@ -1,0 +1,46 @@
+{
+  "CWT": {
+    "type": "terrain",
+    "mod": [],
+    "tags": ["RIVR", "@H2O"],
+    "DEF": 0,
+    "STEP": 1,
+    "LEVEL": 25,
+    "VISION": [-1, -1],
+    "VISION_TYPE": 0,
+    "COLOR": "#48a8f8",
+    "LINE_HEX_COLOR": "green",
+    "hide": [],
+    "COST": {
+      "@INF": 2,
+      "@MEC": 1,
+      "@THR": -1,
+      "@TIR": -1,
+      "@BIK": -1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": 1,
+      "@OOZ": 1
+    },
+    "actions": [],
+    "art": {
+      "color": "4AA0E0",
+      "letter": "R",
+      "connects": ["R"]
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "River"
+      }
+    }
+  }
+}

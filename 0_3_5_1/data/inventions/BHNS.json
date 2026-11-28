@@ -1,0 +1,134 @@
+{
+  "CWT": {
+    "type": "invention",
+    "tags": [
+      "BHNS"
+    ],
+    "DEF": 1,
+    "STEP": 1,
+    "VISION": [
+      -1,
+      -1
+    ],
+    "VISION_TYPE": 0,
+    "COST": {
+      "@INF": 1,
+      "@MEC": 1,
+      "@THR": 1,
+      "@TIR": 2,
+      "@BIK": 1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": 1,
+      "@OOZ": 1
+    },
+    "footprint": [
+      "FFFFFFFFFFFFFFFFFFFFFFFFF",
+      "FFFFFFFFFFFFFFFFFFFFFFFFF",
+      "....FFFFFFFFFFFFFFFFF....",
+      "....FFFFFFFFFFFFFFFFF....",
+      "....FFFFFFFFFFFFFFFFF....",
+      "....FFFFFFFFFFFFFFFFF....",
+      ".....FFF..F...F..FFF.....",
+      "..........F...F.........."
+    ],
+    "ranges": {
+      "mortars": {
+        "mask": [
+          "FFFFFFFFFFFFFFFFFFFFFFFFF",
+          "FFFFFFFFFFFFFFFFFFFFFFFFF",
+          "...xFFFFFFFFFFFFFFFFFx...",
+          "...xFFFFFFFFFFFFFFFFFx...",
+          "...xFFFFFFFFFFFFFFFFFx...",
+          "...xFFFFFFFFFFFFFFFFFx...",
+          "...xxFFFxxF...FxxFFFxx...",
+          "...xxxxxxxF...Fxxxxxxx...",
+          "...xxxxxxx.....xxxxxxx...",
+          "...xxxxxxx.....xxxxxxx...",
+          "...xxxxxxx.....xxxxxxx...",
+          "...xvxxxvx.....xvxxxvx..."
+        ]
+      },
+      "cannon": {
+        "mask": [
+          "FFFFFFFFFFFFFFFFFFFFFFFFF",
+          "FFFFFFFFFFFFFFFFFFFFFFFFF",
+          "....FFFFFFFFFFFFFFFFF....",
+          "....FFFFFFFFFFFFFFFFF....",
+          "....FFFFFFFFFFFFFFFFF....",
+          "....FFFFFFFFFFFFFFFFF....",
+          ".....FFF..FxxxF..FFF.....",
+          "..........FxxxF..........",
+          "...........xxx...........",
+          "...........xxx...........",
+          "...........xxx...........",
+          "...........xvx..........."
+        ]
+      },
+      "rotatingCannons": {
+        "mask": [
+          "FFFFFFFFFFFFFFFFFFFFFFFFF",
+          "FFFFFFFFFFFFFFFFFFFFFFFFF",
+          "....FFFFFFFFFFFFFFFFF....",
+          "....FFFFFFFFFFFFFFFFF....",
+          "....FFFFFFFFFFFFFFFFF....",
+          "....FFFFFFFFFFFFFFFFF....",
+          ".....FFF..F...F..FFF.....",
+          "..........F...F.........."
+        ],
+        "rays": [
+          {
+            "from": [
+              6,
+              6
+            ],
+            "dirs": [
+              "SW",
+              "S",
+              "SE"
+            ],
+            "length": -1,
+            "sweep": true
+          },
+          {
+            "from": [
+              18,
+              6
+            ],
+            "dirs": [
+              "SW",
+              "S",
+              "SE"
+            ],
+            "length": -1,
+            "sweep": true
+          }
+        ]
+      }
+    },
+    "actions": []
+  },
+  "meta": {
+    "notes": [
+      "Not designed yet (docs/20-inventions.md#open): HP, deftype, damage or heal amounts and when it fires are left out on purpose; firing actions come later.",
+      "Shape from the old art (F:/Claude/cwtitems/ranges/bigrange.png), drawn facing S; see docs/20-inventions.md#footprints-and-ranges.",
+      "DEF, STEP, VISION and COST copy Plain; footprint tiles are impassable anyway.",
+      "Weak spot not decided: the Nest can't be attacked until its footprint marks one with W (or gets a weakspot edge).",
+      "mortars: both mortars in one range, arrows on columns 4, 8, 16 and 20 carry on to the map edge.",
+      "cannon: the arrow in the middle column carries on to the map edge.",
+      "rotatingCannons: each turret sweeps the whole cone between its three rays (user ruling); the art ends the rays in arrows, read as carrying on to the map edge (length -1). If the rays should stop, set length 5."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Nest",
+        "description": "Black Hole's flying fortress, armed with mortars, a cannon and two rotating cannons."
+      }
+    }
+  }
+}

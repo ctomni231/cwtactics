@@ -1,0 +1,18 @@
+{
+  "CWT": {
+    "type": "ai",
+    "weights": {
+      "kill": 0,
+      "counter": 60,
+      "threat": 40,
+      "progress": 150,
+      "capture": 150
+    }
+  },
+  "meta": {
+    "notes": [
+      "Dual Strike, Assault style: the Dual Strike base plus pushing forward and capturing.",
+      "An AI style preset (docs/29-ai.md#ai-styles): only the weights it changes from data/ai/weights.json; played by CWT's planner."
+    ]
+  }
+}

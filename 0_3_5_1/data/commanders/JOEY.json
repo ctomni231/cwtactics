@@ -1,0 +1,719 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "JOEY_d2d_transport_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": "-10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_d2d_apc_capture_tag",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#APCR}",
+        "operation": "add_tag",
+        "tag": "CAPTURE_FROM_INSIDE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_d2d_apc_capture_rate",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR} * ({tgt:_LOAD} != -1)",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": "-30",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JOEY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JOEY_cop_spawn_apcs",
+            "bucket": "JOEY_cop",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "condition": "{tgt:#CITY} * ({count:A:*:near(tgt,0)} == 0)",
+            "operation": "SPAWN",
+            "spawn": {
+              "type": "APCR",
+              "tags": [
+                "JOEY_APC"
+              ],
+              "lifetime": 1,
+              "lifetimeCondition": "{_CARGO} == 0"
+            },
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_cop_halve_loaded_apcs",
+            "bucket": "startOfTurn",
+            "tags": [
+              "co",
+              "cop",
+              "damage"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#JOEY_APC} * ({tgt:_CARGO} > 0)",
+            "valueEffect": "_HP",
+            "operation": "set",
+            "amount": "{_HP} / 2",
+            "offset": 1,
+            "duration": 0,
+            "priority": 40
+          },
+          {
+            "id": "JOEY_cop_trans_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TRN}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_cop_apc_capture_rate",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR} * ({tgt:_LOAD} != -1)",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": "70",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JOEY_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "JOEY_scop_spawn_apcs",
+            "bucket": "JOEY_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "T",
+            "targetType": "property",
+            "condition": "{tgt:#CITY} * ({count:A:*:near(tgt,0)} == 0)",
+            "operation": "SPAWN",
+            "spawn": {
+              "type": "APCR",
+              "tags": [
+                "JOEY_APC"
+              ],
+              "vars": {
+                "_HP": 70,
+                "_ACTED": 0,
+                "_MOVED": 0
+              },
+              "lifetime": 0
+            },
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_scop_supply_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:_SUPPLIED}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JESS",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "TCTR",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "JOEY_d2d_trn_deploy",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_d2d_capacity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "valueEffect": "_CAPACITY",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_d2d_capture_inside",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@TRN}",
+        "operation": "add_tag",
+        "tag": "CAPTURE_FROM_INSIDE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_d2d_apc_capture_rate",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR} * ({tgt:_LOAD} != -1)",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": "-30",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JOEY_medallion_apc",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "({count:A:*:near(tgt,0)} == 0) * {tgt:#CITY}",
+        "operation": "SPAWN",
+        "spawn": {
+          "type": "APCR",
+          "vars": {
+            "_HP": 70,
+            "_ACTED": 0,
+            "_MOVED": 0
+          }
+        },
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_medallion_tcopter",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "({count:A:*:near(tgt,0)} == 0) * {tgt:#TAPT}",
+        "operation": "SPAWN",
+        "spawn": {
+          "type": "TCTR",
+          "vars": {
+            "_HP": 70,
+            "_ACTED": 0,
+            "_MOVED": 0
+          }
+        },
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_medallion_boat",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "({count:A:*:near(tgt,0)} == 0) * {tgt:#TSPT}",
+        "operation": "SPAWN",
+        "spawn": {
+          "type": "BKBT",
+          "vars": {
+            "_HP": 70,
+            "_ACTED": 0,
+            "_MOVED": 0
+          }
+        },
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JOEY_coz_capacity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@TRN}",
+        "valueEffect": "_CAPACITY",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_coz_eject",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@TRN}",
+        "operation": "add_tag",
+        "tag": "EJCT",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "JOEY_elite_supply_start",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "ENGINE",
+        "run": "supply_adjacent",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_elite_supp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "SUPP",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_elite_bldt",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "BLDT",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOEY_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JOEY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JOEY_cop_build_apcr",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "condition": "{tgt:#CITY}",
+            "operation": "add_tag",
+            "tag": "BUILD_APCR",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_cop_apc_capture_rate",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR} * ({tgt:_LOAD} != -1)",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": "70",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_cop_trans_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@TRN}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JOEY_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "JOEY_scop_build_apcr",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "condition": "{tgt:#CITY}",
+            "operation": "add_tag",
+            "tag": "BUILD_APCR",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_scop_build_tctr",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "condition": "{tgt:#TAPT}",
+            "operation": "add_tag",
+            "tag": "BUILD_TCTR",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_scop_build_bkbt",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "condition": "{tgt:#TSPT}",
+            "operation": "add_tag",
+            "tag": "BUILD_BKBT",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_scop_supply_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:_SUPPLIED} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOEY_scop_capture_per",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@SLR} * ({tgt:_LOAD} != -1)",
+            "valueEffect": "%CAPTURE_RATE",
+            "operation": "add",
+            "amount": "{tgt:_SLR_ABOARD} * 50",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JESS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SASH",
+        "value": 5
+      },
+      {
+        "co": "DRAK",
+        "value": -10
+      },
+      {
+        "co": "LILY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "Eject (user, 2026-11-22): at the start of the owner's turn \"Unload\" turns into \"Eject\". When Eject is selected the unit can perform all actions as though it wasn't loaded; its starting space is on the transport; cancelling puts it back inside the transport; it can only Eject if it had a valid Unload space."
+      ]
+    }
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 705-732",
+    "notes": [
+      "New variables: CARGO (number of units a transport carries), SUPPLIED (unit was resupplied or repaired this turn). 'Loaded' is LOAD != -1.",
+      "SPAWN uses the 'spawn' object (21 ag) with extra fields tags, vars and lifetimeCondition.",
+      "APC capture: the APC gets a capability tag CAPTURE_FROM_INSIDE and loaded foot soldiers capture at 70% (COP 140%: +70 on top of the D2D -30).",
+      "COP spawns on 'every city': read as every owned, empty city. SCOP 'allied city' = owned and teammate empty cities (one valueOwner T action; the APCs are Joey's).",
+      "COP removal: empty spawned APCs expire after 1 day; loaded ones survive with HP halved at Joey's next Start of Turn (offset 1). The lifetimeCondition field is invented.",
+      "SCOP: text says APCs are removed the next day, shorthand says 'until end of day'; followed the shorthand (lifetime 0 = removed at the end of this turn).",
+      "SCOP 'supply and repair actions grant firepower boosts (+20 atk)': read as the resupplied/repaired unit gaining +20 attack; it could instead mean the supplying unit.",
+      "2026-11-22 user review: zone [0~3]; Elite Leader Air Carrier from TCTR. D2D: -10% deployment cost of transports at his properties (DEPLOY_COST[@TRN]); +1 cargo capacity (one more unit of its usual cargo) for his transports; every transport (APC, T-Copter, Lander, Black Boat...) can capture with a soldier it carries, at the soldier's rate (-30% inside). Special Delivery (medallion): when he uses a power, an active 7 HP APC on each empty City, T-Copter on each empty Temporary Airport, Black Boat on each empty Temporary Port; they stay as normal units. The old COP/SCOP spawns and the HP halving are gone. COZ: +1 cargo capacity; Eject (see design.notes): the transport may then only Unload, Eject or Wait, and can still Eject after moving. Powers: can build APCs at Cities (SCOP: T-Copters at Temporary Airports, Black Boats at Temporary Ports); SCOP +50% capture rate per soldier in the same transport. Air Carrier: resupplies the units next to it at start of turn, Supply and temporary-building buttons, 1 Material when it becomes the leader.",
+      "2026-11-22 user ruling: deployment costs are the unit cost (%COST on his units), not the property price (DEPLOY_COST): -10% for his transports (@TRN)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Joey",
+        "title": "Shipping and Handling",
+        "army": "Green Earth Army",
+        "bio": "The owner of a large transportation company in Green Earth. Joined the army to forge more contracts for his business.",
+        "hit": "Contracts",
+        "miss": "Strikes",
+        "d2d": "Transport units have reduced prices. Infantries can also capture at a slower rate while still inside an APC. (90% transport costs, APC capture at 0.7x)",
+        "JOEY_cop": "Risky Investments",
+        "JOEY_cop_desc": "APCs appear on every city. Transport defense increase and APC capture rate is doubled. Empty spawned APCs are removed next day, but the rest have HP halved. (APC city spawn, 1.4x APC capt, 100/120 trans, remove new APCs)",
+        "JOEY_scop": "Hermes Spear",
+        "JOEY_scop_desc": "7 HP APCs appear on every allied city, ready to move. Supply and repair actions grant firepower boosts. Spawned APCs are removed the next day. (7HP APC city spawn until end of day, resupplies give +20 atk)",
+        "quotes": {
+          "power": [
+            "Cars, trucks, bikes, skateboards! Anything will do!",
+            "I know these streets like the back of my hand!",
+            "War is a tricky business, you know?",
+            "Prepare the APCs, I got an idea!",
+            "I know the ins and outs of transportation, can you beat that?",
+            "Peaceful units? I beg to differ!"
+          ],
+          "victory": [
+            "No time for celebration! we have deliveries to make!",
+            "My strategies are dangerous, but they sure work",
+            "Thanks for the help!"
+          ],
+          "defeat": [
+            "...I got fired?!?!",
+            "*sigh* Maybe I should stick with pizza-delivering services. War is too risky a business."
+          ],
+          "swap": [
+            "I said to deliver it 2 hours ago!!...oh, its my turn?",
+            "Sorry, I can't assure the safety of your units"
+          ],
+          "tag": {
+            "SENS": [
+              [
+                "JOEY: I should thank my great sensei for this victory.",
+                "SENS: Heh, you are welcome."
+              ],
+              [
+                "SENS: I am too tired, bring me a glass of water, please?",
+                "JOEY: Sure, that will be 10G."
+              ],
+              [
+                "JOEY: Got to go, the company is waiting for me!",
+                "SENS: Why the rush? It isn't going anywhere..."
+              ],
+              [
+                "SENS: Numbers are one of the keys to victory.",
+                "JOEY: As we proved on this battle."
+              ]
+            ],
+            "JESS": [
+              [
+                "JESS: Mission complete!",
+                "JOEY: A new batch of damage delivered to the enemy!"
+              ],
+              [
+                "JESS: Aah, now to write some postcards...",
+                "JOEY: Then let me send them. I have the best delivery service around!"
+              ],
+              [
+                "JOEY: Would you like a drink while I talk to you about some matters madam?",
+                "JESS: Hoho, you are a true businessman."
+              ],
+              [
+                "JOEY: Your abilities on the battlefield are impressive, madam..",
+                "JESS: Oh, quit the propaganda, Joey."
+              ]
+            ]
+          }
+        },
+        "pair_SENS": "Deliver Squad",
+        "pair_JESS": "Endless Strike",
+        "medallion": "Special Delivery",
+        "elite": "Air Carrier",
+        "pair_LILY": "Hat Trick"
+      }
+    }
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BM",
+    "d2d": [
+      {
+        "id": "BILY_d2d_debt_limit",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_DEBT_LIMIT",
+        "operation": "set",
+        "amount": 10000,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BILY_d2d_own_funds",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "(({plr:_FUNDS} ^^ 0) / 5000 |_) * 5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BILY_d2d_enemy_funds",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "0 - (((({sum:E:_FUNDS} / ({ENEMIES} ^^ 1)) ^^ 0) / 5000 |_) * 5)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "BILY_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "BILY_cop_replace_daily",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "disable": {
+              "ids": [
+                "BILY_d2d_own_funds",
+                "BILY_d2d_enemy_funds"
+              ]
+            },
+            "duration": 1,
+            "priority": 10
+          },
+          {
+            "id": "BILY_cop_own_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "(({plr:_FUNDS} ^^ 0) / 5000 |_) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_cop_debt_limit",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_DEBT_LIMIT",
+            "operation": "set",
+            "amount": 20000,
+            "duration": 1,
+            "priority": 60
+          },
+          {
+            "id": "BILY_cop_hand_over_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "condition": "({ACTIVE} = {src:_ID}) * ({src:_FUNDS} < 0)",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - ((0 - {src:_FUNDS}) / ({ENEMIES} ^^ 1) |_)",
+            "duration": 1,
+            "priority": 40
+          },
+          {
+            "id": "BILY_cop_clear_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "condition": "({ACTIVE} = {src:_ID}) * ({src:_FUNDS} < 0)",
+            "valueEffect": "_FUNDS",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 60
+          }
+        ]
+      },
+      {
+        "id": "BILY_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "BILY_scop_replace_daily",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "disable": {
+              "ids": [
+                "BILY_d2d_own_funds",
+                "BILY_d2d_enemy_funds"
+              ]
+            },
+            "duration": 1,
+            "priority": 10
+          },
+          {
+            "id": "BILY_scop_own_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "(({plr:_FUNDS} ^^ 0) / 5000 |_) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_scop_enemy_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "(((({sum:E:_FUNDS} / ({ENEMIES} ^^ 1)) ^^ 0) / 5000 |_) * 5)",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_scop_debt_limit",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_DEBT_LIMIT",
+            "operation": "set",
+            "amount": 30000,
+            "duration": 1,
+            "priority": 60
+          },
+          {
+            "id": "BILY_scop_hand_over_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "condition": "({ACTIVE} = {src:_ID}) * ({src:_FUNDS} < 0)",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - ((0 - {src:_FUNDS}) / ({ENEMIES} ^^ 1) |_)",
+            "duration": 1,
+            "priority": 40
+          },
+          {
+            "id": "BILY_scop_clear_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "condition": "({ACTIVE} = {src:_ID}) * ({src:_FUNDS} < 0)",
+            "valueEffect": "_FUNDS",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 60
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "ELITE_BASE": "LNDR",
+    "d2d": [
+      {
+        "id": "BILY_d2d_debt_limit",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_DEBT_LIMIT",
+        "operation": "set",
+        "amount": 10000,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BILY_d2d_debt_income",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "income"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "({plr:_FUNDS} < 0)",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "BILY_d2d_funds_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "(((({plr:_FUNDS} - ({sum:E:_FUNDS} / ({ENEMIES} ^^ 1))) ^^ 0) / 5000 |_) - (((({sum:E:_FUNDS} / ({ENEMIES} ^^ 1)) - {plr:_FUNDS}) ^^ 0) / 5000 |_)) * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "BILY_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "(({plr:_FUNDS} ^^ 0) / 10000 |_) * 5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "BILY_medallion_income",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "income"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "valueEffect": "%INCOME",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "BILY_elite_load",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[@GRD]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "BILY_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "BILY_cop_debt_limit",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_DEBT_LIMIT",
+            "operation": "set",
+            "amount": 20000,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_cop_own_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "(({plr:_FUNDS} ^^ 0) / 5000 |_) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_cop_hand_over_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - (((0 - {plr:_FUNDS}) ^^ 0) / ({ENEMIES} ^^ 1) |_)",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_cop_clear_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "set",
+            "amount": "{tgt:_FUNDS} ^^ 0",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "BILY_scop",
+        "kind": "scop",
+        "STARS": 8,
+        "actions": [
+          {
+            "id": "BILY_scop_debt_limit",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_DEBT_LIMIT",
+            "operation": "set",
+            "amount": 30000,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_scop_own_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "(({plr:_FUNDS} ^^ 0) / 5000 |_) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_scop_enemy_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "((({sum:E:_FUNDS} / ({ENEMIES} ^^ 1)) ^^ 0) / 5000 |_) * 5",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_scop_hand_over_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "add",
+            "amount": "0 - (((0 - {plr:_FUNDS}) ^^ 0) / ({ENEMIES} ^^ 1) |_)",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "BILY_scop_clear_debt",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "set",
+            "amount": "{tgt:_FUNDS} ^^ 0",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      2
+    ],
+    "synergy": [
+      {
+        "co": "COLI",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "SASH",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "While in debt, Build command is unavailable"
+      ]
+    }
+  },
+  "meta": {
+    "notes": [
+      "CWT intake 2026-11-18 (reports/intake/BILY.md): debt limits are 'owned player'. The D2D attack is +5% per whole 5000G. Billy's funds are above the enemies' average (living enemies), debt included on both sides, so it goes negative (-10000G. vs 0G.: -10%); steps of 5000G. count toward zero (-7000G.: -5%).",
+      "The powers' attack lines stack on the D2D (no longer replace it); their own-funds and enemy-funds lines count debt as 0. At the end of Billy's turn under a power his debt is split evenly among living enemies, then only the debt is cleared (positive funds stay)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Billy",
+        "d2d": "Can go up to 10000G into debt, but can't build while in debt; repairs and builds can take him there. +5% attack per 5000G of his funds, -5% per 5000G of enemy funds.",
+        "BILY_cop": "Foreclosure",
+        "BILY_cop_desc": "+5% attack per 5000G of funds. Debt limit 20000G. At the end of the turn, his debt is split evenly among his enemies and his funds return to 0G.",
+        "BILY_scop": "Bankrupt",
+        "BILY_scop_desc": "+5% attack per 5000G of funds and per 5000G of enemy funds. Debt limit 30000G. At the end of the turn, his debt is split evenly among his enemies and his funds return to 0G.",
+        "quotes": {
+          "power": [
+            "Put it on my tab. Actually... put it on yours.",
+            "Foreclosure notice! Everything you own is mine.",
+            "Debt? I prefer to call it leverage.",
+            "Interest is due, and I'm collecting!",
+            "Spend now, worry later. Well... you worry later.",
+            "Congratulations! You've just co-signed my loan!"
+          ],
+          "victory": [
+            "A sound investment, as always.",
+            "Your account has been closed. Permanently.",
+            "And the best part? You're paying for my victory."
+          ],
+          "defeat": [
+            "My credit rating will never recover from this...",
+            "I'll pay you back... eventually."
+          ],
+          "swap": [
+            "Let me handle the books.",
+            "Time to make a withdrawal."
+          ]
+        },
+        "hit": "Yachts",
+        "miss": "Shacks",
+        "elite": "Contraband",
+        "medallion": "Credit Line",
+        "pair_COLI": "Lost Boy",
+        "pair_SASH": "Lost Girl",
+        "bio": "Billy was a great commander turned gambler. After 20 years just playing at the slots, he never lost his addiction for the game. Being a long time friend of Colin's father, he was given a second chance. Many wonder if it was a good idea to let him back to the battlefield."
+      }
+    }
+  }
+}

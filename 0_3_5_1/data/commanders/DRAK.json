@@ -1,0 +1,619 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "DRAK_d2d_naval_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_d2d_naval_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_d2d_air_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "-10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "DRAK_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "DRAK_cop_damage",
+            "bucket": "DRAK_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "DRAK_cop_halve_fuel",
+            "bucket": "DRAK_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{_FUEL} / 2",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "DRAK_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "DRAK_scop_damage",
+            "bucket": "DRAK_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "DRAK_scop_halve_fuel",
+            "bucket": "DRAK_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{_FUEL} / 2",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "DRAK_scop_rain",
+            "bucket": "DRAK_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "RAIN",
+            "strength": "heavy"
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "AMYY",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "TEMP",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "GNBT",
+    "d2d": [
+      {
+        "id": "DRAK_d2d_rain_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_RAIN",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_d2d_naval_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_d2d_naval_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_d2d_air_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "DRAK_cop",
+        "kind": "cop",
+        "STARS": 4,
+        "actions": [
+          {
+            "id": "DRAK_cop_damage",
+            "bucket": "DRAK_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -10,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "DRAK_cop_halve_fuel",
+            "bucket": "DRAK_cop",
+            "tags": [
+              "co",
+              "cop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{tgt:_FUEL} - (({tgt:_FUEL} ^^ 0) * 50 / 100 |_)",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "DRAK_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "DRAK_scop_weather",
+            "bucket": "DRAK_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "RAIN",
+            "strength": "heavy"
+          },
+          {
+            "id": "DRAK_scop_damage",
+            "bucket": "DRAK_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "DRAK_scop_halve_fuel",
+            "bucket": "DRAK_scop",
+            "tags": [
+              "co",
+              "scop",
+              "fuel"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_FUEL",
+            "operation": "set",
+            "amount": "{tgt:_FUEL} - (({tgt:_FUEL} ^^ 0) * 50 / 100 |_)",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "TEMP",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "AMYY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "HAWK",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "JESS",
+        "value": 5
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "medallion": [
+      {
+        "id": "DRAK_medallion_fuel_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "fuel"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "%FUEL",
+        "operation": "add",
+        "amount": 100,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_medallion_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:#@H2O} + {WEATHER:#RAIN} > 0)",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_medallion_air_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SKY}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "DRAK_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({tile:#@H2O} + {WEATHER:#RAIN} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "DRAK_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[1]",
+        "operation": "set",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_elite_ballistic",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@BAL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_elite_ammo",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_AMMO_PLUS",
+        "operation": "set",
+        "amount": "3 - {tgt:d_AMMO[1]}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_elite_arty",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_ARTY",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRAK_elite_rain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "weather"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_WEATHER_CHANCE[RAIN]",
+        "operation": "add",
+        "amount": 7,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 590-618",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: ballistic [0~3] primary, 3 primary ammo, Artillery damage replacing the Gunboat's, and +7% Light Rain chance (weapon kind, ammo fill, damage tables and weather chances are not action effects).",
+      "Air penalty: text says reduced attack, shorthand 100/90 says defense; followed the shorthand (-10 DEF).",
+      "'Halve enemy supplies' encoded as fuel only (the description names fuel); confirm whether ammo should also be halved.",
+      "Rain action: heavy rain set once in the power's own bucket (DRAK_scop, duration 0), like the CWT block; it lasts WEATHER_DAYS (1 day). It used to sit in endTurn with duration 1, which set rain again at every End Turn.",
+      "CWT: Skipped the '[Veteran Medallion Ability - Squall Tactics]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "CWT: Rain immunity: tag IMMUNE_RAIN on his units.",
+      "CWT: Heavy rain set like Olaf's snow (weather RAIN, own power bucket); lasts WEATHER_DAYS (1 round, until Drake's next turn).",
+      "CWT intake 2026-11-20 (reports/intake/DRAK.md): 'Veteran Medallion' is the old name of the medallion. Medallion: enemy units burn 2x fuel per movement point; +2 terrain stars and the COZ's +20% attack apply on water tiles (@H2O: Sea, Reef, Rough Sea, Mist, River, Swamp, Shoal) or in Rain ('or' joins the two); -10% air attack. D2D: Rain immunity, sea units +1 movement and +10% defense (the old +10% sea attack is dropped), air -20% attack. Powers: enemies lose 50% of their remaining fuel (loss rounded down).",
+      "Frigate: primary weapon range up to 3 and ballistic (moves and fires), 3 primary ammo (AMMO_PLUS: it gets the extra ammo from its first resupply), artillery damage for every primary shot (counterattacks included); its targets stay the Gunboat's (the missile's levels). +7 to Rain's weight in random weather rolls while it lives. Synergy: merged, the higher value on a conflict (Eagle 2* +15); Sturm -20 added; Temp, Amy, Hawke kept."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Drake",
+        "title": "Nautical Nightmare",
+        "army": "Green Earth Army",
+        "bio": "A relaxed and carefree former pirate, he often calms the waters between Jess and Eagle.",
+        "hit": "The sea",
+        "miss": "High places",
+        "d2d": "Naval units have superior firepower and defense, but air units have reduced attack. (110/110 naval, 100/90 air)",
+        "DRAK_cop": "Tsunami",
+        "DRAK_cop_desc": "Causes a tidal wave that does one HP of damage to all enemy units and reduces their fuel by half. (1MD, halve enemy supplies)",
+        "DRAK_scop": "Typhoon",
+        "DRAK_scop_desc": "Causes a giant tidal wave that does two HP of damage to all enemy units and reduces their fuel by half. Produces rain at the end of his turn. (2MD, halve enemy supplies, rain at end of turn)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Frigate",
+        "elite_desc": "Ballistic primary 0-3 with 3 ammo and Artillery damage; +7% Light Rain chance.",
+        "name": "Drake",
+        "army": "Green Earth Army",
+        "bio": "A relaxed and carefree former pirate, he often calms the waters between Jess and Eagle.",
+        "hit": "The Sea",
+        "miss": "Heights",
+        "d2d": "Immune to rain. Naval units +10% firepower, +5% defense and +1 movement. Air units -30% firepower.",
+        "DRAK_cop": "Tsunami",
+        "DRAK_cop_desc": "Deals 1 HP damage to all enemy units and halves their fuel.",
+        "DRAK_scop": "Typhoon",
+        "DRAK_scop_desc": "Causes heavy rain for 1 day, deals 2 HP damage to all enemy units and halves their fuel.",
+        "quotes": {
+          "power": [
+            "Panic is for landlubbers!",
+            "Prepare to be washed away!",
+            "Time to show you how we do things at sea!",
+            "Wave good-bye to your troops!",
+            "Can't you just feel the riptide washing you out to open sea?",
+            "Drake is taking the helm!"
+          ],
+          "victory": [
+            "I'm just glad I survived that...",
+            "That was some rough sailing!",
+            "Blow me down... we finally won."
+          ],
+          "defeat": [
+            "A job well done! You've beaten me.",
+            "Curses! I've been defeated. Time to hoist sail and flee!"
+          ],
+          "swap": [
+            "Slow down, matey. What's the rush?",
+            "I've got to toughen up by the next turn!"
+          ],
+          "tag": {
+            "EAGL": [
+              [
+                "DRAK: You're really tough, Eagle. You make me feel safe.",
+                "EAGL: What? Hey, don't be so weird. You helped too!"
+              ],
+              [
+                "DRAK: Whew! I was on pins and needles that whole time!",
+                "EAGL: Just as I thought... No one can beat us."
+              ]
+            ]
+          }
+        },
+        "pair_EAGL": "Stormwatch",
+        "pair_TEMP": "Hailstorm",
+        "pair_AMYY": "Unwavering Debt",
+        "medallion": "Squall Tactics"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+[
+  {"id": "CWT", "name": "Custom Wars Tactics", "sections": ["d2d", "coz", "cop", "scop", "medallion", "elite", "synergy"]},
+  {"id": "AW1", "name": "Advance Wars", "base": "CWT", "sections": ["d2d", "cop"]},
+  {"id": "AW2", "name": "Advance Wars 2: Black Hole Rising", "base": "CWT", "sections": ["d2d", "cop", "scop"]},
+  {"id": "AWBW", "name": "Advance Wars By Web", "base": "AW2", "sections": ["d2d", "cop", "scop"]},
+  {"id": "AWRC", "name": "Advance Wars 1+2: Reboot Camp", "base": "AW2", "sections": ["d2d", "cop", "scop"]},
+  {"id": "AW3", "name": "Advance Wars 3: Dual Strike", "base": "CWT", "sections": ["d2d", "cop", "scop", "synergy"]},
+  {"id": "AWDS", "name": "Advance Wars 3: Dual Strike", "base": "AW3"},
+  {"id": "CW", "name": "Custom Wars", "base": "AW3", "sections": ["d2d", "cop", "scop", "synergy"]},
+  {"id": "COW", "name": "Commander Wars", "base": "CW", "sections": ["d2d", "cop", "scop", "synergy"]},
+  {"id": "AW4", "name": "Advance Wars 4: Days of Ruin", "base": "CWT", "sections": ["d2d", "coz", "cop"]},
+  {"id": "AWDR", "name": "Advance Wars 4: Days of Ruin", "base": "AW4"},
+  {"id": "AWDC", "name": "Advance Wars 4: Dark Conflict", "base": "AW4", "sections": ["d2d", "coz", "cop"]},
+  {"id": "TW", "name": "Tiny Wars", "base": "AW4", "sections": ["d2d", "coz", "cop"]}
+]

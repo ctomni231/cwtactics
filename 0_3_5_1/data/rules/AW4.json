@@ -1,0 +1,574 @@
+{
+  "AW4": {
+    "type": "rules",
+    "flow": {
+      "startOfTurn": {
+        "next": [
+          "selectUnit",
+          "endTurn"
+        ]
+      },
+      "selectUnit": {
+        "next": [
+          "preCombat",
+          "selectUnit",
+          "endTurn"
+        ]
+      },
+      "preCombat": {
+        "next": [
+          "combat"
+        ]
+      },
+      "combat": {
+        "next": [
+          "applyDamage"
+        ]
+      },
+      "applyDamage": {
+        "next": [
+          "postCombat"
+        ]
+      },
+      "postCombat": {
+        "next": [
+          "selectUnit",
+          "endTurn"
+        ]
+      },
+      "endTurn": {
+        "next": [
+          "startOfTurn"
+        ]
+      }
+    },
+    "buckets": {
+      "startOfTurn": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "selectUnit": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "preCombat": {
+        "roles": [
+          "att",
+          "def",
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "combat": {
+        "roles": [
+          "att",
+          "def",
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "applyDamage": {
+        "roles": [
+          "att",
+          "def",
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "postCombat": {
+        "roles": [
+          "att",
+          "def",
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "struck": {
+        "roles": [
+          "att",
+          "def",
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "endTurn": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "unitDestroyed": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "propertyCaptured": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "inventionDestroyed": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "dayStart": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "unitBuilt": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "unitMoved": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "move": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "wait": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "capture": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "load": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "unload": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "supply": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "join": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "hide": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "launch": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "buildTemp": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "flare": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "repair": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "explode": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "delete": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "build": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "power": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "yield": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "loadCO": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      },
+      "decoy": {
+        "roles": [
+          "src",
+          "tgt",
+          "tile",
+          "plr"
+        ]
+      }
+    },
+    "allow": {
+      "combat": {
+        "tags": [
+          "combat",
+          "co",
+          "weather",
+          "terrain",
+          "property"
+        ]
+      }
+    },
+    "buttons": [
+      "MOVE",
+      "CANC",
+      "WAIT",
+      "FIRE",
+      "CAPT",
+      "LOAD",
+      "UNLD",
+      "SUPP",
+      "JOIN",
+      "HIDE",
+      "LNCH",
+      "BLDT",
+      "FLRE",
+      "REPR",
+      "EXPL",
+      "DELE",
+      "DECY",
+      "BULD",
+      "POWR",
+      "ENDT",
+      "YELD",
+      "COUN"
+    ],
+    "damage": "(({att:_BASE_DMG} + {att:_LUCK}) * {att:=FIRE_HP} / 100 * {att:=ATK} / ({def:=DEF} + {def:=TERRAIN_STARS} * {def:=DEF_HP} / 10) ^^ 0) |_",
+    "charge": {
+      "AW4": {
+        "taken": "0",
+        "dealt": "{att:_DMG_DEALT} * ({plr:_CO_UNIT} >= 0) |_"
+      }
+    },
+    "starSize": "50",
+    "moraleCap": 10,
+    "powerBoost": {
+      "ATK": "10 * {tgt:_IN_ZONE}",
+      "DEF": "10 * {tgt:_IN_ZONE}"
+    },
+    "noTerrainStars": ["@SKY"],
+    "coUnit": {
+      "zone": [
+        0,
+        2
+      ],
+      "rank": 3,
+      "boardAt": [
+        "HQTR",
+        "BASE",
+        "APRT",
+        "PORT"
+      ],
+      "cost": "{src:d_COST} * {plr:=BOARDING} / 100 |_",
+      "wholeMap": "power",
+      "rankAnywhere": 1,
+      "d2dInZone": 1
+    },
+    "BOARDING": {
+      "value": 50,
+      "min": 0,
+      "max": 100
+    },
+    "defaults": [
+      {
+        "id": "CWT_luck_pos_min",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "luck"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "-POS_LUCK",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_luck_pos_max",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "luck"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "set",
+        "amount": 9,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_luck_neg_min",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "luck"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "-NEG_LUCK",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_luck_neg_max",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "luck"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 10
+      },
+      {
+        "id": "CWT_fuel_daily",
+        "bucket": "startOfTurn",
+        "tags": [
+          "rules",
+          "fuel"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE}) * ({tgt:=FUEL_DAILY} > 0)",
+        "valueEffect": "_FUEL",
+        "operation": "add",
+        "amount": "0 - {tgt:=FUEL_DAILY}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_nonlethal",
+        "bucket": "applyDamage",
+        "tags": [
+          "rules",
+          "nonlethal_clamp"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{HIT_NONLETHAL}",
+        "valueEffect": "_DMG",
+        "operation": "set",
+        "amount": "{_DMG} __ ({def:_HP} - 1)",
+        "duration": -1,
+        "priority": 90
+      },
+      {
+        "id": "CWT_fire_no_stars",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "defense"
+        ],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:_BURNING} > 0",
+        "valueEffect": "_DEF",
+        "operation": "force",
+        "amount": 0,
+        "duration": -1,
+        "priority": 90
+      },
+      {
+        "id": "CWT_rank_atk",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "rank"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:_RANK} > 0",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "5 * {tgt:_RANK}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_rank_def",
+        "bucket": "stat",
+        "tags": [
+          "rules",
+          "rank"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:_RANK} > 0",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "5 * {tgt:_RANK}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "defeat": [
+      "HQ_ANY",
+      "LABS_ALL",
+      "UNITS_ALL",
+      "CO_UNIT",
+      "TURN_LIMIT",
+      "PROPS_TO_WIN"
+    ],
+    "settings": {
+      "fog": 1,
+      "detect": 0,
+      "dark": 0,
+      "weather": {
+        "CLEAR": 50
+      },
+      "startFunds": 0,
+      "income": 1000,
+      "turnLimit": 0,
+      "propsToWin": 0,
+      "charge": "AW4",
+      "offensiveSiege": 0,
+      "defensiveSiege": 0,
+      "unitCap": 0,
+      "time": [
+        0,
+        0,
+        0
+      ],
+      "powers": 1,
+      "ranks": 1,
+      "weaponChoice": "auto"
+    }
+  },
+  "meta": {
+    "notes": [
+      "AW4 (Days of Ruin) ruleset (docs/27-rules-file.md, docs/32-co-unit-and-zones.md#per-ruleset): the CO bar charges 1 star (50 points) per 5 HP (50 true HP) of damage the player's units deal, only while their CO unit is on the field; the side hit gains nothing. The bar holds at most 10 stars (moraleCap).",
+      "Zone rules: the D2D reaches only the CO zone (coUnit.d2dInZone); a power stretches the zone over the whole map until it ends (coUnit.wholeMap = power); ranks rise anywhere on the map (coUnit.rankAnywhere). The power boost (+10/+10) is zone only.",
+      "Assumed, not ruled: the damage formula is the AW4 half of the CWT formula; luck, fuel, the non-lethal clamp, rank bonuses (+5/+5 per rank) and the CO unit's boarding (Veteran, 50% of the unit's cost) are copied from CWT; no pocket growth, no Veteran pocket, no Flash Medallion, Elite units or Entrench. The Days of Ruin COs (Will, Brenner, Lin, Isabella, Tabitha, Greyfield, Forsythe, Tasha, Caulder, Penny, Waylon, Gage) have only CWT blocks, so an AW4 match uses those (the standalone commander fallback, docs/24-commanders.md#rulesets); their Medallion-only parts (medallion abilities) have no effect without a medallion. They have no official faction (faction GD); their army is the text field army (text.CWT.en.army: 12th Battalion, Intelligent Defense Systems, Lazurian Army, New Rubinelle Army)."
+    ]
+  }
+}

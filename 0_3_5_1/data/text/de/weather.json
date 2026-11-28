@@ -1,0 +1,16 @@
+{
+ "type": "text",
+ "language": "de",
+ "category": "weather",
+ "text": {
+  "CLEAR": {
+   "name": "Sonnenschein"
+  },
+  "RAIN": {
+   "name": "Regen"
+  },
+  "SNOW": {
+   "name": "Schnee"
+  }
+ }
+}

@@ -1,0 +1,277 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BQ",
+    "ELITE_BASE": "ATNK",
+    "d2d": [
+      {
+        "id": "IKB7_d2d_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "IKB7_d2d_indirect_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "range",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "IKB7_d2d_direct_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@DIR}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "IKB7_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "IKB7_cop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@DIR}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "IKB7_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@DIR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "IKB7_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "IKB7_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "1 - ({tgt:_MOVED} > {tgt:_STATIONARY})",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "IKB7_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@DIR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "medallion": [
+      {
+        "id": "IKB7_medallion_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "range"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * {tgt:#@DIR}",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "IKB7_coz_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "IKB7_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "IKB7_elite_ballistic",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@BAL",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "synergy": [
+      {
+        "co": "LASH",
+        "STARS": 1,
+        "value": 10
+      }
+    ]
+  },
+  "meta": {
+    "source": "user brief",
+    "notes": [
+      "Faction OS is a placeholder: IK-486-B7's faction wasn't given.",
+      "Non-moved = hasn't moved this turn, or fires without moving (STATIONARY). A unit counterattacking on the enemy's turn counts by how it ended its own last turn.",
+      "Power ranges add to the daily ones: COP +2 for non-moved direct units; SCOP +1 for every direct unit, +2 if it didn't move. Indirect units keep -1 during powers.",
+      "The CWT rules file adds the power boost, so it is not repeated here.",
+      "2026-11-22 user review: faction BQ, zone [0~3], Elite Leader Mobile Bunker from ATNK. Paste version taken: D2D -1 movement; COP and SCOP attack only for non-moved direct units; SCOP +1 range for all non-moved units (indirects too). Medallion +1 stacks with the D2D +1 (intended). \"Non-moved\" = hasn't moved, or fires without moving (STATIONARY)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "IK-486-B7",
+        "hit": "Fortresses",
+        "miss": "Conquering",
+        "d2d": "+1 outer range (direct units that haven't moved). -1 outer range (indirect units).",
+        "IKB7_cop": "Blitz Tactics",
+        "IKB7_cop_desc": "+1 outer range (direct units that haven't moved). +20% firepower (units that haven't moved).",
+        "IKB7_scop": "Lightspeed Disaster",
+        "IKB7_scop_desc": "+1 outer range (direct units). +40% firepower (units that haven't moved).",
+        "quotes": {
+          "power": [
+            "Direct attack!",
+            "Sub attacking not found. Using sub defending instead.",
+            "My fortress is unbeatable.",
+            "Make ready to attack!",
+            "You are too near to my defense position."
+          ],
+          "victory": [
+            "Fools don't attack my fortress.",
+            "Robots rule the world.",
+            "Do sub \"Be Happy\""
+          ],
+          "defeat": [
+            "You have destroyed my fortress?",
+            "Tilt! Tilt! Self-destruction..."
+          ],
+          "swap": [
+            "How can they attack us?",
+            "All troops to the first wall!"
+          ]
+        },
+        "bio": "A robot invented by Lash. He really loves fortresses. His main program is developed to defend positions with less units.",
+        "medallion": "Buckledown",
+        "elite": "Mobile Bunker",
+        "pair_LASH": "Jungle Fortress"
+      }
+    }
+  }
+}

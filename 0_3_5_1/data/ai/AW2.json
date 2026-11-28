@@ -1,0 +1,26 @@
+{
+  "CWT": {
+    "type": "ai",
+    "weights": {
+      "defend": 300,
+      "defendHq": 25,
+      "threat": 20,
+      "progress": 130,
+      "capture": 120,
+      "captureNeutral": 150,
+      "airThreat": 0,
+      "buildRate": 0,
+      "buildMix": 5,
+      "footFloor": 5,
+      "heavyValue": 50,
+      "heavyCost": 16000
+    }
+  },
+  "meta": {
+    "notes": [
+      "Advance Wars 2 (cwt-ai-mimic-aw2): hunts capturers (defend), weak HQ defence (defendHq), rushes (threat low, progress up), lured by neutral properties (captureNeutral), air units ignore danger (airThreat 0).",
+      "Builds: spends everything (buildRate 0), floods foot soldiers (footFloor 5, buildMix low), underuses heavy units (heavyValue 50 from heavyCost 16000 G).",
+      "An AI style preset (docs/29-ai.md#ai-styles): only the weights it changes from data/ai/weights.json; played by CWT's planner."
+    ]
+  }
+}

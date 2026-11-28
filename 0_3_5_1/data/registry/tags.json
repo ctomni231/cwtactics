@@ -1,0 +1,730 @@
+[
+  {
+    "id": "@GRD",
+    "category": "terrainType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@WTR",
+    "category": "terrainType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@SKY",
+    "category": "terrainType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@DIR",
+    "category": "firingType"
+  },
+  {
+    "id": "@IND",
+    "category": "firingType"
+  },
+  {
+    "id": "@INF",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@MEC",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@BIK",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@THR",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@TIR",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@AIR",
+    "category": "unitType"
+  },
+  {
+    "id": "@HVR",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@LDR",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@SEA",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@PIP",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@OOZ",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@ARH",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@ARM",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@ARL",
+    "category": "movementType",
+    "exclusive": true,
+    "on": ["unit"]
+  },
+  {
+    "id": "@VEH",
+    "category": "unitType"
+  },
+  {
+    "id": "@SLR",
+    "category": "unitType"
+  },
+  {
+    "id": "@FOT",
+    "category": "unitType"
+  },
+  {
+    "id": "@BAL",
+    "category": "unitType"
+  },
+  {
+    "id": "@RCN",
+    "category": "unitType"
+  },
+  {
+    "id": "@TNK",
+    "category": "unitType"
+  },
+  {
+    "id": "@TRN",
+    "category": "unitType"
+  },
+  {
+    "id": "@CTR",
+    "category": "unitType"
+  },
+  {
+    "id": "@PLN",
+    "category": "unitType"
+  },
+  {
+    "id": "@FLT",
+    "category": "unitType"
+  },
+  {
+    "id": "@CAR",
+    "category": "unitType"
+  },
+  {
+    "id": "@STL",
+    "category": "unitType"
+  },
+  {
+    "id": "@NUK",
+    "category": "unitType"
+  },
+  {
+    "id": "@SHP",
+    "category": "unitType"
+  },
+  {
+    "id": "@SAM",
+    "category": "unitType"
+  },
+  {
+    "id": "@SWP",
+    "category": "unitType"
+  },
+  {
+    "id": "@NATURE",
+    "category": "terrainGroup"
+  },
+  {
+    "id": "@BEACH",
+    "category": "terrainGroup"
+  },
+  {
+    "id": "@H2O",
+    "category": "terrainGroup"
+  },
+  {
+    "id": "@PROP",
+    "category": "propertyGroup"
+  },
+  {
+    "id": "@PROD",
+    "category": "propertyGroup"
+  },
+  {
+    "id": "@TMP",
+    "category": "propertyGroup"
+  },
+  {
+    "id": "SILO",
+    "category": "invention"
+  },
+  {
+    "id": "PLTF",
+    "category": "invention"
+  },
+  {
+    "id": "PIPS",
+    "category": "invention"
+  },
+  {
+    "id": "METR",
+    "category": "invention"
+  },
+  {
+    "id": "PLSM",
+    "category": "invention"
+  },
+  {
+    "id": "PLSP",
+    "category": "invention"
+  },
+  {
+    "id": "PSPS",
+    "category": "invention"
+  },
+  {
+    "id": "RUBL",
+    "category": "invention"
+  },
+  {
+    "id": "SRBL",
+    "category": "invention"
+  },
+  {
+    "id": "BRBL",
+    "category": "invention"
+  },
+  {
+    "id": "BHMC",
+    "category": "invention"
+  },
+  {
+    "id": "BHCN",
+    "category": "invention"
+  },
+  {
+    "id": "BHLZ",
+    "category": "invention"
+  },
+  {
+    "id": "BHDR",
+    "category": "invention"
+  },
+  {
+    "id": "BCRY",
+    "category": "invention"
+  },
+  {
+    "id": "BOBL",
+    "category": "invention"
+  },
+  {
+    "id": "TGUN",
+    "category": "invention"
+  },
+  {
+    "id": "BHNS",
+    "category": "invention"
+  },
+  {
+    "id": "CLEAR",
+    "category": "weather"
+  },
+  {
+    "id": "SNOW",
+    "category": "weather"
+  },
+  {
+    "id": "RAIN",
+    "category": "weather"
+  },
+  {
+    "id": "SAND",
+    "category": "weather"
+  },
+  {
+    "id": "WIND",
+    "category": "weather"
+  },
+  {
+    "id": "HEAT",
+    "category": "weather"
+  },
+  {
+    "id": "STRM",
+    "category": "weather"
+  },
+  {
+    "id": "ACID",
+    "category": "weather"
+  },
+  {
+    "id": "QUAK",
+    "category": "weather"
+  },
+  {
+    "id": "RANDOM_WEATHER",
+    "category": "weatherPool"
+  },
+  {
+    "id": "RANDOM_WEATHER_IF_ALLOWED",
+    "category": "weatherPool"
+  },
+  {
+    "id": "IMMUNE_CLEAR",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_SNOW",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_RAIN",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_SAND",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_WIND",
+    "category": "capability"
+  },
+  {
+    "id": "NO_SUPPLY",
+    "category": "capability"
+  },
+  {
+    "id": "NO_SERVICE",
+    "category": "capability"
+  },
+  {
+    "id": "AS_PROP",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_HEAT",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_STRM",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_ACID",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_QUAK",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_CLEAR",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_RAIN",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_SNOW",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_SAND",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_HEAT",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_WIND",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_STRM",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_ACID",
+    "category": "capability"
+  },
+  {
+    "id": "PENALTY_QUAK",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_STUN",
+    "category": "ability"
+  },
+  {
+    "id": "IMMUNE_MISSILE",
+    "category": "ability"
+  },
+  {
+    "id": "EXPL_FIRE",
+    "category": "ability"
+  },
+  {
+    "id": "missile",
+    "category": "action"
+  },
+  {
+    "id": "IMMUNE_WEATHER",
+    "category": "capability"
+  },
+  {
+    "id": "@DIVER",
+    "category": "ability"
+  },
+  {
+    "id": "CAPT",
+    "category": "ability"
+  },
+  {
+    "id": "PROM",
+    "category": "ability"
+  },
+  {
+    "id": "EJCT",
+    "category": "ability"
+  },
+  {
+    "id": "VETERAN",
+    "category": "capability"
+  },
+  {
+    "id": "HLMS",
+    "category": "ability"
+  },
+  {
+    "id": "MSLE",
+    "category": "ability"
+  },
+  {
+    "id": "STNL",
+    "category": "ability"
+  },
+  {
+    "id": "ICEL",
+    "category": "ability"
+  },
+  {
+    "id": "SPRL",
+    "category": "ability"
+  },
+  {
+    "id": "DECOY",
+    "category": "ability"
+  },
+  {
+    "id": "SUPP",
+    "category": "ability"
+  },
+  {
+    "id": "BLDT",
+    "category": "ability"
+  },
+  {
+    "id": "REPR",
+    "category": "ability"
+  },
+  {
+    "id": "CAPTURE_FROM_INSIDE",
+    "category": "capability"
+  },
+  {
+    "id": "DROP_CARGO",
+    "category": "capability"
+  },
+  {
+    "id": "RANGE_IS_VISION",
+    "category": "capability"
+  },
+  {
+    "id": "BUILD_APCR",
+    "category": "capability"
+  },
+  {
+    "id": "BUILD_TCTR",
+    "category": "capability"
+  },
+  {
+    "id": "BUILD_BKBT",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_CO_DAMAGE",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_CO_HEAL",
+    "category": "capability"
+  },
+  {
+    "id": "IMMUNE_MISSILE",
+    "category": "capability"
+  },
+  {
+    "id": "DIVE",
+    "category": "ability"
+  },
+  {
+    "id": "SHADOW",
+    "category": "capability"
+  },
+  {
+    "id": "AIR_SHADOW",
+    "category": "capability"
+  },
+  {
+    "id": "REANIMATED",
+    "category": "capability"
+  },
+  {
+    "id": "AFTERIMAGE",
+    "category": "capability"
+  },
+  {
+    "id": "NO_JOIN",
+    "category": "capability"
+  },
+  {
+    "id": "NO_MOVE_AND_FIRE",
+    "category": "capability"
+  },
+  {
+    "id": "nonlethal",
+    "category": "action"
+  },
+  {
+    "id": "capture_reset",
+    "category": "action"
+  },
+  {
+    "id": "rules",
+    "category": "action"
+  },
+  {
+    "id": "luck",
+    "category": "action"
+  },
+  {
+    "id": "drawback",
+    "category": "action"
+  },
+  {
+    "id": "nonlethal_clamp",
+    "category": "action"
+  },
+  {
+    "id": "property",
+    "category": "action"
+  },
+  {
+    "id": "resupply",
+    "category": "action"
+  },
+  {
+    "id": "weather",
+    "category": "action"
+  },
+  {
+    "id": "fog",
+    "category": "action"
+  },
+  {
+    "id": "vision",
+    "category": "action"
+  },
+  {
+    "id": "movement",
+    "category": "action"
+  },
+  {
+    "id": "fuel",
+    "category": "action"
+  },
+  {
+    "id": "range",
+    "category": "action"
+  },
+  {
+    "id": "attack",
+    "category": "action"
+  },
+  {
+    "id": "defense",
+    "category": "action"
+  },
+  {
+    "id": "repair",
+    "category": "action"
+  },
+  {
+    "id": "damage",
+    "category": "action"
+  },
+  {
+    "id": "income",
+    "category": "action"
+  },
+  {
+    "id": "build",
+    "category": "action"
+  },
+  {
+    "id": "ammo",
+    "category": "action"
+  },
+  {
+    "id": "capture",
+    "category": "action"
+  },
+  {
+    "id": "co",
+    "category": "action"
+  },
+  {
+    "id": "cop",
+    "category": "action"
+  },
+  {
+    "id": "cost",
+    "category": "action"
+  },
+  {
+    "id": "d2d",
+    "category": "action"
+  },
+  {
+    "id": "funds",
+    "category": "action"
+  },
+  {
+    "id": "heal",
+    "category": "action"
+  },
+  {
+    "id": "morale",
+    "category": "action"
+  },
+  {
+    "id": "scop",
+    "category": "action"
+  },
+  {
+    "id": "stun",
+    "category": "action"
+  },
+  {
+    "id": "rank",
+    "category": "action"
+  },
+  {
+    "id": "pocket",
+    "category": "action"
+  },
+  {
+    "id": "CO_UNIT",
+    "category": "capability"
+  },
+  {
+    "id": "COUN",
+    "category": "capability"
+  },
+  {
+    "id": "ELITE",
+    "category": "capability"
+  },
+  {
+    "id": "ELUP",
+    "category": "capability"
+  },
+  {
+    "id": "MERC",
+    "category": "capability"
+  },
+  {
+    "id": "MINE",
+    "category": "capability"
+  },
+  {
+    "id": "PUSH",
+    "category": "capability"
+  },
+  {
+    "id": "ENTRENCHED",
+    "category": "capability"
+  },
+  {
+    "id": "BUILD_GRD",
+    "category": "capability"
+  },
+  {
+    "id": "BUILD_SKY",
+    "category": "capability"
+  },
+  {
+    "id": "BUILD_WTR",
+    "category": "capability"
+  },
+  {
+    "id": "siege",
+    "category": "action"
+  },
+  {
+    "id": "medallion",
+    "category": "action"
+  },
+  {
+    "id": "leader",
+    "category": "action"
+  },
+  {
+    "id": "coz",
+    "category": "action"
+  }
+]

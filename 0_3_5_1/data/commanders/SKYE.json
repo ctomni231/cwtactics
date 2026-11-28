@@ -1,0 +1,329 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "SKYE_d2d_rain_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_RAIN",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SKYE_d2d_rain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#RAIN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SKYE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "SKYE_cop_weather",
+            "bucket": "SKYE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "RAIN",
+            "strength": "heavy"
+          }
+        ]
+      },
+      {
+        "id": "SKYE_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "SKYE_scop_weather",
+            "bucket": "SKYE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "duration": 0,
+            "priority": 50,
+            "weather": "RAIN",
+            "strength": "heavy"
+          },
+          {
+            "id": "SKYE_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BM",
+    "ELITE_BASE": "SEAP",
+    "d2d": [
+      {
+        "id": "SKYE_d2d_rain_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_ACID",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SKYE_d2d_rain_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#ACID}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SKYE_medallion_enemy_hp",
+        "bucket": "powerUsed",
+        "tags": [
+          "co",
+          "medallion",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SKYE_coz_hp",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "coz",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {WEATHER:#ACID}",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SKYE_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SKYE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "SKYE_cop_weather",
+            "bucket": "SKYE_cop",
+            "tags": [
+              "co",
+              "cop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "strength": "heavy",
+            "weather": "ACID",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SKYE_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "SKYE_scop_weather",
+            "bucket": "SKYE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "strength": "heavy",
+            "weather": "ACID",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "SKYE_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "HAWK",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2292-2306",
+    "notes": [
+      "Rain immunity: tag IMMUNE_RAIN on her units, so the Rain file's immune list runs for them (23-weather). Power rain lasts WEATHER_DAYS (1 day by default).",
+      "'Rainy weather' uses {WEATHER:#RAIN}; whether Thunderstorm and Acid Rain count as rain is left to the weather tags.",
+      "2026-11-25 user review (reports/intake/SKYE.md): faction Blue Moon (BM), Hit 'Rainy Nights'. The paste's Acid Rain everywhere: Acid Rain immunity and +20% attack in Acid Rain (were Rain; same keys), Monsoon and Supercell set heavy Acid Rain. Flash Flood (medallion): -1 HP damage (non-lethal) to enemy units once each time she activates a power (bucket powerUsed). COZ: +1 HP heal for veteran+ units in Acid Rain at start of turn. Silencer (elite from SEAP): double-strike during its owner's turn. Synergy: Hawke -10, Von Bolt -10, Sturm -20.",
+      "2026-11-25 cleanup: CWT d2d, COP and SCOP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Skye",
+        "bio": "A confident Blue Moon CO. Skye feels guilty for the actions of her twin brother, Hawke.",
+        "hit": "Rainy Nights",
+        "miss": "Black Coffee",
+        "d2d": "Immune to Acid Rain; +20% firepower in Acid Rain.",
+        "SKYE_cop": "Monsoon",
+        "SKYE_cop_desc": "Heavy Acid Rain.",
+        "SKYE_scop": "Supercell",
+        "SKYE_scop_desc": "Heavy Acid Rain. +2 movement.",
+        "quotes": {
+          "power": [
+            "Good luck with the mud!",
+            "You better not blame it on the rain when you lose this battle.",
+            "Hope your soldiers don't mind getting soaked!",
+            "Hope you brought a raincoat!",
+            "Water won't be the only thing raining on you this time.",
+            "Some stay dry, others feel the pain!"
+          ],
+          "victory": [
+            "You're good. But I'm better!"
+          ],
+          "defeat": [
+            "Guess I'm the one who got soaked.",
+            "Hawke would never let me hear the end of this..."
+          ],
+          "swap": [
+            "Rain's coming. My turn!",
+            "Let me bring the storm."
+          ]
+        },
+        "medallion": "Flash Flood",
+        "elite": "Silencer"
+      }
+    }
+  }
+}

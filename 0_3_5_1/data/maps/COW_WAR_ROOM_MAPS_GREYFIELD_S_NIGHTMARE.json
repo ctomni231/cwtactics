@@ -1,0 +1,352 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "WAR_ROOM_MAPS"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 8,
+  "height": 30,
+  "typemap": [
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "RUIN"
+   }
+  ],
+  "map": [
+   [0, 1, 1, 2, 2, 0, 0, 0],
+   [2, 3, 2, 2, 2, 2, 1, 1],
+   [2, 2, 2, 4, 2, 1, 1, 3],
+   [2, 2, 4, 4, 2, 2, 5, 1],
+   [2, 2, 2, 2, 2, 2, 2, 2],
+   [2, 2, 5, 1, 2, 2, 2, 2],
+   [2, 2, 1, 1, 3, 2, 2, 2],
+   [4, 4, 4, 4, 4, 4, 4, 4],
+   [6, 2, 5, 5, 4, 6, 2, 2],
+   [4, 4, 4, 4, 4, 4, 4, 4],
+   [2, 2, 2, 2, 2, 2, 5, 1],
+   [1, 2, 2, 2, 2, 2, 2, 6],
+   [5, 2, 2, 5, 1, 5, 2, 2],
+   [2, 0, 2, 1, 1, 5, 5, 0],
+   [0, 0, 1, 1, 6, 0, 0, 2],
+   [0, 2, 2, 2, 1, 2, 6, 2],
+   [6, 2, 2, 2, 2, 2, 2, 1],
+   [2, 2, 2, 2, 2, 2, 2, 2],
+   [2, 2, 5, 5, 5, 2, 2, 2],
+   [2, 2, 2, 2, 6, 5, 5, 5],
+   [2, 5, 5, 5, 2, 2, 2, 2],
+   [2, 2, 2, 2, 2, 2, 2, 2],
+   [2, 2, 2, 4, 4, 2, 2, 2],
+   [2, 2, 2, 4, 2, 1, 1, 2],
+   [2, 6, 1, 2, 2, 1, 6, 2],
+   [2, 1, 1, 2, 2, 2, 2, 2],
+   [2, 2, 2, 2, 2, 2, 2, 2],
+   [2, 2, 2, 2, 0, 2, 2, 2],
+   [2, 2, 0, 0, 0, 0, 2, 2],
+   [2, 0, 0, 2, 2, 0, 0, 2]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "HQTR",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 0,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 1,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 4,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "RADR",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 5,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 1,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 3,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 4,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 10,
+    "type": "RADR",
+    "x": 2,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "CMTR",
+    "x": 7,
+    "y": 14,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "BASE",
+    "x": 3,
+    "y": 15,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 1,
+    "y": 17,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 5,
+    "y": 18,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CMTR",
+    "x": 7,
+    "y": 20,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "RADR",
+    "x": 3,
+    "y": 21,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 2,
+    "y": 22,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "BASE",
+    "x": 4,
+    "y": 23,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "APCR",
+    "x": 1,
+    "y": 26,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "ARTY",
+    "x": 2,
+    "y": 26,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "ATNK",
+    "x": 3,
+    "y": 26,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "MTNK",
+    "x": 4,
+    "y": 26,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 5,
+    "y": 26,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "APCR",
+    "x": 6,
+    "y": 26,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "MDTK",
+    "x": 0,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "DUST",
+    "x": 2,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "BMBR",
+    "x": 3,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BCTR",
+    "x": 5,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "MDTK",
+    "x": 7,
+    "y": 27,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "AAIR",
+    "x": 1,
+    "y": 28,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "RECN",
+    "x": 6,
+    "y": 28,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "RECN",
+    "x": 0,
+    "y": 29,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "MECH",
+    "x": 2,
+    "y": 29,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "RCKT",
+    "x": 4,
+    "y": 29,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "INFT",
+    "x": 5,
+    "y": 29,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "RECN",
+    "x": 7,
+    "y": 29,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Commander Wars"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"GREYFIELD'S NIGHTMARE\" (war_room_maps/GREYFIELD'S NIGHTMARE.map).",
+   "3 × Meteor, stand-in until METR exists (METEOR) -> PIPE",
+   "1 × Flare (FLARE) -> RECN",
+   "1 × Sniper (SNIPER) -> INFT"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "GREYFIELD'S NIGHTMARE"
+   }
+  }
+ }
+}

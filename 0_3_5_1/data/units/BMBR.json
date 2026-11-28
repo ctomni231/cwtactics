@@ -1,0 +1,71 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["BMBR", "@SKY", "@DIR", "@ARH", "@PLN"],
+    "HP": 100,
+    "STAR_VALUE": 90,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 22000,
+      "at": "@SKY"
+    },
+    "MOVE": 7,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "BOMB",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [10, 35],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [115],
+        "MECH": [110],
+        "BIKE": [110],
+        "AAIR": [95],
+        "TANK": [105],
+        "ARTY": [105],
+        "MDTK": [95],
+        "NTNK": [85],
+        "WTNK": [60],
+        "RCKT": [105],
+        "RECN": [105],
+        "FTNK": [105],
+        "ATNK": [80],
+        "MISS": [105],
+        "PRNR": [105],
+        "GNBT": [120],
+        "SUBM": [95],
+        "CRUS": [85],
+        "ACAR": [65],
+        "DSYR": [85],
+        "BSHP": [75],
+        "APCR": [105],
+        "BKBT": [120],
+        "LNDR": [95],
+        "OOZM": [35]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Bomber"
+      }
+    }
+  }
+}

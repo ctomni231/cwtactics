@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["EXPL"],
+    "tags": ["EXPL"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Explode"
+      }
+    }
+  }
+}

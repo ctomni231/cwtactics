@@ -1,0 +1,356 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "BRDG"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 2, 2, 3, 2, 1, 1, 1, 1, 0, 0, 0, 0, 0],
+   [1, 2, 1, 2, 2, 3, 2, 1, 1, 1, 1, 1, 0, 2, 1, 2],
+   [2, 2, 1, 2, 2, 4, 1, 2, 2, 2, 2, 1, 2, 2, 2, 1],
+   [2, 2, 2, 1, 0, 3, 1, 1, 0, 2, 1, 2, 2, 2, 1, 2],
+   [1, 1, 1, 2, 5, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+   [1, 2, 1, 1, 5, 6, 6, 6, 6, 6, 6, 6, 6, 7, 6, 6],
+   [1, 2, 2, 0, 5, 6, 6, 6, 6, 6, 6, 7, 6, 5, 5, 5],
+   [1, 2, 1, 1, 5, 6, 6, 6, 6, 6, 6, 5, 5, 1, 2, 2],
+   [2, 2, 1, 2, 5, 6, 7, 6, 6, 5, 5, 0, 2, 2, 2, 2],
+   [2, 2, 2, 1, 5, 7, 6, 6, 5, 2, 1, 2, 2, 2, 2, 1],
+   [2, 2, 2, 5, 6, 6, 6, 5, 1, 2, 2, 2, 2, 2, 1, 1],
+   [2, 2, 2, 5, 6, 6, 6, 5, 2, 1, 1, 1, 2, 2, 1, 1]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 3,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 8,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 1,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 11,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 12,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 14,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "HQTR",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "SILO",
+    "x": 13,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 0,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 2,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 10,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "SILO",
+    "x": 12,
+    "y": 10,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "TCTR",
+    "x": 6,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "MTNK",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "BMBR",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "APCR",
+    "x": 8,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 9,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "RCKT",
+    "x": 10,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "BCTR",
+    "x": 12,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "MECH",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "INFT",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "RECN",
+    "x": 9,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "ARTY",
+    "x": 10,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "BCTR",
+    "x": 13,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "APCR",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "MTNK",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "TANK",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 15,
+    "type": "RECN",
+    "x": 2,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "SUBM",
+    "x": 13,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "AAIR",
+    "x": 1,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "LNDR",
+    "x": 4,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "RCKT",
+    "x": 2,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "ARTY",
+    "x": 3,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "MECH",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "INFT",
+    "x": 1,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "MISS",
+    "x": 2,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "BSHP",
+    "x": 4,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "CRUS",
+    "x": 5,
+    "y": 10,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Pointing River\" (pre_deployed/Pointing River.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Pointing River",
+    "description": "A 1v1 pre-deploy map ported from Days of Ruin"
+   }
+  }
+ }
+}

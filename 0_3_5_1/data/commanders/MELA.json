@@ -1,0 +1,489 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "MELA_d2d_natural_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:#PLIN} + {tile:#FRST} + {tile:#REEF} + {tile:#MNTN} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "{_HP} / 10",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MELA_d2d_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "valueEffect": "_REPAIR",
+        "operation": "add",
+        "amount": "-10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MELA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MELA_cop_natural_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tile:#PLIN} + {tile:#FRST} + {tile:#REEF} + {tile:#MNTN} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "{_HP} / 10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "MELA_cop_natural_heal",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tile:#PLIN} + {tile:#FRST} + {tile:#REEF} + {tile:#MNTN} > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MELA_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MELA_scop_mapdmg",
+            "bucket": "MELA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "({tile:#PLIN} + {tile:#FRST} + {tile:#REEF} + {tile:#MNTN} > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MELA_scop_heal",
+            "bucket": "MELA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "T",
+            "targetType": "unit",
+            "condition": "({tile:#PLIN} + {tile:#FRST} + {tile:#REEF} + {tile:#MNTN} > 0)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "10",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MELA_scop_enemy_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_COST[*]",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "LASH",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "FALC",
+        "STARS": 2,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "FTNK",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "MELA_d2d_terrain_star",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@NATURE}",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MELA_d2d_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "valueEffect": "_REPAIR",
+        "operation": "set",
+        "amount": "{_REPAIR} * 0.5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "MELA_medallion_nature_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_COST[@NATURE]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "MELA_coz_terrain_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tile:#@NATURE}",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "MELA_elite_slow_lob",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "SPRL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MELA_elite_mark",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({tgt:_ID} = {def:_ID}) * ({count:S:*:near(att,0)} > 0) * (1 - {IS_COUNTER}))",
+        "operation": "add_tag",
+        "tag": "MELA_SLOW",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MELA_elite_lob_mark",
+        "bucket": "slowLob",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "(({tgt:_DIST_CHOSEN} == 0))",
+        "operation": "add_tag",
+        "tag": "MELA_SLOW",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MELA_elite_slow",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{tgt:#MELA_SLOW}",
+        "valueEffect": "_COST[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "MELA_elite_unmark",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "operation": "remove_tag",
+        "tag": "MELA_SLOW",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "MELA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "MELA_cop_natural_heal",
+            "bucket": "MELA_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@NATURE}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 30,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MELA_cop_terrain_star",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@NATURE}",
+            "valueEffect": "_TERRAIN_STARS",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "MELA_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "MELA_scop_heal",
+            "bucket": "MELA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tile:#@NATURE}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 10,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MELA_scop_mapdmg",
+            "bucket": "MELA_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tile:#@NATURE}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "MELA_scop_enemy_movecost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_COST[*]",
+            "operation": "add",
+            "amount": "2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "LASH",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "FALC",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "TAKA",
+        "STARS": 1,
+        "value": 5
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1565-1594",
+    "notes": [
+      "Natural terrain = Plain, Forest (wood), Reef, Mountain per shorthand; the text's 'natural terrain' could instead mean the @NATURE group (which has Wasteland, Swamp, Marsh but not Reef).",
+      "'+1 def star' encoded as extra %DEF of HP / 10 on her own units (one star in the D + S x DH / 10 term), not as a terrain change that would help enemies too.",
+      "'-1 repair' encoded as -10 REPAIR on her properties (default 20, so halved).",
+      "COP text says +2 stars total, shorthand +1 more star: read as +1 on top of the D2D (2 total).",
+      "COP end-of-turn heal uses bucket endTurn with duration 1; if endTurn also fires on enemy turns it would heal again then, so it may need an active-player test.",
+      "SCOP '+2 M cost' is on enemy units (_COST[*] add 2), on all terrain, not only natural; impassable (-1) keys must stay impassable.",
+      "SCOP 'allied units' heal = owned and teammate units (two actions).",
+      "2026-11-23 user review: the paste replaces the old lines. Natural terrain is the @NATURE group (Plain, Forest, Reef, Mountain, Wasteland, Swamp, Marsh); 'on @NATURE terrain' reads as 'on @NATURE'. Her properties repair half ('0.5x HP repair heal'). The power heals happen when the power is used. Thornbush (medallion): enemy units pay +1 to enter @NATURE tiles (those tiles show green to both players). Sprinkler Tank from FTNK: its Lob slows (tag SPRL, bucket slowLob): the enemy unit on the lobbed tile, and any enemy unit it attacks, is marked MELA_SLOW: +1 movement cost until her next turn starts. Synergy: Lash keeps +20 and gets 2*; Falcone stays."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Melanthe",
+        "title": "Pod Person",
+        "army": "Black Hole Army",
+        "bio": "A genius scientist that harbors a great hatred for humankind. Believes plants to be superior life forms.",
+        "hit": "Botany",
+        "miss": "Bovines",
+        "d2d": "Effects of natural terrain are increased by one star. However, repairs on properties are halved. (+1 def star on plain/wood/reef/mountain, -1 repair)",
+        "MELA_cop": "Synthetic Seedlings",
+        "MELA_cop_desc": "Effects of natural terrain are increased by two stars. Units on natural terrain restore three HP of health at the end of her turn. (+3HP +1 def star on P/W/R/M end of turn)",
+        "MELA_scop": "Agent Dreadroot",
+        "MELA_scop_desc": "Enemies on natural terrain suffer two HP of damage. In addition, allied units on natural terrain restore one HP of health. Enemy movement costs are increased by two. (2HP dmg enemies +1HP on P/W/R/M, +2 M cost)",
+        "quotes": {
+          "power": [
+            "Biological warfare is overrated; botanical warfare is supreme.",
+            "The power of nature is on my side!",
+            "'Blades of grass' has a new meaning now, doesn’t it?",
+            "Don't breathe in... heh heh heh.",
+            "Ground up the enemy into fertilizer!",
+            "Don't have allergies? You will now."
+          ],
+          "victory": [
+            "The seeds of success have been sown.",
+            "The enemy was a lawn, and I its mower.",
+            "Now that... that was fun."
+          ],
+          "defeat": [
+            "What? Humans have defeated almighty nature?",
+            "Nobody destroys nature. Next time..."
+          ],
+          "swap": [
+            "It’s about time.",
+            "I can do this myself!"
+          ]
+        },
+        "pair_LASH": "Earthly Delight",
+        "pair_FALC": "Omnivore",
+        "medallion": "Thornbush",
+        "elite": "Sprinkler Tank",
+        "pair_TAKA": "Invasive Species"
+      }
+    }
+  }
+}

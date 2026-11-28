@@ -1,0 +1,398 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "PETE_d2d_atk_vs_dir",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def:#@DIR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "15",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "PETE_d2d_terrain_penalty",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:=DEF} > 0",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-5 * {tile:=DEF}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "PETE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "PETE_cop_atk_vs_dir",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:#@DIR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "PETE_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "PETE_scop_bombing_run",
+            "bucket": "PETE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(1 - {tgt:#@SKY}) * (1 - {tile:#@PROP})",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "EAGL",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "CONR",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "BMBR",
+    "d2d": [
+      {
+        "id": "PETE_d2d_atk_vs_dir",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def:#@DIR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "15",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "PETE_d2d_terrain_penalty",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{def:_TERRAIN_STARS} * -5",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "PETE_medallion_enemy_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "PETE_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {def:#@DIR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "PETE_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "PETE_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "PETE_cop_atk_vs_dir",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def:#@DIR}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "PETE_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "PETE_scop_bombing_run",
+            "bucket": "PETE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "(1 - {tgt:#@SKY}) * (1 - {tile:#@PROP})",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-20",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SENS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EAGL",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JESS",
+        "value": 5
+      },
+      {
+        "co": "ADDE",
+        "value": -10
+      },
+      {
+        "co": "CONR",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 530-558",
+    "notes": [
+      "Terrain penalty reads {tile:=DEF} as the defender's tile, as in the damage formula (22-damage); applies to every attack, not only vs directs.",
+      "2026-11-24 user review: D2D: '-5% attack per enemy terrain star (owned units)' replaces PETE_d2d_terrain_penalty (same key): the defender's terrain stars ({def:_TERRAIN_STARS}, so his medallion's -1 star lowers the penalty; the old line read the tile's DEF). New phrases: '+{n}% attack per enemy terrain star' (the defender's stars) and '+{n}% attack per owned terrain star' (the attacker's own, an alias of '+{n}% attack per terrain star'). Reckless Abandon (medallion): -1 terrain star for enemy units. COZ: +25% attack for veteran+ units vs. enemy direct units. Annihilator (from BMBR): double-strike on his own turn. Synergy: Von Bolt -10 and Sturm -20 added; Sensei, Eagle, Jess, Adder, Conrad stay.",
+      "2026-11-25 cleanup: CWT COP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Peter",
+        "title": "Careful Calculation",
+        "army": "Green Earth Commander",
+        "bio": "veteran CO with over thirty years of experience, largely from the plains of Cosmo Land. Cautious but decisive.",
+        "hit": "Loyal soldiers",
+        "miss": "Electric razors",
+        "d2d": "Peter's units plow through enemy direct-combat units with ease. However, thicker terrain weakens his attacks. (115/100 vs directs, -5 atk per enemy def star)",
+        "PETE_cop": "General Offensive",
+        "PETE_cop_desc": "Firepower increases further against enemy direct-combat units. (+20% vs directs)",
+        "PETE_scop": "Bombing Run",
+        "PETE_scop_desc": "Land and naval units not on a property suffer 2 HP of damage. (2 dmg to non-air units not on properties)",
+        "quotes": {
+          "power": [
+            "We're going in, boys. Wait for the signal, then strike!",
+            "You won't even have time to take cover.",
+            "It's time to tear through their tanks.",
+            "Bogged down? Me? Ha! You seriously overestimate yourself.",
+            "I've been down there with the grunts... I know what's feasible and what's not.",
+            "I may not be unbeatable, but you're obviously not either."
+          ],
+          "victory": [
+            "Experience is the key to my success.",
+            "I hope you learned something from this.",
+            "What did you think you were doing with those tanks?"
+          ],
+          "defeat": [
+            "Your tanks were better than mine.",
+            "You're never too old to learn some new moves."
+          ],
+          "swap": [
+            "No, that won't work. Here, let me do this.",
+            "Got it. We're going right down the middle."
+          ],
+          "tag": {
+            "EAGL": [
+              [
+                "PETE: Good job, Eagle. You've certainly improved.",
+                "EAGL: Of course I have! So, where's the next battle?"
+              ],
+              [
+                "PETE: Your pilots are the best I've seen.",
+                "EAGL: Obviously. I trained them all myself."
+              ],
+              [
+                "EAGL: I could beat a force twice as large as that.",
+                "PETE: You're too confident sometimes..."
+              ],
+              [
+                "EAGL: Why are you staring into space like that?",
+                "PETE: Eh? What's that? Oh, darn it, not again..."
+              ]
+            ],
+            "SENS": [
+              [
+                "PETE: Wow. You really are as good as they say.",
+                "SENS: Naw. Okay, I guess I'm close to that..."
+              ],
+              [
+                "PETE: That fighting style... how long did it take to build up?",
+                "SENS: Well, I was always experimenting with new techniques..."
+              ],
+              [
+                "SENS: Ha ha! That's the end of that!",
+                "PETE: Exactly. They weren't skilled enough yet."
+              ],
+              [
+                "SENS: I've still got what it takes!",
+                "PETE: I don't think you'll ever lose your edge."
+              ]
+            ],
+            "CONR": [
+              [
+                "PETE: There, that's how it's done.",
+                "CONR: I have a lot to learn."
+              ],
+              [
+                "PETE: They couldn't stand up to my level of skill.",
+                "CONR: Even having me as a partner didn't slow you down..."
+              ],
+              [
+                "CONR: Thanks for the assistance, sir. I thought I was in trouble there.",
+                "PETE: You did fine. Just don't let your guard down."
+              ],
+              [
+                "CONR: Hmm, my efficiency was lower than I expected.",
+                "PETE: You don't settle for victory alone. I like that."
+              ]
+            ]
+          }
+        },
+        "pair_SENS": "Senior Strike",
+        "pair_EAGL": "Sky Tactics",
+        "medallion": "Reckless Abandon",
+        "elite": "Annihilator"
+      }
+    }
+  }
+}

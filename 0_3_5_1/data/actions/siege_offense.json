@@ -1,0 +1,18 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "siege_offense",
+    "bucket": "stat",
+    "tags": ["rules", "siege"],
+    "valueOwner": "O",
+    "targetType": "unit",
+    "valueEffect": "%ATK",
+    "operation": "add",
+    "amount": "{count:O:#@WTR}",
+    "duration": -1,
+    "priority": 50
+  },
+  "meta": {
+    "notes": ["Offensive Siege match option (settings.offensiveSiege): +1 attack per owned naval unit, for owned units (Medallion Edition defaults)."]
+  }
+}

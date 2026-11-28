@@ -1,0 +1,577 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "ALIC_d2d_city_hide",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "fog"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#CITY}",
+        "operation": "add_tag",
+        "duration": -1,
+        "priority": 50,
+        "tag": "HIDE:@GRD"
+      },
+      {
+        "id": "ALIC_d2d_direct",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#RECN})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_d2d_soldier",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ALIC_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ALIC_cop_slr_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_cop_slr_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_cop_ammo",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH} * ({att:#@SLR} + {def:#@SLR} > 0)",
+            "valueEffect": "_AMMO[*]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ALIC_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "ALIC_scop_slr_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_scop_slr_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_scop_ammo",
+            "bucket": "preCombat",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH} * ({att:#@SLR} + {def:#@SLR} > 0)",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "ALIC_d2d_city_hide",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "fog"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:_OWNER} = {tgt:_OWNER}) * {tile:#CITY}",
+        "operation": "add_tag",
+        "tag": "HIDE_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_d2d_direct",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#RECN})",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_d2d_soldier",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ALIC_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ALIC_cop_slr_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_cop_slr_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_cop_ammo",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH} * {vs:#@SLR}",
+            "valueEffect": "_AMMO[*]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ALIC_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "ALIC_scop_slr_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_scop_slr_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@FOT}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ALIC_scop_ammo",
+            "bucket": "preCombat",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH} * {vs:#@SLR}",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "ELITE_BASE": "MECH",
+    "synergy": [
+      {
+        "co": "VELI",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "lines": {
+        "d2d": [
+          "@GRD Hidden Tile (owned units on owned CITY properties)"
+        ],
+        "medallion": [
+          "@GRD Hidden Tile (owned units on any properties while owned medallion is active)"
+        ],
+        "coz": [
+          "+20% attack (owned veteran+ units on hidden tiles)"
+        ],
+        "ALIC_cop": [
+          "-1 ammo (enemy units vs. owned @SLR units)"
+        ],
+        "ALIC_scop": [
+          "Ammo set to 0 (enemy units vs. owned @SLR units)"
+        ],
+        "elite": [
+          "@IND unit with [1~2] range (this unit)",
+          "Primary ammo uses FTNK damage (this unit)",
+          "First-strike counterattack (this unit vs. enemy @SLR units)"
+        ]
+      }
+    },
+    "coz": [
+      {
+        "id": "ALIC_coz_1",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:_ON_HIDDEN_TILE}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ALIC_medallion_1",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "fog"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#@PROP}",
+        "operation": "add_tag",
+        "tag": "HIDE_@GRD",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "ALIC_elite_range_tag",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@IND",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_elite_range_min",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_elite_range_max",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_elite_ammo",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_FTNK",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ALIC_elite_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{att:#@SLR}",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2389-2407",
+    "notes": [
+      "City hiding: owned CITY properties gain HIDE for @GRD (encoded as add_tag 'HIDE:@GRD'; HIDE is an array field, not a tag). HIDE cannot be limited to owned units, so an enemy on Alice's city would also hide.",
+      "Additive reading: soldiers get -10 (non-RECN direct) +30 = +20 attack; plausible but worth confirming.",
+      "COP '-1 ammo vs. owned soldiers' read as: an enemy vehicle loses 1 extra ammo after each fight with an owned soldier. SCOP 'ammo set to 0' read as zeroing the enemy vehicle's ammo when such a fight starts (permanent, not just for that fight). Both need a decision."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Alice",
+        "hit": "Gossip, Rabbits",
+        "miss": "Snitches",
+        "d2d": "Owned CITY hide owned ground units in fog -10% attack (owned non-RECN direct units) +30% attack (owned soldier units)",
+        "ALIC_cop": "Disruption",
+        "ALIC_cop_desc": "+25% defense (owned foot-soldier units) +1 movement (owned foot-soldier units) -1 ammo (enemy vehicle units vs. owned soldier units)",
+        "ALIC_scop": "Sabotage",
+        "ALIC_scop_desc": "+50% defense (owned foot-soldier units) +2 movement (owned foot-soldier units) Ammo set to 0 (enemy vehicle units vs. owned soldier units)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "name": "Alice",
+        "hit": "Gossip, Rabbits",
+        "miss": "Snitches",
+        "d2d": "Owned CITY hide owned ground units in fog -10% attack (owned non-RECN direct units) +30% attack (owned soldier units)",
+        "ALIC_cop": "Disruption",
+        "ALIC_cop_desc": "+25% defense (owned foot-soldier units) +1 movement (owned foot-soldier units) -1 ammo (enemy vehicle units vs. owned soldier units)",
+        "ALIC_scop": "Sabotage",
+        "ALIC_scop_desc": "+50% defense (owned foot-soldier units) +2 movement (owned foot-soldier units) Ammo set to 0 (enemy vehicle units vs. owned soldier units)",
+        "bio": "A secret agent working for the Green Earth forces. She specializes in sabotage operations.",
+        "elite": "Marksmen",
+        "medallion": "Infiltrate",
+        "pair_VELI": "Covert Ops",
+        "quotes": {
+          "power": [
+            "Time to go undercover.",
+            "I hope you brought extra supplies.",
+            "Those are some nice vehicles. Would be a shame if anything happened to them.",
+            "I have already infiltrated your ranks.",
+            "Time to sabotage your operation.",
+            "You don't want me as your enemy."
+          ],
+          "victory": [
+            "Like taking candy from a baby."
+          ],
+          "defeat": [
+            "My cover's blown! Abort the mission!",
+            "Someone snitched. I'll find out who."
+          ],
+          "swap": [
+            "Going undercover. Cover me.",
+            "I'll handle this quietly."
+          ]
+        },
+        "ALIC_d2d_city_hide": "@GRD Hidden Tile (owned units on owned CITY properties)",
+        "ALIC_cop_ammo": "-1 ammo (enemy @VEH units vs. owned @SLR units after combat)",
+        "ALIC_scop_ammo": "Ammo set to 0 (enemy @VEH units vs. owned @SLR units before combat)",
+        "ALIC_medallion_1": "@GRD Hidden Tile (owned units on any property)",
+        "ALIC_elite_range": "@IND unit with [1~2] range (this unit)",
+        "ALIC_elite_ammo": "Primary ammo uses FTNK damage (this unit)",
+        "ALIC_elite_counter": "First-strike counterattack (this unit vs. enemy @SLR units)"
+      }
+    }
+  }
+}

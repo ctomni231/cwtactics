@@ -1,0 +1,510 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "BH",
+    "ELITE_BASE": "FGTR",
+    "d2d": [
+      {
+        "id": "FLAK_d2d_posluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_d2d_negluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "FLAK_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "FLAK_cop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "FLAK_cop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "FLAK_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "FLAK_scop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 65,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "FLAK_scop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "LASH",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "EPOC",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "NAPO",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ERIC",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ADDE",
+        "value": 5
+      }
+    ],
+    "zone": [
+      0,
+      3
+    ],
+    "medallion": [
+      {
+        "id": "FLAK_medallion_mirror_pos_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{vs:owner}",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": "{vs:+NEG_LUCK}",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_medallion_mirror_neg_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "luck"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{vs:owner}",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "{vs:+POS_LUCK}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "FLAK_coz_luck_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "{tgt:+POS_LUCK}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "FLAK_elite_seap_ground",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_SEAP_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_elite_seap_sea",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_SEAP_VS_@WTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_elite_range_tag",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@BAL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_elite_range_min",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_elite_range_max",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "CW": {
+    "type": "commander",
+    "faction": "BH",
+    "d2d": [
+      {
+        "id": "FLAK_d2d_posluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": "25",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "FLAK_d2d_negluck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "+NEG_LUCK",
+        "operation": "add",
+        "amount": "10",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "FLAK_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "FLAK_cop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": "25",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "FLAK_cop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "FLAK_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "FLAK_scop_posluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": "75",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "FLAK_scop_negluck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+NEG_LUCK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "NAPO",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "LASH",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "EPOC",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "ERIC",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1447-1476",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: Seaplane ground and sea damage (damage table) and [1~2] ballistic range (weapon kind).",
+      "Luck shorthand '+25%/-10%L' read as +25 max positive luck and +10 max negative luck; power values are totals including the D2D.",
+      "CWT block: from docs/sources/medallion-edition.md.",
+      "CWT: '+N% maximum luck' = +N max positive luck; '-N% minimum luck' = +N max negative luck.",
+      "CWT: Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "CWT intake 2026-11-21 (user review): \"+15% maximum luck\" / \"-10% minimum luck\" are the game's +15 luck / +10 bad luck (D2D, COP, SCOP unchanged). Savage Beating: an enemy unit fighting his unit gets that unit's bad luck added to its luck and its luck added to its bad luck. COZ: his veteran+ units add their positive luck (the most it can roll) to their attack; the roll still happens. Spitfire: the Seaplane's damage (and firing levels) against ground and sea units, its own against air; [1~2] range and fires after moving (@BAL). Zone [0~3]; synergy: Adder +5 added."
+    ]
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Flak",
+        "title": "Berzerker",
+        "army": "Black Hole Army",
+        "bio": "The strongman of the Black Hole army. Promoted form private by Hawke, who was impressed by his natural ability.",
+        "hit": "Meat",
+        "miss": "Vegetables",
+        "d2d": "High firepower, but he relies solely on strength. His shoddy technique sometimes reduces the damage his units deal. (+25%/-10%L)",
+        "FLAK_cop": "Brute Force",
+        "FLAK_cop_desc": "Firepower rises. but so does his chances of suddenly reducing firepower. (+50%/-20%L)",
+        "FLAK_scop": "Barbaric Blow",
+        "FLAK_scop_desc": "Firepower greatly increases, but so does his chances of suddenly reducing firepower. (+100%/-30%L)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Spitfire",
+        "elite_desc": "Seaplane ground and sea attack; ballistic range 1-2.",
+        "name": "Flak",
+        "army": "Black Hole",
+        "bio": "The strongman of the Black Hole army. Promoted form private by Hawke, who was impressed by his natural ability.",
+        "hit": "Meat",
+        "miss": "Veggies",
+        "d2d": "+15% maximum luck, -10% minimum luck (owned units).",
+        "FLAK_cop": "Brute Force",
+        "FLAK_cop_desc": "+25% maximum luck, -10% minimum luck (owned units).",
+        "FLAK_scop": "Barbaric Blow",
+        "FLAK_scop_desc": "+65% maximum luck, -20% minimum luck (owned units).",
+        "quotes": {
+          "power": [
+            "Stay outta my way!",
+            "Grrrrrraaaaaaa! I'm outta control!",
+            "You can't hide from me! I'll hunt you down like a dog!",
+            "Nnnggrr! Braaaawrr! Smaarrrrgh!",
+            "Grr! Now you've really made me angry!",
+            "You're gonna get pummeled!"
+          ],
+          "victory": [
+            "What was that? A waste of my time!",
+            "Graaa! Blaarrgggg! Smaaarrgggghhh!!",
+            "Enough pussyfooting around!"
+          ],
+          "defeat": [
+            "I-I don't believe it... They were... stronger than me?",
+            "Grrr... I wanna smash your face in!!!"
+          ],
+          "swap": [
+            "I'll crush you all!",
+            "Let me at 'em!"
+          ],
+          "tag": {
+            "LASH": [
+              [
+                "FLAK: I have the power!",
+                "LASH: And I have the brains."
+              ],
+              [
+                "FLAK: I envy you... Fight so many battles.",
+                "LASH: Stop your whining! Sheesh, what a wimp!"
+              ]
+            ]
+          }
+        },
+        "pair_LASH": "Bruise Cruise",
+        "pair_EPOC": "High Voltage",
+        "pair_NAPO": "Brain and Brawn",
+        "pair_ERIC": "Steroids",
+        "medallion": "Savage Beating"
+      }
+    }
+  }
+}

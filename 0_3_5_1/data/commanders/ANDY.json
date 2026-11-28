@@ -1,0 +1,408 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [],
+    "powers": [
+      {
+        "id": "ANDY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ANDY_cop_heal",
+            "bucket": "ANDY_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ANDY_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ANDY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ANDY_scop_heal",
+            "bucket": "ANDY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 50,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ANDY_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ANDY_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "MAXX",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "HAWK",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "AIRA",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "APCR",
+    "elite": [
+      {
+        "id": "ANDY_elite_repair",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({dist:S:*} >= 1) * ({dist:S:*} <= 1))",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [],
+    "coz": [
+      {
+        "id": "ANDY_coz_heal",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "coz",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ANDY_medallion_repair_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_REPAIR_COST",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ANDY_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "ANDY_cop_heal",
+            "bucket": "ANDY_cop",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ANDY_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ANDY_scop_heal",
+            "bucket": "ANDY_scop",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": 50,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ANDY_scop_all_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ANDY_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EAGL",
+        "STARS": 2,
+        "value": 15
+      },
+      {
+        "co": "MAXX",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "HAWK",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "NELL",
+        "value": 5
+      },
+      {
+        "co": "SAMI",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -30
+      },
+      {
+        "co": "AIRA",
+        "STARS": 1,
+        "value": 10
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 9-36",
+    "notes": [
+      "CWT Elite Leader Unit: Repair Heal read as a free +1 HP (10) at the owner's Start of Turn for owned units on the 4 adjacent tiles (not the Repair Tank itself).",
+      "D2D is Bland: no actions.",
+      "CWT: D2D has only the Veteran Medallion line, so the CWT D2D is empty.",
+      "CWT intake 2026-11-17 (reports/intake/ANDY.md): Tune-Up medallion = free repairs (_REPAIR_COST 0); COZ +1 HP heal for veteran+ units at start of turn; SCOP '{ +20 / +0 }%' = +20% attack (ANDY_scop_all_atk). Aira +10 synergy kept.",
+      "Repair Tank (2026-11-17): '+1 HP heal (owned units within [1~1] range from this unit at start of turn)', the free adjacent heal; turn buckets now run a player's actions only on their turn, so the old {ACTIVE} check is gone."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Andy",
+        "title": "Mr. Fix-It",
+        "army": "Orange Star Army",
+        "bio": "A brash and energetic mechanical boy wonder. Impulsive to a fault, he's fiercely protective of friends.",
+        "hit": "Mechanics",
+        "miss": "Waking up early",
+        "d2d": "A mechanical genius equally proficient at air, sea, and land combat.",
+        "ANDY_cop": "Hyper Repair",
+        "ANDY_cop_desc": "Restores two HP to all units. In addition, the firepower of all units increases.",
+        "ANDY_scop": "Hyper Upgrade",
+        "ANDY_scop_desc": "Restores five HP to all units. In addition, the firepower and movement of all units increases."
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Repair Tank",
+        "elite_desc": "+1 HP repair for owned units next to this unit at the start of your turn.",
+        "name": "Andy",
+        "army": "Orange Star Army",
+        "bio": "A brash and energetic mechanical boy wonder. Impulsive to a fault, he's fiercely protective of friends.",
+        "hit": "Mechanics",
+        "miss": "Waking up Early",
+        "d2d": "No standing day-to-day ability.",
+        "ANDY_cop": "Hyper Repair",
+        "ANDY_cop_desc": "Restores 2 HP to all units.",
+        "ANDY_scop": "Hyper Upgrade",
+        "ANDY_scop_desc": "Restores 5 HP to all units. Firepower +20% and movement +1 for all units.",
+        "quotes": {
+          "power": [
+            "I haven't even cranked the engine yet!",
+            "Pass me my wrench!!",
+            "I'm not giving up!",
+            "It's time for a tune-up!",
+            "Never give up, and never lose! I'm on my way!",
+            "I'm not worried! I can fix anything!"
+          ],
+          "victory": [
+            "We won! Wooooooohooo!",
+            "I can fix anything!",
+            "I did it! Did you see that!?"
+          ],
+          "defeat": [
+            "Oh, come on!",
+            "Next time I see you, you're in trouble!"
+          ],
+          "swap": [
+            "Time to roll up my sleeves!",
+            "If it needs fixing, I'm your man!"
+          ],
+          "tag": {
+            "MAXX": [
+              [
+                "ANDY: Let's do it, Max!",
+                "MAXX: Yeah! We'll break their lines like toothpicks!"
+              ],
+              [
+                "ANDY: If it's a tag battle...",
+                "MAXX: We're the best!"
+              ]
+            ],
+            "EAGL": [
+              [
+                "ANDY: Success! I'm ready for more! I can fight all day!",
+                "EAGL: Ha! Spoken like my true rival!"
+              ],
+              [
+                "ANDY: We won! Yippee!",
+                "EAGL: Naturally. Only I can beat me. And I never do."
+              ]
+            ],
+            "HAWK": [
+              [
+                "ANDY: We won!",
+                "HAWK: Well fought. I can see why you beat me last time..."
+              ],
+              [
+                "ANDY: Hey, we're friends now! Come on, let's shake!",
+                "HAWK: Er... No. Trusting is hard."
+              ]
+            ]
+          }
+        },
+        "medallion": "Tune-Up",
+        "pair_EAGL": "Air Lift",
+        "pair_MAXX": "Power Wrench",
+        "pair_HAWK": "Shaky Alliance",
+        "pair_AIRA": "A is for Average"
+      }
+    }
+  }
+}

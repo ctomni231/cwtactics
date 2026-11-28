@@ -1,0 +1,55 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["HEAT", "weather", "RANDOM_WEATHER_IF_ALLOWED"],
+    "light": [
+      {
+        "id": "HEAT_repair",
+        "bucket": "stat",
+        "tags": ["weather", "repair"],
+        "valueOwner": "A",
+        "targetType": "property",
+        "valueEffect": "%REPAIR",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "heavy": [
+      {
+        "id": "HEAT_repair_heavy",
+        "bucket": "stat",
+        "tags": ["weather", "repair"],
+        "valueOwner": "A",
+        "targetType": "property",
+        "valueEffect": "%REPAIR",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "HEAT_low_cover_def",
+        "bucket": "stat",
+        "tags": ["weather", "defense"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tile:=DEF} < 2",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "immune": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Heatwave"
+      }
+    }
+  }
+}

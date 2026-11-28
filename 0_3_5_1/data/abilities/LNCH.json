@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "ability",
+    "buttons": ["LNCH"],
+    "tags": ["LNCH"],
+    "actions": []
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Launch Silo"
+      }
+    }
+  }
+}

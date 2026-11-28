@@ -1,0 +1,469 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "JARE_d2d_cost_frst",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COST[FRST]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JARE_d2d_cost_reef",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COST[REEF]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JARE_d2d_rough_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:#FRST} + {tile:#REEF}) * ({d_TILE_COST} > 1)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JARE_d2d_rough_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:#FRST} + {tile:#REEF}) * ({d_TILE_COST} > 1)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JARE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JARE_cop_enemy_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_COST[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JARE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "JARE_scop_firestorm",
+            "bucket": "JARE_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{THREAT_DMG} > 0",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "(0 - {THREAT_DMG} * 0.25) ^^ -40",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EDGE",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "AMYY",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "CARR",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "ENIA",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "ELITE_BASE": "BIKE",
+    "zone": [
+      0,
+      1
+    ],
+    "d2d": [
+      {
+        "id": "JARE_d2d_cost_frst",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COST[FRST]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JARE_d2d_cost_reef",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COST[REEF]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JARE_d2d_rough_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:d_TILE_COST} > 1)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JARE_d2d_rough_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:d_TILE_COST} > 1)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JARE_medallion_enemy_vision",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "vision"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JARE_coz_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_COST[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "JARE_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@INF",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JARE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JARE_cop_enemy_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_COST[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JARE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "JARE_scop_reanimate_attack_only",
+            "bucket": "JARE_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_ATTACK_ONLY",
+            "operation": "set",
+            "amount": "{_ACTED}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JARE_scop_reanimate_acted",
+            "bucket": "JARE_scop",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "JARE_scop_reanimate_atk",
+            "bucket": "combat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{tgt:#REANIMATED}",
+            "valueEffect": "%ATK",
+            "operation": "force",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "EDGE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "CARR",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ENIA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ADDE",
+        "value": -20
+      },
+      {
+        "co": "AMYY",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1065-1091",
+    "notes": [
+      "D2D (user ruling): -1 movement cost on Reef and Forest for his own units, never below 1 (unit-side _COST[REEF]/_COST[FRST], move.ts tileCost). '90/90 if M cost over 1' is read with the description ('doing so makes them more vulnerable'): -10/-10 on a Forest or Reef whose data cost for the unit is over 1, i.e. where the D2D eased the way; other tiles (Mountains...) carry no penalty.",
+      "SCOP: invented THREAT_DMG = highest no-luck damage any of Jared's units could deal to tgt from where it stands; 'within attack range' read as without moving.",
+      "SCOP damage tagged nonlethal (CO damage); cap 4 HP = 40.",
+      "2026-11-22 user review: zone [0~1]; Elite Leader Explorer Bike from BIKE (Infantry movement, tag @INF). D2D -10/-10 on any tile whose normal (data) movement cost for the unit is over 1, before his -1. Medallion Smokescreen: -1 enemy vision. COZ: -1 movement cost for veteran+ units. SCOP Firewhirl replaces Firestorm's damage: units that already acted may act again, only to attack (ATTACK_ONLY: Fire or Wait, from where they stand), at 25% attack (force) while reanimated."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Jared",
+        "title": "Hiker Hacker",
+        "army": "Jade Sun",
+        "bio": "A young hacker from Blue Moon who is loyal to people rather than ideas or nations.",
+        "hit": "Blue Screens",
+        "miss": "Black Bombs",
+        "d2d": "Jared's pathfinding skills allow him to maneuver through woods and reefs easily, however doing so makes them more vulnerable. (-1 wood/reef M cost, 90/90 if M cost over 1)",
+        "JARE_cop": "Firewall",
+        "JARE_cop_desc": "Enemy movement costs are increased by one. (+1 enemy M cost)",
+        "JARE_scop": "Firewhirl",
+        "JARE_scop_desc": "Enemies within attack range of one of Jared's units suffer an extra attack using a fraction of their power. (25% dmg to enemies in range, 4HP dmg cap)",
+        "quotes": {
+          "power": [
+            "I never fail. It's time you learned that!",
+            "Your army is at the mercy of my keyboard.",
+            "I'm on fire... but your plans are burning up.",
+            "Psh. Some security. That only took 5 minutes.",
+            "Each time you patch a hole, you open another...",
+            "The mouse is mightier than the sword."
+          ],
+          "victory": [
+            "I never quit, and I never lose.",
+            "What's wrong? Couldn't take the heat?",
+            "You can't stop me. It's that simple."
+          ],
+          "defeat": [
+            "Well, that was the wrong sound.",
+            "Your firewall was too good for me."
+          ],
+          "swap": [
+            "Things are starting to heat up now.",
+            "Wait a second; the system's still booting."
+          ],
+          "tag": {
+            "CARR": [
+              [
+                "JARE: Hmm.. Mechanical sabotage? Interesting..",
+                "CARR: And you work with computer sabotage! We're a perfect pair."
+              ],
+              [
+                "JARE: That's odd.. There was no security for this computer at all..",
+                "CARR: That's not a computer! That's my gamegizmo! YOU HACKED MY GAMEGIZMO?!"
+              ],
+              [
+                "CARR: C'mon, Jared, you should relax. Let's go out together and grab some lunch.",
+                "JARE: Eh, maybe I should... Wait, like a date? Uh.."
+              ],
+              [
+                "CARR: So, you put your hand here, and rub...",
+                "JARE: Interesting.. This Warioware game is certainly odd..."
+              ]
+            ]
+          }
+        },
+        "pair_EDGE": "Forward Drive",
+        "pair_CARR": "Security Hole",
+        "pair_ENIA": "Fire and Thunder",
+        "medallion": "Smokescreen",
+        "elite": "Explorer Bike"
+      }
+    }
+  }
+}

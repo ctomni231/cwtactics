@@ -1,0 +1,80 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["DUST", "@SKY", "@DIR", "@ARM", "@PLN"],
+    "HP": 100,
+    "STAR_VALUE": 70,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 13000,
+      "at": "@SKY"
+    },
+    "MOVE": 8,
+    "VISION": [-1, 5],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MGUN",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [15, 60],
+        "AMMO": 9
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [55],
+        "MECH": [45],
+        "BIKE": [45],
+        "AAIR": [10],
+        "TANK": [10],
+        "ARTY": [15],
+        "BCTR": [75],
+        "MDTK": [5],
+        "NTNK": [1],
+        "WTNK": [1],
+        "RCKT": [20],
+        "DUST": [55],
+        "RECN": [20],
+        "FTNK": [15],
+        "ATNK": [5],
+        "MISS": [20],
+        "PRNR": [10],
+        "BKBM": [105],
+        "SEAP": [45],
+        "APCR": [20],
+        "TCTR": [90],
+        "OOZM": [20],
+        "SRNR": [10],
+        "ACRT": [25],
+        "BCRT": [25],
+        "MTNK": [1],
+        "ZPLN": [75]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "ZPLN": [75]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Duster"
+      }
+    }
+  }
+}

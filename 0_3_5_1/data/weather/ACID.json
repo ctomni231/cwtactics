@@ -1,0 +1,142 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["ACID", "weather", "RANDOM_WEATHER_IF_ALLOWED"],
+    "light": [
+      {
+        "id": "ACID_fog_light",
+        "bucket": "stat",
+        "tags": ["weather", "fog"],
+        "valueOwner": "A",
+        "targetType": "player",
+        "valueEffect": "_FOG",
+        "operation": "set",
+        "amount": "({d_FOG} < 2) * 2 + ({d_FOG} >= 2) * (3 ^^ {d_FOG})",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_vision",
+        "bucket": "stat",
+        "tags": ["weather", "vision"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_lethal",
+        "bucket": "stat",
+        "tags": ["weather"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "duration": -1,
+        "priority": 50,
+        "disable": {
+          "ids": ["CWT_nonlethal"]
+        }
+      }
+    ],
+    "heavy": [
+      {
+        "id": "ACID_fog_heavy",
+        "bucket": "stat",
+        "tags": ["weather", "fog"],
+        "valueOwner": "A",
+        "targetType": "player",
+        "valueEffect": "_FOG",
+        "operation": "set",
+        "amount": "({d_FOG} < 2) * 4 + ({d_FOG} >= 2) * (5 ^^ {d_FOG})",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_vision_1",
+        "bucket": "stat",
+        "tags": ["weather", "vision"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_cost_TIR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@TIR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_cost_BIK",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@BIK]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_cost_THR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@THR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ACID_lethal_heavy",
+        "bucket": "stat",
+        "tags": ["weather"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "duration": -1,
+        "priority": 50,
+        "disable": {
+          "ids": ["CWT_nonlethal"]
+        }
+      }
+    ],
+    "immune": [
+      {
+        "id": "ACID_fog_immune",
+        "bucket": "stat",
+        "tags": ["weather", "fog"],
+        "valueOwner": "A",
+        "targetType": "player",
+        "valueEffect": "_FOG",
+        "operation": "set",
+        "amount": "({d_FOG} < 2) * 2 + ({d_FOG} >= 2) * (3 ^^ {d_FOG})",
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Acid Rain"
+      }
+    }
+  }
+}

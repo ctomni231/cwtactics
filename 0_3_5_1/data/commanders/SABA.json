@@ -1,0 +1,463 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "AB",
+    "d2d": [
+      {
+        "id": "SABA_d2d_heal",
+        "bucket": "applyDamage",
+        "tags": [
+          "co",
+          "d2d",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "att",
+          "expansion": "circle",
+          "radius": 0
+        },
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": "(0 - ((0 - ({DMG})) ^^ (0 - ({def:_HP})))) / 10 + ({DMG} >= {def:_HP}) * 2",
+        "duration": -1,
+        "priority": 90
+      }
+    ],
+    "powers": [
+      {
+        "id": "SABA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SABA_cop_disable_d2d",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add",
+            "amount": 0,
+            "duration": 1,
+            "priority": 10,
+            "disable": {
+              "ids": [
+                "SABA_d2d_heal"
+              ]
+            }
+          },
+          {
+            "id": "SABA_cop_heal",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "{DMG_DEALT} / 10 + ({def:_HP} <= 0) * 2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SABA_cop_salvage",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_SALVAGE",
+            "operation": "add",
+            "amount": "{DMG_DEALT} / 10 + ({def:_HP} <= 0) * 2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SABA_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "{_SALVAGE} / 2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SABA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SABA_scop_disable_d2d",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "operation": "add",
+            "amount": 0,
+            "duration": 1,
+            "priority": 10,
+            "disable": {
+              "ids": [
+                "SABA_d2d_heal"
+              ]
+            }
+          },
+          {
+            "id": "SABA_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SABA_scop_heal",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "{DMG_DEALT} + ({def:_HP} <= 0) * 2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "AINN",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "AB",
+    "ELITE_BASE": "AAIR",
+    "d2d": [
+      {
+        "id": "SABA_d2d_heal_per_dmg",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_HEAL_PER_DMG",
+        "operation": "add",
+        "amount": "0.1 * 100 / 1",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SABA_d2d_ko_heal",
+        "bucket": "ko",
+        "tags": [
+          "co",
+          "d2d",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(({count:E:*:near(src,0)} > 0) * ({tgt:_ID} = {att:_ID}))",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "SABA_medallion_heal",
+        "bucket": "enemyPowerUsed",
+        "tags": [
+          "co",
+          "medallion",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "SABA_coz_heal_per_dmg",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_HEAL_PER_DMG",
+        "operation": "add",
+        "amount": "0.3 * 100 / 3",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SABA_coz_def_per_dmg",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "{tgt:_DMG_DEALT_TURN} * 3 / (3 * 10)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "SABA_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_OWNER} = {ACTIVE})",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "SABA_elite_ko_heal",
+        "bucket": "ko",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "(({count:E:*:near(src,0)} > 0) * ({tgt:_ID} = {att:_ID}))",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "SABA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "SABA_cop_def_per_dmg",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "{tgt:_DMG_DEALT_TURN} * 5 / (1 * 10)",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "SABA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "SABA_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "SABA_scop_heal_per_dmg",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "heal"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HEAL_PER_DMG",
+            "operation": "add",
+            "amount": "0.9 * 100 / 1",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "SONJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "AINN",
+        "STARS": 2,
+        "value": 10
+      },
+      {
+        "co": "KANB",
+        "value": -10
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1186-1210",
+    "notes": [
+      "D2D heal runs in applyDamage on each of Sabaki's hits (before the counter), capped at the defender's remaining HP; +0.2HP per kill = +2 true HP.",
+      "COP: 'steal even more HP' has no number; encoded as the same rate but healing after the counter (D2D heal disabled). Heals from Sabaki's own counterattacks are not covered in postCombat.",
+      "COP '+5 def per HP healed' uses invented unit variable SALVAGE (true HP healed during the COP); it should reset when the power ends.",
+      "Power disables are written as no-op stat actions carrying 'disable'.",
+      "2026-11-24 user review (reports/intake/SABA.md): the paste replaces the game's heal and salvage lines, and her powers no longer switch off her D2D: every line stacks. D2D: '+0.1 HP heal per 1 HP damage (owned units vs. enemy units)' (new phrase '+{n} HP heal per {m} HP damage': unit stat HEAL_PER_DMG = n / m x 100 percent; after each fight the unit heals that share of the HP it took, on its attacks and counterattacks, if it survived) and '+0.2 HP heal (owned units if KO enemy unit)' as its own line (both were one formula, SABA_d2d_heal, removed). Rejuvenation Aura (medallion): +2 HP heal for her units once each time an enemy activates a power (bucket enemyPowerUsed). COZ: '+0.3 HP heal per 3 HP damage' and '+3% defense per 3 HP damage' for veteran+ units. Speed Salvage: '+5% defense per 1 HP damage' (new phrase '+{n}% defense per {m} HP damage': from the damage that same unit dealt to enemies this turn, unit state DMG_DEALT_TURN, 0 again at every End Turn); the game's COP heal, salvage (SALVAGE), salvage defense and D2D switch-off are removed. Rejuvenation Raid: +30% attack unchanged, '+0.9 HP heal per 1 HP damage' (with the D2D's 0.1: 100% of the damage); the game's SCOP heal and D2D switch-off removed. Both 'per' phrases are proportional (n / m per HP of damage, rounded down once), not whole steps of m HP. Rattler (elite, from AAIR): double-strike during its owner's turn, +0.3 HP heal (this unit if KO enemy unit). Synergy: Von Bolt -10, Sturm -20 added; Sonja, Ain and Kanbei stay. The earlier notes about SALVAGE and the COP/SCOP heal timing are superseded.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: SABA_d2d_0_1_hp -> SABA_d2d_heal_per_dmg, SABA_d2d_hp -> SABA_d2d_ko_heal, SABA_coz_0_3_hp -> SABA_coz_heal_per_dmg, SABA_coz_3_defense_per -> SABA_coz_def_per_dmg, SABA_medallion_hp -> SABA_medallion_heal, SABA_elite_hp -> SABA_elite_ko_heal, SABA_cop_5_defense_per -> SABA_cop_def_per_dmg, SABA_scop_0_9_hp -> SABA_scop_heal_per_dmg; CWT d2d, COP and SCOP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sabaki",
+        "title": "Waste not, want not",
+        "army": "Amber Blaze Idealist",
+        "bio": "A former Yellow Comet CO that started a rebellion when she saw the state of Amber Blaze. An expert at salvaging parts and field repairs.",
+        "hit": "Spare Parts",
+        "miss": "Poverty",
+        "d2d": "Units heal 0.1 HP per HP of damage they deal, and 0.2 HP per enemy they destroy.",
+        "SABA_cop": "Speed Salvage",
+        "SABA_cop_desc": "+5% defense per HP of damage each unit deals this turn.",
+        "SABA_scop": "Rejuvenation Raid",
+        "SABA_scop_desc": "+30% firepower. Units heal 0.9 HP per HP of damage they deal.",
+        "quotes": {
+          "power": [
+            "Grab those parts! There's a tank that needs fixing!",
+            "Get those machines up and running! We need to push forward!",
+            "Every machine has a weakness, you just have to know where to look.",
+            "You may think I'm nuts, but you're about to get screwed...",
+            "Time to throw a wrench in their plans.",
+            "Let's see how you react when the hammer falls..."
+          ],
+          "victory": [
+            "My army acts like a well-oiled machine.",
+            "Nothing's more satisfying than killing an enemy with their own gun.",
+            "Your army just fell apart out there."
+          ],
+          "defeat": [
+            "I will never give up.",
+            "Even healing my troops, I couldn't win."
+          ],
+          "swap": [
+            "Looks like we need a quick fix.",
+            "Is our plan breaking down?"
+          ]
+        },
+        "pair_SONJ": "Perception Patch",
+        "pair_AINN": "Visionary",
+        "medallion": "Rejuvenation Aura",
+        "elite": "Rattler"
+      }
+    }
+  }
+}

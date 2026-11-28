@@ -1,0 +1,361 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "RF",
+    "ELITE_BASE": "INFT",
+    "elite": [
+      {
+        "id": "ISAB_elite_aair_ground",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_AAIR_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_elite_aair_low_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_AAIR_VS_@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_elite_range_min",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_elite_range_max",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_elite_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{att:#@SLR}",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ISAB_medallion_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_medallion_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_medallion_enemy_stars",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_TERRAIN_STARS",
+        "operation": "set",
+        "amount": "{_TERRAIN_STARS} * 0.5 |_",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "ISAB_d2d_build_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_BUILD_FULL_HP",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_d2d_capture_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_CAPTURE_FULL_HP",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ISAB_cop",
+        "kind": "cop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "ISAB_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ISAB_cop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ISAB_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "ISAB_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ISAB_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "coz": [
+      {
+        "id": "ISAB_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 4",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ISAB_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 4",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "synergy": [
+      {
+        "co": "WILL",
+        "STARS": 2,
+        "value": 20
+      }
+    ]
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "CWT Elite Leader Unit: Encoded: 2 movement. Not encoded: Anti-Air damage (damage table), [1~2] indirect range (weapon kind) and first-strike counters against soldiers (COUNTER_FIRST isn't acted on yet).",
+      "Faction GD is a placeholder: the 12th Battalion [IDS] isn't in data/registry/factions.json; the army name is in text.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "CWT: The '[Veteran Medallion Ability - Overlord]' line is the `medallion` list (+20/+20 for RANK 3 or more while the Flash Medallion is held); '[Domination]' (during powers, enemy terrain stars halved) is not encoded.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "2026-11-22 user review: faction RF. D2D +5/+5 removed. Medallion +20/+20 for all units; enemy terrain stars halved (rounded down) while she holds it. HP loss doesn't change her units' capture or build rate. Sniper: Anti-Air damage against ground and low-air units, 2 movement, [1~2] range, first strike against soldiers."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Sniper",
+        "elite_desc": "Anti-Air attack (ground, low air); 2 movement; indirect range 1-2; first strike against soldiers.",
+        "name": "Isabella",
+        "army": "12th Battalion [IDS]",
+        "hit": "Knowledge",
+        "miss": "Stupidity",
+        "d2d": "{ +5 / +5 }% (owned units).",
+        "ISAB_cop": "Deep Strike",
+        "ISAB_cop_desc": "+1 movement (owned units). +1 indirect outer range (owned indirect units).",
+        "ISAB_scop": "Utopia Strike",
+        "ISAB_scop_desc": "+2 movement (owned units). +2 indirect outer range (owned indirect units).",
+        "quotes": {
+          "power": [
+            "Commence Deep Strike!",
+            "This...reminds me of something...",
+            "This will diminish the number of casualties...",
+            "My fighting force can be even more efficient... I think.",
+            "I have to help with the fight...",
+            "I've forgotten so much...but I still remember how to fight."
+          ],
+          "victory": [
+            "Was I...helpful?",
+            "Next, I'm going to remember how to cook!",
+            "Deep Strike complete."
+          ],
+          "defeat": [
+            "I'm sorry... I couldn't remember what to do...",
+            "Did I... fail everyone?"
+          ],
+          "swap": [
+            "Um... I'll try my best!",
+            "I think... I can help with this."
+          ]
+        },
+        "bio": "Has no memory of her past. Rescued by Will, she has joined the 12th Battalion – where she dreams of living in peace.",
+        "medallion": "Overlord Domination",
+        "pair_WILL": "Morning Bloom"
+      }
+    }
+  }
+}

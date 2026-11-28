@@ -1,0 +1,105 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["ACRT", "@GRD", "@IND", "@HVR", "@VEH", "@FLT"],
+    "HP": 100,
+    "STAR_VALUE": 60,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 10000,
+      "at": "@GRD",
+      "condition": "{count:O:#PORT} + {count:O:#TSPT}",
+      "needs": ["PORT"]
+    },
+    "MOVE": 4,
+    "VISION": [-1, 4],
+    "VISION_TYPE": 0,
+    "FUEL": 70,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "I",
+        "RANGE": [3, 4],
+        "LEVELS": [10, 35],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [95],
+        "MECH": [90],
+        "TANK": [75],
+        "MDTK": [50],
+        "RECN": [85],
+        "AAIR": [80],
+        "MISS": [85],
+        "ARTY": [80],
+        "RCKT": [85],
+        "APCR": [75],
+        "LNDR": [55],
+        "CRUS": [50],
+        "SUBM": [50],
+        "BSHP": [40],
+        "NTNK": [45],
+        "MTNK": [20],
+        "PRNR": [75],
+        "BKBT": [55],
+        "ACAR": [45],
+        "BCRT": [85],
+        "ACRT": [85],
+        "SRNR": [75],
+        "DSYR": [50],
+        "OOZM": [10],
+        "BIKE": [90],
+        "FTNK": [80],
+        "ATNK": [45],
+        "WTNK": [35],
+        "GNBT": [55]
+      },
+      "defbase": {
+        "INFT": [25],
+        "MECH": [65, 35],
+        "BIKE": [35],
+        "TANK": [65, 35],
+        "MDTK": [95, 45],
+        "NTNK": [125, 65],
+        "RECN": [35],
+        "AAIR": [55],
+        "ARTY": [80],
+        "RCKT": [85],
+        "PRNR": [85],
+        "CRUS": [65],
+        "BSHP": [95],
+        "DSYR": [95],
+        "BCTR": [65, 35],
+        "BMBR": [105],
+        "STLH": [85],
+        "GNBT": [-1, 35]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "GNBT": [55]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Custom Wars Beta 27"],
+    "notes": ["Ported from Custom Wars Beta 27 (the unit class and BaseDMG.java normal tables); the other CWT units hit it by its defbase."]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Artillerycraft"
+      }
+    }
+  }
+}

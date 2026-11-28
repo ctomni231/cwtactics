@@ -1,0 +1,34 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["TCTR", "@SKY", "@ARL", "@CTR", "@TRN"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 5000,
+      "at": "@SKY"
+    },
+    "MOVE": 6,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 2,
+    "CAPACITY": 1,
+    "cargo": ["INFT", "MECH"],
+    "weapons": [],
+    "abilities": ["TRAN"]
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "T-Copter"
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "CWT": {
+    "type": "map",
+    "filters": [],
+    "folders": ["TEST"],
+    "grids": ["square"],
+    "player": 2,
+    "width": 10,
+    "height": 7,
+    "typemap": [
+      {
+        "type": "SEAS"
+      },
+      {
+        "type": "PLIN"
+      },
+      {
+        "type": "FRST"
+      },
+      {
+        "type": "MNTN"
+      },
+      {
+        "type": "RIVR"
+      }
+    ],
+    "map": [
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 1, 1, 2, 1, 1, 1, 3, 1, 0],
+      [0, 1, 1, 1, 4, 4, 1, 1, 1, 0],
+      [0, 1, 2, 1, 4, 1, 1, 2, 1, 0],
+      [0, 1, 1, 1, 4, 4, 1, 1, 1, 0],
+      [0, 1, 3, 1, 1, 1, 2, 1, 1, 0],
+      [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ],
+    "props": [
+      {
+        "id": 0,
+        "type": "HQTR",
+        "x": 1,
+        "y": 1,
+        "owner": 0
+      },
+      {
+        "id": 1,
+        "type": "BASE",
+        "x": 2,
+        "y": 2,
+        "owner": 0
+      },
+      {
+        "id": 2,
+        "type": "HQTR",
+        "x": 8,
+        "y": 5,
+        "owner": 1
+      },
+      {
+        "id": 3,
+        "type": "BASE",
+        "x": 7,
+        "y": 4,
+        "owner": 1
+      },
+      {
+        "id": 4,
+        "type": "CITY",
+        "x": 3,
+        "y": 4,
+        "owner": -1
+      },
+      {
+        "id": 5,
+        "type": "CITY",
+        "x": 6,
+        "y": 2,
+        "owner": -1
+      }
+    ],
+    "units": [
+      {
+        "id": 0,
+        "type": "INFT",
+        "x": 2,
+        "y": 1,
+        "owner": 0
+      },
+      {
+        "id": 1,
+        "type": "TANK",
+        "x": 1,
+        "y": 3,
+        "owner": 0
+      },
+      {
+        "id": 2,
+        "type": "INFT",
+        "x": 7,
+        "y": 5,
+        "owner": 1
+      },
+      {
+        "id": 3,
+        "type": "TANK",
+        "x": 8,
+        "y": 3,
+        "owner": 1
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Test Field",
+        "description": "Small 2-player map for engine tests."
+      }
+    }
+  }
+}

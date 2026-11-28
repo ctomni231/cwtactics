@@ -1,0 +1,361 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "JS",
+    "d2d": [
+      {
+        "id": "WALT_d2d_show_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_SHOW_HP[*]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WALT_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "WALT_cop_reflect",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "damage"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "0 - {DMG_DEALT} * 0.2",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WALT_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "WALT_scop_ammo",
+            "bucket": "WALT_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WALT_scop_hp_round",
+            "bucket": "WALT_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_HP",
+            "operation": "set",
+            "amount": "(({_HP} / 10 |_) * 10) ^^ 1",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WALT_scop_hide_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_HP[S]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 2,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "AMYY",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "OLAF",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JS",
+    "ELITE_BASE": "ATNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "WALT_d2d_show_hp",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_SHOW_HP[*]",
+        "operation": "set",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "WALT_medallion_enemy_ammo",
+        "bucket": "enemyPowerUsed",
+        "tags": [
+          "co",
+          "medallion",
+          "ammo"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_AMMO[*]",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "WALT_coz_reflect",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "damage"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * ({def:_OWNER} != {ACTIVE})",
+        "valueEffect": "_REFLECT_PCT",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "WALT_elite_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "({tgt:_WAITED_LAST} > 0)",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WALT_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "WALT_cop_reflect",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "damage"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({def:_OWNER} != {ACTIVE})",
+            "valueEffect": "_REFLECT_PCT",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WALT_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "WALT_scop_ammo",
+            "bucket": "WALT_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "WALT_scop_hp_round",
+            "bucket": "struck",
+            "tags": [
+              "co",
+              "scop",
+              "damage"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "({tgt:_HP} > 10) * {vs:owner}",
+            "valueEffect": "_HP",
+            "operation": "set",
+            "amount": "(({_HP} / 10 |_) * 10) ^^ 1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WALT_scop_hide_hp",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_SHOW_HP[S]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 2,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "OLAF",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "AMYY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "faction": "JS",
+        "value": 5
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1036-1061",
+    "notes": [
+      "COP reflect: applied in postCombat to the enemy attacker after it hits one of Walter's units (Walter's unit as defender); whether it also triggers when Walter's unit takes counter damage is unclear.",
+      "COP reflected damage is not tagged nonlethal (treated as combat damage, can kill); confirm.",
+      "SCOP 'HP rounded down' read as enemy HP floored to the whole displayed HP (the 'minor damage'), kept non-lethal at min 1 true HP.",
+      "SCOP 'cannot see HP' lasts 2 days per shorthand (duration 2). Encoded as SHOW_HP[S] on enemy players (only Walter's units hidden) per the hidden-information convention, although the text says enemies can't view any unit's HP.",
+      "D2D exact HP for Walter covers every unit (SHOW_HP[*]).",
+      "2026-11-25 user review (reports/intake/WALT.md): the whole paste applied. Zone [0~3]. D2D: exact HP for this player (SHOW_HP[*] 2, kept; \"shows exact HP\"). Medallion Weapons Free: when an enemy activates a power, enemy units -1 ammo (bucket enemyPowerUsed; unlimited weapons stay unlimited). COZ: his veteran+ units deal back 10% of the damage an enemy attack dealt them; Memento: 20% for all his units (REFLECT_PCT, read in the attack's roles, during enemies' turns). The reflected damage rides on his unit's counterattack (on top of its damage, rounded down; no counter, nothing reflected) and can destroy the attacker; it replaces the old postCombat reflect line. Magnum Opus: ammo 0 for enemy units (kept); \"combat damage rounds to whole HP (enemy units above 1 HP vs. this unit when struck)\" with the game's rounding DOWN (floor to whole displayed HP, at least 1 true HP) each time one of his units strikes an enemy unit above 1 HP until his next turn (bucket struck; replaces the one-off rounding at activation; written \"combat damage rounds down to whole HP (enemy units above 1 HP vs. owned units when struck)\", Adder's \"rounds to whole HP\" keeps its own rounding); enemy players don't see his units' HP for 2 days (kept; \"hides owned HP, for 2 days\"). Nostalgia Cannon (elite from ATNK): +2 outer range if it waited last turn. Synergy Jade Sun COs +5 (faction entry); Olaf and Amy kept."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Walter",
+        "title": "Long Standing Guardian",
+        "army": "Jade Sun",
+        "bio": "Commander of the Capitol Guard of Jade Sun. He excels in survival and sheer tenacity.",
+        "hit": "Tongue Twisters",
+        "miss": "Colloquialisms",
+        "d2d": "Walter sees every unit's exact HP.",
+        "WALT_cop": "Memento",
+        "WALT_cop_desc": "His units deal back 20% of the damage an enemy attack deals them, with their counterattack.",
+        "WALT_scop": "Magnum Opus",
+        "WALT_scop_desc": "Enemy units lose all ammo. Enemy units his units strike are left at whole HP (rounded down). Enemies can't see his units' HP for 2 days.",
+        "quotes": {
+          "power": [
+            "Greater opponents have burnt out against me.",
+            "For the Cosmos' sake, I will endure you!",
+            "I am the most stalwart foe that you will ever face!",
+            "Morale is the key to victory, but you seem rather....ill equipped.",
+            "A battle does not determine who is right. It determines who is left. Me, of course.",
+            "The spirit of Royal Cosmos will carry us for eternity!"
+          ],
+          "victory": [
+            "Another battle has been won. Royal Cosmos is safe for now.",
+            "You have been outwitted, outmatched and outmaneuvered.",
+            "Hah, yet again I have stood the test of time!"
+          ],
+          "defeat": [
+            "I lost? Now I know how my enemies felt after fighting against me.",
+            "War is never good, and neither is my defeat."
+          ],
+          "swap": [
+            "It's time to wear them down.",
+            "...Just a little longer."
+          ]
+        },
+        "pair_OLAF": "Hoarfrost",
+        "pair_AMYY": "Lord and Lady",
+        "medallion": "Weapons Free",
+        "elite": "Nostalgia Cannon",
+        "elite_desc": "An Anti-Tank with +2 range if it waited last turn."
+      }
+    }
+  }
+}

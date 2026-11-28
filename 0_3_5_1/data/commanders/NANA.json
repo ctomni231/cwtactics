@@ -1,0 +1,536 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [
+      {
+        "id": "NANA_d2d_splash",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "def",
+          "expansion": "mask",
+          "maskCenter": [
+            1,
+            1
+          ],
+          "mask": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "level": "perfect"
+        },
+        "condition": "{att:#@IND} * {att:owner} * ({att:_DMG_DEALT} >= 80)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "NANA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "NANA_cop_chain",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect",
+              "score": "1000 - {tgt:_DIST_DEF}",
+              "weights": {
+                "E": 1
+              }
+            },
+            "condition": "{att:#@DIR} * {att:owner} * ({tgt:_DIST_DEF} > 0) * ({att:_DMG_DEALT} >= 80)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NANA_cop_splash",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "mask",
+              "maskCenter": [
+                1,
+                1
+              ],
+              "mask": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "level": "perfect"
+            },
+            "condition": "{att:#@IND} * {att:owner} * ({att:_DMG_DEALT} >= 80)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 40,
+            "disable": {
+              "ids": [
+                "NANA_d2d_splash"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "NANA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "NANA_scop_blast",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "mask",
+              "maskCenter": [
+                2,
+                2
+              ],
+              "mask": [
+                [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  1,
+                  0,
+                  1,
+                  1
+                ],
+                [
+                  0,
+                  1,
+                  1,
+                  1,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  1,
+                  0,
+                  0
+                ]
+              ],
+              "level": "perfect"
+            },
+            "condition": "{att:#@DIR} * {att:owner} * ({att:_DMG_DEALT} >= 80)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NANA_scop_splash",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "mask",
+              "maskCenter": [
+                1,
+                1
+              ],
+              "mask": [
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0,
+                  1
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ]
+              ],
+              "level": "perfect"
+            },
+            "condition": "{att:#@IND} * {att:owner} * ({att:_DMG_DEALT} >= 80)",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 40,
+            "disable": {
+              "ids": [
+                "NANA_d2d_splash"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "ARTE",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "JAKE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "HACH",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "BKBM",
+    "d2d": [
+      {
+        "id": "NANA_d2d_splash",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "d2d",
+          "heal",
+          "damage",
+          "nonlethal",
+          "missile"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "(({tgt:_DIST_DEF} >= 1) * ({tgt:_DIST_DEF} <= 1)) * ({att:#@IND} * {att:owner} * ({att:_DMG_DEALT} >= 80))",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "NANA_medallion_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": -10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "NANA_coz_missile_immunity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "operation": "add_tag",
+        "tag": "IMMUNE_MISSILE",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "NANA_elite_fire",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "EXPL_FIRE",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "NANA_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "NANA_cop_splash",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "heal",
+              "damage",
+              "nonlethal",
+              "missile"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "condition": "(({tgt:_DIST_DEF} >= 1) * ({tgt:_DIST_DEF} <= 1)) * ({att:#@IND} * {att:owner} * ({att:_DMG_DEALT} >= 80))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "NANA_cop_chain",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "cop",
+              "heal",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "top",
+                "count": 1,
+                "score": "0 - {_DIST_DEF}"
+              },
+              "exclude": "def"
+            },
+            "condition": "({att:#@DIR} * {att:owner} * ({att:_DMG_DEALT} >= 80))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "NANA_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "NANA_scop_blast",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "heal",
+              "damage",
+              "nonlethal",
+              "missile"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "condition": "(({tgt:_DIST_DEF} >= 1) * ({tgt:_DIST_DEF} <= 2)) * ({att:#@DIR} * {att:owner} * ({att:_DMG_DEALT} >= 80))",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "HACH",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JAKE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "ARTE",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "OZZY",
+        "value": -5
+      },
+      {
+        "co": "KOAL",
+        "value": -10
+      },
+      {
+        "co": "ADDE",
+        "value": -10
+      },
+      {
+        "co": "RACH",
+        "value": -20
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 214-239",
+    "notes": [
+      "'Strong' attack (user ruling) = one that dealt 8 HP or more: {att:_DMG_DEALT} >= 80 (true HP the defender really lost, so finishing off a unit with less than 8 HP left is not strong).",
+      "For reference: the old Java client (Custom Wars Beta27, cwsource/Nana.java) has no strength threshold at all: every direct attack sets off the COP/SCOP splash (and every indirect attack the D2D splash). CWT keeps the user's 8 HP threshold.",
+      "Splash/blast actions only fire when her own unit is the attacker ({att:owner}).",
+      "Splash areas exclude the defender's own tile (mask rings of radius 1 and 2 around def). Target masks use 'maskCenter' for the [x, y] center because 'center' already holds 'def'.",
+      "D2D splash hits all units incl. Nana's own (valueOwner A); the COP/SCOP replace it with an enemy-only version via disable.",
+      "COP 'nearest enemy unit' uses the computed readable DIST_DEF ({tgt:_DIST_DEF}: distance from tgt to this hit's defender) in the auto-target score 1000 - distance (an empty tile scores 0, so the nearest enemy wins; ties: lowest y, then x); the defender itself is excluded.",
+      "SCOP 'all units' encoded as enemy units only, because Nana's units are unharmed; teammates are also spared.",
+      "2026-11-23 user review: (her original name: Hiniko.) Splash missile: after her indirect unit deals >= 80% to an enemy, 1 HP to all units 1 tile around that enemy (hers too; was 'enemy units' only in the old power versions). Chain Reaction adds a second 1 HP splash that stacks (2 HP during the power; no longer replaces the D2D one) and 2 HP to the enemy unit closest to the defender after her direct unit deals >= 80%. Explosive Tantrum: 2 HP to all units 1-2 tiles around the defender after her direct unit deals >= 80% (the old indirect splash of the power is gone; the D2D one keeps working). COZ: missile immunity (IMMUNE_MISSILE): CO missiles, meteors and bolts, Silo missiles, every Lob effect but the heal, and her own splashes (tag missile). Sly Merchant (medallion): -10% deployment costs. Incendiary Missile from BKBM: its explosion sets every land tile of the blast on fire (EXPL_FIRE). Synergy: Artemis rises to Rainbow Butterflies 2* +20; Ozzy -5, Koal -10, Adder -10, Rachel -20, Von Bolt -10, Sturm -20 added."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Nana",
+        "title": "Neurotically Charged",
+        "army": "Orange Star Army",
+        "bio": "The cute and talented granddaughter of Hachi. Known to be terrifying when angry.",
+        "hit": "Artemis",
+        "miss": "Ozzy",
+        "d2d": "Strong indirect attacks deal one HP of collateral damage to all nearby units.",
+        "NANA_cop": "Chain Reaction",
+        "NANA_cop_desc": "Strong direct attacks deal two HP of damage to the nearest enemy unit. Indirect collateral damage is doubled and no longer damages Nana's units.",
+        "NANA_scop": "Explosive Tantrum",
+        "NANA_scop_desc": "Strong direct attacks deal two HP of damage to all units within a large blast radius. Nana's units remain unharmed by any collateral damage.",
+        "quotes": {
+          "power": [
+            "Let's go, boys!",
+            "You made me mad!",
+            "Stop annoying me!",
+            "I'm gonna kick your butt!",
+            "I want to end this fast!",
+            "Don't be such a meanie!"
+          ],
+          "victory": [
+            "Aww, you put up a good fight though!",
+            "Hehe! You're funny!",
+            "You look so cute when you lose!"
+          ],
+          "defeat": [
+            "Waaah! No fair!",
+            "Grandpa! They're being mean to me!"
+          ],
+          "swap": [
+            "Yay! It's my turn!",
+            "This will be so easy!"
+          ]
+        },
+        "pair_HACH": "Loving Granddaddy",
+        "pair_JAKE": "Pretty Power",
+        "medallion": "Sly Merchant",
+        "elite": "Incendiary Missile",
+        "pair_ARTE": "Rainbow Butterflies"
+      }
+    }
+  }
+}

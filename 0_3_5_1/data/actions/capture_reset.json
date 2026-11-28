@@ -1,0 +1,14 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "capture_reset",
+    "bucket": "move",
+    "tags": ["property", "capture_reset"],
+    "valueOwner": "S",
+    "targetType": "property",
+    "operation": "ENGINE",
+    "duration": -1,
+    "priority": 50,
+    "run": "capture_reset"
+  }
+}

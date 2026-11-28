@@ -1,0 +1,34 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["BKBM", "@SKY", "@DIR", "@ARM", "@NUK"],
+    "HP": 100,
+    "STAR_VALUE": 30,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 25000,
+      "at": "@SKY"
+    },
+    "MOVE": 9,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 45,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [],
+    "abilities": ["EXPL"]
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Black Bomb"
+      }
+    }
+  }
+}

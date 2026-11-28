@@ -1,0 +1,71 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "RCKT",
+    "tags": ["ARTY", "@GRD", "@IND", "@THR", "@VEH"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 6000,
+      "at": "@GRD"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 50,
+    "FUEL_DAILY": 0,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "I",
+        "RANGE": [2, 3],
+        "LEVELS": [10, 35],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [90],
+        "MECH": [85],
+        "BIKE": [85],
+        "AAIR": [75],
+        "TANK": [70],
+        "ARTY": [75],
+        "MDTK": [60],
+        "NTNK": [45],
+        "WTNK": [30],
+        "RCKT": [80],
+        "RECN": [80],
+        "FTNK": [75],
+        "ATNK": [55],
+        "MISS": [80],
+        "PRNR": [70],
+        "GNBT": [90],
+        "SUBM": [60],
+        "CRUS": [65],
+        "ACAR": [45],
+        "DSYR": [40],
+        "BSHP": [30],
+        "APCR": [75],
+        "BKBT": [90],
+        "LNDR": [55],
+        "OOZM": [5]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Artillery"
+      }
+    }
+  }
+}

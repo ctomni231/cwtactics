@@ -1,0 +1,494 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 21,
+  "height": 14,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "RSEA"
+   }
+  ],
+  "map": [
+   [0, 0, 1, 0, 2, 3, 3, 3, 3, 3, 3, 3, 2, 3, 2, 3, 2, 4, 2, 2, 2],
+   [0, 0, 0, 0, 5, 5, 5, 5, 0, 0, 2, 3, 3, 3, 3, 3, 3, 3, 3, 2, 3],
+   [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 4, 2, 6, 5, 5, 5, 3, 6, 3],
+   [0, 0, 0, 0, 3, 3, 3, 3, 3, 3, 3, 3, 6, 0, 0, 0, 0, 0, 3, 3, 3],
+   [0, 0, 0, 0, 5, 5, 0, 0, 6, 0, 0, 0, 0, 0, 0, 0, 6, 0, 6, 2, 3],
+   [5, 2, 5, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 6, 0, 0, 0, 0, 0, 6, 2],
+   [2, 2, 2, 5, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 0, 0, 0, 0, 0, 6],
+   [5, 2, 5, 0, 0, 0, 7, 0, 7, 0, 0, 0, 5, 2, 5, 0, 0, 0, 0, 0, 0],
+   [0, 5, 0, 0, 7, 7, 7, 0, 0, 0, 0, 0, 5, 2, 5, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 0, 0, 1, 7, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 1, 0, 0, 0, 7, 7, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 2, 2],
+   [0, 0, 0, 0, 0, 7, 7, 5, 7, 7, 0, 0, 0, 0, 0, 0, 0, 5, 2, 2, 2],
+   [0, 6, 0, 0, 7, 0, 5, 2, 5, 7, 0, 0, 0, 0, 0, 0, 5, 2, 2, 2, 2],
+   [0, 0, 0, 7, 7, 5, 2, 2, 2, 5, 7, 0, 0, 0, 0, 5, 2, 2, 2, 2, 2]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 4,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 12,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 16,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 20,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "PORT",
+    "x": 10,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "PORT",
+    "x": 10,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 13,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 4,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 7,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 19,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 20,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 0,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 1,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 2,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "PORT",
+    "x": 12,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 14,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 16,
+    "type": "BASE",
+    "x": 13,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "BASE",
+    "x": 19,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "PORT",
+    "x": 20,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "CITY",
+    "x": 18,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "BASE",
+    "x": 20,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "CITY",
+    "x": 7,
+    "y": 12,
+    "owner": -1
+   },
+   {
+    "id": 22,
+    "type": "CITY",
+    "x": 18,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "CITY",
+    "x": 19,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "CITY",
+    "x": 20,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "CITY",
+    "x": 6,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 26,
+    "type": "BASE",
+    "x": 7,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 27,
+    "type": "CITY",
+    "x": 8,
+    "y": 13,
+    "owner": -1
+   },
+   {
+    "id": 28,
+    "type": "CITY",
+    "x": 16,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 29,
+    "type": "CITY",
+    "x": 17,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 30,
+    "type": "CITY",
+    "x": 19,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 31,
+    "type": "HQTR",
+    "x": 20,
+    "y": 13,
+    "owner": 0
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 9,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "MDTK",
+    "x": 18,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "MISS",
+    "x": 20,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "ACAR",
+    "x": 1,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "GNBT",
+    "x": 4,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "LNDR",
+    "x": 6,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "TANK",
+    "x": 13,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "BSHP",
+    "x": 7,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "AAIR",
+    "x": 20,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "MECH",
+    "x": 7,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "ARTY",
+    "x": 11,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "DSYR",
+    "x": 15,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "MISS",
+    "x": 19,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "APCR",
+    "x": 13,
+    "y": 6,
+    "owner": 2
+   },
+   {
+    "id": 14,
+    "type": "DSYR",
+    "x": 4,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 15,
+    "type": "SUBM",
+    "x": 18,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "CRUS",
+    "x": 17,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "BSHP",
+    "x": 19,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "DSYR",
+    "x": 6,
+    "y": 10,
+    "owner": 2
+   },
+   {
+    "id": 19,
+    "type": "DSYR",
+    "x": 18,
+    "y": 10,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "CRUS",
+    "x": 3,
+    "y": 11,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "ACAR",
+    "x": 16,
+    "y": 11,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "LNDR",
+    "x": 16,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "INFT",
+    "x": 18,
+    "y": 12,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "GNBT",
+    "x": 15,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 25,
+    "type": "INFT",
+    "x": 17,
+    "y": 13,
+    "owner": 0
+   },
+   {
+    "id": 26,
+    "type": "APCR",
+    "x": 19,
+    "y": 13,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Greyfield Strikes\" (advance_wars_day_of_ruin_campaign.camp/Greyfield Strikes.map).",
+   "2 × Missile Boat (CANNONBOAT) -> GNBT",
+   "Original armies: OS, BM, OS",
+   "COs (dropped): CO_BRENNER, CO_GAGE, CO_GREYFIELD",
+   "Teams (dropped): 1, 2, 1"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Greyfield Strikes"
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+  "CWT": {
+    "type": "invention",
+    "tags": [
+      "BOBL"
+    ],
+    "DEF": 1,
+    "STEP": 1,
+    "VISION": [
+      -1,
+      -1
+    ],
+    "VISION_TYPE": 0,
+    "COST": {
+      "@INF": 1,
+      "@MEC": 1,
+      "@THR": 1,
+      "@TIR": 2,
+      "@BIK": 1,
+      "@ARL": 1,
+      "@ARM": 1,
+      "@ARH": 1,
+      "@LDR": -1,
+      "@SEA": -1,
+      "@PIP": -1,
+      "@HVR": 1,
+      "@OOZ": 1
+    },
+    "footprint": [
+      "FFF",
+      "FFF",
+      "FFF"
+    ],
+    "weakspot": "S",
+    "ranges": {
+      "heal": {
+        "mask": [
+          ".....x.....",
+          "....xxx....",
+          "...xxxxx...",
+          "..xxxxxxx..",
+          ".xxxFFFxxx.",
+          "xxxxFFFxxxx",
+          ".xxxFFFxxx.",
+          "..xxxxxxx..",
+          "...xxxxx...",
+          "....xxx....",
+          ".....x....."
+        ]
+      }
+    },
+    "actions": []
+  },
+  "meta": {
+    "notes": [
+      "Not designed yet (docs/20-inventions.md#open): HP, deftype, damage or heal amounts and when it fires are left out on purpose; firing actions come later.",
+      "Shape from the old art (F:/Claude/cwtitems/ranges/bigrange.png), drawn facing S; see docs/20-inventions.md#footprints-and-ranges.",
+      "DEF, STEP, VISION and COST copy Plain; footprint tiles are impassable anyway.",
+      "Radius-5 diamond from the centre tile.",
+      "weakspot S is a placeholder until the user decides."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Black Obelisk",
+        "description": "Heals the units in a wide area around it."
+      }
+    }
+  }
+}

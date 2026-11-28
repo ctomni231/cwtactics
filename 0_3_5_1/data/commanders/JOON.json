@@ -1,0 +1,387 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "JOON_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOON_d2d_per_funds",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({plr:_FUNDS} / 5000 |_) * -5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOON_d2d_broke",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{plr:_FUNDS} == 0",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JOON_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JOON_cop_per_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "({plr:_FUNDS} / 200 |_)",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOON_cop_no_build",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "duration": 1,
+            "priority": 50,
+            "disable": {
+              "tags": [
+                "build"
+              ]
+            }
+          },
+          {
+            "id": "JOON_cop_funds_zero",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "S",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JOON_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JOON_scop_spent",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "({plr:_FUNDS_SPENT} / 50000 |_) * 15",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "JA",
+    "ELITE_BASE": "LNDR",
+    "d2d": [
+      {
+        "id": "JOON_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOON_d2d_per_funds",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({plr:_FUNDS} / 5000 |_) * -5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JOON_d2d_broke",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({plr:_FUNDS} == 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JOON_medallion_debt",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "funds"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_DEBT_LIMIT",
+        "operation": "set",
+        "amount": 5000,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JOON_coz_per_funds",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({plr:_FUNDS} / 200 |_) * 1",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "JOON_elite_refund",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_FUNDS",
+        "operation": "add",
+        "amount": "{src:_CARGO_COST}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JOON_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JOON_cop_per_funds",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "({plr:_FUNDS} / 200 |_) * 1",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOON_cop_no_build",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "property",
+            "valueEffect": "_NO_BUILD",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JOON_cop_funds_zero",
+            "bucket": "endTurn",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "S",
+            "targetType": "player",
+            "valueEffect": "_FUNDS",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JOON_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JOON_scop_spent",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "({plr:_FUNDS_SPENT} / 50000 |_) * 15",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2529-2545",
+    "notes": [
+      "'Per 5000G' / 'per 200G' read as per full step of current funds (floored).",
+      "COP build lock disables actions tagged 'build' on owned properties (as Earthquake does).",
+      "SCOP 'spent since start of game' uses invented per-player total FUNDS_SPENT.",
+      "2026-11-22 user review: faction JA (Java Antimatter), Elite Leader Joons Locker from LNDR. Spend Thrift (medallion): 5000G debt limit. COZ: +1% attack per 200G for veteran+ units. COP build lock is now NO_BUILD on his properties (was a disable of 'build' actions). Joons Locker: when it is destroyed, Joon gets the cost (with cost changes) of each unit it carried (CARGO_COST). Synergy: Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Joon",
+        "bio": "CEO of many companies with a passion, perhaps an addiction, to money. Loves spending it all.",
+        "hit": "Credit Cards",
+        "miss": "Bankruptcy",
+        "d2d": "+15% attack (owned units) -5% attack per 5000G (owned units) +10% attack if funds are 0 (owned units)",
+        "JOON_cop": "Queen of Bubble",
+        "JOON_cop_desc": "+1% attack per 200G (owned units) Build units disabled (owned properties) Owned Funds set to 0G at end of turn",
+        "JOON_scop": "Extortioner",
+        "JOON_scop_desc": "+15% attack per 50000G spent since start of game (owned units)",
+        "quotes": {
+          "power": [
+            "You can't stop the Queen of Destitution!",
+            "Suck it, Shion! No more ice cream for you!",
+            "I want this and this and... I'm already broke?!",
+            "I'll get you for this, Yukari!",
+            "Watch me, and learn!",
+            "Money is really important!"
+          ],
+          "victory": [
+            "That settles that! It takes cash to win!"
+          ],
+          "defeat": [
+            "My cards... declined?!",
+            "I'm totally broke... again!"
+          ],
+          "swap": [
+            "Leave it to the Queen of Bubble!",
+            "Time to max out my credit!"
+          ]
+        },
+        "medallion": "Spend Thrift",
+        "elite": "Joons Locker"
+      }
+    }
+  }
+}

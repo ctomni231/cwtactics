@@ -1,0 +1,15 @@
+{
+  "CWT": {
+    "type": "action",
+    "id": "radar",
+    "bucket": "stat",
+    "tags": ["property", "vision"],
+    "valueOwner": "O",
+    "targetType": "property",
+    "valueEffect": "_VISION_OUT",
+    "operation": "add",
+    "amount": 1,
+    "duration": -1,
+    "priority": 50
+  }
+}

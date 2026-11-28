@@ -1,0 +1,319 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "AA",
+    "ELITE_BASE": "INFT",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "ZHAO_d2d_board",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZHAO_d2d_board_refund",
+        "bucket": "loadCO",
+        "tags": [
+          "co",
+          "d2d",
+          "funds"
+        ],
+        "valueOwner": "O",
+        "targetType": "player",
+        "valueEffect": "_FUNDS",
+        "operation": "add",
+        "amount": "{src:d_COST} * 90 / 100 |_",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ZHAO_medallion_enemy_board",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "funds"
+        ],
+        "valueOwner": "E",
+        "targetType": "player",
+        "valueEffect": "_BOARDING",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "ZHAO_coz_build_grd",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#CITY}",
+        "operation": "add_tag",
+        "tag": "BUILD_GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZHAO_coz_build_sky",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#TAPT}",
+        "operation": "add_tag",
+        "tag": "BUILD_SKY",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZHAO_coz_build_wtr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "build"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#TSPT}",
+        "operation": "add_tag",
+        "tag": "BUILD_WTR",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "ZHAO_elite_build",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "build"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "BLDT",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZHAO_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "build"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ZHAO_elite_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "REPR",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ZHAO_cop",
+        "kind": "cop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "ZHAO_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZHAO_cop_funds_from_dmg_taken",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUNDS_FROM_DMG_TAKEN",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ZHAO_scop",
+        "kind": "scop",
+        "STARS": 9,
+        "actions": [
+          {
+            "id": "ZHAO_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZHAO_scop_funds_from_dmg_taken",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUNDS_FROM_DMG_TAKEN",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ZHAO_scop_funds_from_dmg_dealt",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "funds"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_FUNDS_FROM_DMG_DEALT",
+            "operation": "add",
+            "amount": 25,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "user brief",
+    "notes": [
+      "Faction: none given; GD (no faction, like the CCOs) is a placeholder.",
+      "D2D: BOARDING 0, so loading the CO costs nothing; when the CO boards (Load CO button, loadCO bucket) the player gains 90% of that unit's deployment cost (its full 10-HP build cost, {src:d_COST}), floored. The free boarding at match start on maps without HQ or Lab doesn't press the button, so it pays nothing.",
+      "COP/SCOP funds: 25% / 50% of the summed deployment cost (default build cost, not CO-discounted) of every owned unit standing in his pocket CO zone when the power is used, the CO unit included, floored once.",
+      "COP/SCOP building: when the power is used, his own Cities in the zone can build @GRD units, Temporary Airports (TAPT) @SKY units and Temporary Seaports (TSPT, the brief's 'SPRT') @WTR units, through the property tags BUILD_GRD / BUILD_SKY / BUILD_WTR, until his next Start of Turn. Which properties count is fixed when the power is used.",
+      "The CWT rules file adds the power boost, so it is not repeated here.",
+      "2026-11-25 user review (reports/intake/ZHAO.md): the whole paste applied; the old notes on free boarding, the zone funds and the power build lines no longer hold. Faction Azure Asteroid (AA, was GD); zone [0~0]; COP \"Five Page Essay\", SCOP \"Dissertation\". D2D: -50% boarding cost (BOARDING 50 - 50 = 0: loading stays free, now from the line instead of the BOARDING 0 field, which is gone); \"Gains 90% deployment cost to funds (owned boarded unit)\" = ZHAO_d2d_board_refund (loadCO, kept). Medallion Page Turner: +50% boarding cost for enemy commanders (their BOARDING 50 to 100: the unit's whole cost). COZ [0~0]: \"Can build GRD / SKY / WTR\" on owned Cities / Temporary Airports / Temporary Seaports = only the property under his CO unit (user: extra production is meant to be hard); a standing COZ tag, so the start-of-turn BUILD_* clear lines are gone (nothing to clear). COP/SCOP: +20% / +40% defense; 25% of the damage his units take (\"owned unit damage\") to funds, and (SCOP) 25% of the damage they deal (\"enemy unit damage\"); the zone funds and build lines are removed. Engineer (elite from INFT): the temporary-building command (BLDT) with 1 Material (MATERIAL_BONUS 1: never resupplied, gone once used) and the Black Boat repair command (REPR). Synergy Von Bolt -10, Sturm -20 (there was none)."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Zhoatiantong",
+        "bio": "Girlfriend of Grat. Obsessed with libraries and universities. Being an influencer, he gains money whenever he graces the battlefield and is able to use his expertise to conceal production.",
+        "hit": "Reading",
+        "miss": "Sleeping",
+        "d2d": "Loading his CO Unit costs half, and pays 90% of that unit's deployment cost into funds. The owned property under his CO Unit can build more: a City ground units, a Temporary Airport air units, a Temporary Seaport naval units.",
+        "ZHAO_cop": "Five Page Essay",
+        "ZHAO_cop_desc": "Units +20% defense; 25% of the damage his units take comes back as funds.",
+        "ZHAO_scop": "Dissertation",
+        "ZHAO_scop_desc": "Units +40% defense; 25% of the damage his units take and 25% of the damage they deal comes back as funds.",
+        "quotes": {
+          "power": [
+            "The front line is where battles are won.",
+            "As the old texts say: know the field, and the field will serve you.",
+            "Every soldier at the front is an investment.",
+            "Bring the supply lines forward!",
+            "A general who stays at the rear learns nothing.",
+            "Now, the frontal assault!"
+          ],
+          "victory": [
+            "Exactly as written.",
+            "Another chapter for the history books.",
+            "A well-read general never sleeps through a battle."
+          ],
+          "defeat": [
+            "I should have read further ahead...",
+            "Hmm... a lesson I must study."
+          ],
+          "swap": [
+            "Let me turn the page.",
+            "I'll take the front."
+          ]
+        },
+        "medallion": "Page Turner",
+        "elite": "Engineer",
+        "elite_desc": "An Infantry with the temporary-building command (1 Material, never resupplied) and the Black Boat's repair command."
+      }
+    }
+  }
+}

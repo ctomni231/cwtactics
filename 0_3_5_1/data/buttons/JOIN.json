@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["JOIN"],
+    "scope": "unit",
+    "order": 43,
+    "enabled": "(1 - {src:_ACTED}) * ({count:O:*:near(src,0)} > 0)",
+    "target": {
+      "kind": "unit",
+      "valueOwner": "O",
+      "area": "near(src,0)"
+    },
+    "buckets": ["join"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Join"
+      }
+    }
+  }
+}

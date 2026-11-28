@@ -1,0 +1,118 @@
+{
+  "CWT": {
+    "type": "weather",
+    "tags": ["RAIN", "weather", "RANDOM_WEATHER"],
+    "light": [
+      {
+        "id": "RAIN_fog_light",
+        "bucket": "stat",
+        "tags": ["weather", "fog"],
+        "valueOwner": "A",
+        "targetType": "player",
+        "valueEffect": "_FOG",
+        "operation": "set",
+        "amount": "({d_FOG} < 2) * 2 + ({d_FOG} >= 2) * (3 ^^ {d_FOG})",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RAIN_vision",
+        "bucket": "stat",
+        "tags": ["weather", "vision"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "heavy": [
+      {
+        "id": "RAIN_fog_heavy",
+        "bucket": "stat",
+        "tags": ["weather", "fog"],
+        "valueOwner": "A",
+        "targetType": "player",
+        "valueEffect": "_FOG",
+        "operation": "set",
+        "amount": "({d_FOG} < 2) * 4 + ({d_FOG} >= 2) * (5 ^^ {d_FOG})",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RAIN_vision_1",
+        "bucket": "stat",
+        "tags": ["weather", "vision"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "valueEffect": "_VISION_OUT",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RAIN_cost_TIR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@TIR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RAIN_cost_BIK",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@BIK]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RAIN_cost_THR",
+        "bucket": "stat",
+        "tags": ["weather", "movement"],
+        "valueOwner": "A",
+        "targetType": "terrain",
+        "condition": "{tgt:#@NATURE}",
+        "valueEffect": "_COST[@THR]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "immune": [
+      {
+        "id": "RAIN_fog_immune",
+        "bucket": "stat",
+        "tags": ["weather", "fog"],
+        "valueOwner": "A",
+        "targetType": "player",
+        "valueEffect": "_FOG",
+        "operation": "set",
+        "amount": "({d_FOG} < 2) * 2 + ({d_FOG} >= 2) * (3 ^^ {d_FOG})",
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Rain"
+      }
+    }
+  }
+}

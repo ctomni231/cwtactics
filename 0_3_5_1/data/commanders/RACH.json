@@ -1,0 +1,534 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "OS",
+    "d2d": [
+      {
+        "id": "RACH_d2d_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "repair"
+        ],
+        "valueOwner": "T",
+        "targetType": "property",
+        "valueEffect": "_REPAIR",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "RACH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "RACH_cop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "RACH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "RACH_scop_missile_hp",
+            "bucket": "RACH_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect",
+              "score": "{_HP}",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "RACH_scop_missile_cost",
+            "bucket": "RACH_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect",
+              "score": "{d_COST} * {_HP} / 100",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "RACH_scop_missile_soldier",
+            "bucket": "RACH_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect",
+              "score": "{_HP} * {#@SLR}",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "NELL",
+        "STARS": 3,
+        "value": 0
+      },
+      {
+        "co": "JAKE",
+        "STARS": 2,
+        "value": 0
+      },
+      {
+        "co": "ARTE",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "OZZY",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "OS",
+    "ELITE_BASE": "FTNK",
+    "zone": [
+      0,
+      3
+    ],
+    "d2d": [
+      {
+        "id": "RACH_d2d_repair",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "repair"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "valueEffect": "_REPAIR",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "RACH_medallion_missile_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "player",
+        "valueEffect": "_MISSILE_RANGE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RACH_medallion_missile_immunity",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "IMMUNE_MISSILE",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "RACH_coz_luck",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "luck"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "+POS_LUCK",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "RACH_elite_no_flare",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_WEAPON_OFF[1]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RACH_elite_healmist",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "HLMS",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "RACH_elite_heal",
+        "bucket": "healmist",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "target": {
+          "center": "chosen",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "RACH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "RACH_cop_luck",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "luck"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "+POS_LUCK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "RACH_cop_missile",
+            "bucket": "RACH_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "random",
+              "between": [
+                {
+                  "center": "auto",
+                  "score": "{_HP}",
+                  "weights": {
+                    "E": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{d_COST}",
+                  "weights": {
+                    "E": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{tgt:#@SLR}",
+                  "weights": {
+                    "E": 1
+                  }
+                }
+              ],
+              "expansion": "circle",
+              "radius": 2,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -30,
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "RACH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "RACH_scop_missile_hp",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "attrtext": "1 [0~2] range 3 HP damage missile (highest HP targeted enemy units)"
+          },
+          {
+            "id": "RACH_scop_missile_cost",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "attrtext": "1 [0~2] range 3 HP damage missile (highest cost targeted enemy units)"
+          },
+          {
+            "id": "RACH_scop_missile_soldier",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "attrtext": "1 [0~2] range 3 HP damage missile (highest @SLR targeted enemy units)"
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "NELL",
+        "STARS": 3,
+        "value": 30
+      },
+      {
+        "co": "JAKE",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "ARTE",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "OZZY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SASH",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      },
+      {
+        "co": "KOAL",
+        "value": -35
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 126-152",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: flame abilities disabled, the Recon machine gun replacing the Flame Tank's, and First Aid (a player-targeted [0~2] +2 HP heal replacing the Flare action): actions can't swap weapons or add a targeted unit button.",
+      "D2D '+1 repair on allied props' = owned and teammate properties (one valueOwner T action).",
+      "SCOP missiles: blast radius assumed 2 (13-tile diamond, as in AW); the sheet does not give the size.",
+      "SCOP 'HP/cost/HP+inf' read as: missile 1 targets the most enemy HP, missile 2 the most enemy unit value (cost x HP), missile 3 the most enemy foot-soldier HP.",
+      "CWT: Skipped the '[Veteran Medallion Ability - Rabbit's Foot]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "CWT: D2D '+1 HP repair rate (owned units)' = +10 REPAIR on her own properties only (CW also gave teammates').",
+      "CWT: COP missile target '{highest combined HP, highest unit value, or highest capturing soldier}' is one missile; encoded with the combined-HP score only.",
+      "CWT: Missile radius 2 = '[0~2] range'. SCOP missiles written as attrtext (user ruling): the most enemy HP, the highest enemy unit cost ({d_COST}, summed over the area) and the most enemy soldiers (@SLR count).",
+      "CWT: Missiles counting as launched from the HQ/Lab/CO unit (Notes) are not encoded; the missiles come from no tile.",
+      "2026-11-24 user review: zone [0~3]. D2D stays '+1 HP repair heal (owned properties)' (RACH_d2d_repair; the paste's '+1 HP repair rate (owned units)'). Rabbit's Foot (medallion): '+1 missile outer range (this player)' (player variable MISSILE_RANGE: while she holds the medallion every projectile of hers aimed by score or by the player, power missiles and her Leader's Healmist lob, reaches 1 tile further, [0~2] -> [0~3]); 'missile immunity (owned units during owned powers)' (the user: protection from all missiles; the paste's 'targeting immunity from non-lethal targeted damage projectiles' is an alias). COZ: +20% maximum luck for veteran+ units. Lucky Lass: one 3 HP [0~2] missile whose aim is drawn at random from highest HP, highest cost and highest @SLR ('randomly targeted between' now takes a list of aims), replacing the highest-HP-only missile (same key RACH_cop_missile). Covering Fire keeps the game's three missiles (the paste's '(' in the third is a typo for '{'). Leader swap with Liberty: Rachel now has the Medic Tank (FTNK, Flare off, Healmist lob, 2 HP heal [0~2]; RACH_elite_no_flare / _healmist / _heal, were Liberty's LIBE_ keys); the paste's Strike Tank went to Liberty. Synergy: Nell Windfall 3* +30, Jake Orange Crush 2* +20; Sasha +5, Von Bolt -10, Sturm -20, Koal -35 added; Artemis and Ozzy stay.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: RACH_cop_missile1 -> RACH_cop_missile, RACH_scop_missile1 -> RACH_scop_missile_hp, RACH_scop_missile2 -> RACH_scop_missile_cost, RACH_scop_missile3 -> RACH_scop_missile_soldier."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Rachel",
+        "title": "Rocket Girl",
+        "army": "Orange Star Army",
+        "bio": "Brings a breath of fresh air to her troops. Strives to follow in the footsteps of her older sister, Nell. Led the Allied Nations during the Omega war.",
+        "hit": "Hard Work",
+        "miss": "Excuses",
+        "d2d": "Her troops are quite hardworking, and they increase repairs by one on properties.",
+        "RACH_cop": "Lucky Lass",
+        "RACH_cop_desc": "Has a chance to strike with more damage than expected. Lucky!",
+        "RACH_scop": "Covering Fire",
+        "RACH_scop_desc": "Launches three missiles from Orange Star HQ in Omega Land that deal 2 HP of damage to all targets within range."
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Medic Tank",
+        "elite_desc": "Liberty's old Medic Tank: no Flare; its Lob is Healmist, healing her units within 0-2 of the chosen tile by 2 HP.",
+        "name": "Rachel",
+        "army": "Orange Star Army",
+        "bio": "Brings a breath of fresh air to her troops. Strives to follow in the footsteps of her older sister, Nell. Led the Allied Nations during the Omega war.",
+        "hit": "Hard Work",
+        "miss": "Excuses",
+        "d2d": "Units repair +1 HP more on her properties.",
+        "RACH_cop": "Lucky Lass",
+        "RACH_cop_desc": "+20% maximum luck. Launches a missile that deals 3 HP damage in a 2-space radius.",
+        "RACH_scop": "Covering Fire",
+        "RACH_scop_desc": "Launches three missiles, each dealing 3 HP damage in a 2-space radius: at the most HP, the most value and the most soldiers.",
+        "quotes": {
+          "power": [
+            "I will protect this land to the end!",
+            "This time, I'm serious!",
+            "You don't have a chance!",
+            "I'm going to send you packing!",
+            "Don't pick a fight with me!",
+            "Finally, some real competition!"
+          ],
+          "victory": [
+            "Another one down... Who's next?",
+            "I never give up.",
+            "Don't take me lightly just because I'm cute!"
+          ],
+          "defeat": [
+            "You beat me! Hmmm... Not bad!",
+            "You've got to be kidding me!"
+          ],
+          "swap": [
+            "Get on the ready line!",
+            "Where are you looking? You're fighting ME!"
+          ],
+          "tag": {
+            "JAKE": [
+              [
+                "RACH: Perfect! Keep it up, Jake!",
+                "JAKE: That was sweet!"
+              ],
+              [
+                "RACH: Don't underestimate Orange Star tactics!",
+                "JAKE: And don't underestimate our COs, either!"
+              ]
+            ],
+            "NELL": [
+              [
+                "RACH: Not bad, huh, Sis? Whooo! Yeah! We rule! Yeah!",
+                "NELL: Exciteable, aren't you?"
+              ],
+              [
+                "RACH: Don't like facing sisters? You're just unlucky!",
+                "NELL: Weird... I feel a little guilty."
+              ]
+            ]
+          }
+        },
+        "pair_NELL": "Windfall",
+        "pair_JAKE": "Orange Crush",
+        "pair_ARTE": "Ray of Hope",
+        "pair_OZZY": "Eruption",
+        "medallion": "Rabbit’s Foot"
+      }
+    }
+  }
+}

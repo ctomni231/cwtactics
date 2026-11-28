@@ -1,0 +1,215 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DS",
+   "OTHER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 16,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SHOA"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 2, 2, 2, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0],
+   [1, 0, 2, 2, 3, 3, 3, 3, 2, 2, 0, 0, 0, 0, 0, 0],
+   [0, 0, 2, 2, 3, 3, 3, 3, 2, 4, 5, 0, 0, 1, 0, 0],
+   [0, 0, 5, 2, 3, 3, 3, 3, 2, 4, 5, 0, 0, 0, 0, 0],
+   [0, 0, 5, 2, 3, 3, 3, 3, 2, 2, 5, 0, 0, 0, 0, 0],
+   [0, 0, 2, 2, 4, 4, 4, 4, 2, 2, 2, 0, 0, 0, 1, 0],
+   [5, 0, 0, 0, 0, 4, 0, 4, 0, 0, 0, 0, 5, 5, 5, 5],
+   [2, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 4, 2, 2],
+   [2, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 2, 4, 4, 2, 2],
+   [4, 4, 4, 2, 4, 4, 4, 4, 4, 4, 2, 2, 4, 4, 4, 2],
+   [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 4,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 5,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 6,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 7,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "BASE",
+    "x": 8,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "BASE",
+    "x": 3,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "HQTR",
+    "x": 6,
+    "y": 8,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 6,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "INFT",
+    "x": 1,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "INFT",
+    "x": 12,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "MECH",
+    "x": 1,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "MECH",
+    "x": 12,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "RECN",
+    "x": 0,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "RECN",
+    "x": 13,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "TANK",
+    "x": 0,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "TANK",
+    "x": 14,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "TANK",
+    "x": 14,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "MDTK",
+    "x": 13,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "AAIR",
+    "x": 0,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "AAIR",
+    "x": 13,
+    "y": 10,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Dual Strike map \"Keyhole Cove\" (Dual Strike map (mode 9) #14).",
+   "P1: (you pick) + (you pick) (Orange Star)",
+   "P2: Hawke (Black Hole)",
+   "6 × Missile Silo -> PLIN (not in CWT yet)",
+   "16 × Black Hole invention tile -> PIPE (not in CWT yet)",
+   "Original colours: Orange Star, Black Hole"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Keyhole Cove",
+    "description": "Dual Strike map (mode 9). Opponents: Hawke (Black Hole). S-rank: 10 days."
+   }
+  }
+ }
+}

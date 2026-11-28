@@ -1,0 +1,434 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "AB",
+    "d2d": [
+      {
+        "id": "CARM_d2d_prop_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def.tile:#@PROP}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CARM_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "CARM_cop_no_charge",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_CHARGE_RATE",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CARM_cop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def.tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CARM_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "CARM_scop_seize",
+            "bucket": "CARM_scop",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "target": {
+              "center": "chosen",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{tgt:#CITY}",
+            "valueEffect": "_OWNER",
+            "operation": "set",
+            "amount": "{plr:_ID}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CARM_scop_prop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COST[@PROP]",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CARM_scop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def.tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "YUKI",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "AB",
+    "ELITE_BASE": "ACAR",
+    "d2d": [
+      {
+        "id": "CARM_d2d_prop_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{def.tile:#@PROP}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "CARM_cop",
+        "kind": "cop",
+        "STARS": 2,
+        "actions": [
+          {
+            "id": "CARM_cop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def.tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CARM_cop_freeze",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "morale"
+            ],
+            "valueOwner": "E",
+            "targetType": "player",
+            "valueEffect": "_MORALE_FROZEN",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "CARM_scop",
+        "kind": "scop",
+        "STARS": 5,
+        "actions": [
+          {
+            "id": "CARM_scop_prop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{def.tile:#@PROP}",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CARM_scop_seize",
+            "bucket": "CARM_scop",
+            "tags": [
+              "co",
+              "scop",
+              "capture"
+            ],
+            "valueOwner": "E",
+            "targetType": "property",
+            "target": {
+              "center": "global",
+              "select": {
+                "mode": "random",
+                "count": 1
+              }
+            },
+            "condition": "({count:A:*:near(tgt,0)} == 0) * {tgt:#CITY}",
+            "valueEffect": "_OWNER",
+            "operation": "set",
+            "amount": "{plr:_ID}",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "CARM_scop_min_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "A",
+            "targetType": "property",
+            "valueEffect": "_ZERO_COST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "CARM_scop_prop_cost",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_COST[@PROP]",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "zone": [
+      0,
+      0
+    ],
+    "synergy": [
+      {
+        "co": "YUKI",
+        "STARS": 2,
+        "value": 20
+      },
+      {
+        "co": "ERIC",
+        "value": 5
+      },
+      {
+        "co": "EDWA",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "KANB",
+        "value": -15
+      },
+      {
+        "co": "SONJ",
+        "value": -15
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ],
+    "design": {
+      "notes": [
+        "Frozen Morale Bar does not gain or lose any charge until effect wears off"
+      ],
+      "lines": {
+        "elite": [
+          "Repairs and Resupply (owned units loaded into this unit)"
+        ]
+      }
+    },
+    "medallion": [
+      {
+        "id": "CARM_medallion_capture",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "capture"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@SLR}",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "CARM_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tile:#@PROP}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "CARM_elite_load_cap",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_LOAD_CAP[@GRD]",
+        "operation": "add",
+        "amount": 2,
+        "duration": -1,
+        "priority": 50
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 1361-1384",
+    "notes": [
+      "On a property is {def.tile:#@PROP}; applies to any of Carmen's hits incl. counters.",
+      "CWT intake 2026-11-19 (reports/intake/CARM.md): Metropolitan freezes the enemies' morale bars until her next turn (MORALE_FROZEN): no charge gained from combat and none lost to drains or actions; they can still use a charged power. Callous Conquer: 1 random enemy City with no unit on it becomes hers; properties may cost 0 movement (ZERO_COST) and cost her units 0 movement and so 0 fuel (_COST[@PROP] 0).",
+      "Alexandria: +2 @GRD load capacity, so it carries 2 units in all, air or ground. Its cargo repair and resupply is the Carrier's own (CREP), so that line stays a design line."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Carmen",
+        "title": "Where in the World?",
+        "army": "Amber Blaze Mercenary",
+        "bio": "An expert thief who works for a crime syndicate in Amber Blaze. A femme fatale.",
+        "hit": "Geography",
+        "miss": "Red Hands",
+        "d2d": "Carmen's extensive knowledge of the layout of various cities gives her troops an attack boost when attacking an enemy on a property. (130/100 vs on-prop)",
+        "CARM_cop": "Metropolitan",
+        "CARM_cop_desc": "Enemy power gauges do not charge. Firepower increases even further when attacking an enemy on a property. (No enemy charge, 150/100 vs on-prop)",
+        "CARM_scop": "Callous Conquer",
+        "CARM_scop_desc": "Carmen seizes control of a city. Properties do not cost any movement to traverse. Firepower greatly increases when attacking an enemy on a property. (Seize city, 0 M cost on props, 180/100 vs on-prop)",
+        "quotes": {
+          "power": [
+            "Where in the world is your ability to command?",
+            "You’re all so dreadfully plebeian...",
+            "Grace is all one needs.",
+            "You thought you were safe hiding there, didn’t you?",
+            "Your stupidity is only outmatched by your ability to fail.",
+            "Think out your plan like a woman of action. Then act out your plan like a woman of thought."
+          ],
+          "victory": [
+            "The worst part about being really good at something is that someone's always coming along trying to prove that they're better at what you do.",
+            "See you next crime!",
+            "Competition's fine, but I'd rather someone showed me something they were good at."
+          ],
+          "defeat": [
+            "What? I thought I was the best!",
+            "How could you win? You've run away the whole battle."
+          ],
+          "swap": [
+            "I'll just quietly slip in...",
+            "Surely this battle is not worthy of my attention?"
+          ]
+        },
+        "elite": "Alexandria",
+        "medallion": "Architecture",
+        "pair_YUKI": "Perceivable Opaque"
+      }
+    }
+  }
+}

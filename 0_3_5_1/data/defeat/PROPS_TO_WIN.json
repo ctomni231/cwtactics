@@ -1,0 +1,13 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["PROPS_TO_WIN"],
+    "applies": "{PROPS_TO_WIN} > 0",
+    "condition": "{MOST_PROPS} >= {PROPS_TO_WIN}",
+    "check": ["propertyCaptured", "endTurn"],
+    "outcome": {
+      "units": "destroyed",
+      "properties": "toWinner"
+    }
+  }
+}

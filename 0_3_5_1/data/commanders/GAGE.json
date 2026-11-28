@@ -1,0 +1,491 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "CS",
+    "ELITE_BASE": "SUBM",
+    "elite": [
+      {
+        "id": "GAGE_elite_mdtk_ground",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_MDTK_VS_@GRD",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_elite_range_tag",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@BAL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_elite_range_min",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "set",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_elite_range_max",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_RANGE_OUT[*]",
+        "operation": "set",
+        "amount": 6,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_elite_surface",
+        "bucket": "postCombat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "target": {
+          "center": "att",
+          "expansion": "circle",
+          "radius": 0,
+          "level": "perfect"
+        },
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_HIDDEN",
+        "operation": "set",
+        "amount": 0,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "d2d": [
+      {
+        "id": "GAGE_d2d_vision_floor",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "-VISION_OUT",
+        "operation": "set",
+        "amount": "{d_VISION_OUT}",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "GAGE_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "GAGE_cop_ind_sea_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@IND} + {tgt:#@WTR} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_cop_ind_sea_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@IND} + {tgt:#@WTR} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_cop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_cop_move_sea",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@WTR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_cop_first_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({vs:_RANK} > {tgt:_RANK})",
+            "valueEffect": "_COUNTER_FIRST",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "GAGE_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "GAGE_scop_ind_sea_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@IND} + {tgt:#@WTR} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_scop_ind_sea_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@IND} + {tgt:#@WTR} > 0)",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_scop_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_scop_move_sea",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@WTR}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_scop_reanim_moved",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND} * (1 - {tgt:#REANIMATED})",
+            "valueEffect": "_MOVED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "GAGE_scop_reanim_acted",
+            "bucket": "postCombat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "target": {
+              "center": "att",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND} * (1 - {tgt:#REANIMATED})",
+            "valueEffect": "_ACTED",
+            "operation": "set",
+            "amount": 0,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "medallion": [
+      {
+        "id": "GAGE_medallion_hidden",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:#FRST} + {tile:#RUIN} + {tile:#REEF} > 0)",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_medallion_hidden_city",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "vision"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tile:_OWNER} = {tgt:_OWNER}) * {tile:#CITY}",
+        "valueEffect": "_CLOAK",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "GAGE_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@IND} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 6",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@IND} + {tgt:#@WTR} > 0)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "({tgt:_RANK} + 1) * 4",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "GAGE_coz_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND} * ({tgt:_RANK} >= 3)",
+        "valueEffect": "_COUNTER_FULL",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "synergy": [
+      {
+        "co": "FORS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "TASH",
+        "STARS": 1,
+        "value": 10
+      }
+    ],
+    "design": {
+      "lines": {
+        "elite": [
+          {
+            "text": "[SUBM] Primary weapon sea or undersea offensive damage",
+            "sub": [
+              "Already true: the Missile Sub is a Submarine, so its torpedoes keep the Sub's own damage at sea (user ruling 2026-11-21: design note)"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "meta": {
+    "source": "docs/sources/medallion-edition.md",
+    "notes": [
+      "'Vision can't be reduced' = the vision minimum is set to the default outer vision, so reductions clamp back up.",
+      "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
+      "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
+      "CWT intake 2026-11-21 (user review): faction CS. The old D2D { +15 / +10 }% (indirect or sea) is removed; the COZ gives +6% attack and +4% defense base and per rank instead. Medallion Insurgency: his units on Forest, Ruins, Reef and his own Cities are hidden like a dived unit (CLOAK): only enemies next to them (or with perfect vision there) see them; they can't load or unload while hidden, but may build. COZ: his veteran+ indirects counter anything inside their attack range (COUNTER_FULL). First strike reads \"vs. higher ranked enemy units\" ({vs:_RANK} > {tgt:_RANK}). SCOP reanimation: an indirect unit that attacks can move and act once more that turn at full strength (once: not when already reanimated). Missile Sub: Medium Tank damage against ground units, [3~6] ballistic range, rises after firing. Synergy: Forsythe \"Stronghold\" and Tasha \"Old Soldiers\", 1* +10."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "elite": "Missile Sub",
+        "elite_desc": "Medium Tank ground and Submarine sea attack at ballistic range 3-6; surfaces when it fires.",
+        "name": "Gage",
+        "army": "Lazurian Army",
+        "bio": "A quiet Lazurian soldier who rarely speaks. A thorough professional who never lets feelings get in the way of the mission.",
+        "hit": "Results",
+        "miss": "Mistakes",
+        "d2d": "{ +15 / +10 }% (owned indirect or sea units). Vision can't be reduced (owned units).",
+        "GAGE_cop": "Longshot",
+        "GAGE_cop_desc": "{ +10 / +10 }% (owned indirect or sea units). +1 indirect outer range. +1 movement (owned sea units). First-strike counterattacks (owned units vs. higher ranked enemy units).",
+        "GAGE_scop": "Dead to Rights",
+        "GAGE_scop_desc": "{ +20 / +20 }% (owned indirect or sea units). +2 indirect outer range. +2 movement (owned sea units). Owned indirect units can act again at full strength after firing.",
+        "quotes": {
+          "power": [
+            "Fear, rage, hatred... They are distractions for true soldiers.",
+            "We should be within range...",
+            "No one escapes.",
+            "FIRE!",
+            "War is all business. Never let yourself get distracted.",
+            "Prepare to open fire!"
+          ],
+          "victory": [
+            "My duty's complete.",
+            "Time to prepare for the next battle.",
+            "A good soldier follows orders."
+          ],
+          "defeat": [
+            "Mission failed. Regroup.",
+            "A mistake. It won't happen again."
+          ],
+          "swap": [
+            "I'm taking over. Stay focused.",
+            "Target acquired. I'll handle this."
+          ]
+        },
+        "medallion": "Insurgency",
+        "pair_FORS": "Stronghold",
+        "pair_TASH": "Old Soldiers"
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BMBR",
+    "tags": ["SEAP", "@SKY", "@DIR", "@ARM", "@PLN"],
+    "HP": 100,
+    "STAR_VALUE": 70,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 15000,
+      "at": "@WTR",
+      "condition": "{count:O:#APRT} + {count:O:#TAPT}",
+      "needs": ["APRT"]
+    },
+    "MOVE": 8,
+    "VISION": [-1, 4],
+    "VISION_TYPE": 0,
+    "FUEL": 40,
+    "FUEL_DAILY": 5,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "MISL",
+        "type": "D",
+        "RANGE": [-1, 1],
+        "LEVELS": [5, 60],
+        "AMMO": 3
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [75],
+        "MECH": [70],
+        "BIKE": [70],
+        "AAIR": [55],
+        "TANK": [65],
+        "ARTY": [60],
+        "BCTR": [85],
+        "MDTK": [55],
+        "NTNK": [45],
+        "WTNK": [25],
+        "RCKT": [70],
+        "DUST": [70],
+        "RECN": [70],
+        "FTNK": [70],
+        "ATNK": [50],
+        "MISS": [70],
+        "PRNR": [65],
+        "BKBM": [105],
+        "SEAP": [55],
+        "GNBT": [105],
+        "SUBM": [75],
+        "CRUS": [85],
+        "ACAR": [65],
+        "DSYR": [65],
+        "BSHP": [55],
+        "APCR": [65],
+        "TCTR": [95],
+        "BKBT": [105],
+        "LNDR": [85],
+        "OOZM": [25],
+        "SRNR": [65],
+        "ACRT": [70],
+        "BCRT": [70],
+        "MTNK": [35],
+        "ZPLN": [85]
+      }
+    }
+  },
+  "CW": {
+    "damage": {
+      "atkbase": {
+        "ZPLN": [85]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Striker"
+      }
+    }
+  }
+}

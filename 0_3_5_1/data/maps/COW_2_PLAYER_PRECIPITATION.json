@@ -1,0 +1,131 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "2_PLAYER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 5,
+  "height": 5,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "ROAD"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 1, 0],
+   [2, 3, 4, 0, 0],
+   [0, 5, 6, 6, 0],
+   [0, 0, 4, 3, 2],
+   [4, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 0,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "BASE",
+    "x": 1,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 2,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "BASE",
+    "x": 4,
+    "y": 0,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 4,
+    "y": 2,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "BASE",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "HQTR",
+    "x": 2,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "BASE",
+    "x": 3,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 4,
+    "y": 4,
+    "owner": 0
+   }
+  ],
+  "units": []
+ },
+ "meta": {
+  "auth": [
+   "Everglass"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Precipitation\" (2_player/Precipitation.map).",
+   "6 × Desert (DESERT) -> PLIN",
+   "1 × Desert Wasteland (DESERT_WASTELAND) -> WTLD",
+   "1 × Desert Forest (DESERT_FOREST) -> FRST"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Precipitation",
+    "description": "Two factions battle of lusher lands."
+   }
+  }
+ }
+}

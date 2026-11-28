@@ -1,0 +1,71 @@
+{
+ "type": "text",
+ "language": "de",
+ "category": "button",
+ "text": {
+  "BULD": {
+   "name": "Bauen"
+  },
+  "CANC": {
+   "name": "Abbrechen"
+  },
+  "CAPT": {
+   "name": "Erobern",
+   "description": "Besetzt das angegebene Gebäude. Wenn die Einheit die Eroberungspunkte dess Gebäudes auf 0 senkt geht der Besitz auf den Eroberer über."
+  },
+  "COUN": {
+   "name": "CO einsteigen",
+   "description": "Der CO steigt in diese Einheit: sie wird zur CO-Einheit (Rang Veteran) und die CO-Zone liegt um sie. Kostet den vollen Baupreis der Einheit mal den Einstiegsprozentsatz des COs."
+  },
+  "ENDT": {
+   "name": "Zug Beenden",
+   "description": "Beende Zug"
+  },
+  "DECY": {
+   "name": "Attrappe"
+  },
+  "PUSH": {
+   "name": "Stoßen"
+  },
+  "EXPL": {
+   "name": "Explodieren"
+  },
+  "FIRE": {
+   "name": "Angreifen",
+   "description": "Angriff mit der Hauptwaffe der Einheit."
+  },
+  "HIDE": {
+   "name": "Tarnen",
+   "unhide": "Enttarnen"
+  },
+  "JOIN": {
+   "name": "Vereinen",
+   "description": "Zwei Einheiten werden zu einer vereint und fügen ihre vorhandenen Lebenspunkte und Ressourcen zusammen."
+  },
+  "LNCH": {
+   "name": "Silo Abfeuer",
+   "description": "Feuert eine Rakete auf ein Ziel ab welches mit einer Reichweite von 2 alle feindlichen Einheiten 2 HP Schaden zufügt."
+  },
+  "LOAD": {
+   "name": "Einladen",
+   "description": "Die Einheit wird in den Transporter eingeladen."
+  },
+  "POWR": {
+   "name": "CO Power"
+  },
+  "SUPP": {
+   "name": "Versorgen"
+  },
+  "UNLD": {
+   "name": "Ausladen",
+   "description": "Die Einheit wird in den Transporter ausgeladen. Nach dem Ausladen können beide Einheitein keine Aktionen innerhalb des aktiven Zuges ausführen."
+  },
+  "WAIT": {
+   "name": "Warten",
+   "description": "Die Einheit beendet ihren Zug und kann danach innerhalb des aktiven Zuges nicht mehr benutzt werden."
+  },
+  "YELD": {
+   "name": "Aufgeben"
+  }
+ }
+}

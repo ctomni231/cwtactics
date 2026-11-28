@@ -1,0 +1,1495 @@
+{
+  "type": "credits",
+  "lines": [
+    {
+      "kind": "title",
+      "text": "CUSTOM WARS TACTICS CREDITS"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM HOSTING - LEAD"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "MAIN CODERS"
+    },
+    {
+      "kind": "name",
+      "text": "JakeSamiRulz"
+    },
+    {
+      "kind": "name",
+      "text": "Tapsi"
+    },
+    {
+      "kind": "name",
+      "text": "CesarRamsan"
+    },
+    {
+      "kind": "gap"
+    },
+	{
+      "kind": "header",
+      "text": "AI LLM MODELS"
+    },
+    {
+      "kind": "name",
+      "text": "Anthopic Claude Opus"
+    },
+    {
+      "kind": "name",
+      "text": "OpenAI ChatGPT Codex"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "BACKGROUND GRAPHICS"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "Destin Artea"
+    },
+    {
+      "kind": "name",
+      "text": "Halo Capella"
+    },
+    {
+      "kind": "name",
+      "text": "TheGreatOwl"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "SPRITES AND PORTRAITS"
+    },
+    {
+      "kind": "name",
+      "text": "JakeSamiRulz"
+    },
+    {
+      "kind": "name",
+      "text": "secv90"
+    },
+    {
+      "kind": "name",
+      "text": "HombreRandom"
+    },
+    {
+      "kind": "name",
+      "text": "Lord Spyro"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "MAIN CONTRIBUTORS"
+    },
+    {
+      "kind": "name",
+      "text": "Urusan"
+    },
+    {
+      "kind": "name",
+      "text": "chom-chom"
+    },
+    {
+      "kind": "name",
+      "text": "Ace.Stef569"
+    },
+    {
+      "kind": "name",
+      "text": "MarinePower"
+    },
+    {
+      "kind": "name",
+      "text": "MaraSargon"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "MINOR CONTRIBUTORS"
+    },
+    {
+      "kind": "name",
+      "text": "amarriner"
+    },
+    {
+      "kind": "name",
+      "text": "MoogleGunner"
+    },
+    {
+      "kind": "name",
+      "text": "St Johnston"
+    },
+    {
+      "kind": "name",
+      "text": "Islip"
+    },
+    {
+      "kind": "name",
+      "text": "Robosturm"
+    },
+    {
+      "kind": "name",
+      "text": "Eagle"
+    },
+    {
+      "kind": "name",
+      "text": "TruthSeeker"
+    },
+    {
+      "kind": "name",
+      "text": "Gipface"
+    },
+    {
+      "kind": "name",
+      "text": "Walker"
+    },
+    {
+      "kind": "name",
+      "text": "mgb2625"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "DESIGN DEVELOPERS"
+    },
+    {
+      "kind": "name",
+      "text": "CoconutTank"
+    },
+    {
+      "kind": "name",
+      "text": "Captain Vimes"
+    },
+    {
+      "kind": "name",
+      "text": "Veggie"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM MODDERS"
+    },
+    {
+      "kind": "name",
+      "text": "DiamondPhoenix"
+    },
+    {
+      "kind": "name",
+      "text": "Narts"
+    },
+    {
+      "kind": "name",
+      "text": "Kiwi"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM CONTRIBUTORS"
+    },
+    {
+      "kind": "name",
+      "text": "UserShadow7989"
+    },
+    {
+      "kind": "name",
+      "text": "BlackEther"
+    },
+    {
+      "kind": "name",
+      "text": "Simon"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "HOSTING"
+    },
+    {
+      "kind": "name",
+      "text": "Ohloh"
+    },
+    {
+      "kind": "name",
+      "text": "GoogleCode"
+    },
+    {
+      "kind": "name",
+      "text": "Github"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "title",
+      "text": "CUSTOM WARS BETA 27 CREDITS"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "PROGRAMMERS - LEAD"
+    },
+    {
+      "kind": "name",
+      "text": "Urusan"
+    },
+    {
+      "kind": "name",
+      "text": "MoogleGunner"
+    },
+    {
+      "kind": "name",
+      "text": "Captain Vimes"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "PROGRAMMERS - MINOR"
+    },
+    {
+      "kind": "name",
+      "text": "CoconutTank"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "name",
+      "text": "Fugue"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "PROGRAMMERS - CONTRIBUTORS"
+    },
+    {
+      "kind": "name",
+      "text": "Fobbah"
+    },
+    {
+      "kind": "name",
+      "text": "Redline/Kanon"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "HONORABLE MENTIONS"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "QuackQuackGoesTheDuck"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "name",
+      "text": "Shaky-Alliance"
+    },
+    {
+      "kind": "name",
+      "text": "Tassadar"
+    },
+    {
+      "kind": "name",
+      "text": "VeggieHunter"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "TESTING"
+    },
+    {
+      "kind": "name",
+      "text": "CO_Frosty"
+    },
+    {
+      "kind": "name",
+      "text": "Hombre_Del_Pac"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM - ADMINISTRATORS"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "name",
+      "text": "Silifi of Death"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM - FORMER ADMINISTRATORS"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FOX"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "QUALITY CONTROL - LEAD"
+    },
+    {
+      "kind": "name",
+      "text": "CO_Frosty"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "GRAPHIC DEVELOPMENT - LEAD"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "Tsu"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "MUSIC SOUND FX - LEAD"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORMER LEADS"
+    },
+    {
+      "kind": "name",
+      "text": "Veggie"
+    },
+    {
+      "kind": "name",
+      "text": "Pyrannha"
+    },
+    {
+      "kind": "name",
+      "text": "Andynator"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "COMMANDING OFFICER DESIGNERS"
+    },
+    {
+      "kind": "header",
+      "text": "ARTEMIS"
+    },
+    {
+      "kind": "name",
+      "text": "Legoman727"
+    },
+    {
+      "kind": "header",
+      "text": "SOPHIE"
+    },
+    {
+      "kind": "name",
+      "text": "Tronn Bonne"
+    },
+    {
+      "kind": "header",
+      "text": "NANA"
+    },
+    {
+      "kind": "name",
+      "text": "MonkyMeet"
+    },
+    {
+      "kind": "header",
+      "text": "ALEXANDER"
+    },
+    {
+      "kind": "name",
+      "text": "Treedweller"
+    },
+    {
+      "kind": "name",
+      "text": "Kireato"
+    },
+    {
+      "kind": "header",
+      "text": "AIRA"
+    },
+    {
+      "kind": "name",
+      "text": "Nobody"
+    },
+    {
+      "kind": "name",
+      "text": "Deoxy Knight"
+    },
+    {
+      "kind": "header",
+      "text": "TEMPEST"
+    },
+    {
+      "kind": "name",
+      "text": "ThrawnFett"
+    },
+    {
+      "kind": "header",
+      "text": "PETER"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules"
+    },
+    {
+      "kind": "header",
+      "text": "CONRAD"
+    },
+    {
+      "kind": "name",
+      "text": "Stuffman"
+    },
+    {
+      "kind": "header",
+      "text": "SMITAN"
+    },
+    {
+      "kind": "name",
+      "text": "IBlameVideoGames"
+    },
+    {
+      "kind": "header",
+      "text": "JOEY"
+    },
+    {
+      "kind": "name",
+      "text": "CO_Frosty"
+    },
+    {
+      "kind": "header",
+      "text": "RATTIGAN"
+    },
+    {
+      "kind": "name",
+      "text": "IBlameVideoGames"
+    },
+    {
+      "kind": "header",
+      "text": "MEIYO"
+    },
+    {
+      "kind": "name",
+      "text": "Deoxy Knight"
+    },
+    {
+      "kind": "header",
+      "text": "SANJURO"
+    },
+    {
+      "kind": "name",
+      "text": "Stuffman"
+    },
+    {
+      "kind": "header",
+      "text": "MINAMOTO"
+    },
+    {
+      "kind": "name",
+      "text": "Fugue"
+    },
+    {
+      "kind": "header",
+      "text": "OZZY"
+    },
+    {
+      "kind": "name",
+      "text": "Ozzy"
+    },
+    {
+      "kind": "header",
+      "text": "YUKIO"
+    },
+    {
+      "kind": "name",
+      "text": "ThrawnFett"
+    },
+    {
+      "kind": "header",
+      "text": "EDWARD"
+    },
+    {
+      "kind": "name",
+      "text": "Tassadar"
+    },
+    {
+      "kind": "header",
+      "text": "ERIC"
+    },
+    {
+      "kind": "name",
+      "text": "ThrawnFett"
+    },
+    {
+      "kind": "header",
+      "text": "CARMEN"
+    },
+    {
+      "kind": "name",
+      "text": "Sven"
+    },
+    {
+      "kind": "name",
+      "text": "Deoxy Knight"
+    },
+    {
+      "kind": "header",
+      "text": "ZANDRA"
+    },
+    {
+      "kind": "name",
+      "text": "Ubergeneral"
+    },
+    {
+      "kind": "header",
+      "text": "MARY"
+    },
+    {
+      "kind": "name",
+      "text": "CO_Frosty"
+    },
+    {
+      "kind": "header",
+      "text": "AIN SOPH"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "header",
+      "text": "WALTER"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "header",
+      "text": "AMY"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "header",
+      "text": "JARED"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules"
+    },
+    {
+      "kind": "header",
+      "text": "CARRIE"
+    },
+    {
+      "kind": "name",
+      "text": "Legoman727"
+    },
+    {
+      "kind": "header",
+      "text": "KOSHI"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "header",
+      "text": "EMBER"
+    },
+    {
+      "kind": "name",
+      "text": "Tronn Bonne"
+    },
+    {
+      "kind": "header",
+      "text": "FALCONE"
+    },
+    {
+      "kind": "name",
+      "text": "Gameshark"
+    },
+    {
+      "kind": "header",
+      "text": "MELANTHE"
+    },
+    {
+      "kind": "name",
+      "text": "Deoxy Knight"
+    },
+    {
+      "kind": "header",
+      "text": "NAPOLEON"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules"
+    },
+    {
+      "kind": "header",
+      "text": "TALYX"
+    },
+    {
+      "kind": "name",
+      "text": "Killing Edge"
+    },
+    {
+      "kind": "header",
+      "text": "ALEXIS"
+    },
+    {
+      "kind": "name",
+      "text": "Killing Edge"
+    },
+    {
+      "kind": "header",
+      "text": "GRAVES"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "header",
+      "text": "THANATOS"
+    },
+    {
+      "kind": "name",
+      "text": "Tassadar"
+    },
+    {
+      "kind": "header",
+      "text": "JULIA"
+    },
+    {
+      "kind": "name",
+      "text": "Tronn Bonne"
+    },
+    {
+      "kind": "header",
+      "text": "MINA"
+    },
+    {
+      "kind": "name",
+      "text": "Legoman727"
+    },
+    {
+      "kind": "header",
+      "text": "EPOCH"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "header",
+      "text": "LEVENWORTH"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "ARMY FACTION DESIGNERS"
+    },
+    {
+      "kind": "header",
+      "text": "AMBER CORONA"
+    },
+    {
+      "kind": "name",
+      "text": "FreeLance_FOX"
+    },
+    {
+      "kind": "header",
+      "text": "JADE COSMOS"
+    },
+    {
+      "kind": "name",
+      "text": "Overlord Smurf"
+    },
+    {
+      "kind": "header",
+      "text": "DARK MATTER"
+    },
+    {
+      "kind": "name",
+      "text": "Narts"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "UNIT DESIGNERS"
+    },
+    {
+      "kind": "header",
+      "text": "BATTLECRAFT"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "header",
+      "text": "ARTILLERYCRAFT"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "header",
+      "text": "ZEPPELIN"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "header",
+      "text": "DESTROYER"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "name",
+      "text": "FreeLance_FoX"
+    },
+    {
+      "kind": "header",
+      "text": "SHUTTLERUNNER"
+    },
+    {
+      "kind": "name",
+      "text": "Overlord Smurf"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "TERRAIN/PROPERTY DESIGNERS"
+    },
+    {
+      "kind": "header",
+      "text": "WALLS"
+    },
+    {
+      "kind": "name",
+      "text": "Tsu"
+    },
+    {
+      "kind": "header",
+      "text": "MINE"
+    },
+    {
+      "kind": "name",
+      "text": "Limbo"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "TILESET DESIGNERS"
+    },
+    {
+      "kind": "header",
+      "text": "DESERT"
+    },
+    {
+      "kind": "name",
+      "text": "Limbo"
+    },
+    {
+      "kind": "header",
+      "text": "ARTIFICIAL"
+    },
+    {
+      "kind": "name",
+      "text": "Tsu"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "GRAPHIC DESIGNERS - LIST"
+    },
+    {
+      "kind": "name",
+      "text": "Rimdev"
+    },
+    {
+      "kind": "name",
+      "text": "Tsu"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "name",
+      "text": "Gamerofthegame"
+    },
+    {
+      "kind": "name",
+      "text": "Overlord Smurf"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "LordPlushie"
+    },
+    {
+      "kind": "name",
+      "text": "Ozzy"
+    },
+    {
+      "kind": "name",
+      "text": "Fighter_Dedede"
+    },
+    {
+      "kind": "name",
+      "text": "veggiehunter"
+    },
+    {
+      "kind": "name",
+      "text": "Baboonius"
+    },
+    {
+      "kind": "name",
+      "text": "Stuffman"
+    },
+    {
+      "kind": "name",
+      "text": "Obscure"
+    },
+    {
+      "kind": "name",
+      "text": "Destin Artea"
+    },
+    {
+      "kind": "name",
+      "text": "Narts"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "CAMPAIGN DESIGNERS"
+    },
+    {
+      "kind": "header",
+      "text": "ORANGE STAR"
+    },
+    {
+      "kind": "name",
+      "text": "Legoman727"
+    },
+    {
+      "kind": "header",
+      "text": "BLUE MOON"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules"
+    },
+    {
+      "kind": "header",
+      "text": "YELLOW COMET"
+    },
+    {
+      "kind": "name",
+      "text": "Xaif"
+    },
+    {
+      "kind": "header",
+      "text": "GREEN EARTH"
+    },
+    {
+      "kind": "name",
+      "text": "CO_Frosty"
+    },
+    {
+      "kind": "header",
+      "text": "AMBER CORONA"
+    },
+    {
+      "kind": "name",
+      "text": "ThrawnFett"
+    },
+    {
+      "kind": "name",
+      "text": "Deoxy Knight"
+    },
+    {
+      "kind": "header",
+      "text": "JADE COSMOS"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "Captain Vimes"
+    },
+    {
+      "kind": "header",
+      "text": "BLACK HOLE"
+    },
+    {
+      "kind": "name",
+      "text": "Silifi of Death"
+    },
+    {
+      "kind": "header",
+      "text": "PARALLEL GALAXY"
+    },
+    {
+      "kind": "name",
+      "text": "Killing Edge"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "MUSIC/SOUND FX - CONTRIBUTORS"
+    },
+    {
+      "kind": "name",
+      "text": "X0_000"
+    },
+    {
+      "kind": "name",
+      "text": "FreeLance_FoX"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej"
+    },
+    {
+      "kind": "name",
+      "text": "Tsu"
+    },
+    {
+      "kind": "name",
+      "text": "Slipp Penguin"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "LOCALIZATION CONTRIBUTORS"
+    },
+    {
+      "kind": "header",
+      "text": "LATIN AMERICAN"
+    },
+    {
+      "kind": "name",
+      "text": "TNT Colonel"
+    },
+    {
+      "kind": "name",
+      "text": "Shaky-Alliance"
+    },
+    {
+      "kind": "header",
+      "text": "SPAIN"
+    },
+    {
+      "kind": "name",
+      "text": "Kanzer"
+    },
+    {
+      "kind": "header",
+      "text": "FRENCH"
+    },
+    {
+      "kind": "name",
+      "text": "TTH"
+    },
+    {
+      "kind": "header",
+      "text": "GERMAN"
+    },
+    {
+      "kind": "name",
+      "text": "Maleous"
+    },
+    {
+      "kind": "header",
+      "text": "ITALIAN"
+    },
+    {
+      "kind": "name",
+      "text": "Darxio"
+    },
+    {
+      "kind": "header",
+      "text": "JAPANESE"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "name",
+      "text": "Urusan"
+    },
+    {
+      "kind": "header",
+      "text": "PIG LATIN"
+    },
+    {
+      "kind": "name",
+      "text": "Unakau"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "MISCELLANEOUS"
+    },
+    {
+      "kind": "header",
+      "text": "HIDDEN CO OPTION"
+    },
+    {
+      "kind": "name",
+      "text": "Nirual"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "CHECK RANGE"
+    },
+    {
+      "kind": "name",
+      "text": "Tsu"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "CREDITS"
+    },
+    {
+      "kind": "name",
+      "text": "Redattack34"
+    },
+    {
+      "kind": "name",
+      "text": "Kosheh"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "RESEARCH"
+    },
+    {
+      "kind": "name",
+      "text": "Shaky-Alliance"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "PROJECT REVIVAL TEAM"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "name",
+      "text": "Silifi of Death"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM MANAGER"
+    },
+    {
+      "kind": "name",
+      "text": "Xenesis"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "FORUM REVIVAL"
+    },
+    {
+      "kind": "name",
+      "text": "FreeLance_FoX"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "CUSTOM WARS FOUNDERS"
+    },
+    {
+      "kind": "name",
+      "text": "Merloc"
+    },
+    {
+      "kind": "name",
+      "text": "Sturm=Best"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "COPYRIGHT"
+    },
+    {
+      "kind": "header",
+      "text": "CUSTOM WARS BETA 27"
+    },
+    {
+      "kind": "name",
+      "text": "Custom Wars Team"
+    },
+    {
+      "kind": "header",
+      "text": "CUSTOM WARS TACTICS"
+    },
+    {
+      "kind": "name",
+      "text": "Exotec"
+    },
+    {
+      "kind": "name",
+      "text": "BearWolf"
+    },
+    {
+      "kind": "header",
+      "text": "ADVANCE WARS 1"
+    },
+    {
+      "kind": "name",
+      "text": "Nintendo"
+    },
+    {
+      "kind": "name",
+      "text": "Intelligent Systems"
+    },
+    {
+      "kind": "header",
+      "text": "ADVANCE WARS 2"
+    },
+    {
+      "kind": "name",
+      "text": "Nintendo"
+    },
+    {
+      "kind": "name",
+      "text": "Intelligent Systems"
+    },
+    {
+      "kind": "header",
+      "text": "ADVANCE WARS DUAL STRIKE"
+    },
+    {
+      "kind": "name",
+      "text": "Nintendo"
+    },
+    {
+      "kind": "name",
+      "text": "Intelligent Systems"
+    },
+    {
+      "kind": "header",
+      "text": "ADVANCE WARS DAYS OF RUIN"
+    },
+    {
+      "kind": "name",
+      "text": "Nintendo"
+    },
+    {
+      "kind": "name",
+      "text": "Intelligent Systems"
+    },
+    {
+      "kind": "header",
+      "text": "ADVANCE WARS DARK CONFLICT"
+    },
+    {
+      "kind": "name",
+      "text": "Nintendo"
+    },
+    {
+      "kind": "name",
+      "text": "Intelligent Systems"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "group",
+      "text": "SPECIAL THANKS"
+    },
+    {
+      "kind": "header",
+      "text": "NINTENDO"
+    },
+    {
+      "kind": "header",
+      "text": "INTELLIGENT SYSTEMS"
+    },
+    {
+      "kind": "name",
+      "text": "For making Advance Wars."
+    },
+    {
+      "kind": "name",
+      "text": "Buy their games."
+    },
+    {
+      "kind": "name",
+      "text": "They deserve it."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "SILIFI OF DEATH"
+    },
+    {
+      "kind": "header",
+      "text": "XENESIS"
+    },
+    {
+      "kind": "name",
+      "text": "For saving the project."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "XENESIS"
+    },
+    {
+      "kind": "name",
+      "text": "Creating the forums."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "KOSHEH"
+    },
+    {
+      "kind": "name",
+      "text": "For creating the CW Mainpage,"
+    },
+    {
+      "kind": "name",
+      "text": "the CW wiki, and the IRC"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "Freelance_FoX"
+    },
+    {
+      "kind": "name",
+      "text": "For starting a forum after"
+    },
+    {
+      "kind": "name",
+      "text": "getting kicked out of AWN"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "Merloc"
+    },
+    {
+      "kind": "header",
+      "text": "Sturm=Best"
+    },
+    {
+      "kind": "name",
+      "text": "For starting Custom Wars"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "AND YOU"
+    },
+    {
+      "kind": "name",
+      "text": "For continuous playtesting"
+    },
+    {
+      "kind": "name",
+      "text": "and contributing to CW and"
+    },
+    {
+      "kind": "name",
+      "text": "CWTactics. We could not do"
+    },
+    {
+      "kind": "name",
+      "text": "it without your support."
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "Thanks for playing Custom Wars"
+    },
+    {
+      "kind": "gap"
+    }
+  ]
+}

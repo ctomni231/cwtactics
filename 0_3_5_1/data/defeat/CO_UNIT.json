@@ -1,0 +1,13 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["CO_UNIT"],
+    "applies": "({count:A:#HQTR} + {count:A:#LABS}) = 0",
+    "condition": "{plr:_CO_UNIT_LOST}",
+    "check": ["unitDestroyed"],
+    "outcome": {
+      "units": "destroyed",
+      "properties": "neutral"
+    }
+  }
+}

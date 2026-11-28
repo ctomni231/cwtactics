@@ -1,0 +1,541 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GE",
+    "d2d": [
+      {
+        "id": "JAVI_d2d_def_vs_ind",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{att:#@IND}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JAVI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JAVI_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_cop_def_vs_ind",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{att:#@IND}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JAVI_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JAVI_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "30",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_scop_def_vs_ind",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{att:#@IND}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "60",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KANB",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "JESS",
+        "STARS": 1,
+        "value": 0
+      },
+      {
+        "co": "MINM",
+        "STARS": 1,
+        "value": 0
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GE",
+    "ELITE_BASE": "AAIR",
+    "d2d": [
+      {
+        "id": "JAVI_d2d_tower",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#HQTR}",
+        "operation": "add_tag",
+        "tag": "CMTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JAVI_d2d_vs_ind_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{att:#@IND}",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "JAVI_medallion_tower",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "({tgt:#LABS} + {tgt:#@TMP} > 0)",
+        "operation": "add_tag",
+        "tag": "CMTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JAVI_medallion_city_tower",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#CITY} * {plr:_POWER_ON}",
+        "operation": "add_tag",
+        "tag": "CMTR",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "JAVI_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * ({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 20,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "JAVI_elite_roll",
+        "bucket": "preCombat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_CHANCE",
+        "operation": "set",
+        "amount": "99 |?_",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "JAVI_elite_immune",
+        "bucket": "applyDamage",
+        "tags": [
+          "co",
+          "leader",
+          "defense"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_DMG",
+        "operation": "add",
+        "amount": "0 - {tgt:_DMG} * ({tgt:_ID} = {att:_ID}) * {att:#@IND} * {count:S:*:near(def,0)} * ({def:_CHANCE} < 50)",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "JAVI_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "JAVI_cop_tower_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "5 * {count:O:#CMTR}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_cop_tower_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "5 * {count:O:#CMTR}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_cop_vs_ind_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{att:#@IND}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_cop_still_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "1 - ({tgt:_MOVED} > {tgt:_STATIONARY})",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "JAVI_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "JAVI_scop_tower_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10 * {count:O:#CMTR}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_scop_tower_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "10 * {count:O:#CMTR}",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_scop_vs_ind_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{att:#@IND}",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_scop_still_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "1 - ({tgt:_MOVED} > {tgt:_STATIONARY})",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "JAVI_scop_per_tile",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "{tgt:_TILES_MOVED} * 5",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "KANB",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "JESS",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SANJ",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "SENS",
+        "value": 5
+      },
+      {
+        "co": "GRIM",
+        "value": 5
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 648-676",
+    "notes": [
+      "CWT Elite Leader Unit: Not encoded: \"50% chance of enemy indirect fire immunity\": needs a per-hit chance roll that cancels the hit; there is no roll action pattern for that yet.",
+      "Power shorthand '120/100, 120/140 vs indirects' read as +20 attack for all units and 140 total defense vs indirects (D2D 120 + 20); Royal Guard likewise 130 attack, 180 defense vs indirects (+60).",
+      "This CW sheet has no com tower effect for Javier, so TOWER_BONUS is untouched.",
+      "CWT: Skipped the '[Veteran Medallion Ability - HAM Radio]' line (Flash Medallion not built).",
+      "CWT: COZ abilities and range and synergy are not encoded yet.",
+      "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
+      "CWT: Com tower 'doubled/tripled' encoded as an extra +5/+5 (COP) or +10/+10 (SCOP) per owned com tower (CMTR gives +5/+5 each); there is no TOWER_BONUS variable.",
+      "CWT: 'Non-moved units' = STATIONARY; 'per movement used' = TILES_MOVED (both kept through the enemy's turn).",
+      "2026-11-22 user review: D2D: his HQ counts as a Communication Tower (add_tag CMTR; the property runs CMTR's own actions, +5/+5 each, and counts for {count:O:#CMTR}). HAM Radio (medallion): his Labs and temporary properties count as towers; his Cities too during his powers. Powers: tower effects doubled / tripled (the existing +5/+5 and +10/+10 per tower), \"non-moved\" = hasn't moved or fired without moving; SCOP +5% attack per tile moved. Chaperon: a roll before each fight; under 50 the attacks of enemy indirect units deal it no base damage. Synergy: Sensei +5, Grimm +5, Von Bolt -10, Sturm -20 added; Sanjuro kept."
+    ],
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+  },
+  "text": {
+    "CW": {
+      "en": {
+        "name": "Javier",
+        "title": "Quixote Incarnate",
+        "army": "Green Earth Army",
+        "bio": "A Green Earth commander who values chivalry and honor above all else. Often orders his units to charge.",
+        "hit": "Honor",
+        "miss": "Retreating",
+        "d2d": "Units possess superior defenses vs. indirect attacks. (100/120 vs indirects)",
+        "JAVI_cop": "Iron Shield",
+        "JAVI_cop_desc": "Improves defense against indirect attacks. Firepower for all units slightly rises. (120/100, 120/140 vs indirects)",
+        "JAVI_scop": "Royal Guard",
+        "JAVI_scop_desc": "Units have even greater defenses against indirect attacks. Firepower for all units rises. (130/100, 130/180 vs indirects)"
+      }
+    },
+    "CWT": {
+      "en": {
+        "elite": "Chaperon",
+        "elite_desc": "50% chance to be immune to enemy indirect fire.",
+        "name": "Javier",
+        "army": "Green Earth Army",
+        "bio": "A Green Earth commander who values chivalry and honor above all else. Often orders his units to charge.",
+        "hit": "Honor",
+        "miss": "Retreating",
+        "d2d": "Units +20% defense against indirect attacks.",
+        "JAVI_cop": "Tower Shield",
+        "JAVI_cop_desc": "Com tower effects doubled. +10% defense against indirect attacks, and +10% defense for units that haven't moved.",
+        "JAVI_scop": "Tower of Power",
+        "JAVI_scop_desc": "Com tower effects tripled. +20% defense against indirect attacks, +20% defense for units that haven't moved, and +5% firepower per space moved.",
+        "quotes": {
+          "power": [
+            "Away put your weapons! You shall not be needing them where you are going!",
+            "Charge into the toothy maw! For now is the time for a glorious hindspanking!",
+            "Mighty spire of communication, imbue my blade with stabby might!",
+            "Your maidenfolk shall soon howl great lamentations!",
+            "This day shall be the greatest of days, unless tomorrow is even greater!",
+            "Foe, you are mad if you seek to pierce my steely hide!"
+          ],
+          "victory": [
+            "No sharpness can penetrate my steely hide!",
+            "Consider your hindquarters righteously spanked!",
+            "You still live, for Javier is masterful but merciful!"
+          ],
+          "defeat": [
+            "Well done! Your reputation is well deserved.",
+            "I am honored to have served with the noblest knights history has ever seen."
+          ],
+          "swap": [
+            "Allow me to slap the foe with extreme prejudice!",
+            "My armor has the thickness of an iron dragon clad in a steel girdle!"
+          ],
+          "tag": {
+            "JESS": [
+              [
+                "JAVI: None can pierce my armor of justice!",
+                "JESS: Don't overreach! Confidence an kill..."
+              ],
+              [
+                "JAVI: Your aid warms my soul, Dame Jess.",
+                "JESS: Just doin' my job."
+              ]
+            ],
+            "KANB": [
+              [
+                "JAVI: Are my tactics of the pleasing sort, Sir Kanbei?",
+                "KANB: Stunning! I am in awe!"
+              ],
+              [
+                "JAVI: Chivalry is king!",
+                "KANB: And my sword is swift!"
+              ]
+            ]
+          }
+        },
+        "pair_KANB": "Code of Honor",
+        "pair_JESS": "Green Flash",
+        "pair_SANJ": "Knights Errant",
+        "medallion": "HAM Radio"
+      }
+    }
+  }
+}

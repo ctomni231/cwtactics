@@ -1,0 +1,319 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 8,
+  "height": 6,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "FRST"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0],
+   [1, 1, 1, 1, 1, 1, 1, 1],
+   [2, 2, 2, 2, 2, 2, 2, 2],
+   [0, 0, 0, 0, 0, 0, 0, 0],
+   [3, 0, 3, 0, 0, 0, 3, 0],
+   [0, 4, 0, 0, 4, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "TSPT",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "TSPT",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "TSPT",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "TSPT",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "TSPT",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "TSPT",
+    "x": 5,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "TSPT",
+    "x": 6,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "TSPT",
+    "x": 7,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "HQTR",
+    "x": 6,
+    "y": 5,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 0,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "MDTK",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "LNDR",
+    "x": 2,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "MDTK",
+    "x": 3,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "TANK",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "MDTK",
+    "x": 5,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "LNDR",
+    "x": 6,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "INFT",
+    "x": 7,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "BMBR",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "DUST",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "BSHP",
+    "x": 4,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 11,
+    "type": "BMBR",
+    "x": 6,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "MECH",
+    "x": 1,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "MECH",
+    "x": 3,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "MECH",
+    "x": 5,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "MECH",
+    "x": 7,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "ARTY",
+    "x": 0,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 17,
+    "type": "TANK",
+    "x": 1,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 18,
+    "type": "ARTY",
+    "x": 2,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 19,
+    "type": "MDTK",
+    "x": 3,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "MTNK",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "TANK",
+    "x": 5,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 22,
+    "type": "ARTY",
+    "x": 6,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 23,
+    "type": "MDTK",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 24,
+    "type": "RCKT",
+    "x": 1,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "RCKT",
+    "x": 4,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "AAIR",
+    "x": 7,
+    "y": 5,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Coast Assault\" (pre_deployed/Coast Assault.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Coast Assault"
+   }
+  }
+ }
+}

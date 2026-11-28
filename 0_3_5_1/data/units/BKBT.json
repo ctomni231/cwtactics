@@ -1,0 +1,34 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["BKBT", "@WTR", "@LDR", "@TRN"],
+    "HP": 100,
+    "STAR_VALUE": 50,
+    "MATERIAL": 1,
+    "build": {
+      "COST": 7500,
+      "at": "@WTR"
+    },
+    "MOVE": 7,
+    "VISION": [-1, 1],
+    "VISION_TYPE": 0,
+    "FUEL": 60,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 2,
+    "cargo": ["INFT", "MECH"],
+    "weapons": [],
+    "abilities": ["TRAN", "REPR", "BLDT"]
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Black Boat"
+      }
+    }
+  }
+}

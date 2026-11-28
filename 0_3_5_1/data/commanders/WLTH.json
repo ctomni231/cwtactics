@@ -1,0 +1,680 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "WLTH_d2d_slr_seas",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[SEAS]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_slr_rsea",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[RSEA]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_slr_reef",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[REEF]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_slr_shoa",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[SHOA]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_slr_rivr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[RIVR]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_slr_mist",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[MIST]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_naval_shoa",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@WTR}",
+        "valueEffect": "_COST[SHOA]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_beach",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#SHOA}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_mountain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#MNTN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WLTH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "WLTH_cop_enemy_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_enemy_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WLTH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "WLTH_scop_enemy_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": -2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_enemy_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "IN",
+    "ELITE_BASE": "SUBM",
+    "d2d": [
+      {
+        "id": "WLTH_d2d_water_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:#@FOT} + {tgt:#@WTR} > 0)",
+        "valueEffect": "_COST[@H2O]",
+        "operation": "force",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_foot_wtr",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "operation": "add_tag",
+        "tag": "@WTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_beach",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#SHOA}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_mountain",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tile:#MNTN}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "WLTH_medallion_enemy_min_range",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "range"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "condition": "{tgt:#@IND}",
+        "valueEffect": "_RANGE_IN[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "WLTH_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@WTR}",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "WLTH_elite_double_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_DOUBLE_STRIKE",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "WLTH_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "WLTH_cop_fog",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "fog"
+            ],
+            "valueOwner": "A",
+            "targetType": "player",
+            "valueEffect": "_FOG",
+            "operation": "set",
+            "amount": "{FOG} ^^ 2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_enemy_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "range"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": -1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_enemy_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "WLTH_scop",
+        "kind": "scop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "WLTH_scop_fog",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "fog"
+            ],
+            "valueOwner": "A",
+            "targetType": "player",
+            "valueEffect": "_FOG",
+            "operation": "set",
+            "amount": "{FOG} ^^ 2",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_enemy_range",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "range"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "condition": "{tgt:#@IND}",
+            "valueEffect": "_RANGE_OUT[*]",
+            "operation": "add",
+            "amount": -2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_enemy_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "WLTH_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({tgt:#@SLR} + {tgt:#SUBM} > 0)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 40,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO.txt lines 2365-2386",
+    "notes": [
+      "'All water tiles' read as SEAS, RSEA, REEF, SHOA, RIVR, MIST; 'beach' read as SHOA.",
+      "Naval units cost 1 on SHOA lets ships enter shoals (normally impassable for @SEA).",
+      "'Soldier' read as foot soldiers (@SLR).",
+      "2026-11-25 user review (reports/intake/WLTH.md): the whole paste applied; the old water-tile list notes no longer hold. Faction Ivory Nebula (IN, was GD). D2D: \"Can move on @H2O tiles with 1 movement cost (owned @FOT or @WTR units)\" = movement cost 1 on every @H2O tile (Sea, Rough Sea, Reef, Shoal, River, Mist and Swamp) for his foot and sea units, even where they could not go before (_COST[@H2O] force 1: a forced cost on a tile tag now opens impassable tiles, a set still does not; the old set lines never let foot units onto the sea or ships onto shoals); replaces the six WLTH_d2d_slr_* lines and WLTH_d2d_naval_shoa (Swamp is new, and his ships may now enter Rivers). \"@WTR tag (owned @FOT units)\": his foot units count as sea (@WTR) units for everything that reads the tag while keeping @GRD (his COZ, other COs' sea lines, Wind; Reef, Mist and Swamp hide them; like ships they are destroyed at 0 fuel); +30% attack on SHOA and -30% on MNTN kept. Medallion Mariana Trench: +1 minimum (inner) range for enemy indirect units. COZ: +10% attack for veteran+ @WTR units (his foot units included). Covering Mist / Great Flood: Mist of War for the power's day (on every player, as Thanatos's \"Mist of War (1 day)\"), the rest kept (-1 / -2 range on enemy @IND, -10 / -20% enemy attack, +1 / +2 movement and +20 / +40% attack for @SLR or SUBM units). U-Boat (elite from SUBM): double-strike. Synergy Von Bolt -10, Sturm -20."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Walther",
+        "bio": "A former ocean diver and designer of scuba gear. Do not mistake him for a BH soldier.",
+        "hit": "Oysters",
+        "miss": "Rough Terrain",
+        "d2d": "Foot soldiers and sea units move on water tiles for 1 movement each; his foot soldiers count as sea units. +30% attack on shoals, -30% attack on mountains.",
+        "WLTH_cop": "Covering Mist",
+        "WLTH_cop_desc": "Mist of War for a day. -1 range (enemy indirect units), -10% attack (enemy units). +1 movement and +20% attack (owned foot soldier and Submarine units).",
+        "WLTH_scop": "Great Flood",
+        "WLTH_scop_desc": "Mist of War for a day. -2 range (enemy indirect units), -20% attack (enemy units). +2 movement and +40% attack (owned foot soldier and Submarine units).",
+        "quotes": {
+          "power": [
+            "Wars World is my oyster.",
+            "Look out below!",
+            "Don't get your rudder in a twist!",
+            "Be wary of the mist!",
+            "Let's go scuba diving!",
+            "Prepare to drop anchor!"
+          ],
+          "victory": [
+            "Well, I'm happy as a clam!"
+          ],
+          "defeat": [
+            "Sunk like a stone...",
+            "Abandon ship!"
+          ],
+          "swap": [
+            "Dive, dive, dive!",
+            "Let me test the waters."
+          ]
+        },
+        "medallion": "Mariana Trench",
+        "elite": "U-Boat",
+        "elite_desc": "A Submarine that strikes twice."
+      }
+    }
+  }
+}

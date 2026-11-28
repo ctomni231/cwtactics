@@ -1,0 +1,217 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "DOR",
+   "TRIAL"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "PLIN"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 0, 2, 0, 1, 0, 1, 0],
+   [0, 1, 0, 0, 1, 1, 1, 0, 1, 0],
+   [0, 1, 1, 1, 1, 0, 1, 2, 1, 1],
+   [0, 1, 0, 1, 1, 1, 1, 1, 1, 0],
+   [1, 1, 1, 1, 0, 1, 0, 0, 1, 0],
+   [0, 0, 0, 1, 1, 1, 1, 1, 1, 0],
+   [0, 0, 0, 1, 0, 1, 0, 1, 1, 0],
+   [0, 0, 0, 1, 1, 1, 1, 1, 0, 0],
+   [0, 0, 0, 1, 2, 1, 2, 1, 1, 1],
+   [2, 0, 0, 1, 1, 1, 1, 1, 0, 2]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 7,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 6,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "HQTR",
+    "x": 9,
+    "y": 9,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "APCR",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BIKE",
+    "x": 0,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "ACAR",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "APCR",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "FTNK",
+    "x": 6,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "APCR",
+    "x": 4,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "APCR",
+    "x": 6,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "APCR",
+    "x": 2,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "APCR",
+    "x": 6,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "FTNK",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "RECN",
+    "x": 0,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "MECH",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 12,
+    "type": "APCR",
+    "x": 4,
+    "y": 8,
+    "owner": 1
+   }
+  ],
+  "warRoom": {
+   "category": "DOR_TRIAL",
+   "number": 28,
+   "days": {
+    "gold": 8,
+    "silver": 10,
+    "bronze": 12,
+    "source": "CALCULATED"
+   },
+   "opponents": [
+    {
+     "player": 0,
+     "army": "OS",
+     "cos": [
+      "ISAB"
+     ]
+    },
+    {
+     "player": 1,
+     "army": "BM",
+     "cos": [
+      "BREN"
+     ]
+    }
+   ]
+  }
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Advance Wars: Days of Ruin (EU: Dark Conflict) Trial map \"Plasma Bubble\" (Trial #28, file plasmapuzzle.map).",
+   "P1: Catleia",
+   "P2: O'Brian",
+   "CO names are the European ones the ROM uses",
+   "15 × Meteor -> PIPE (stand-in until METR exists)",
+   "38 × Plasma -> PIPE (stand-in until PLSM exists)",
+   "Original colours: player 1, player 2"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Plasma Bubble",
+    "description": "Days of Ruin Trial #28. COs: P1 Catleia, P2 O'Brian."
+   }
+  }
+ }
+}

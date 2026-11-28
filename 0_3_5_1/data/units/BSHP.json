@@ -1,0 +1,71 @@
+{
+  "CWT": {
+    "type": "unit",
+    "mod": [],
+    "core": "BSHP",
+    "tags": ["BSHP", "@WTR", "@IND", "@SEA", "@SHP"],
+    "HP": 100,
+    "STAR_VALUE": 110,
+    "MATERIAL": 0,
+    "build": {
+      "COST": 28000,
+      "at": "@WTR"
+    },
+    "MOVE": 5,
+    "VISION": [-1, 2],
+    "VISION_TYPE": 0,
+    "FUEL": 99,
+    "FUEL_DAILY": 1,
+    "CAPACITY": 0,
+    "cargo": [],
+    "weapons": [
+      {
+        "id": "CANN",
+        "type": "I",
+        "RANGE": [2, 6],
+        "LEVELS": [10, 35],
+        "AMMO": 6
+      }
+    ],
+    "abilities": [],
+    "damage": {
+      "atkbase": {
+        "INFT": [95],
+        "MECH": [90],
+        "BIKE": [90],
+        "AAIR": [85],
+        "TANK": [85],
+        "ARTY": [80],
+        "MDTK": [70],
+        "NTNK": [55],
+        "WTNK": [40],
+        "RCKT": [85],
+        "RECN": [90],
+        "FTNK": [90],
+        "ATNK": [65],
+        "MISS": [85],
+        "PRNR": [85],
+        "GNBT": [105],
+        "SUBM": [95],
+        "CRUS": [95],
+        "ACAR": [60],
+        "DSYR": [60],
+        "BSHP": [50],
+        "APCR": [80],
+        "BKBT": [105],
+        "LNDR": [95],
+        "OOZM": [20]
+      }
+    }
+  },
+  "meta": {
+    "auth": ["Nintendo"]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Battleship"
+      }
+    }
+  }
+}

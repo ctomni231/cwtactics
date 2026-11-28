@@ -1,0 +1,657 @@
+{
+  "CW": {
+    "type": "commander",
+    "faction": "GD",
+    "d2d": [
+      {
+        "id": "ROBS_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_d2d_movecost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{WEATHER:#CLEAR} * ({_COST[*]} > 0)",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": "1",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ROBS_cop",
+        "kind": "cop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ROBS_cop_meteor",
+            "bucket": "ROBS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "square",
+              "radius": 1,
+              "level": "perfect",
+              "score": "{_COST} * {_HP} / 100",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-40",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ROBS_scop",
+        "kind": "scop",
+        "STARS": 10,
+        "actions": [
+          {
+            "id": "ROBS_scop_meteor",
+            "bucket": "ROBS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "square",
+              "radius": 1,
+              "level": "perfect",
+              "score": "{_COST} * {_HP} / 100",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-80",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": "20",
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ]
+  },
+  "CWT": {
+    "type": "commander",
+    "faction": "GS",
+    "ELITE_BASE": "TCTR",
+    "zone": [
+      0,
+      0
+    ],
+    "d2d": [
+      {
+        "id": "ROBS_d2d_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": "-20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_d2d_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "20",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_d2d_movecost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({WEATHER:#SNOW} == 0)",
+        "valueEffect": "_COST[*]",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_d2d_snow_immune",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "weather"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "IMMUNE_SNOW",
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "ROBS_medallion_cost",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "cost"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%COST",
+        "operation": "add",
+        "amount": 25,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_medallion_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "ROBS_coz_atk",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%ATK",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_coz_def",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "ROBS_elite_explosion_empty",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "({src:_CARGO_OF[INFT]} == 0) * ({src:_CARGO_OF[MECH]} == 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -30,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_elite_explosion_inft",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "({src:_CARGO_OF[INFT]} > 0) * ({src:_CARGO_OF[MECH]} == 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -40,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "ROBS_elite_explosion_mech",
+        "bucket": "destroyed",
+        "tags": [
+          "co",
+          "leader",
+          "missile",
+          "damage",
+          "nonlethal"
+        ],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "target": {
+          "center": "src",
+          "expansion": "circle",
+          "radius": 2,
+          "level": "perfect"
+        },
+        "condition": "({src:_CARGO_OF[MECH]} > 0)",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": -50,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "ROBS_cop",
+        "kind": "cop",
+        "STARS": 6,
+        "actions": [
+          {
+            "id": "ROBS_cop_meteor",
+            "bucket": "ROBS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "auto",
+              "expansion": "square",
+              "radius": 1,
+              "level": "perfect",
+              "score": "{_COST} * {_HP} / 100",
+              "weights": {
+                "E": 1
+              }
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": "-40",
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_cop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_cop_enemy_ammo",
+            "bucket": "ROBS_cop",
+            "tags": [
+              "co",
+              "cop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{tgt:_AMMO} * (100 - 50) / 100",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "ROBS_scop",
+        "kind": "scop",
+        "STARS": 10,
+        "actions": [
+          {
+            "id": "ROBS_scop_weather",
+            "bucket": "ROBS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "weather"
+            ],
+            "valueOwner": "A",
+            "targetType": "terrain",
+            "valueEffect": "_WEATHER",
+            "operation": "set",
+            "strength": "heavy",
+            "weather": "SAND",
+            "days": 1,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_scop_meteor",
+            "bucket": "ROBS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "random",
+              "between": [
+                {
+                  "center": "auto",
+                  "score": "{_HP}",
+                  "weights": {
+                    "E": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100",
+                  "weights": {
+                    "E": 1
+                  }
+                },
+                {
+                  "center": "auto",
+                  "score": "{_COST} * {_HP} / 100 * (1 + {tgt:#@IND})",
+                  "weights": {
+                    "E": 1
+                  }
+                }
+              ],
+              "expansion": "circle",
+              "radius": 3,
+              "level": "perfect"
+            },
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -80,
+            "duration": 0,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_scop_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 2,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "ROBS_scop_enemy_ammo",
+            "bucket": "ROBS_scop",
+            "tags": [
+              "co",
+              "scop",
+              "ammo"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "valueEffect": "_AMMO[*]",
+            "operation": "set",
+            "amount": "{tgt:_AMMO} * (100 - 50) / 100",
+            "duration": 0,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "STUR",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "faction": "OS",
+        "value": -20
+      },
+      {
+        "faction": "BM",
+        "value": -20
+      },
+      {
+        "faction": "GE",
+        "value": -20
+      },
+      {
+        "faction": "YC",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "OtherCCO2.txt lines 45-60",
+    "notes": [
+      "Meteor: 3x3 square (radius 1), auto-centered on the highest total enemy value (cost x HP) in the area; hits enemy units only, non-lethal.",
+      "'Perfect movement' = every passable tile costs 1, only in Clear weather.",
+      "2026-11-24 user review (reports/intake/ROBS.md): faction Grey Sky (GS), zone [0~0]. D2D: { -20 / +20 }% unchanged; 'Perfect movement (owned units in non-snow weather)' (every weather but Snow; was Clear only, same key ROBS_d2d_movecost); 'Snow immunity (owned units)'. World Order (medallion): +25% deployment costs, +1 movement. COZ: { +10 / +10 }% for veteran+ units. COP and SCOP: the game-only +10%/+10% and +20%/+20% are removed; '-50% remaining ammo (enemy units)' (new phrase '-{n}% remaining ammo': each enemy weapon with an ammo store keeps 50% of its current ammo, rounded down; unlimited weapons and weapons without ammo are skipped). Asteroid Crash: the game's 3x3 8 HP highest-funds missile is replaced (same key ROBS_scop_meteor) by one [0~3] 8 HP meteor on enemy units whose aim is drawn at random from highest combined HP, highest units value and 2x indirect value (unit value with indirect units counting double); 'meteor', 'highest combined HP', 'highest units value' and '2x indirect value' are read-only words, written back as 'missile', 'highest HP', 'highest funds' and 'highest funds ... with 2x multiplier @IND'. Nuclea-Copter (elite, from TCTR): when destroyed, a [0~2] explosion on its own tile hits all units: 3 HP with no INFT or MECH aboard (any other cargo counts as empty), 4 HP with INFT, 5 HP with MECH (clauses 'if this unit carries <unit>' / 'if this unit carries no <unit>', unit variable CARGO_OF[<tag>]); tagged missile, so missile immunity blocks it. Synergy: Sturm 'Space Invaders' 1* +10; factions OS, BM, GE, YC -20. The earlier note that perfect movement is Clear only is superseded.",
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: ROBS_d2d_clear_movecost -> ROBS_d2d_movecost, ROBS_d2d_tag_immune_snow -> ROBS_d2d_snow_immune, ROBS_cop_50_remaining_ammo -> ROBS_cop_enemy_ammo, ROBS_scop_50_remaining_ammo -> ROBS_scop_enemy_ammo; CWT d2d, COP and SCOP descriptions rewritten to match the actions."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Robosturm",
+        "bio": "Black Hole was in need of new strong CO's so Lash inevented a second Sturm. But you can't controll Robosturm",
+        "hit": "Craters",
+        "miss": "Shutdowns",
+        "d2d": "-20% firepower, +20% defense. Perfect movement except in Snow; immune to Snow.",
+        "ROBS_cop": "Meteor Crash",
+        "ROBS_cop_desc": "+1 movement. A 4 HP damage 3x3 meteor strikes the enemy's most valuable units. Enemy units lose 50% of their ammo.",
+        "ROBS_scop": "Asteroid Crash",
+        "ROBS_scop_desc": "Heavy Sandstorm. +2 movement. An 8 HP damage meteor (range 0-3) strikes the enemy's strongest or most valuable units (indirects count double). Enemy units lose 50% of their ammo.",
+        "quotes": {
+          "power": [
+            "System runtime. Error! No more enemies found!",
+            "...Sturm is coming...you have no chance...",
+            "Order analyzed! Destroy enemies.",
+            "Nobody can kill a robot.",
+            "This is a war of a new time!",
+            "Humans, beware! The power of machines comes to your country."
+          ],
+          "victory": [
+            "..........",
+            "...Enemy destroyed. Country conquered.",
+            "Robots are stronger than human beings."
+          ],
+          "defeat": [
+            "No program found for this situation.",
+            "Inaccurate attack. This situation is impossible."
+          ],
+          "swap": [
+            "Do sub change.",
+            "...."
+          ]
+        },
+        "medallion": "World Order",
+        "elite": "Nuclea-Copter",
+        "pair_STUR": "Space Invaders"
+      }
+    }
+  }
+}

@@ -1,0 +1,367 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 19,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   },
+   {
+    "type": "MNTN"
+   }
+  ],
+  "map": [
+   [0, 1, 2, 0, 3, 4, 4, 4, 4, 4, 4, 5, 4, 4, 3, 0, 0, 1, 0],
+   [0, 1, 2, 0, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 0, 0, 1, 0],
+   [0, 1, 0, 0, 3, 4, 5, 4, 4, 4, 3, 3, 3, 4, 4, 4, 2, 1, 0],
+   [0, 1, 6, 4, 4, 4, 4, 4, 4, 4, 2, 2, 2, 3, 4, 4, 2, 1, 0],
+   [0, 1, 4, 4, 4, 4, 4, 4, 4, 0, 2, 0, 2, 3, 4, 4, 4, 1, 0],
+   [0, 1, 4, 4, 4, 4, 4, 4, 0, 0, 2, 2, 2, 3, 4, 4, 4, 1, 0],
+   [0, 1, 4, 4, 4, 3, 2, 2, 2, 0, 0, 4, 4, 4, 4, 4, 4, 1, 0],
+   [0, 1, 4, 4, 4, 3, 2, 0, 2, 0, 4, 4, 4, 4, 4, 4, 6, 1, 0],
+   [0, 1, 6, 4, 4, 3, 2, 2, 2, 4, 4, 4, 4, 5, 4, 4, 0, 1, 0],
+   [0, 1, 2, 4, 4, 4, 3, 3, 3, 4, 4, 4, 5, 4, 3, 0, 0, 1, 0],
+   [0, 1, 0, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 3, 0, 2, 1, 0],
+   [0, 1, 0, 3, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 3, 0, 2, 1, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 16,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 18,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 11,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 0,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 8,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 18,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 10,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "HQTR",
+    "x": 7,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 0,
+    "y": 10,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 2,
+    "y": 10,
+    "owner": -1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "INFT",
+    "x": 1,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "BIKE",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "APCR",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "MISS",
+    "x": 2,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "TCTR",
+    "x": 3,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "LNDR",
+    "x": 4,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 6,
+    "type": "MECH",
+    "x": 1,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "MECH",
+    "x": 0,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CRUS",
+    "x": 16,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "BCTR",
+    "x": 17,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "BCTR",
+    "x": 18,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "BMBR",
+    "x": 0,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "BSHP",
+    "x": 2,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "SUBM",
+    "x": 16,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 14,
+    "type": "AAIR",
+    "x": 17,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "FGTR",
+    "x": 18,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "FGTR",
+    "x": 0,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "AAIR",
+    "x": 1,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "SUBM",
+    "x": 2,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "BSHP",
+    "x": 16,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 20,
+    "type": "BMBR",
+    "x": 18,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 21,
+    "type": "BCTR",
+    "x": 0,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "BCTR",
+    "x": 1,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "CRUS",
+    "x": 2,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 24,
+    "type": "MECH",
+    "x": 18,
+    "y": 7,
+    "owner": 1
+   },
+   {
+    "id": 25,
+    "type": "MECH",
+    "x": 17,
+    "y": 9,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "LNDR",
+    "x": 14,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 27,
+    "type": "TCTR",
+    "x": 15,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 28,
+    "type": "MISS",
+    "x": 16,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 29,
+    "type": "APCR",
+    "x": 17,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 30,
+    "type": "BIKE",
+    "x": 18,
+    "y": 10,
+    "owner": 1
+   },
+   {
+    "id": 31,
+    "type": "INFT",
+    "x": 17,
+    "y": 11,
+    "owner": 1
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Rapid Ferry\" (pre_deployed/Rapid Ferry.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Rapid Ferry",
+    "description": "A 1v1 pre-deploy map ported from Days of Ruin"
+   }
+  }
+ }
+}

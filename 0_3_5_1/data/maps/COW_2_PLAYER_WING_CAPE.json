@@ -1,0 +1,135 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "2_PLAYER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 12,
+  "height": 8,
+  "typemap": [
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "REEF"
+   }
+  ],
+  "map": [
+   [0, 1, 2, 3, 4, 5, 4, 4, 3, 2, 1, 0],
+   [0, 0, 1, 2, 3, 4, 4, 3, 2, 1, 0, 0],
+   [0, 0, 0, 2, 3, 3, 3, 3, 2, 0, 0, 0],
+   [0, 1, 0, 0, 1, 2, 2, 0, 0, 1, 0, 0],
+   [3, 0, 0, 0, 0, 2, 0, 1, 0, 0, 0, 3],
+   [4, 3, 3, 0, 1, 0, 0, 2, 0, 3, 3, 4],
+   [4, 4, 4, 3, 0, 1, 0, 1, 3, 4, 4, 5],
+   [4, 5, 4, 4, 3, 3, 3, 3, 4, 5, 4, 4]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "BASE",
+    "x": 0,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "HQTR",
+    "x": 1,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 10,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "BASE",
+    "x": 11,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 0,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 11,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 1,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 2,
+    "y": 4,
+    "owner": 0
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 9,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 10,
+    "y": 4,
+    "owner": 1
+   }
+  ],
+  "units": []
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Wing Cape\" (2_player/Wing Cape.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Wing Cape",
+    "description": "A 1v1 map ported from Days of Ruin"
+   }
+  }
+ }
+}

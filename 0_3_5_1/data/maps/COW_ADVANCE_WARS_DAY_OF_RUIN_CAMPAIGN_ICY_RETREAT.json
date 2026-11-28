@@ -1,0 +1,441 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "ADVANCE_WARS_DAY_OF_RUIN_CAMPAIGN"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 3,
+  "width": 24,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "WTLD"
+   },
+   {
+    "type": "RIVR"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "SBRG"
+   },
+   {
+    "type": "RUIN"
+   },
+   {
+    "type": "LAVA"
+   },
+   {
+    "type": "BRDG"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 1, 2, 0, 0, 3, 3, 3, 1, 0, 4, 0, 0, 3, 4, 4, 0, 5, 1, 5],
+   [0, 0, 5, 0, 1, 6, 2, 0, 0, 0, 5, 5, 0, 4, 4, 4, 4, 4, 4, 6, 4, 0, 5, 0],
+   [7, 1, 1, 5, 5, 1, 2, 6, 7, 7, 1, 7, 7, 8, 8, 4, 6, 4, 4, 4, 4, 4, 9, 5],
+   [1, 6, 5, 3, 1, 5, 2, 10, 5, 5, 5, 5, 4, 4, 8, 8, 8, 8, 8, 8, 8, 8, 5, 5],
+   [5, 10, 5, 4, 5, 2, 2, 10, 5, 5, 4, 4, 4, 4, 4, 8, 4, 4, 4, 4, 8, 4, 4, 5],
+   [1, 10, 1, 7, 7, 11, 5, 10, 7, 7, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 5, 5],
+   [5, 10, 3, 3, 5, 2, 3, 10, 9, 5, 4, 8, 4, 4, 4, 4, 4, 8, 4, 4, 4, 4, 5, 5],
+   [5, 10, 5, 5, 2, 2, 5, 6, 5, 1, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 5, 5, 5, 1],
+   [1, 10, 3, 0, 2, 0, 0, 5, 3, 3, 4, 8, 4, 4, 4, 4, 4, 4, 4, 9, 5, 5, 5, 1],
+   [0, 6, 5, 5, 2, 3, 0, 5, 5, 4, 4, 5, 4, 4, 4, 5, 5, 5, 5, 3, 5, 5, 1, 5]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 21,
+    "y": 0,
+    "owner": -1
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 23,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 2,
+    "type": "CITY",
+    "x": 2,
+    "y": 1,
+    "owner": -1
+   },
+   {
+    "id": 3,
+    "type": "CITY",
+    "x": 10,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 11,
+    "y": 1,
+    "owner": 0
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 22,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 2,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 5,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 8,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "CITY",
+    "x": 11,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 22,
+    "y": 3,
+    "owner": 2
+   },
+   {
+    "id": 11,
+    "type": "BASE",
+    "x": 23,
+    "y": 3,
+    "owner": 2
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 0,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 22,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 14,
+    "type": "BASE",
+    "x": 23,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 15,
+    "type": "CITY",
+    "x": 9,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 0,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 22,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 18,
+    "type": "CITY",
+    "x": 3,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 19,
+    "type": "CITY",
+    "x": 7,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "CITY",
+    "x": 8,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 21,
+    "type": "CITY",
+    "x": 11,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 22,
+    "type": "CITY",
+    "x": 15,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 23,
+    "type": "CITY",
+    "x": 16,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 24,
+    "type": "CITY",
+    "x": 21,
+    "y": 9,
+    "owner": -1
+   },
+   {
+    "id": 25,
+    "type": "CITY",
+    "x": 23,
+    "y": 9,
+    "owner": 2
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "BCTR",
+    "x": 23,
+    "y": 0,
+    "owner": 2
+   },
+   {
+    "id": 1,
+    "type": "MECH",
+    "x": 9,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 2,
+    "type": "TANK",
+    "x": 22,
+    "y": 1,
+    "owner": 2
+   },
+   {
+    "id": 3,
+    "type": "RECN",
+    "x": 2,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 4,
+    "type": "MTNK",
+    "x": 23,
+    "y": 2,
+    "owner": 2
+   },
+   {
+    "id": 5,
+    "type": "INFT",
+    "x": 15,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "AAIR",
+    "x": 17,
+    "y": 3,
+    "owner": 0
+   },
+   {
+    "id": 7,
+    "type": "BIKE",
+    "x": 20,
+    "y": 3,
+    "owner": 2
+   },
+   {
+    "id": 8,
+    "type": "BCTR",
+    "x": 16,
+    "y": 4,
+    "owner": 2
+   },
+   {
+    "id": 9,
+    "type": "MTNK",
+    "x": 23,
+    "y": 4,
+    "owner": 2
+   },
+   {
+    "id": 10,
+    "type": "ARTY",
+    "x": 6,
+    "y": 5,
+    "owner": 2
+   },
+   {
+    "id": 11,
+    "type": "INFT",
+    "x": 13,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "ARTY",
+    "x": 15,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 13,
+    "type": "MDTK",
+    "x": 17,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 14,
+    "type": "RECN",
+    "x": 19,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "AAIR",
+    "x": 20,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 16,
+    "type": "MTNK",
+    "x": 23,
+    "y": 6,
+    "owner": 2
+   },
+   {
+    "id": 17,
+    "type": "TANK",
+    "x": 15,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 18,
+    "type": "APCR",
+    "x": 17,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "MECH",
+    "x": 19,
+    "y": 7,
+    "owner": 0
+   },
+   {
+    "id": 20,
+    "type": "INFT",
+    "x": 5,
+    "y": 8,
+    "owner": 2
+   },
+   {
+    "id": 21,
+    "type": "RECN",
+    "x": 3,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 22,
+    "type": "RCKT",
+    "x": 11,
+    "y": 9,
+    "owner": 2
+   },
+   {
+    "id": 23,
+    "type": "TANK",
+    "x": 23,
+    "y": 9,
+    "owner": 2
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Icy Retreat\" (advance_wars_day_of_ruin_campaign.camp/Icy Retreat.map).",
+   "26 × Snow (SNOW) -> PLIN",
+   "7 × Meteor, stand-in until METR exists (METEOR) -> PIPE",
+   "9 × Plasma, stand-in until PLSM exists (PLASMA) -> LAVA",
+   "Original armies: OS, BM, OS",
+   "COs (dropped): CO_BRENNER, CO_GAGE, CO_WAYLON",
+   "Teams (dropped): 1, 1, 3"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Icy Retreat"
+   }
+  }
+ }
+}

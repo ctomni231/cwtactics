@@ -1,0 +1,179 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "PRE_DEPLOYED"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 10,
+  "height": 10,
+  "typemap": [
+   {
+    "type": "ROAD"
+   },
+   {
+    "type": "PIPE"
+   },
+   {
+    "type": "LAVA"
+   }
+  ],
+  "map": [
+   [0, 1, 0, 0, 0, 0, 1, 0, 1, 0],
+   [0, 2, 0, 0, 1, 2, 2, 0, 2, 0],
+   [0, 1, 2, 2, 2, 0, 2, 0, 2, 2],
+   [0, 2, 0, 2, 2, 1, 2, 2, 1, 0],
+   [1, 1, 2, 2, 0, 2, 0, 0, 2, 0],
+   [0, 0, 0, 2, 2, 2, 2, 2, 1, 0],
+   [0, 0, 0, 2, 0, 2, 0, 2, 1, 0],
+   [0, 0, 0, 1, 2, 2, 2, 1, 0, 0],
+   [0, 0, 0, 2, 0, 2, 0, 2, 2, 1],
+   [0, 0, 0, 2, 2, 1, 2, 2, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "CITY",
+    "x": 4,
+    "y": 0,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "CITY",
+    "x": 7,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 3,
+    "type": "HQTR",
+    "x": 9,
+    "y": 9,
+    "owner": 1
+   }
+  ],
+  "units": [
+   {
+    "id": 0,
+    "type": "MECH",
+    "x": 9,
+    "y": 1,
+    "owner": 1
+   },
+   {
+    "id": 1,
+    "type": "TANK",
+    "x": 0,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 2,
+    "type": "MTNK",
+    "x": 2,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "MTNK",
+    "x": 4,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "MTNK",
+    "x": 6,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 5,
+    "type": "MDTK",
+    "x": 7,
+    "y": 4,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "MTNK",
+    "x": 4,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 7,
+    "type": "MTNK",
+    "x": 6,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 8,
+    "type": "BIKE",
+    "x": 0,
+    "y": 8,
+    "owner": 0
+   },
+   {
+    "id": 9,
+    "type": "MTNK",
+    "x": 4,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 10,
+    "type": "MTNK",
+    "x": 6,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 11,
+    "type": "MTNK",
+    "x": 0,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "ATNK",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   }
+  ]
+ },
+ "meta": {
+  "auth": [
+   "Robosturm"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Plasma Bubble\" (pre_deployed/Plasma Bubble.map).",
+   "15 × Meteor, stand-in until METR exists (METEOR) -> PIPE",
+   "38 × Plasma, stand-in until PLSM exists (PLASMA) -> LAVA"
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Plasma Bubble"
+   }
+  }
+ }
+}

@@ -1,0 +1,379 @@
+{
+  "CWT": {
+    "type": "commander",
+    "faction": "GS",
+    "ELITE_BASE": "BSHP",
+    "zone": [
+      0,
+      1
+    ],
+    "d2d": [
+      {
+        "id": "DRED_d2d_def_per_adjacent",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "%DEF",
+        "operation": "add",
+        "amount": "(({count:T:*:near(tgt,1)} - 1) ^^ 0) * 5",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRED_d2d_counter",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": 15,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRED_d2d_vehicle_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement",
+          "drawback"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@VEH}",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "medallion": [
+      {
+        "id": "DRED_medallion_damage_taken",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "medallion",
+          "defense"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@VEH} * ({sum:E:_POWER_ON} > 0)",
+        "valueEffect": "_DMG_TAKEN_LESS",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "coz": [
+      {
+        "id": "DRED_coz_first_strike",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "coz",
+          "attack"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3)",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "elite": [
+      {
+        "id": "DRED_elite_counter_indirect",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_COUNTER_FULL",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRED_elite_heal",
+        "bucket": "startOfTurn",
+        "tags": [
+          "co",
+          "leader",
+          "heal"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_HP",
+        "operation": "add",
+        "amount": 10,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "DRED_elite_move",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      }
+    ],
+    "powers": [
+      {
+        "id": "DRED_cop",
+        "kind": "cop",
+        "STARS": 3,
+        "actions": [
+          {
+            "id": "DRED_cop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DRED_cop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 20,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DRED_cop_double_strike",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "(1 - ({tgt:_MOVED} > {tgt:_STATIONARY})) * ({tgt:_OWNER} = {ACTIVE})",
+            "valueEffect": "_DOUBLE_STRIKE",
+            "operation": "set",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DRED_cop_vehicle_move",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "cop",
+              "movement"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "{tgt:#@VEH}",
+            "valueEffect": "_MOVE",
+            "operation": "add",
+            "amount": 1,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      },
+      {
+        "id": "DRED_scop",
+        "kind": "scop",
+        "STARS": 7,
+        "actions": [
+          {
+            "id": "DRED_scop_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": 30,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DRED_scop_def",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "%DEF",
+            "operation": "add",
+            "amount": 50,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DRED_scop_hp_floor",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "defense"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "valueEffect": "_HP_FLOOR",
+            "operation": "set",
+            "amount": 10,
+            "duration": 1,
+            "priority": 50
+          },
+          {
+            "id": "DRED_scop_counter_damage",
+            "bucket": "struck",
+            "tags": [
+              "co",
+              "scop",
+              "damage",
+              "nonlethal"
+            ],
+            "valueOwner": "E",
+            "targetType": "unit",
+            "target": {
+              "center": "def",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
+            "condition": "{vs:owner} * {IS_COUNTER}",
+            "valueEffect": "_HP",
+            "operation": "add",
+            "amount": -20,
+            "duration": 1,
+            "priority": 50
+          }
+        ]
+      }
+    ],
+    "synergy": [
+      {
+        "co": "TALY",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "MINA",
+        "STARS": 1,
+        "value": 10
+      },
+      {
+        "co": "LEVE",
+        "STARS": 1,
+        "value": 5
+      },
+      {
+        "co": "VARL",
+        "value": 15
+      },
+      {
+        "co": "VONB",
+        "value": -10
+      },
+      {
+        "co": "STUR",
+        "value": -20
+      }
+    ]
+  },
+  "meta": {
+    "source": "reports/intake/DRED.txt",
+    "notes": [
+      "2026-11-25 user review (reports/intake/Dreadnaught.md): Dreadnaught is an original design (no game file before; ID DRED, faction Grey Sky GS). No portrait yet. D2D: +5% defense per adjacent allied unit (each owned or friendly unit next to it counts on its own); +15% counterattack damage; -1 movement for vehicle units (tagged drawback). Medallion Iron Wake: while an enemy power is active, each hit on his vehicle units does 1 displayed HP (10 true HP) less, never under 1 HP when it would have done damage (DMG_TAKEN_LESS, read in the engine; \"minimum 1 HP\" is the effect's own). COZ [0~1]: first-strike counterattacks for veteran+ units. Broadside: { +10 / +20 }%; double-strike for units that have not moved, on his turn; +1 movement for vehicle units. Unsinkable: { +30 / +50 }%; his units can't be taken below 1 displayed HP by anything (HP_FLOOR 10 true HP: combat, mass damage, missiles) for the power's day; when one of his units counterattacks, the attacker takes 2 more HP of non-lethal damage after the counter (bucket struck, IS_COUNTER). Leviathan (elite from BSHP): counterattacks indirect attacks when the attacker is inside its own weapon range (COUNTER_FULL); +1 HP heal at the start of his turn; -1 movement. Synergy Varlot +15, Von Bolt -10, Sturm -20.",
+      "2026-11-26 user review: bio, title, Hit History / Miss Chaos, quotes and tag synergies taken from the 2006 CW forum thread \"CCO Dreadnaught\" (F:\\Documents\\CW Forum Archive, viewtopic3190.html; bio Kaolla Su, quotes ChessRules and JuggerV2, concept JuggerV2), rewritten for Grey Sky (the thread's army was Parallel Galaxy). Thread tag affinities Talyx 110% *, Mina 110% *, Levenworth 105% * became 1-star synergies +10 / +10 / +5; Boss Levenworth 120% ** has no CO in the game and was left out. The thread's abilities (terrain-star cuts, orbital strikes) were not used: the kit stays the 2026-11-25 design. Pencil portrait: two forum sketches (Dreadnaught and Dreadnaught v2, signature and caption removed), placeholder until a cleaned-up version."
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Dreadnaught",
+        "title": "Orbital Guardian",
+        "army": "Grey Sky",
+        "bio": "An alien from a distant world that Black Hole stripped bare and left dying. He came to Wars World to win a new home for his people, and his orbital cannons guard his army's headquarters. Any alliance with Black Hole is only a tool, and only temporary.",
+        "hit": "History",
+        "miss": "Chaos",
+        "d2d": "Units +5% defense for each allied unit next to them and +15% counterattack damage. Vehicle units -1 movement.",
+        "DRED_cop": "Broadside",
+        "DRED_cop_desc": "Units { +10 / +20 }%. Units that haven't moved strike twice on his turn. Vehicle units +1 movement.",
+        "DRED_scop": "Unsinkable",
+        "DRED_scop_desc": "Units { +30 / +50 }% and can't be reduced below 1 HP. Enemies his units counterattack take 2 more HP of damage.",
+        "medallion": "Iron Wake",
+        "elite": "Leviathan",
+        "elite_desc": "A Battleship that counterattacks indirect attacks within its range and recovers 1 HP each turn, at -1 movement.",
+        "quotes": {
+          "power": [
+            "The more you resist, the more painful your defeat will be.",
+            "Those in my path have nowhere to hide.",
+            "Change is a fact. Resisting it will do you nothing!",
+            "Pain and death are but means; as ends, they are useless.",
+            "Still alive? It seems I have underestimated you.",
+            "In order to advance, one must tear down what is no longer necessary!"
+          ],
+          "victory": [
+            "Why do you even bother to resist?",
+            "You talk like warriors, but you fight like ants.",
+            "Accept your defeat. It is well deserved."
+          ],
+          "swap": [
+            "Power is worthless if it is not used.",
+            "Victory is not certain until the final soldier has fallen."
+          ]
+        },
+        "pair_TALY": "Oblivion",
+        "pair_MINA": "Darkness",
+        "pair_LEVE": "Dramatic Reversal"
+      }
+    }
+  }
+}

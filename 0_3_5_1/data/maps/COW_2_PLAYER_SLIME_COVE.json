@@ -1,0 +1,302 @@
+{
+ "CWT": {
+  "type": "map",
+  "filters": [],
+  "folders": [
+   "COW",
+   "2_PLAYER"
+  ],
+  "grids": [
+   "square"
+  ],
+  "player": 2,
+  "width": 18,
+  "height": 12,
+  "typemap": [
+   {
+    "type": "MNTN"
+   },
+   {
+    "type": "SEAS"
+   },
+   {
+    "type": "PLIN"
+   },
+   {
+    "type": "SHOA"
+   },
+   {
+    "type": "FRST"
+   },
+   {
+    "type": "SBRG"
+   },
+   {
+    "type": "MIST"
+   },
+   {
+    "type": "RSEA"
+   },
+   {
+    "type": "REEF"
+   }
+  ],
+  "map": [
+   [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+   [0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0],
+   [0, 0, 2, 2, 2, 3, 1, 1, 1, 1, 1, 1, 3, 2, 2, 2, 0, 0],
+   [0, 0, 1, 1, 1, 1, 1, 4, 2, 2, 4, 1, 1, 1, 1, 1, 0, 0],
+   [0, 0, 1, 2, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 2, 1, 0, 0],
+   [0, 2, 2, 2, 2, 5, 2, 2, 4, 2, 2, 1, 1, 2, 2, 2, 2, 0],
+   [0, 2, 2, 2, 2, 1, 1, 2, 2, 2, 2, 2, 5, 2, 2, 2, 2, 0],
+   [0, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 0],
+   [0, 2, 5, 5, 5, 5, 5, 4, 2, 2, 2, 5, 5, 5, 5, 5, 2, 0],
+   [0, 2, 3, 6, 6, 7, 1, 3, 1, 1, 3, 1, 7, 7, 6, 3, 2, 0],
+   [1, 1, 1, 1, 1, 1, 1, 1, 8, 8, 1, 1, 1, 1, 1, 1, 1, 1],
+   [0, 0, 0, 0, 0, 0, 0, 1, 8, 8, 1, 0, 0, 0, 0, 0, 0, 0]
+  ],
+  "props": [
+   {
+    "id": 0,
+    "type": "PORT",
+    "x": 2,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 1,
+    "type": "HQTR",
+    "x": 3,
+    "y": 2,
+    "owner": 0
+   },
+   {
+    "id": 2,
+    "type": "HQTR",
+    "x": 14,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 3,
+    "type": "PORT",
+    "x": 15,
+    "y": 2,
+    "owner": 1
+   },
+   {
+    "id": 4,
+    "type": "CITY",
+    "x": 8,
+    "y": 3,
+    "owner": -1
+   },
+   {
+    "id": 5,
+    "type": "CITY",
+    "x": 9,
+    "y": 3,
+    "owner": 1
+   },
+   {
+    "id": 6,
+    "type": "CITY",
+    "x": 8,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 7,
+    "type": "CITY",
+    "x": 9,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 8,
+    "type": "CITY",
+    "x": 10,
+    "y": 4,
+    "owner": -1
+   },
+   {
+    "id": 9,
+    "type": "BASE",
+    "x": 1,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 10,
+    "type": "CITY",
+    "x": 2,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 11,
+    "type": "CITY",
+    "x": 3,
+    "y": 5,
+    "owner": 0
+   },
+   {
+    "id": 12,
+    "type": "CITY",
+    "x": 9,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 13,
+    "type": "CITY",
+    "x": 14,
+    "y": 5,
+    "owner": -1
+   },
+   {
+    "id": 14,
+    "type": "CITY",
+    "x": 15,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 15,
+    "type": "BASE",
+    "x": 16,
+    "y": 5,
+    "owner": 1
+   },
+   {
+    "id": 16,
+    "type": "CITY",
+    "x": 1,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 17,
+    "type": "CITY",
+    "x": 2,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 18,
+    "type": "CITY",
+    "x": 3,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 19,
+    "type": "CITY",
+    "x": 7,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 20,
+    "type": "CITY",
+    "x": 8,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 21,
+    "type": "CITY",
+    "x": 9,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 22,
+    "type": "CITY",
+    "x": 11,
+    "y": 6,
+    "owner": 0
+   },
+   {
+    "id": 23,
+    "type": "CITY",
+    "x": 14,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 24,
+    "type": "CITY",
+    "x": 15,
+    "y": 6,
+    "owner": -1
+   },
+   {
+    "id": 25,
+    "type": "CITY",
+    "x": 16,
+    "y": 6,
+    "owner": 1
+   },
+   {
+    "id": 26,
+    "type": "CITY",
+    "x": 9,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 27,
+    "type": "CITY",
+    "x": 10,
+    "y": 7,
+    "owner": -1
+   },
+   {
+    "id": 28,
+    "type": "CITY",
+    "x": 8,
+    "y": 8,
+    "owner": 1
+   },
+   {
+    "id": 29,
+    "type": "CITY",
+    "x": 9,
+    "y": 8,
+    "owner": -1
+   },
+   {
+    "id": 30,
+    "type": "PORT",
+    "x": 1,
+    "y": 9,
+    "owner": 0
+   },
+   {
+    "id": 31,
+    "type": "PORT",
+    "x": 16,
+    "y": 9,
+    "owner": 1
+   }
+  ],
+  "units": []
+ },
+ "meta": {
+  "auth": [
+   "Intelligent Systems"
+  ],
+  "notes": [
+   "Converted from the Commander Wars map \"Slime Cove\" (2_player/Slime Cove.map)."
+  ]
+ },
+ "text": {
+  "CWT": {
+   "en": {
+    "name": "Slime Cove",
+    "description": "A 1v1 trial map from Days of Ruin"
+   }
+  }
+ }
+}

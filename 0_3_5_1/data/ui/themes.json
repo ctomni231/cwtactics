@@ -1,0 +1,460 @@
+{
+  "type": "themes",
+  "themes": [
+    {
+      "id": "DEFAULT",
+      "name": "DEFAULT",
+      "symbol": -1,
+      "shades": [
+        "#ffffff",
+        "#e0e0e0",
+        "#c8c8c8",
+        "#a0a0a0",
+        "#808080",
+        "#404040"
+      ]
+    },
+    {
+      "id": "GD",
+      "name": "GRAY DIAMOND",
+      "symbol": 0,
+      "shades": [
+        "#f0f0e0",
+        "#d0d0c8",
+        "#c0c0c0",
+        "#908890",
+        "#706870",
+        "#606060"
+      ]
+    },
+    {
+      "id": "OS",
+      "name": "ORANGE STAR",
+      "symbol": 1,
+      "shades": [
+        "#f8b878",
+        "#f89868",
+        "#f85800",
+        "#f00008",
+        "#c00000",
+        "#800010"
+      ]
+    },
+    {
+      "id": "BM",
+      "name": "BLUE MOON",
+      "symbol": 2,
+      "shades": [
+        "#b8f0f8",
+        "#68e0f8",
+        "#48c8f8",
+        "#0098f8",
+        "#0068e8",
+        "#180828"
+      ]
+    },
+    {
+      "id": "GE",
+      "name": "GREEN EARTH",
+      "symbol": 3,
+      "shades": [
+        "#d8f8c8",
+        "#60f848",
+        "#30f830",
+        "#00c010",
+        "#009000",
+        "#003800"
+      ]
+    },
+    {
+      "id": "YC",
+      "name": "YELLOW COMET",
+      "symbol": 4,
+      "shades": [
+        "#f8f898",
+        "#f8f840",
+        "#f8c000",
+        "#d08000",
+        "#b88000",
+        "#504000"
+      ]
+    },
+    {
+      "id": "BH",
+      "name": "BLACK HOLE",
+      "symbol": 5,
+      "shades": [
+        "#d8e0d8",
+        "#c0c0a8",
+        "#989888",
+        "#6038a0",
+        "#482878",
+        "#180828"
+      ]
+    },
+    {
+      "id": "CR",
+      "name": "CRIMSON RAY",
+      "symbol": 6,
+      "shades": [
+        "#dfc3be",
+        "#c49192",
+        "#be5b6a",
+        "#ba3c33",
+        "#9c1605",
+        "#701300"
+      ]
+    },
+    {
+      "id": "AV",
+      "name": "ARSENIC VORTEX",
+      "symbol": 7,
+      "shades": [
+        "#b3b2b1",
+        "#a6a6a6",
+        "#737373",
+        "#6d6d6d",
+        "#585858",
+        "#3a3a3a"
+      ]
+    },
+    {
+      "id": "SS",
+      "name": "SEPIA SUN",
+      "symbol": 8,
+      "shades": [
+        "#fcd5b0",
+        "#d8ac83",
+        "#ad8359",
+        "#b5783d",
+        "#8a4d15",
+        "#462508"
+      ]
+    },
+    {
+      "id": "SF",
+      "name": "SCARLET FLARE",
+      "symbol": 9,
+      "shades": [
+        "#ffdaae",
+        "#feb96d",
+        "#fc9a2f",
+        "#e47d10",
+        "#a55300",
+        "#5c2e01"
+      ]
+    },
+    {
+      "id": "IN",
+      "name": "IVORY NEBULA",
+      "symbol": 10,
+      "shades": [
+        "#e5ffd1",
+        "#bed2ac",
+        "#9dae90",
+        "#7b8870",
+        "#42493d",
+        "#282c25"
+      ]
+    },
+    {
+      "id": "CS",
+      "name": "COBALT STORM",
+      "symbol": 11,
+      "shades": [
+        "#869aeb",
+        "#5d76e1",
+        "#3b59d7",
+        "#1b38b3",
+        "#10278c",
+        "#071965"
+      ]
+    },
+    {
+      "id": "PC",
+      "name": "PINK COSMOS",
+      "symbol": 12,
+      "shades": [
+        "#f7cbc2",
+        "#ff90c6",
+        "#ff5bc6",
+        "#ff2ac6",
+        "#c60090",
+        "#5b002a"
+      ]
+    },
+    {
+      "id": "TG",
+      "name": "TEAL GRAVITY",
+      "symbol": 13,
+      "shades": [
+        "#b5eee9",
+        "#6bdcd5",
+        "#32cab8",
+        "#14998d",
+        "#045144",
+        "#03312d"
+      ]
+    },
+    {
+      "id": "IE",
+      "name": "INDIGO ECLIPSE",
+      "symbol": 14,
+      "shades": [
+        "#fec6fe",
+        "#c790fe",
+        "#c65cfe",
+        "#c600ff",
+        "#5d0091",
+        "#3b015a"
+      ]
+    },
+    {
+      "id": "WN",
+      "name": "WHITE NOVA",
+      "symbol": 15,
+      "shades": [
+        "#e1e1e1",
+        "#ffffff",
+        "#e1e1e1",
+        "#a9a9a9",
+        "#9b9b9b",
+        "#222222"
+      ]
+    },
+    {
+      "id": "CG",
+      "name": "CREAM GALAXY",
+      "symbol": 16,
+      "shades": [
+        "#fffadb",
+        "#eadcab",
+        "#d5c88a",
+        "#ffb491",
+        "#ea6565",
+        "#b81a1a"
+      ]
+    },
+    {
+      "id": "MO",
+      "name": "MAGENTA ORBIT",
+      "symbol": 17,
+      "shades": [
+        "#ffc3ff",
+        "#ffadff",
+        "#f34ef2",
+        "#82237f",
+        "#701e6e",
+        "#3f0a3e"
+      ]
+    },
+    {
+      "id": "JA",
+      "name": "JAVA ANTIMATTER",
+      "symbol": 18,
+      "shades": [
+        "#5d7b3b",
+        "#5e773f",
+        "#557234",
+        "#375124",
+        "#183403",
+        "#0d2b08"
+      ]
+    },
+    {
+      "id": "RF",
+      "name": "RED FIRE",
+      "symbol": -1,
+      "shades": [
+        "#e0cac7",
+        "#cb9a99",
+        "#c56573",
+        "#c4443d",
+        "#a61b03",
+        "#7c1700"
+      ]
+    },
+    {
+      "id": "GS",
+      "name": "GREY SKY",
+      "symbol": -1,
+      "shades": [
+        "#cec5b8",
+        "#b6b8b5",
+        "#898b88",
+        "#696b68",
+        "#5c5e5b",
+        "#444643"
+      ]
+    },
+    {
+      "id": "BD",
+      "name": "BROWN DESERT",
+      "symbol": -1,
+      "shades": [
+        "#fed8b9",
+        "#dbb48a",
+        "#c58950",
+        "#a1692b",
+        "#95581d",
+        "#724110"
+      ]
+    },
+    {
+      "id": "AB",
+      "name": "AMBER BLAZE",
+      "symbol": -1,
+      "shades": [
+        "#ffdeb7",
+        "#fdc175",
+        "#fca339",
+        "#e88613",
+        "#af5c00",
+        "#683800"
+      ]
+    },
+    {
+      "id": "JS",
+      "name": "JADE SUN",
+      "symbol": -1,
+      "shades": [
+        "#e9ffd6",
+        "#c6d7b6",
+        "#9eb096",
+        "#8e9881",
+        "#87917a",
+        "#4f5446"
+      ]
+    },
+    {
+      "id": "CI",
+      "name": "COBALT ICE",
+      "symbol": -1,
+      "shades": [
+        "#91a3ee",
+        "#6b81e3",
+        "#4365dc",
+        "#1b43bd",
+        "#1e2f97",
+        "#032172"
+      ]
+    },
+    {
+      "id": "RC",
+      "name": "ROSE CRATER",
+      "symbol": -1,
+      "shades": [
+        "#f8d0c5",
+        "#ff97cb",
+        "#fe68cf",
+        "#ff2fca",
+        "#cd0099",
+        "#660232"
+      ]
+    },
+    {
+      "id": "SG",
+      "name": "SAPPHIRE GEMINI",
+      "symbol": -1,
+      "shades": [
+        "#fcfffb",
+        "#bfefee",
+        "#78e0d6",
+        "#3acfc1",
+        "#20a298",
+        "#0b5a51"
+      ]
+    },
+    {
+      "id": "PL",
+      "name": "PURPLE LIGHTNING",
+      "symbol": -1,
+      "shades": [
+        "#ffcbfe",
+        "#cc99fe",
+        "#ce64fe",
+        "#ce00ff",
+        "#660197",
+        "#450068"
+      ]
+    },
+    {
+      "id": "AR",
+      "name": "ACID RAIN",
+      "symbol": -1,
+      "shades": [
+        "#b6e61f",
+        "#8fbb09",
+        "#5f7c0c",
+        "#51690d",
+        "#50680b",
+        "#314006"
+      ]
+    },
+    {
+      "id": "BQ",
+      "name": "BEIGE QUANTUM",
+      "symbol": -1,
+      "shades": [
+        "#f7f3dd",
+        "#efe4d0",
+        "#ead7a6",
+        "#dfbb9c",
+        "#ca746a",
+        "#890013"
+      ]
+    },
+    {
+      "id": "AA",
+      "name": "AZURE ASTEROID",
+      "symbol": -1,
+      "shades": [
+        "#e5f5e7",
+        "#9eeed4",
+        "#5ed6eb",
+        "#2ab6d9",
+        "#2693cc",
+        "#2362c1"
+      ]
+    },
+    {
+      "id": "NE",
+      "name": "NOIR ENIGMA",
+      "symbol": -1,
+      "shades": [
+        "#796969",
+        "#9c8c89",
+        "#574a4a",
+        "#574a4a",
+        "#2f2828",
+        "#100f0f"
+      ]
+    },
+    {
+      "id": "SC",
+      "name": "SILVER CLIMATE",
+      "symbol": -1,
+      "shades": [
+        "#c2e9f2",
+        "#9fc4d4",
+        "#89a8bc",
+        "#7492b2",
+        "#3c4a6f",
+        "#29334b"
+      ]
+    },
+    {
+      "id": "UW",
+      "name": "UMBER WAYPOINT",
+      "symbol": -1,
+      "shades": [
+        "#ffd09b",
+        "#ffb163",
+        "#e6723d",
+        "#ac5400",
+        "#852f00",
+        "#5c1b01"
+      ]
+    }
+  ]
+}
