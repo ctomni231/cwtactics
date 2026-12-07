@@ -3,7 +3,7 @@
     "type": "unit",
     "mod": [],
     "core": "RCKT",
-    "tags": ["ATNK", "@GRD", "@IND", "@BIK", "@VEH"],
+    "tags": ["ATNK", "@GRD", "@IND", "@BIK", "@VEH", "@LOB"],
     "HP": 100,
     "STAR_VALUE": 60,
     "MATERIAL": 0,

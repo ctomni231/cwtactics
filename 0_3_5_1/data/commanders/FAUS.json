@@ -210,9 +210,12 @@
           ]
         },
         "medallion": "Overtune",
+        "medallion_desc": "+1 HP heal at the start of each turn (owned units).",
         "elite": "Repair Boat",
+        "elite_desc": "A Black Boat that heals owned units on adjacent tiles by 1 HP at the start of each turn.",
         "pair_STUR": "Constellation",
-        "bio": "A Black Hole officer generated from a sample of Andy's DNA. He has no major weaknesses and is just like Andy in every way."
+        "bio": "A Black Hole officer generated from a sample of Andy's DNA. He has no major weaknesses and is just like Andy in every way.",
+        "coz": "Free repairs (owned veteran+ units in zone)."
       }
     }
   }

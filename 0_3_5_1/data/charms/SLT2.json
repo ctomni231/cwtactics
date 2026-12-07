@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -10,
+    "icon": "cosuper.png",
+    "left": "whiteboot.png",
+    "right": "downarrow.png",
+    "order": 192,
+    "actions": [
+      {
+        "id": "SLT2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 movement during SCOP (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sloth Shoes-",
+        "description": "-2 movement during SCOP"
+      }
+    }
+  }
+}

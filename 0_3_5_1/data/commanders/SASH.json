@@ -185,7 +185,7 @@
             "targetType": "player",
             "valueEffect": "_MORALE",
             "operation": "add",
-            "amount": "0 - {tgt:_MORALE} * ({plr:_FUNDS} / 500 * 1 / 100 __ 1)",
+            "amount": "0 - (({TGT_BAR} * ({plr:_FUNDS} / 500 * 1 / 100 __ 1) |_) __ {tgt:_MORALE})",
             "duration": 0,
             "priority": 50
           },
@@ -311,6 +311,7 @@
     "CWT": {
       "en": {
         "medallion": "Bull Market",
+        "medallion_desc": "Her units earn funds equal to 50% of the value of damage they deal to enemy units. Enemy power meters charge 50% slower.",
         "elite": "Snapper",
         "elite_desc": "+5% attack per filled star of your power meter; the enemy loses as much power meter as its attacks charge yours.",
         "name": "Sasha",
@@ -320,7 +321,7 @@
         "miss": "Pork Rinds",
         "d2d": "Income +10% from her properties.",
         "SASH_cop": "Market Crash",
-        "SASH_cop_desc": "Each enemy's power meter drops 1% per 500G of her funds. Enemies can't use powers while it lasts.",
+        "SASH_cop_desc": "Each enemy loses 1% of their full power meter per 500G of her funds. Enemies can't use powers while it lasts.",
         "SASH_scop": "War Bonds",
         "SASH_scop_desc": "Earns funds equal to 25% of the value of damage she deals. Enemies can't use powers while it lasts.",
         "quotes": {
@@ -361,7 +362,8 @@
         "pair_COLI": "Trust Fund",
         "pair_EDGE": "Confident Abilities",
         "pair_ALEX": "Perestroika",
-        "pair_SANJ": "Break the Bank"
+        "pair_SANJ": "Break the Bank",
+        "coz": "Veteran+ units in her zone earn funds equal to 25% of the value of damage they deal to enemy units."
       }
     }
   }

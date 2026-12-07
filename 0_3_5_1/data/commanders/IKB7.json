@@ -240,11 +240,11 @@
         "name": "IK-486-B7",
         "hit": "Fortresses",
         "miss": "Conquering",
-        "d2d": "+1 outer range (direct units that haven't moved). -1 outer range (indirect units).",
+        "d2d": "-1 movement (owned units). +1 outer range (direct units that haven't moved). -1 outer range (indirect units).",
         "IKB7_cop": "Blitz Tactics",
-        "IKB7_cop_desc": "+1 outer range (direct units that haven't moved). +20% firepower (units that haven't moved).",
+        "IKB7_cop_desc": "+1 outer range (direct units that haven't moved). +20% firepower (direct units that haven't moved).",
         "IKB7_scop": "Lightspeed Disaster",
-        "IKB7_scop_desc": "+1 outer range (direct units). +40% firepower (units that haven't moved).",
+        "IKB7_scop_desc": "+1 outer range (units that haven't moved). +40% firepower (direct units that haven't moved).",
         "quotes": {
           "power": [
             "Direct attack!",
@@ -269,8 +269,11 @@
         },
         "bio": "A robot invented by Lash. He really loves fortresses. His main program is developed to defend positions with less units.",
         "medallion": "Buckledown",
+        "medallion_desc": "+1 range (owned direct units that haven't moved).",
         "elite": "Mobile Bunker",
-        "pair_LASH": "Jungle Fortress"
+        "elite_desc": "An Anti-Tank that can move and fire at range, with +3 range if it waited last turn.",
+        "pair_LASH": "Jungle Fortress",
+        "coz": "+1 movement (owned veteran+ units in zone)."
       }
     }
   }

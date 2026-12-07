@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "mistwalker.png",
+    "left": "",
+    "right": "",
+    "order": 115,
+    "actions": [
+      {
+        "id": "MST1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "First-strike counterattacks (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mistwalker",
+        "description": "First-strike counterattacks"
+      }
+    }
+  }
+}

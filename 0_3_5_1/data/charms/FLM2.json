@@ -1,0 +1,36 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -4,
+    "icon": "loading.png",
+    "left": "lightning.png",
+    "right": "downarrow.png",
+    "order": 133,
+    "actions": [
+      {
+        "id": "FLM2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% defense (owned units)"
+      },
+      {
+        "id": "FLM2_2",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% morale charge rate (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Flimsy-",
+        "description": "-16% defense, +20% power charge speed"
+      }
+    }
+  }
+}

@@ -381,7 +381,9 @@
           ]
         },
         "pair_KIND": "Eternal Flame",
-        "medallion": "Vitalizing Death"
+        "medallion": "Vitalizing Death",
+        "medallion_desc": "-1 movement (enemy units while an enemy power is used).",
+        "coz": "Veteran+ units in the zone repair 1 HP at the start of his turn, paid from funds like a property repair."
       }
     }
   }

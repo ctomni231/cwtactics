@@ -320,11 +320,11 @@
         "bio": "An old relative of Olaf, but with a bumbling goofy personality. He gave up being a mayor and went wilderness hunting for many years to help save the forests. Was really good at rallying support, and looks to bring his experiences to the battlefield.",
         "hit": "Marches",
         "miss": "Marathons",
-        "d2d": "+1 movement and -20% defence (owned units). Units take 1 HP of damage after attacking at full reach: directs after moving their full movement, indirects at their full range. Indirect units can fire up to 4 times a turn, losing 1 HP for each shot after the first.",
+        "d2d": "+1 movement and -20% defence (owned units). Units take 1 HP of damage after attacking at full reach: directs after moving their full movement, indirects at their full range.",
         "IVAN_cop": "Glory Rally",
-        "IVAN_cop_desc": "+10% attack and defence (owned units). +1 range (owned indirect units).",
+        "IVAN_cop_desc": "+10% attack and +1 movement (owned units). +1 HP heal, paid (owned units).",
         "IVAN_scop": "Glorybound Respite",
-        "IVAN_scop_desc": "+20% attack and +10% defence (owned units). +1 movement (owned units).",
+        "IVAN_scop_desc": "+20% attack and +2 movement (owned units). +3 HP heal, paid (owned units).",
         "quotes": {
           "power": [
             "Y'all can run, but you can't hide!",
@@ -351,7 +351,10 @@
         "pair_EAGL": "Overkill",
         "pair_JAVI": "Shielded Slaughter",
         "medallion": "Battery Assault",
-        "elite": "Gloryseeker"
+        "medallion_desc": "Owned indirect units can attack up to 4 times per turn, taking 1 HP of damage for each attack after the first.",
+        "elite": "Gloryseeker",
+        "elite_desc": "A Destroyer that heals 1 HP at the start of each turn.",
+        "coz": "+10% defence (owned veteran+ units in zone). +1 range (owned indirect veteran+ units in zone)."
       }
     }
   }

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 5,
+    "icon": "prairiedog.png",
+    "left": "goldboot.png",
+    "right": "",
+    "order": 57,
+    "actions": [
+      {
+        "id": "PRR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "Perfect Movement on PLIN (owned units in clear weather)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Prairie Dog",
+        "description": "1 plain movement cost in clear weather"
+      }
+    }
+  }
+}

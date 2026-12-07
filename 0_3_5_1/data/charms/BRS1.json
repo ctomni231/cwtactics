@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 1,
+    "icon": "brawler.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 1,
+    "actions": [
+      {
+        "id": "BRS1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+5% attack (owned @DIR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Bruiser",
+        "description": "+5% Direct Attack"
+      }
+    }
+  }
+}

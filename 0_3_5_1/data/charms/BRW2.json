@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "brawler.png",
+    "left": "dagger.png",
+    "right": "4.png",
+    "order": 4,
+    "actions": [
+      {
+        "id": "BRW2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% attack (owned @DIR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Brawler+",
+        "description": "+20% Direct Attack"
+      }
+    }
+  }
+}

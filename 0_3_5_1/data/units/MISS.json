@@ -3,7 +3,7 @@
     "type": "unit",
     "mod": [],
     "core": "RCKT",
-    "tags": ["MISS", "@GRD", "@IND", "@TIR", "@VEH", "@SAM"],
+    "tags": ["MISS", "@GRD", "@IND", "@TIR", "@VEH", "@SAM", "@LOB", "@RCN"],
     "HP": 100,
     "STAR_VALUE": 70,
     "MATERIAL": 0,

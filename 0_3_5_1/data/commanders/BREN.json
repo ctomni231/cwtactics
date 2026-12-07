@@ -352,7 +352,7 @@
     "CWT": {
       "en": {
         "elite": "IFV",
-        "elite_desc": "APC defense; carries 1 foot soldier; +100% capture rate.",
+        "elite_desc": "APC defense; carries 1 foot soldier; can capture.",
         "name": "Brenner",
         "army": "12th Battalion",
         "bio": "Captain of the 12th Battalion. He believes in the good in people and stops to help anyone in need, even in a ruined world.",
@@ -364,6 +364,7 @@
         "BREN_scop": "Lifeline",
         "BREN_scop_desc": "{ +0 / +20 }% (owned units). +3 HP heal (owned units, loaded ones too). +2 movement (owned loaded units).",
         "medallion": "Reinforce",
+        "medallion_desc": "Owned units cheat death while his powers are active.",
         "pair_LINN": "Heartbreak",
         "pair_WILL": "Mentorship",
         "quotes": {
@@ -388,7 +389,8 @@
             "I'll take it from here. Stay together!",
             "Brenner here. Nobody gets left behind."
           ]
-        }
+        },
+        "coz": "{ +2 / +6 }% (owned units in the zone), plus the same again per rank. Free repairs (owned veteran+ units on owned properties in the zone)."
       }
     }
   }

@@ -2,7 +2,7 @@
   "CWT": {
     "type": "terrain",
     "mod": [],
-    "tags": ["MRSH", "@NATURE", "@BEACH"],
+    "tags": ["MRSH", "@NATURE", "@BEACH", "@H2O"],
     "DEF": 0,
     "STEP": 0,
     "LEVEL": 20,

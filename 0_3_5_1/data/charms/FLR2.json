@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "icebreaker.png",
+    "left": "",
+    "right": "plus.png",
+    "order": 112,
+    "actions": [
+      {
+        "id": "FLR2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "{During owned powers} Heavy Snow (1 day)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Flurry+",
+        "description": "Heavy Snow (1 day)"
+      }
+    }
+  }
+}

@@ -10,8 +10,8 @@
     "build": {
       "COST": 15000,
       "at": "@WTR",
-      "condition": "{count:O:#APRT} + {count:O:#TAPT}",
-      "needs": ["APRT"]
+      "condition": "{count:O:#APRT} * {count:O:#TAPT} * {count:O:#PORT} * {count:O:#TSPT}",
+      "needs": ["APRT", "TAPT", "PORT", "TSPT"]
     },
     "MOVE": 8,
     "VISION": [-1, 4],

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "sandscorpion.png",
+    "left": "",
+    "right": "",
+    "order": 113,
+    "actions": [
+      {
+        "id": "DSR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "{During owned powers} Light Sandstorm (1 day)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Desert Lord",
+        "description": "Light Sandstorm (1 day)"
+      }
+    }
+  }
+}

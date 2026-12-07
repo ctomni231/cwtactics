@@ -247,128 +247,226 @@
     "type": "INFT",
     "x": 3,
     "y": 2,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 3,
     "type": "MECH",
     "x": 3,
     "y": 3,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 4,
     "type": "RECN",
     "x": 3,
     "y": 4,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 5,
     "type": "TANK",
     "x": 3,
     "y": 5,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 6,
     "type": "MDTK",
     "x": 3,
     "y": 6,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 7,
     "type": "MTNK",
     "x": 3,
     "y": 7,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 8,
     "type": "APCR",
     "x": 3,
     "y": 8,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 9,
     "type": "ARTY",
     "x": 3,
     "y": 9,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 10,
     "type": "RCKT",
     "x": 2,
     "y": 2,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 11,
     "type": "AAIR",
     "x": 2,
     "y": 3,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 12,
     "type": "MISS",
     "x": 2,
     "y": 4,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 13,
     "type": "FGTR",
     "x": 2,
     "y": 5,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 14,
     "type": "BMBR",
     "x": 2,
     "y": 6,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 15,
     "type": "BCTR",
     "x": 2,
     "y": 7,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 16,
     "type": "TCTR",
     "x": 2,
     "y": 8,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
    },
    {
     "id": 17,
     "type": "STLH",
     "x": 2,
     "y": 9,
-    "owner": 1,
-    "HP": 1
+    "owner": 1
+   }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 2,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 4,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 5,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 6,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 7,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 8,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 9,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 10,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 11,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 12,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 13,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 14,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 15,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 16,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 17,
+    "values": {
+     "HP": 1
+    }
    }
   ]
  },
@@ -387,7 +485,7 @@
  "text": {
   "CWT": {
    "en": {
-    "name": "Peril Maze",
+    "name": "Peril Maze (Intelligent Systems) [DS / OTHER]",
     "description": "Dual Strike map (mode 9). Opponents: Koal (Black Hole). S-rank: 11 days."
    }
   }

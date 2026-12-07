@@ -442,7 +442,10 @@
         },
         "pair_FLAK": "High Voltage",
         "medallion": "Breakdown",
-        "elite": "Junkyard"
+        "medallion_desc": "Units lose defense. (100/80)",
+        "elite": "Junkyard",
+        "elite_desc": "A Piperunner whose incendiary rounds spread to tiles within 1 tile of the target.",
+        "coz": "Veteran+ units in the zone lose firepower. (80/100 veteran+ in zone)"
       }
     }
   }

@@ -3,15 +3,15 @@
     "type": "unit",
     "mod": [],
     "core": "RCKT",
-    "tags": ["ACRT", "@GRD", "@IND", "@HVR", "@VEH", "@FLT"],
+    "tags": ["ACRT", "@GRD", "@IND", "@HVR", "@VEH", "@FLT", "@LOB"],
     "HP": 100,
     "STAR_VALUE": 60,
     "MATERIAL": 0,
     "build": {
       "COST": 10000,
       "at": "@GRD",
-      "condition": "{count:O:#PORT} + {count:O:#TSPT}",
-      "needs": ["PORT"]
+      "condition": "{count:O:#BASE} * {count:O:#FORT} * {count:O:#PORT} * {count:O:#TSPT}",
+      "needs": ["BASE", "FORT", "PORT", "TSPT"]
     },
     "MOVE": 4,
     "VISION": [-1, 4],

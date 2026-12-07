@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -1,
+    "icon": "sharpshooter.png",
+    "left": "dagger.png",
+    "right": "minus.png",
+    "order": 126,
+    "actions": [
+      {
+        "id": "GLS1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-10% attack (owned @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Glass Eyes",
+        "description": "-10% indirect Attack"
+      }
+    }
+  }
+}

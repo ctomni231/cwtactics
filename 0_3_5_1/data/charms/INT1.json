@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -8,
+    "icon": "prairiedog.png",
+    "left": "bluedown.png",
+    "right": "minus.png",
+    "order": 185,
+    "actions": [
+      {
+        "id": "INT1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 terrain star (enemy units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Intel Leak",
+        "description": "+1 enemy terrain star"
+      }
+    }
+  }
+}

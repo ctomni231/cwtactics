@@ -304,11 +304,11 @@
         "bio": "An young enigmatic girl who serves Silver Climate. Deceptively dangerous.",
         "hit": "Victory",
         "miss": "Uncertainty",
-        "d2d": "Mina's unstable emotional state resulted in no strengths or weaknesses for all types of unit. (Bland)",
+        "d2d": "-25% boarding cost.",
         "MINA_cop": "Portent of Misfortune",
         "MINA_cop_desc": "Unit's defenses may unexpectedly rise. (-50% enemy L)",
         "MINA_scop": "Dark Lightning",
-        "MINA_scop_desc": "More expensive enemy units suffer five HP of damage. (5MD to 20% most expensive enemies)",
+        "MINA_scop_desc": "Heavy Thunderstorm for 1 day. The 20% most expensive enemy units take 5 HP damage.",
         "quotes": {
           "power": [
             "Enemy is in range. Activating counter-measures...",
@@ -336,7 +336,10 @@
         "pair_JULI": "Carrot and Stick",
         "pair_XAVI": "Kaleidoscope",
         "medallion": "Schizophrenia",
-        "elite": "Plasma Ball"
+        "medallion_desc": "Owned units are immune to Thunderstorm and Rain.",
+        "elite": "Plasma Ball",
+        "elite_desc": "A Neotank that heals 3 HP at the start of each turn during a Thunderstorm and can't be stunned.",
+        "coz": "+25% maximum luck (owned veteran+ units in the zone)."
       }
     }
   }

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "icebreaker.png",
+    "left": "",
+    "right": "",
+    "order": 111,
+    "actions": [
+      {
+        "id": "FLR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "{During owned powers} Light Snow (1 day)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Flurry",
+        "description": "Light Snow (1 day)"
+      }
+    }
+  }
+}

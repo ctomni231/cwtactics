@@ -593,8 +593,11 @@
         "hit": "Reckless Driving",
         "miss": "Written Tests",
         "medallion": "Peak Performance",
+        "medallion_desc": "+1 movement (owned repaired units).",
         "elite": "Burnout Launcher",
-        "pair_ANDY": "Repair Shop"
+        "elite_desc": "An Anti-Tank that can attack twice during the owner's turn.",
+        "pair_ANDY": "Repair Shop",
+        "coz": "Veteran+ tire and bike units in the zone are resupplied at the start of each turn."
       }
     }
   }

@@ -416,11 +416,11 @@
         "bio": "A mysterious rabbit that appeared one day like magic. Known as the Ace of Spades.",
         "hit": "Card Games",
         "miss": "Accidents",
-        "d2d": "-> Launch allows units to unload and act (move, attack, capture, etc. immediately after) +1 movement (owned transport units) Unload is replaced by Launch (owned units in transports start of turn)",
+        "d2d": "+1 movement (owned transport units). Transports can Eject loaded soldiers.",
         "LILY_cop": "Rabbit Math",
-        "LILY_cop_desc": "+1 movement (owned transport units) Can build mechs within load slot for -66% deployment cost (owned ground transport units)",
+        "LILY_cop_desc": "+1 movement (owned transport units). Ground transports can build Infantry and Mechs inside themselves; Mechs built this way cost 66% less.",
         "LILY_scop": "Royal Flash",
-        "LILY_scop_desc": "Teleport random units into transports (owned foot-soldier units) +150% capture rate (owned foot-soldier units) Unload is replaced by Launch (owned foot-soldier units in transports)",
+        "LILY_scop_desc": "Unloaded foot soldiers teleport into owned transports with room. +50% capture rate (owned foot-soldier units). Transports can Eject soldiers.",
         "quotes": {
           "power": [
             "For my next trick, all your units will disappear!",
@@ -443,7 +443,10 @@
           ]
         },
         "medallion": "Ace of Spades",
-        "elite": "Rabbit Foot"
+        "medallion_desc": "+1 rank (one random owned transport unit at the start of each turn).",
+        "elite": "Rabbit Foot",
+        "elite_desc": "An Anti-Tank that can carry 2 foot soldiers.",
+        "coz": "Veteran+ transport units in the zone can Eject."
       }
     }
   }

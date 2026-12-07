@@ -443,7 +443,9 @@
         "hit": "Honor",
         "miss": "Eagle",
         "medallion": "On-guard",
+        "medallion_desc": "+1 movement (owned units) while an enemy power is active.",
         "elite": "Cavalier Tank",
+        "elite_desc": "A Tank with +5% attack per tile moved.",
         "d2d": "-10% attack (owned units) +5% attck per fuel spent (owned units)",
         "RICA_cop": "Honorable Charge",
         "RICA_cop_desc": "+1 movement (owned units) Perfect movement (owned units in clear weather)",
@@ -469,7 +471,8 @@
             "Saddle up! I lead the charge!",
             "En garde!"
           ]
-        }
+        },
+        "coz": "Veteran+ units in the zone get -5% attack, but during his turn direct vehicles that moved their full range and indirect vehicles firing at their maximum range get +25% attack."
       }
     }
   }

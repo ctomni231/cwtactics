@@ -637,8 +637,10 @@
           ]
         },
         "medallion": "Hideaway",
+        "medallion_desc": "Hidden (owned units on forests and mountains)",
         "elite": "Deadshot",
-        "elite_desc": "A Mech with the Flame Tank's damage against ground and low-air units and +1 movement. It fires as an indirect unit as far as it can see."
+        "elite_desc": "A Mech with the Flame Tank's damage against ground and low-air units and +1 movement. It fires as an indirect unit as far as it can see.",
+        "coz": "+30% attack (owned veteran+ Mech units on mountains) +30% defense (owned veteran+ indirect units on forests)"
       }
     }
   }

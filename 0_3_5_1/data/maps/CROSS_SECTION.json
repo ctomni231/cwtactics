@@ -299,7 +299,7 @@
  "text": {
   "CWT": {
    "en": {
-    "name": "Cross Section",
+    "name": "Cross Section (x0_000) [VERSUS]",
     "description": "It's the partial derivative with respect to y."
    }
   }

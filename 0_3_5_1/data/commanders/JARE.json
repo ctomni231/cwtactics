@@ -414,7 +414,7 @@
         "JARE_cop": "Firewall",
         "JARE_cop_desc": "Enemy movement costs are increased by one. (+1 enemy M cost)",
         "JARE_scop": "Firewhirl",
-        "JARE_scop_desc": "Enemies within attack range of one of Jared's units suffer an extra attack using a fraction of their power. (25% dmg to enemies in range, 4HP dmg cap)",
+        "JARE_scop_desc": "Units that have already acted can act again, only to attack from where they stand, at 25% firepower.",
         "quotes": {
           "power": [
             "I never fail. It's time you learned that!",
@@ -462,7 +462,10 @@
         "pair_CARR": "Security Hole",
         "pair_ENIA": "Fire and Thunder",
         "medallion": "Smokescreen",
-        "elite": "Explorer Bike"
+        "medallion_desc": "Enemy vision is reduced by one. (-1 enemy vision)",
+        "elite": "Explorer Bike",
+        "elite_desc": "A Bike that counts as an infantry unit.",
+        "coz": "Veteran units in the zone move through terrain more easily. (-1 M cost, veteran+ in zone)"
       }
     }
   }

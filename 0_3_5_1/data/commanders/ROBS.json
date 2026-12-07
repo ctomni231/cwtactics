@@ -649,8 +649,11 @@
           ]
         },
         "medallion": "World Order",
+        "medallion_desc": "+1 movement for owned units, but they cost 25% more to deploy.",
         "elite": "Nuclea-Copter",
-        "pair_STUR": "Space Invaders"
+        "elite_desc": "A T-Copter that explodes when destroyed, dealing damage to all units within 2 tiles: 3 HP if empty, 4 HP if carrying an Infantry, 5 HP if carrying a Mech.",
+        "pair_STUR": "Space Invaders",
+        "coz": "+10% attack and +10% defense (owned veteran+ units in the zone)."
       }
     }
   }

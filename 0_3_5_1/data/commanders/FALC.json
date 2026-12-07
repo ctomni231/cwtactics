@@ -461,7 +461,10 @@
         "pair_GRAV": "Debilitate",
         "pair_MELA": "Omnivore",
         "medallion": "Future Sight",
-        "elite": "Titan"
+        "medallion_desc": "Enemy units become unreliable. (-10% enemy min and max L)",
+        "elite": "Titan",
+        "elite_desc": "A Black Boat that can Dive and Rise away from shoals. While dived it counts as a sea unit, uses 4 more fuel per day and has 5 lower firing level.",
+        "coz": "Veteran+ units in the zone may deal more damage than expected. (+20% max L veteran+ in zone)"
       }
     }
   }

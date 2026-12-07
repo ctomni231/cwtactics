@@ -455,7 +455,7 @@
     "CWT": {
       "en": {
         "elite": "Dark Zeppelin",
-        "elite_desc": "Transport Copter defense; mid-air movement 4; range 2-4.",
+        "elite_desc": "Transport Copter defense; air unit with mid-air movement 5; range 2-4.",
         "name": "Hawke",
         "army": "Black Hole",
         "bio": "A commander of the Black Hole army who will stop at nothing to achieve his goals. Was second in command to Sturm, before he eliminated him.",
@@ -515,7 +515,9 @@
         "pair_LASH": "Rebel Yell",
         "pair_FALC": "Birds of Prey",
         "pair_GRAV": "Antagonistic Desire",
-        "medallion": "Black Night"
+        "medallion": "Black Night",
+        "medallion_desc": "Terrain stars disabled (enemy units vs. owned units).",
+        "coz": "Loss of HP doesn't reduce firepower (owned veteran+ units in zone)."
       }
     }
   }

@@ -1,0 +1,22 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": ["TRAI"],
+    "scope": "unit",
+    "order": 38,
+    "enabled": "(1 - {src:_ACTED})",
+    "target": {
+      "kind": "none"
+    },
+    "buckets": ["train"],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Train",
+        "description": "On its own player's temporary building (Stronghold: ground units, Temp Airport: air units, Temp Seaport: sea units), the unit rises one rank for half its price, loses 1 Material if it has any, and waits."
+      }
+    }
+  }
+}

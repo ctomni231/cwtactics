@@ -367,7 +367,9 @@
           ]
         },
         "medallion": "Evasive Maneuvers",
-        "pair_GREY": "Wingmen"
+        "medallion_desc": "Units +20% defense against enemy units of a different unit type.",
+        "pair_GREY": "Wingmen",
+        "coz": "Air units in the zone { +6 / +8 }%, plus the same again per rank."
       }
     }
   }

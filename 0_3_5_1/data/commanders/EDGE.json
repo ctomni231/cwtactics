@@ -382,7 +382,10 @@
         "pair_GRIM": "Daredevil Business",
         "pair_JARE": "Forward Drive",
         "medallion": "Cliffhanger",
-        "elite": "Bulldozer"
+        "medallion_desc": "+10% deployment costs for enemy units.",
+        "elite": "Bulldozer",
+        "elite_desc": "A War Tank whose deployment cost counts as 0G for calculations.",
+        "coz": "+30% attack vs. units with higher deployment cost (veteran+ units in the zone)."
       }
     }
   }

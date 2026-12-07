@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "ranger.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 40,
+    "actions": [
+      {
+        "id": "RNG2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% attack (owned units on FRST)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Ranger+",
+        "description": "+16% forest attack"
+      }
+    }
+  }
+}

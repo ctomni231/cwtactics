@@ -319,8 +319,10 @@
       "ALIC"
      ]
     }
-   ],
-   "parked": true
+   ]
+  },
+  "rules": {
+   "propsToWin": 19
   }
  },
  "meta": {

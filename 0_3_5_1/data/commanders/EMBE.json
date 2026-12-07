@@ -329,7 +329,10 @@
         "pair_KOAL": "Road Rage",
         "pair_KIND": "Fire Starters",
         "medallion": "Infuriation",
-        "elite": "Firecracker"
+        "medallion_desc": "Offensive boost. (110/100)",
+        "elite": "Firecracker",
+        "elite_desc": "An Anti-Tank with incendiary rounds.",
+        "coz": "Veteran+ units in the zone counterattack first against enemies with less HP. (First-strike counters vs less HP, veteran+ in zone)"
       }
     }
   }

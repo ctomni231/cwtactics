@@ -230,7 +230,7 @@
     "CWT": {
       "en": {
         "elite": "Viper",
-        "elite_desc": "0.1 HP combat damage rounded down (enemy units vs. this unit)",
+        "elite_desc": "Units this unit hits drop to the lowest HP that shows the same displayed HP (e.g. 5.3 to 5.1; units above 1 HP).",
         "name": "Adder",
         "army": "Black Hole",
         "bio": "A self-absorbed commander who believes his skills are matchless. Second to Hawke in rank.",

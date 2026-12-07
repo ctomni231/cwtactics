@@ -242,7 +242,9 @@
           ]
         },
         "pair_TABI": "Weathervane",
-        "medallion": "Cursed Corridor"
+        "medallion": "Cursed Corridor",
+        "medallion_desc": "Enemy units take 2 HP damage at the start of their turn when the weather isn't Clear.",
+        "coz": "Owned units in the zone get +2% attack and +2% defense, plus another 2% of each per rank."
       }
     }
   }

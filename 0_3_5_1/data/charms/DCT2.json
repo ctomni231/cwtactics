@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -7,
+    "icon": "mechanic.png",
+    "left": "hp.png",
+    "right": "downarrow.png",
+    "order": 176,
+    "actions": [
+      {
+        "id": "DCT2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 HP repair heal (owned properties)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Duct Tape-",
+        "description": "-2 HP repair heal"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 7,
+    "icon": "goldrush.png",
+    "left": "",
+    "right": "",
+    "order": 83,
+    "actions": [
+      {
+        "id": "GLD1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+10% income (owned properties)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Gold Rush",
+        "description": "+10% Property Income"
+      }
+    }
+  }
+}

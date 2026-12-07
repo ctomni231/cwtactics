@@ -10,8 +10,8 @@
     "build": {
       "COST": 15000,
       "at": "@SKY",
-      "condition": "{count:O:#RADR} * ({count:O:#APRT} + {count:O:#TAPT})",
-      "needs": ["RADR", "APRT"]
+      "condition": "{count:O:#APRT} * {count:O:#TAPT} * {count:O:#BASE} * {count:O:#RADR}",
+      "needs": ["APRT", "TAPT", "BASE", "RADR"]
     },
     "MOVE": 8,
     "VISION": [-1, 7],

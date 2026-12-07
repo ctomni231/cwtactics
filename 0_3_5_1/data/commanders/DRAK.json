@@ -563,13 +563,13 @@
     "CWT": {
       "en": {
         "elite": "Frigate",
-        "elite_desc": "Ballistic primary 0-3 with 3 ammo and Artillery damage; +7% Light Rain chance.",
+        "elite_desc": "Ballistic primary 0-3 with 3 ammo and Artillery damage; while it is on the map, +7 weight to Rain in the daily weather roll.",
         "name": "Drake",
         "army": "Green Earth Army",
         "bio": "A relaxed and carefree former pirate, he often calms the waters between Jess and Eagle.",
         "hit": "The Sea",
         "miss": "Heights",
-        "d2d": "Immune to rain. Naval units +10% firepower, +5% defense and +1 movement. Air units -30% firepower.",
+        "d2d": "Immune to rain. Naval units +10% defense and +1 movement. Air units -20% firepower.",
         "DRAK_cop": "Tsunami",
         "DRAK_cop_desc": "Deals 1 HP damage to all enemy units and halves their fuel.",
         "DRAK_scop": "Typhoon",
@@ -612,7 +612,9 @@
         "pair_EAGL": "Stormwatch",
         "pair_TEMP": "Hailstorm",
         "pair_AMYY": "Unwavering Debt",
-        "medallion": "Squall Tactics"
+        "medallion": "Squall Tactics",
+        "medallion_desc": "Enemy units use twice as much fuel. Units on water or in rain gain 2 terrain stars. Air units -10% firepower.",
+        "coz": "Veteran+ units in the zone gain +20% firepower on water or in rain."
       }
     }
   }

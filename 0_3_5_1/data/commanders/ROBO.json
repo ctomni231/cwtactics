@@ -491,7 +491,9 @@
         "hit": "Puppet Shows",
         "miss": "Housework",
         "medallion": "Overheat",
+        "medallion_desc": "Repairs are free while his meter holds 2 or more stars.",
         "elite": "Repair Copter",
+        "elite_desc": "A T-Copter that heals owned units on adjacent tiles by 1 HP at the start of each turn (paid for like a normal repair).",
         "pair_ORWE": "Inferior Calculation",
         "d2d": "+10% firepower and defense, but -20% firepower and -10% defense with 2 or more stars charged. Can't use powers while his meter holds more than 2 and fewer than 6 stars.",
         "ROBO_cop": "Cooldown",
@@ -522,7 +524,8 @@
           ]
         },
         "pair_LASH": "Unforced Error",
-        "pair_ANDY": "Mission Abort"
+        "pair_ANDY": "Mission Abort",
+        "coz": "Veteran+ units in the zone heal 1 HP at the start of each turn while his meter holds fewer than 2 stars."
       }
     }
   }

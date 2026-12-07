@@ -3,7 +3,7 @@
     "type": "unit",
     "mod": [],
     "core": "BSHP",
-    "tags": ["SUBM", "@WTR", "@DIR", "@SEA", "@STL"],
+    "tags": ["SUBM", "@WTR", "@DIR", "@SEA", "@STL", "@RCN"],
     "HP": 100,
     "STAR_VALUE": 90,
     "MATERIAL": 0,

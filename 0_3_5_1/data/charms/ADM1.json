@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "bshp.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 93,
+    "actions": [
+      {
+        "id": "ADM1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+3 base attack (owned @WTR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Admiral",
+        "description": "+3 sea class base damage"
+      }
+    }
+  }
+}

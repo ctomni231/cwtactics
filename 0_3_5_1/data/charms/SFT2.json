@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "brawler.png",
+    "left": "dagger.png",
+    "right": "downarrow.png",
+    "order": 125,
+    "actions": [
+      {
+        "id": "SFT2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% attack (owned @DIR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Softie-",
+        "description": "-16% Direct Attack"
+      }
+    }
+  }
+}

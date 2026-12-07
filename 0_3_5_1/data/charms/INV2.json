@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "invader.png",
+    "left": "pickaxe.png",
+    "right": "2.png",
+    "order": 66,
+    "actions": [
+      {
+        "id": "INV2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+2 capture rate (owned @SLR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Invader+",
+        "description": "+2 capture rate"
+      }
+    }
+  }
+}

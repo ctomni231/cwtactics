@@ -682,8 +682,10 @@
       "NATA"
      ]
     }
-   ],
-   "parked": true
+   ]
+  },
+  "rules": {
+   "killsToWin": 15
   }
  },
  "meta": {

@@ -279,6 +279,22 @@
         "amount": 1,
         "duration": -1,
         "priority": 50
+      },
+      {
+        "id": "SAMI_coz_capture",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({tgt:_RANK} >= 3) * {tgt:#@SLR} * (1 - {tile:#HQTR})",
+        "valueEffect": "%CAPTURE_RATE",
+        "operation": "add",
+        "amount": 50,
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
       }
     ],
     "elite": [
@@ -305,23 +321,6 @@
         "kind": "cop",
         "STARS": 3,
         "actions": [
-          {
-            "id": "SAMI_cop_capture",
-            "bucket": "stat",
-            "tags": [
-              "co",
-              "cop",
-              "capture"
-            ],
-            "valueOwner": "O",
-            "targetType": "unit",
-            "condition": "{tgt:#@SLR}",
-            "valueEffect": "%CAPTURE_RATE",
-            "operation": "add",
-            "amount": 50,
-            "duration": 1,
-            "priority": 50
-          },
           {
             "id": "SAMI_cop_foot_atk",
             "bucket": "stat",
@@ -489,11 +488,11 @@
         "bio": "A strong-willed Orange Star special forces commander who backs up Max and Andy.",
         "hit": "Chocolate",
         "miss": "Cowards",
-        "d2d": "Foot soldiers +20% firepower. Soldiers +50% capture rate. Other direct units -10% firepower. Transports +1 movement.",
+        "d2d": "Soldiers +20% firepower and +50% capture rate. Other direct units -10% firepower. Transports +1 movement.",
         "SAMI_cop": "Double Time",
-        "SAMI_cop_desc": "Foot soldiers +20% firepower and +1 movement. Soldiers +50% capture rate.",
+        "SAMI_cop_desc": "Soldiers +20% firepower; foot soldiers +1 movement.",
         "SAMI_scop": "Victory March",
-        "SAMI_scop_desc": "Foot soldiers +50% firepower and +2 movement. Soldiers capture in one turn (+2000% capture rate).",
+        "SAMI_scop_desc": "Soldiers +50% firepower and capture in one turn (+2000% capture rate). Foot soldiers +2 movement.",
         "quotes": {
           "power": [
             "You're not bad!  Now it's my turn!",
@@ -541,7 +540,9 @@
         },
         "pair_EAGL": "Earth and Sky",
         "pair_SONJ": "Girl Power",
-        "medallion": "Guerilla Raid"
+        "medallion": "Guerilla Raid",
+        "medallion_desc": "Properties she doesn't own (except HQs) keep any partial capture progress instead of resetting.",
+        "coz": "Veteran+ soldiers in the zone have perfect movement and +50% non-HQ capture rate."
       }
     }
   }

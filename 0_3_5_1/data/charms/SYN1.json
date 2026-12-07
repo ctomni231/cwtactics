@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "teamwork.png",
+    "left": "dagger.png",
+    "right": "3.png",
+    "order": 27,
+    "actions": [],
+    "pairCo": 1,
+    "lines": [
+      "+10% attack (owned units while this CO inactive)"
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Synergy",
+        "description": "+10% Tag CO's Attack"
+      }
+    }
+  }
+}

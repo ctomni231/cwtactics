@@ -70,9 +70,15 @@
             ],
             "valueOwner": "E",
             "targetType": "unit",
+            "target": {
+              "center": "tgt",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
             "valueEffect": "_HP",
             "operation": "add",
-            "amount": "0 - {TILES_MOVED} * 3.5",
+            "amount": "0 - ({TILES_MOVED} * 3.5 |_)",
             "duration": 1,
             "priority": 50
           }
@@ -347,9 +353,15 @@
             ],
             "valueOwner": "E",
             "targetType": "unit",
+            "target": {
+              "center": "tgt",
+              "expansion": "circle",
+              "radius": 0,
+              "level": "perfect"
+            },
             "valueEffect": "_HP",
             "operation": "add",
-            "amount": "0 - {TILES_MOVED} * (0.35 * 10)",
+            "amount": "0 - ({TILES_MOVED} * (0.35 * 10) |_)",
             "duration": 1,
             "priority": 50
           },
@@ -539,7 +551,7 @@
   "meta": {
     "source": "OtherCCO.txt lines 156-181",
     "notes": [
-      "COP: 0.35 HP per tile = 3.5 true HP per tile moved, applied once per move and floored, so a 1-tile move deals 3.",
+      "COP: 0.35 HP per tile = 3.5 true HP per tile moved, only to the enemy unit that moved (target center tgt), applied once per move with the damage floored: 1 tile 3, 2 tiles 7, 3 tiles 10 (user, 2026-12-05). Non-lethal, except in Acid Rain.",
       "CWT intake 2026-11-18 (reports/intake/ARTE.md): both powers set heavy Thunderstorm for 1 day; Rain, Acid Rain and Thunderstorm immunity (IMMUNE_<weather> tags) and the attack and COZ defense bonuses work in any of the three; the SCOP's hidden captures were dropped (the paste is the newer design); Nana and Ozzy synergy kept; Dreadnaught (-20) is no game CO yet, a design line.",
       "Great Deluge: +1 WEATHER_DAYS for Artemis (as Aira's medallion): his power weather, always Thunderstorm, lasts a day longer; natural weather isn't lengthened. '-1 vision [min 0]': vision can't go below 0 anyway, so it is '-1 vision'. Vision disabled (enemy properties): their properties see nothing while the power lasts (vision -1, its floor lowered to -1; vision 0 would still show their own tile). Whirlpool: -1 HP to enemy units next to it at his start of turn."
     ]
@@ -553,11 +565,11 @@
         "bio": "Orange Star's hotheaded advisor turned CO. Has a weakness for cute girls.",
         "hit": "Rainy days",
         "miss": "Tripping over his own feet",
-        "d2d": "Artemis' troops receive an attack bonus during rain. They suffer no vision penalty in rain.",
+        "d2d": "+10% attack in rain, acid rain or thunderstorm; immune to all three.",
         "ARTE_cop": "Flash Flood",
-        "ARTE_cop_desc": "Causes rain to fall. Enemies take damage if they move and as such, the more they move, the more damage is dealt.",
+        "ARTE_cop_desc": "Causes a heavy thunderstorm for 1 day. +15% firepower in rain or storm. Enemies take 0.35 HP per tile moved. Enemy properties have no vision.",
         "ARTE_scop": "Torrential Rain",
-        "ARTE_scop_desc": "Causes rain to fall. Enemies lose an additional one vision and cannot see their properties being captured. Firepower is increased.",
+        "ARTE_scop_desc": "Causes a heavy thunderstorm for 1 day. Enemies -1 vision and their properties have no vision. +25% firepower in rain or storm.",
         "quotes": {
           "power": [
             "I hope you packed your swimsuit!",
@@ -654,10 +666,13 @@
           }
         },
         "elite": "Whirlpool",
+        "elite_desc": "A Gunboat that deals 1 HP of damage to adjacent enemy units at the start of each turn.",
         "medallion": "Great Deluge",
+        "medallion_desc": "Weather caused by Artemis lasts one extra day.",
         "pair_RACH": "Ray of Hope",
         "pair_JULI": "Doublethink",
-        "pair_MINA": "Kinship’s Bond"
+        "pair_MINA": "Kinship’s Bond",
+        "coz": "+20% defense for veteran+ units in the zone in rain, acid rain or thunderstorm."
       }
     }
   }

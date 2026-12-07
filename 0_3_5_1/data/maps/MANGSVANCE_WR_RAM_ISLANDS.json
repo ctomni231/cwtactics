@@ -499,8 +499,11 @@
       "ITLO"
      ]
     }
-   ],
-   "parked": true
+   ]
+  },
+  "rules": {
+   "propsToWin": 39,
+   "incomePercent": [200, 100]
   }
  },
  "meta": {

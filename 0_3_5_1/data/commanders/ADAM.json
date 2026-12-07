@@ -1037,7 +1037,7 @@
         "miss": "Percent Errors",
         "d2d": "Adam's units get one-hit-kills more often. Units who destroy an enemy recieve a defense boost. However, the attack penalty from lost HP is increased. (Max luck OHKO, +15 def win, -3 atk per HP lost)",
         "ADAM_cop": "Decimation",
-        "ADAM_cop_desc": "Firepower rises slightly. After one of Adam's units destroys another unit, another allied unit's movement and firepower rises even more. (120/100, +15 atk +1M ally after KO)",
+        "ADAM_cop_desc": "Firepower rises slightly. After one of Adam's units destroys another unit, one random other unit of Adam's gets more movement and firepower. (120/100, +15 atk +1M to one of his units after KO)",
         "ADAM_scop": "Cartesian Cleanup",
         "ADAM_scop_desc": "Firepower rises and an enemy unit suffers two HP of damage. Units who destroy can move again although weaker, and an enemy unit suffers two HP of damage. (140/110,reanimation -30 -10 2dmg per KO)",
         "quotes": {
@@ -1064,7 +1064,9 @@
           ]
         },
         "elite": "Euler Recon",
+        "elite_desc": "A Recon that enemy units fight as if they were one rank lower. (-1 rank to enemies vs. this unit)",
         "medallion": "Calculus",
+        "medallion_desc": "Adam's units grow stronger as they take damage, gaining firepower for every HP lost. (+5 atk per HP lost)",
         "pair_KOSH": "Geek Out",
         "pair_NELL": "",
         "tag_ADAM_KO": "ADAM enemy unit KO",
@@ -1076,7 +1078,8 @@
         "ADAM_scop_press_dmg": "-2 HP damage (1 random enemy unit)",
         "ADAM_elite_1": "",
         "ADAM_scop_press_dmg_target": "one random enemy unit",
-        "ADAM_medallion_1": "+5% attack per HP lost (owned units)"
+        "ADAM_medallion_1": "+5% attack per HP lost (owned units)",
+        "coz": "Adam's veteran+ units in the zone that have destroyed an enemy unit gain a firepower boost. (+15 atk veteran+ after KO in zone)"
       }
     }
   }

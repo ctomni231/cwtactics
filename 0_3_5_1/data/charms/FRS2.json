@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "saleprice.png",
+    "left": "",
+    "right": "plus.png",
+    "order": 78,
+    "actions": [
+      {
+        "id": "FRS2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-8% deployment costs (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Fire Sale+",
+        "description": "-8% deployment costs"
+      }
+    }
+  }
+}

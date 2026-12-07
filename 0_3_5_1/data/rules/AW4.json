@@ -343,6 +343,7 @@
       "LNCH",
       "BLDT",
       "FLRE",
+      "FLRS",
       "REPR",
       "EXPL",
       "DELE",
@@ -537,7 +538,8 @@
       "UNITS_ALL",
       "CO_UNIT",
       "TURN_LIMIT",
-      "PROPS_TO_WIN"
+      "PROPS_TO_WIN",
+      "KILLS_TO_WIN"
     ],
     "settings": {
       "fog": 1,
@@ -550,6 +552,7 @@
       "income": 1000,
       "turnLimit": 0,
       "propsToWin": 0,
+      "killsToWin": 0,
       "charge": "AW4",
       "offensiveSiege": 0,
       "defensiveSiege": 0,

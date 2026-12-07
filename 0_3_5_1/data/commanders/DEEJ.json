@@ -447,7 +447,10 @@
           ]
         },
         "medallion": "Banger",
-        "elite": "Oracle"
+        "medallion_desc": "+1 load capacity (owned transport units)",
+        "elite": "Oracle",
+        "elite_desc": "A Recon with detection vision.",
+        "coz": "Veteran+ Infantry, Recons and Artillery in the zone get +1 movement."
       }
     }
   }

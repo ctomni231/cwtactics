@@ -336,11 +336,11 @@
         "bio": "The current commander of the Black Hole army. Believes Black Hole's ingenuity gives it a right to control the world.",
         "hit": "Sudoku",
         "miss": "Horror movies",
-        "d2d": "Unit defensive capabilities are unaffected by loss of HP. (HP loss doesn't affect def)",
+        "d2d": "No daily abilities.",
         "NAPO_cop": "Survival Tactics",
-        "NAPO_cop_desc": "Ground units restore 1.5 HP of health for each star inherent to their terrain. Air and naval units restore 3 HP of health. (+1.5HP land per def star, +3HP air/sea)",
+        "NAPO_cop_desc": "Ground units restore 1.5 HP of health per terrain star the unit has. Air and naval units restore 3 HP of health. (+1.5HP land per def star, +3HP air/sea)",
         "NAPO_scop": "Last Stand",
-        "NAPO_scop_desc": "Units fight as though they were four HP stronger and inflict extra damage relative to their terrain cover. (atk/def as +4HP, 0.5HP dmg per def star when atk)",
+        "NAPO_scop_desc": "+4 max HP and +4 HP heal (owned units). +5% attack per terrain star (owned units).",
         "quotes": {
           "power": [
             "Me and what army, you ask?  I have many more soldiers than you think.",
@@ -367,7 +367,10 @@
         "pair_FLAK": "Brain and Brawn",
         "pair_ADDE": "Snakes in the Grass",
         "medallion": "Bunker Tactics",
-        "elite": "Cyclops Terra"
+        "medallion_desc": "+2 terrain stars for owned units that waited.",
+        "elite": "Cyclops Terra",
+        "elite_desc": "An APC that builds twice as fast.",
+        "coz": "Veteran+ units in the zone don't lose defense as they lose HP."
       }
     }
   }

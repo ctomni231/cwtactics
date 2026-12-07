@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -4,
+    "icon": "mountaineer.png",
+    "left": "dagger.png",
+    "right": "minus.png",
+    "order": 157,
+    "actions": [
+      {
+        "id": "NSH1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-10% attack (owned units on MNTN)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "No Sherpa",
+        "description": "-10% mountain attack"
+      }
+    }
+  }
+}

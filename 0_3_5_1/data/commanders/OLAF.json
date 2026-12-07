@@ -462,7 +462,9 @@
         "pair_AIRA": "Endless Storm",
         "pair_WALT": "Hoarfrost",
         "pair_ALEX": "Iron Fist",
-        "medallion": "Whiteout"
+        "medallion": "Whiteout",
+        "medallion_desc": "Weather he causes lasts 1 extra day.",
+        "coz": "+20% attack for units in the zone during Snow."
       }
     }
   }

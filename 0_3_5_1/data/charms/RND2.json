@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "highanddry.png",
+    "left": "",
+    "right": "plus.png",
+    "order": 110,
+    "actions": [
+      {
+        "id": "RND2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "{During owned powers} Heavy Rain (1 day)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Rain Dance+",
+        "description": "Heavy Rain (1 day)"
+      }
+    }
+  }
+}

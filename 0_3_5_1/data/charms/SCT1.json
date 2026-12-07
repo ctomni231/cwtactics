@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "eagleeye.png",
+    "left": "vision.png",
+    "right": "",
+    "order": 61,
+    "actions": [
+      {
+        "id": "SCT1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 vision (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Scout",
+        "description": "+1 vision"
+      }
+    }
+  }
+}

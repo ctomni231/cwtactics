@@ -557,8 +557,11 @@
           ]
         },
         "medallion": "Clear Skies",
+        "medallion_desc": "Activating a power brings Heavy Clear weather for 1 day.",
         "elite": "Warbird",
-        "pair_NELL": "Amelia Earhart"
+        "elite_desc": "A Duster that attacks like a Bomber.",
+        "pair_NELL": "Amelia Earhart",
+        "coz": "+20% attack for veteran+ units in the zone in Clear weather."
       }
     }
   }

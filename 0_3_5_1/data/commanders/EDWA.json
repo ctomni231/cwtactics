@@ -434,7 +434,7 @@
         "miss": "Green Earth",
         "d2d": "Units possess average capabilities. (Bland)",
         "EDWA_cop": "Smuggled Goods",
-        "EDWA_cop_desc": "Can immediately issue orders to ground units that have been deployed this turn. Deployment prices drop. (75% costs, deployed units reanimate, limit 1 per base)",
+        "EDWA_cop_desc": "Can immediately issue orders to ground units that have been deployed this turn. Deployment prices drop. (75% costs, deployed units reanimate)",
         "EDWA_scop": "Diverted Funds",
         "EDWA_scop_desc": "Steals half of opponents' income. Enemy units on their own properties suffer one HP of damage. Deployment prices drop. (85% costs, 1HP dmg on-props, steals 50% enemy income)",
         "quotes": {
@@ -501,8 +501,11 @@
         "pair_COLI": "Business School",
         "pair_YUKI": "Shadow Merchants",
         "medallion": "Phishing",
+        "medallion_desc": "Enemy deployment prices rise and enemy properties give less income. (+5% enemy costs, -5% enemy income)",
         "elite": "Armored Launcher",
-        "pair_GRIM": "Black Merchants"
+        "elite_desc": "A Rockets that takes damage as an APC and can carry one foot soldier. (APC def, carries 1 soldier)",
+        "pair_GRIM": "Black Merchants",
+        "coz": "Veteran+ transport units in the zone can carry one more unit. (+1 load veteran+ transports in zone)"
       }
     }
   }

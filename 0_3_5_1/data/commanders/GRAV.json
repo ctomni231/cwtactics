@@ -142,7 +142,7 @@
         ],
         "valueOwner": "E",
         "targetType": "unit",
-        "condition": "(({tgt:_HP} / 10 |^) < 3) * {vs:owner}",
+        "condition": "(1 - {tgt:#CO_UNIT}) * (({tgt:_HP} / 10 |^) < 3) * {vs:owner}",
         "valueEffect": "_STUNNED",
         "operation": "set",
         "amount": 1,
@@ -183,7 +183,7 @@
             ],
             "valueOwner": "E",
             "targetType": "unit",
-            "condition": "(({tgt:_HP} / 10 |^) < 4)",
+            "condition": "(1 - {tgt:#CO_UNIT}) * (({tgt:_HP} / 10 |^) < 4)",
             "valueEffect": "_STUNNED",
             "operation": "set",
             "amount": 1,
@@ -365,7 +365,8 @@
       "HP thresholds read as displayed HP (2 HP = true HP 20 or less).",
       "CWT intake 2026-11-21 (user review): zone [0~0], Elite Leader from the Flame Tank. \"Paralyze\" = stun. \"< n HP\" counts displayed HP ((({tgt:_HP} / 10 |^) < n)); the game's old lines read the attacker's HP by mistake. D2D: after combat, an enemy unit under 3 HP that fought one of his units is stunned (not every enemy on the map). Medallion Black Death: a stunned enemy unit takes 1 HP damage at the start of its own turn, before the stun ends (enemyTurnStart). COZ [0~0]: the zone checks his own unit in the fight (an action on enemy units reading \"vs. owned units\" checks the zone on that owned unit), so enemies under 6 HP fighting his veteran+ unit in the zone (his CO unit) are stunned. Powers: map damage first, then enemy units under 4 HP (COP) / 5 HP (SCOP) are stunned (priority 60). Synergy: Ain +15 \"Decisive Ambush\" (merge kept the higher value), Skye +5 new.",
       "EMP Construct (user ruling 2026-11-21): it gets 1 Material when it becomes the leader; each attack it makes while it has Material stuns the unit it attacked (it still deals the napalm's damage) and uses 1 Material; with none it just attacks.",
-      "2026-11-23 user review: Lob is the Flame Tank's one command and carries its leader's ability: EMP Construct's Lob, while it has Material, fires a stun bolt at a tile in lob range (the enemy unit there is stunned; 1 Material and 1 mortar ammo) instead of setting it burning. Its napalm attacks no longer stun."
+      "2026-11-23 user review: Lob is the Flame Tank's one command and carries its leader's ability: EMP Construct's Lob, while it has Material, fires a stun bolt at a tile in lob range (the enemy unit there is stunned; 1 Material and 1 mortar ammo) instead of setting it burning. Its napalm attacks no longer stun.",
+      "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ]
   },
   "text": {
@@ -377,9 +378,9 @@
         "bio": "A former assassin dissatisfied with where Wars World is headed. Secretly aiding Hawke's cause and overtly aiding Beige Quantum, none knows where his true loyalties lie.",
         "hit": "Mystery Novels",
         "miss": "Romance Novels",
-        "d2d": "Enemy units with two or less HP become paralyzed. (2 or less HP become paralyzed)",
+        "d2d": "Enemy units (not CO units) left with two or less HP after fighting his units become paralyzed.",
         "GRAV_cop": "Plague",
-        "GRAV_cop_desc": "Enemy units suffer one HP of damage. Enemy units with three or less HP become paralyzed. (1MD, 3 or less HP become paralyzed)",
+        "GRAV_cop_desc": "Enemy units suffer one HP of damage. Enemy units (not CO units) with three or less HP become paralyzed. (1MD, 3 or less HP become paralyzed)",
         "GRAV_scop": "Perdition",
         "GRAV_scop_desc": "Enemy units suffer two HP of damage. Enemy units with four or less HP become paralyzed. (2MD, 4 or less HP become paralyzed)",
         "quotes": {
@@ -409,8 +410,11 @@
         "pair_FALC": "Debilitate",
         "pair_THAN": "Memento Mori",
         "medallion": "Black Death",
+        "medallion_desc": "Enemy units stunned during his turn suffer 1 HP of damage at the start of their turn.",
         "elite": "EMP Construct",
-        "pair_AINN": "Decisive Ambush"
+        "elite_desc": "A Flame Tank that gains 1 Material. Lob ★ spends it (or the medallion) to lob a stun bolt at one targeted enemy unit; Lob still sets the tile burning.",
+        "pair_AINN": "Decisive Ambush",
+        "coz": "Enemy units left with less than 6 HP after fighting his veteran+ units in the zone become stunned."
       }
     }
   }

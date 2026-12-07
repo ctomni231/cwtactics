@@ -503,7 +503,9 @@
             "...."
           ]
         },
-        "medallion": "Armageddon"
+        "medallion": "Armageddon",
+        "medallion_desc": "Heavy Earthquake for 1 day when an enemy uses a power.",
+        "coz": "Veteran+ units become their own pocket CO zone (their tile only) when not on an HQ. Defense matches offense (owned veteran+ units)."
       }
     }
   }

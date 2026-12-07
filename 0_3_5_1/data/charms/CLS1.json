@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -2,
+    "icon": "apcboost.png",
+    "left": "shield.png",
+    "right": "minus.png",
+    "order": 138,
+    "actions": [
+      {
+        "id": "CLS1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-20% defense (owned @TRN units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Classic APC",
+        "description": "-20% Transport Defense"
+      }
+    }
+  }
+}

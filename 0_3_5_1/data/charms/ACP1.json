@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "bmbr.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 91,
+    "actions": [
+      {
+        "id": "ACP1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+3 base attack (owned @SKY units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Ace Pilots",
+        "description": "+3 air class base damage"
+      }
+    }
+  }
+}

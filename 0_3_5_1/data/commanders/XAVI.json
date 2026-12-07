@@ -505,8 +505,10 @@
         "pair_CASS": "Hidden Agendas",
         "pair_TALY": "Wormhole",
         "medallion": "Virtual Dominance",
+        "medallion_desc": "On his turn, enemy units fighting his units get 2.5% bad luck per terrain star.",
         "elite": "Illusionist",
-        "elite_desc": "A War Tank that strikes twice and stays hidden."
+        "elite_desc": "A War Tank that strikes twice and stays hidden.",
+        "coz": "His veteran+ units in the zone +5% luck for each terrain star of the enemy's tile."
       }
     }
   }

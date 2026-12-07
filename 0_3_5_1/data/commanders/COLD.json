@@ -366,11 +366,11 @@
         "name": "Coldsteel",
         "hit": "Nine Inch Nails",
         "miss": "Max",
-        "d2d": "+1 move (owned TANK, ARTY, and BCTR units) +10% attack (owned TANK, ARTY, and BCTR units) -10% attack (owned non-transport units)",
+        "d2d": "+1 move (owned TANK, ARTY, and BCTR units) +10% attack (owned non-soldier units costing 10000G or less) -10% attack (owned non-transport units)",
         "COLD_cop": "Blitz",
-        "COLD_cop_desc": "+2 move (owned TANK, ARTY, and BCTR units)",
+        "COLD_cop_desc": "+2 move (owned TANK, ARTY, and BCTR units) +10% attack (owned non-soldier units costing 10000G or less)",
         "COLD_scop": "Breakthrough",
-        "COLD_scop_desc": "+3 move (owned TANK, ARTY, and BCTR units) +40% attack (owned TANK, ARTY, and BCTR units)",
+        "COLD_scop_desc": "+3 move (owned TANK, ARTY, and BCTR units) +40% attack (owned non-soldier units costing 10000G or less)",
         "quotes": {
           "power": [
             "Pssh...nothing personell, kid.",
@@ -394,7 +394,10 @@
         },
         "bio": "A Black Hole CO who specializes in mobile warfare. He prefers speed over heavy hits.",
         "elite": "Blitzrieg",
-        "medallion": "Lightweight"
+        "elite_desc": "An Artillery with 1 lower minimum range that can counterattack.",
+        "medallion": "Lightweight",
+        "medallion_desc": "+20% defense (owned units costing 10000G or less)",
+        "coz": "+20% defense (owned non-soldier veteran+ units costing 10000G or less in the zone)"
       }
     }
   }

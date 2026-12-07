@@ -442,8 +442,10 @@
           ]
         },
         "medallion": "Patience Virtue",
+        "medallion_desc": "His units that waited last turn strike twice.",
         "elite": "Bazooka Ninja",
-        "elite_desc": "A Mech that strikes first when attacked."
+        "elite_desc": "A Mech that strikes first when attacked.",
+        "coz": "Veteran+ units in his zone can move through enemy units."
       }
     }
   }

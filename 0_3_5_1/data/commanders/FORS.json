@@ -84,22 +84,6 @@
     ],
     "d2d": [
       {
-        "id": "FORS_d2d_zone_growth_off",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "d2d",
-          "pocket"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "valueEffect": "_ZONE_GROWTH_OFF",
-        "operation": "set",
-        "amount": 1,
-        "duration": -1,
-        "priority": 50
-      },
-      {
         "id": "FORS_d2d_rank_counter",
         "bucket": "stat",
         "tags": [
@@ -121,41 +105,53 @@
       {
         "id": "FORS_cop",
         "kind": "cop",
-        "STARS": 3,
+        "STARS": 2,
         "actions": [
           {
-            "id": "FORS_cop_counter",
+            "id": "FORS_cop_no_atk",
             "bucket": "stat",
             "tags": [
               "co",
               "cop",
-              "attack"
+              "cease_fire"
             ],
-            "valueOwner": "O",
+            "valueOwner": "A",
             "targetType": "unit",
-            "condition": "({vs:_CALC_COST} > {tgt:_CALC_COST})",
-            "valueEffect": "_COUNTER_PCT",
-            "operation": "add",
-            "amount": 50,
-            "duration": 1,
-            "priority": 50
-          },
-          {
-            "id": "FORS_cop_first_strike",
-            "bucket": "stat",
-            "tags": [
-              "co",
-              "cop",
-              "attack"
-            ],
-            "valueOwner": "O",
-            "targetType": "unit",
-            "condition": "({vs:_RANK} > {tgt:_RANK})",
-            "valueEffect": "_COUNTER_FIRST",
+            "valueEffect": "_WEAPON_OFF[*]",
             "operation": "set",
             "amount": 1,
             "duration": 1,
             "priority": 50
+          },
+          {
+            "id": "FORS_cop_no_capt",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "A",
+            "targetType": "unit",
+            "condition": "{tile:#@PROP}",
+            "operation": "ENGINE",
+            "run": "unit_capture_reset",
+            "bucket": "FORS_cop",
+            "priority": 50,
+            "duration": 0
+          },
+          {
+            "id": "FORS_cop_no_power",
+            "tags": [
+              "co",
+              "cop"
+            ],
+            "valueOwner": "A",
+            "targetType": "player",
+            "valueEffect": "_POWER_LOCK",
+            "operation": "set",
+            "amount": 1,
+            "bucket": "stat",
+            "priority": 50,
+            "duration": 1
           }
         ]
       },
@@ -223,38 +219,6 @@
     ],
     "medallion": [
       {
-        "id": "FORS_medallion_atk",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "medallion",
-          "attack"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "valueEffect": "%ATK",
-        "operation": "add",
-        "amount": 10,
-        "duration": -1,
-        "priority": 50
-      },
-      {
-        "id": "FORS_medallion_def",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "medallion",
-          "defense"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "valueEffect": "%DEF",
-        "operation": "add",
-        "amount": 10,
-        "duration": -1,
-        "priority": 50
-      },
-      {
         "id": "FORS_medallion_counter",
         "bucket": "stat",
         "tags": [
@@ -267,9 +231,40 @@
         "condition": "({vs:_CALC_COST} > {tgt:_CALC_COST})",
         "valueEffect": "_COUNTER_PCT",
         "operation": "add",
-        "amount": 100,
+        "amount": 50,
         "duration": -1,
         "priority": 50
+      },
+      {
+        "id": "FORS_medallion_rank_counter",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "({vs:_RANK} > {tgt:_RANK})",
+        "valueEffect": "_COUNTER_PCT",
+        "operation": "add",
+        "amount": 50,
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
+      },
+      {
+        "id": "FORS_medallion_rank",
+        "tags": [
+          "co",
+          "medallion"
+        ],
+        "valueOwner": "E",
+        "targetType": "unit",
+        "valueEffect": "_RANK",
+        "operation": "add",
+        "amount": -1,
+        "bucket": "enemyPowerUsed",
+        "priority": 50,
+        "duration": -1
       }
     ],
     "coz": [
@@ -337,9 +332,9 @@
         "bio": "A Lazurian commander called back from retirement to defend his homeland. He sees himself as a soldier, never a killer.",
         "hit": "Rules of War",
         "miss": "Tyrants",
-        "d2d": "{ +10 / +10 }% (owned units). Veteran units counterattack at +100% against more expensive enemies. His CO unit's pocket zone doesn't grow.",
-        "FORS_cop": "Badge of Honor",
-        "FORS_cop_desc": "+50% counterattacks (owned units vs. more expensive enemy units). First-strike counterattacks (owned units vs. higher ranked enemy units).",
+        "d2d": "+50% counterattacks (owned units vs. higher ranked enemy units).",
+        "FORS_cop": "Cease Fire",
+        "FORS_cop_desc": "Prevents attacking and powers for all players. Captures are also reset for all players.",
         "FORS_scop": "Field Promotion",
         "FORS_scop_desc": "+1 rank (owned units). +50% counterattacks (owned units vs. higher ranked enemy units). First-strike counterattacks (owned units vs. more expensive enemy units).",
         "quotes": {
@@ -366,7 +361,10 @@
           ]
         },
         "medallion": "Braveheart",
-        "pair_GAGE": "Stronghold"
+        "medallion_desc": "+50% counterattack damage (owned units vs. enemy units with a higher deployment cost). +50% counterattack damage (owned units vs. higher ranked enemy units). -1 rank (enemy units when an enemy power is activated).",
+        "pair_GAGE": "Stronghold",
+        "coz": "+2% attack and +2% defense, plus 2% more per rank (owned units in zone).",
+        "FORS_cop_no_atk": "Attacks disabled (all units)"
       }
     }
   }

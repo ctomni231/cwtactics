@@ -370,7 +370,9 @@
         "miss": "Machiavelli",
         "d2d": "Ain receives damage estimations from counterattacks. With this, he's able to keep enemy retaliation to a minimum. (Counter %, no luck enemy counters)",
         "AINN_cop": "Diversionary Tactics",
+        "AINN_cop_desc": "Ain's units can act and move again, and mist of war falls over all players. Enemy units lose one vision, but keep at least 1. (Move again, mist of war, -1V enemy, min 1V)",
         "AINN_scop": "Ace of Swords",
+        "AINN_scop_desc": "Ain's units can act and move again, and mist of war falls over all players. Enemy units lose two vision and cannot move through units allied to them. (Move again, mist of war, -2V enemy, enemy allies block movement)",
         "quotes": {
           "power": [
             "All warfare is based on deception. And there's no deceiving me.",
@@ -395,10 +397,13 @@
           ]
         },
         "elite": "Plato Storm",
+        "elite_desc": "A Stealth with double vision range. (2x vision)",
         "medallion": "Socrates Slam",
+        "medallion_desc": "Enemy units only receive half of their terrain stars, rounded up. (0.5x enemy terrain stars)",
         "pair_GRAV": "Jenseits von Gut und Böse",
         "pair_SABA": "High Visionary",
-        "pair_ZAND": "Winds of War"
+        "pair_ZAND": "Winds of War",
+        "coz": "Ain's veteran+ units in the zone gain one extra terrain star. (+1 terrain star veteran+ in zone)"
       }
     }
   }

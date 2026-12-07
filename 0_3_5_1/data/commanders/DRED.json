@@ -349,6 +349,7 @@
         "DRED_scop": "Unsinkable",
         "DRED_scop_desc": "Units { +30 / +50 }% and can't be reduced below 1 HP. Enemies his units counterattack take 2 more HP of damage.",
         "medallion": "Iron Wake",
+        "medallion_desc": "Vehicle units take 1 less HP of damage per attack while an enemy power is active.",
         "elite": "Leviathan",
         "elite_desc": "A Battleship that counterattacks indirect attacks within its range and recovers 1 HP each turn, at -1 movement.",
         "quotes": {
@@ -372,7 +373,8 @@
         },
         "pair_TALY": "Oblivion",
         "pair_MINA": "Darkness",
-        "pair_LEVE": "Dramatic Reversal"
+        "pair_LEVE": "Dramatic Reversal",
+        "coz": "Veteran+ units in the zone counterattack first."
       }
     }
   }

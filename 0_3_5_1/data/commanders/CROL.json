@@ -177,7 +177,9 @@
         "CROL_scop": "Four Leaf Clover",
         "CROL_scop_desc": "-70% negative luck (enemy units).",
         "elite": "Leprechaun",
+        "elite_desc": "An Anti-Tank that enemy units fight with -20% maximum luck.",
         "medallion": "Pot of Gold",
+        "medallion_desc": "Enemy units have -20% minimum luck.",
         "pair_RACH": "Windfall",
         "quotes": {
           "power": [
@@ -202,7 +204,8 @@
             "Time to find my clover!"
           ]
         },
-        "bio": "Born under a lucky star in a field with four leaf-clovers. Rumored to be the mother of two other lucky souls."
+        "bio": "Born under a lucky star in a field with four leaf-clovers. Rumored to be the mother of two other lucky souls.",
+        "coz": "Veteran+ units in the zone take 5 less base damage from attacks."
       }
     }
   }

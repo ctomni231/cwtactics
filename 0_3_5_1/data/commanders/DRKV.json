@@ -355,7 +355,7 @@
         "DRKV_cop": "Bloodbath",
         "DRKV_cop_desc": "-1 movement and -50% remaining fuel (enemy non-soldier units). -1 primary ammo (enemy units).",
         "DRKV_scop": "Death Sentence",
-        "DRKV_scop_desc": "Gains the income of each property his units stand on. -2 movement and -50% remaining fuel (enemy non-soldier units). Primary ammo drops to 1 (enemy units).",
+        "DRKV_scop_desc": "Gains one day's income of each enemy property his units stand on. -2 movement and -50% remaining fuel (enemy non-soldier units). Primary ammo drops to 1 (enemy units).",
         "quotes": {
           "power": [
             "Take everything that isn't nailed down!",
@@ -381,7 +381,10 @@
           ]
         },
         "medallion": "Raiding Party",
-        "elite": "Rough Rider"
+        "medallion_desc": "During his powers, enemy properties give 50% less income and he gains 50% of enemy income at the start of each enemy turn. Enemy repair costs are doubled.",
+        "elite": "Rough Rider",
+        "elite_desc": "A Bike that drains 25% of the remaining fuel of enemy units it fights and resupplies itself after combat.",
+        "coz": "Free repairs for his veteran+ units in the zone."
       }
     }
   }

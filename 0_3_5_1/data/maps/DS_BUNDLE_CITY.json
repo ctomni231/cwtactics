@@ -68,128 +68,112 @@
     "type": "MECH",
     "x": 4,
     "y": 4,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 1,
     "type": "MECH",
     "x": 4,
     "y": 6,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 2,
     "type": "MECH",
     "x": 6,
     "y": 8,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 3,
     "type": "MECH",
     "x": 8,
     "y": 8,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 4,
     "type": "MECH",
     "x": 10,
     "y": 6,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 5,
     "type": "MECH",
     "x": 10,
     "y": 4,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 6,
     "type": "MECH",
     "x": 5,
     "y": 7,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 7,
     "type": "MECH",
     "x": 9,
     "y": 7,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 8,
     "type": "MECH",
     "x": 5,
     "y": 3,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 9,
     "type": "MECH",
     "x": 9,
     "y": 3,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 10,
     "type": "MECH",
     "x": 6,
     "y": 4,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 11,
     "type": "MECH",
     "x": 8,
     "y": 4,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 12,
     "type": "MECH",
     "x": 7,
     "y": 8,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 13,
     "type": "MECH",
     "x": 4,
     "y": 5,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 14,
     "type": "MECH",
     "x": 10,
     "y": 5,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 15,
     "type": "MECH",
     "x": 7,
     "y": 5,
-    "owner": 0,
-    "HP": 30
+    "owner": 0
    },
    {
     "id": 16,
@@ -197,6 +181,120 @@
     "x": 7,
     "y": 6,
     "owner": 1
+   }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 0,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 1,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 2,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 4,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 5,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 6,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 7,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 8,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 9,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 10,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 11,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 12,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 13,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 14,
+    "values": {
+     "HP": 30
+    }
+   },
+   {
+    "on": "unit",
+    "id": 15,
+    "values": {
+     "HP": 30
+    }
    }
   ]
  },
@@ -214,7 +312,7 @@
  "text": {
   "CWT": {
    "en": {
-    "name": "Bundle City",
+    "name": "Bundle City (Intelligent Systems) [DS / OTHER]",
     "description": "Dual Strike map (mode 9). Opponents: Lash (Black Hole). S-rank: 2 days."
    }
   }

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 4,
+    "icon": "mountaineer.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 43,
+    "actions": [
+      {
+        "id": "MNT1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+10% attack (owned units on MNTN)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mountaineer",
+        "description": "+10% mountain attack"
+      }
+    }
+  }
+}

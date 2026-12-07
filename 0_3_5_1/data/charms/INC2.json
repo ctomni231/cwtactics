@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -9,
+    "icon": "goldrush.png",
+    "left": "",
+    "right": "downarrow.png",
+    "order": 184,
+    "actions": [
+      {
+        "id": "INC2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% income (owned properties)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Income Tax-",
+        "description": "-16% Property Income"
+      }
+    }
+  }
+}

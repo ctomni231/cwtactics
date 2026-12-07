@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "eagleeye.png",
+    "left": "vision.png",
+    "right": "4.png",
+    "order": 64,
+    "actions": [
+      {
+        "id": "EGL2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+5 piercing vision (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Eagle Eye+",
+        "description": "+5 piercing vision"
+      }
+    }
+  }
+}

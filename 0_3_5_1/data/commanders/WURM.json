@@ -336,9 +336,11 @@
           ]
         },
         "medallion": "Earth Core",
+        "medallion_desc": "His veteran+ ground units are hidden while an enemy power is used.",
         "elite": "Tunneler",
         "elite_desc": "A Black Bomb that is always hidden.",
-        "pair_TALY": "Excavation"
+        "pair_TALY": "Excavation",
+        "coz": "His veteran+ units in the zone +25% defense against indirect units."
       }
     }
   }

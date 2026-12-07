@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "snipeguard.png",
+    "left": "shield.png",
+    "right": "4.png",
+    "order": 20,
+    "actions": [
+      {
+        "id": "SNI2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% defense (owned units vs. enemy @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Snipe Shield+",
+        "description": "+20% Indirect Defense"
+      }
+    }
+  }
+}

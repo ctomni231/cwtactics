@@ -353,8 +353,10 @@
         "pair_OLAF": "Hoarfrost",
         "pair_AMYY": "Lord and Lady",
         "medallion": "Weapons Free",
+        "medallion_desc": "Enemy units lose 1 ammo when an enemy uses a power.",
         "elite": "Nostalgia Cannon",
-        "elite_desc": "An Anti-Tank with +2 range if it waited last turn."
+        "elite_desc": "An Anti-Tank with +2 range if it waited last turn.",
+        "coz": "On the enemy's turn, his veteran+ units in the zone deal back 10% of the damage an enemy attack deals them."
       }
     }
   }

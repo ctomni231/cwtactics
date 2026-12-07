@@ -481,7 +481,7 @@
         "bio": "A Green Earth commander who values chivalry and honor above all else. Often orders his units to charge.",
         "hit": "Honor",
         "miss": "Retreating",
-        "d2d": "Units +20% defense against indirect attacks.",
+        "d2d": "Units +20% defense against indirect attacks. His HQ counts as a Com Tower.",
         "JAVI_cop": "Tower Shield",
         "JAVI_cop_desc": "Com tower effects doubled. +10% defense against indirect attacks, and +10% defense for units that haven't moved.",
         "JAVI_scop": "Tower of Power",
@@ -534,7 +534,9 @@
         "pair_KANB": "Code of Honor",
         "pair_JESS": "Green Flash",
         "pair_SANJ": "Knights Errant",
-        "medallion": "HAM Radio"
+        "medallion": "HAM Radio",
+        "medallion_desc": "Owned Labs and temporary properties count as Com Towers, and owned Cities do too while a power is active.",
+        "coz": "Veteran+ units in the zone that haven't moved +20% defense."
       }
     }
   }

@@ -342,8 +342,10 @@
           ]
         },
         "medallion": "Team Tactics",
+        "medallion_desc": "Allied units +1% firepower for each allied unit.",
         "elite": "Battlehawk",
-        "elite_desc": "A Battle Copter that strikes twice on its own turn."
+        "elite_desc": "A Battle Copter that strikes twice on its own turn.",
+        "coz": "Damaged allied veteran+ units (under 10 HP) in his zone +20% defense."
       }
     }
   }

@@ -427,384 +427,674 @@
     "type": "TCTR",
     "x": 1,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 1,
     "type": "TCTR",
     "x": 2,
     "y": 2,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 2,
     "type": "MECH",
     "x": 2,
     "y": 4,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 3,
     "type": "TCTR",
     "x": 3,
     "y": 1,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 4,
     "type": "MECH",
     "x": 3,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 5,
     "type": "MDTK",
     "x": 3,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 6,
     "type": "TCTR",
     "x": 4,
     "y": 2,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 7,
     "type": "MECH",
     "x": 4,
     "y": 4,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 8,
     "type": "MDTK",
     "x": 4,
     "y": 6,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 9,
     "type": "MECH",
     "x": 5,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 10,
     "type": "NTNK",
     "x": 6,
     "y": 2,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 11,
     "type": "MDTK",
     "x": 6,
     "y": 5,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 12,
     "type": "LNDR",
     "x": 6,
     "y": 11,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 13,
     "type": "NTNK",
     "x": 7,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 14,
     "type": "RECN",
     "x": 8,
     "y": 1,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 15,
     "type": "RCKT",
     "x": 8,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 16,
     "type": "TANK",
     "x": 9,
     "y": 2,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 17,
     "type": "RCKT",
     "x": 9,
     "y": 4,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 18,
     "type": "RECN",
     "x": 10,
     "y": 1,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 19,
     "type": "TANK",
     "x": 10,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 20,
     "type": "TANK",
     "x": 10,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 21,
     "type": "MECH",
     "x": 11,
     "y": 1,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 22,
     "type": "ARTY",
     "x": 11,
     "y": 5,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 23,
     "type": "MECH",
     "x": 11,
     "y": 6,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 24,
     "type": "TANK",
     "x": 11,
     "y": 8,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 25,
     "type": "INFT",
     "x": 12,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 26,
     "type": "MECH",
     "x": 12,
     "y": 6,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 27,
     "type": "TANK",
     "x": 12,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 28,
     "type": "APCR",
     "x": 13,
     "y": 5,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 29,
     "type": "MECH",
     "x": 13,
     "y": 6,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 30,
     "type": "MISS",
     "x": 13,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 31,
     "type": "TANK",
     "x": 13,
     "y": 8,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 32,
     "type": "INFT",
     "x": 14,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 33,
     "type": "MISS",
     "x": 14,
     "y": 8,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 34,
     "type": "APCR",
     "x": 15,
     "y": 4,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 35,
     "type": "INFT",
     "x": 15,
     "y": 6,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 36,
     "type": "INFT",
     "x": 15,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 37,
     "type": "LNDR",
     "x": 15,
     "y": 12,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 38,
     "type": "AAIR",
     "x": 16,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 39,
     "type": "CRUS",
     "x": 16,
     "y": 13,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 40,
     "type": "AAIR",
     "x": 17,
     "y": 3,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 41,
     "type": "AAIR",
     "x": 17,
     "y": 4,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 42,
     "type": "AAIR",
     "x": 17,
     "y": 6,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 43,
     "type": "ARTY",
     "x": 18,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 44,
     "type": "ARTY",
     "x": 18,
     "y": 8,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 45,
     "type": "ARTY",
     "x": 19,
     "y": 7,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 46,
     "type": "RCKT",
     "x": 20,
     "y": 9,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
    },
    {
     "id": 47,
     "type": "RCKT",
     "x": 21,
     "y": 8,
-    "owner": 0,
-    "HP": 1
+    "owner": 0
+   }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 0,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 1,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 2,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 4,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 5,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 6,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 7,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 8,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 9,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 10,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 11,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 12,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 13,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 14,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 15,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 16,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 17,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 18,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 19,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 20,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 21,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 22,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 23,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 24,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 25,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 26,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 27,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 28,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 29,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 30,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 31,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 32,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 33,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 34,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 35,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 36,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 37,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 38,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 39,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 40,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 41,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 42,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 43,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 44,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 45,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 46,
+    "values": {
+     "HP": 1
+    }
+   },
+   {
+    "on": "unit",
+    "id": 47,
+    "values": {
+     "HP": 1
+    }
    }
   ],
   "warRoom": {

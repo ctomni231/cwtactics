@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 20,
+    "icon": "mistwalker.png",
+    "left": "",
+    "right": "plus.png",
+    "order": 116,
+    "actions": [
+      {
+        "id": "MST2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "Double-strike counterattacks (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mistwalker+",
+        "description": "Double-strike counterattacks"
+      }
+    }
+  }
+}

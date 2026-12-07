@@ -470,12 +470,15 @@
           }
         },
         "elite": "Firebull",
+        "elite_desc": "A Black Bomb that sets all terrain within 3 tiles on fire when it is destroyed.",
         "medallion": "Tinkerbell",
+        "medallion_desc": "Units gain a large firepower boost against enemy units of exactly the same type. (130/100 vs exact same unit)",
         "pair_DRAK": "Hydration Agents",
         "pair_WALT": "Cosmology",
         "pair_JARE": "Atomisation",
         "pair_KOSH": "Otaku Attack",
-        "pair_ZAND": "Hourglass"
+        "pair_ZAND": "Hourglass",
+        "coz": "Veteran+ units in the zone gain a defense boost against enemies of the same type. (100/120 vs same type veteran+ in zone)"
       }
     }
   }

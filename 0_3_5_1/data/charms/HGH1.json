@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 5,
+    "icon": "highanddry.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 51,
+    "actions": [
+      {
+        "id": "HGH1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% attack (owned units in rainy weather)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "High and Dry",
+        "description": "+20% rain attack"
+      }
+    }
+  }
+}

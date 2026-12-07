@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 15,
+    "icon": "bctr.png",
+    "left": "pickaxe.png",
+    "right": "",
+    "order": 117,
+    "actions": [
+      {
+        "id": "HLP1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "can deploy @CTR units (owned CITY properties during owned powers)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Helipad",
+        "description": "Build copter units from owned cities during powers"
+      }
+    }
+  }
+}

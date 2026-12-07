@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "cosuper.png",
+    "left": "whiteboot.png",
+    "right": "",
+    "order": 103,
+    "actions": [
+      {
+        "id": "SNC1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 movement during SCOP (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sonic Devil",
+        "description": "+1 movement during SCOP"
+      }
+    }
+  }
+}

@@ -331,6 +331,23 @@
         "priority": 50
       },
       {
+        "id": "WLTH_d2d_sea_foot",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "d2d",
+          "movement"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[@H2O&@SEA]",
+        "operation": "force",
+        "amount": 2,
+        "duration": -1,
+        "priority": 75
+      },
+      {
         "id": "WLTH_d2d_foot_wtr",
         "bucket": "stat",
         "tags": [
@@ -378,6 +395,22 @@
         "amount": -30,
         "duration": -1,
         "priority": 50
+      },
+      {
+        "id": "WLTH_d2d_hard_move",
+        "tags": [
+          "co",
+          "d2d"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "condition": "{tgt:#@FOT}",
+        "valueEffect": "_COST[MNTN]",
+        "operation": "add",
+        "amount": 1,
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
       }
     ],
     "medallion": [
@@ -635,7 +668,8 @@
       "'All water tiles' read as SEAS, RSEA, REEF, SHOA, RIVR, MIST; 'beach' read as SHOA.",
       "Naval units cost 1 on SHOA lets ships enter shoals (normally impassable for @SEA).",
       "'Soldier' read as foot soldiers (@SLR).",
-      "2026-11-25 user review (reports/intake/WLTH.md): the whole paste applied; the old water-tile list notes no longer hold. Faction Ivory Nebula (IN, was GD). D2D: \"Can move on @H2O tiles with 1 movement cost (owned @FOT or @WTR units)\" = movement cost 1 on every @H2O tile (Sea, Rough Sea, Reef, Shoal, River, Mist and Swamp) for his foot and sea units, even where they could not go before (_COST[@H2O] force 1: a forced cost on a tile tag now opens impassable tiles, a set still does not; the old set lines never let foot units onto the sea or ships onto shoals); replaces the six WLTH_d2d_slr_* lines and WLTH_d2d_naval_shoa (Swamp is new, and his ships may now enter Rivers). \"@WTR tag (owned @FOT units)\": his foot units count as sea (@WTR) units for everything that reads the tag while keeping @GRD (his COZ, other COs' sea lines, Wind; Reef, Mist and Swamp hide them; like ships they are destroyed at 0 fuel); +30% attack on SHOA and -30% on MNTN kept. Medallion Mariana Trench: +1 minimum (inner) range for enemy indirect units. COZ: +10% attack for veteran+ @WTR units (his foot units included). Covering Mist / Great Flood: Mist of War for the power's day (on every player, as Thanatos's \"Mist of War (1 day)\"), the rest kept (-1 / -2 range on enemy @IND, -10 / -20% enemy attack, +1 / +2 movement and +20 / +40% attack for @SLR or SUBM units). U-Boat (elite from SUBM): double-strike. Synergy Von Bolt -10, Sturm -20."
+      "2026-11-25 user review (reports/intake/WLTH.md): the whole paste applied; the old water-tile list notes no longer hold. Faction Ivory Nebula (IN, was GD). D2D: \"Can move on @H2O tiles with 1 movement cost (owned @FOT or @WTR units)\" = movement cost 1 on every @H2O tile (Sea, Rough Sea, Reef, Shoal, River, Mist and Swamp) for his foot and sea units, even where they could not go before (_COST[@H2O] force 1: a forced cost on a tile tag now opens impassable tiles, a set still does not; the old set lines never let foot units onto the sea or ships onto shoals); replaces the six WLTH_d2d_slr_* lines and WLTH_d2d_naval_shoa (Swamp is new, and his ships may now enter Rivers). \"@WTR tag (owned @FOT units)\": his foot units count as sea (@WTR) units for everything that reads the tag while keeping @GRD (his COZ, other COs' sea lines, Wind; Reef, Mist and Swamp hide them; like ships they are destroyed at 0 fuel); +30% attack on SHOA and -30% on MNTN kept. Medallion Mariana Trench: +1 minimum (inner) range for enemy indirect units. COZ: +10% attack for veteran+ @WTR units (his foot units included). Covering Mist / Great Flood: Mist of War for the power's day (on every player, as Thanatos's \"Mist of War (1 day)\"), the rest kept (-1 / -2 range on enemy @IND, -10 / -20% enemy attack, +1 / +2 movement and +20 / +40% attack for @SLR or SUBM units). U-Boat (elite from SUBM): double-strike. Synergy Von Bolt -10, Sturm -20.",
+      "2026-12-05 user: his foot units pay +1 on Mountains (WLTH_d2d_hard_move) and 2 on water a ship can sail (WLTH_d2d_sea_foot: \"Can move on @H2O @SEA tiles with 2 movement cost (owned @FOT units), high priority\", key _COST[@H2O&@SEA]; @SEA = the tile's own @SEA cost above 0: Sea, Rough Sea, Reef, Mist). The water force 1 stays for Shoal, River, Swamp and Marsh and for his ships; the higher-priority force wins where both apply (one force per variable)."
     ]
   },
   "text": {
@@ -645,11 +679,11 @@
         "bio": "A former ocean diver and designer of scuba gear. Do not mistake him for a BH soldier.",
         "hit": "Oysters",
         "miss": "Rough Terrain",
-        "d2d": "Foot soldiers and sea units move on water tiles for 1 movement each; his foot soldiers count as sea units. +30% attack on shoals, -30% attack on mountains.",
+        "d2d": "Foot soldiers and sea units move on water tiles for 1 movement each (soldiers 2 on water ships can sail: sea, rough sea, reef, mist); his foot soldiers count as sea units and pay +1 on mountains. +30% attack on shoals, -30% attack on mountains.",
         "WLTH_cop": "Covering Mist",
-        "WLTH_cop_desc": "Mist of War for a day. -1 range (enemy indirect units), -10% attack (enemy units). +1 movement and +20% attack (owned foot soldier and Submarine units).",
+        "WLTH_cop_desc": "Mist of War for a day. -1 range (enemy indirect units), -10% attack (enemy units). +1 movement and +20% attack (owned soldier and Submarine units).",
         "WLTH_scop": "Great Flood",
-        "WLTH_scop_desc": "Mist of War for a day. -2 range (enemy indirect units), -20% attack (enemy units). +2 movement and +40% attack (owned foot soldier and Submarine units).",
+        "WLTH_scop_desc": "Mist of War for a day. -2 range (enemy indirect units), -20% attack (enemy units). +2 movement and +40% attack (owned soldier and Submarine units).",
         "quotes": {
           "power": [
             "Wars World is my oyster.",
@@ -672,8 +706,10 @@
           ]
         },
         "medallion": "Mariana Trench",
+        "medallion_desc": "Enemy indirect units +1 minimum range.",
         "elite": "U-Boat",
-        "elite_desc": "A Submarine that strikes twice."
+        "elite_desc": "A Submarine that strikes twice.",
+        "coz": "His veteran+ sea units in the zone +10% firepower."
       }
     }
   }

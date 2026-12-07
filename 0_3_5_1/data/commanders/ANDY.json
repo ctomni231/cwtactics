@@ -398,10 +398,12 @@
           }
         },
         "medallion": "Tune-Up",
+        "medallion_desc": "Repairs are free for all units.",
         "pair_EAGL": "Air Lift",
         "pair_MAXX": "Power Wrench",
         "pair_HAWK": "Shaky Alliance",
-        "pair_AIRA": "A is for Average"
+        "pair_AIRA": "A is for Average",
+        "coz": "Veteran+ units in the zone restore 1 HP at the start of each turn."
       }
     }
   }

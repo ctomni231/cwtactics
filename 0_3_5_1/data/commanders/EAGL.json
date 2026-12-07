@@ -491,7 +491,9 @@
         "pair_SAMI": "Earth and Sky",
         "pair_DRAK": "Stormwatch",
         "pair_PETE": "Sky Tactics",
-        "medallion": "Lightning Spark"
+        "medallion": "Lightning Spark",
+        "medallion_desc": "During his powers, units that move again gain +50% firepower and +50% defense.",
+        "coz": "Enemies can't counterattack his veteran+ air units in the zone. Veteran+ units in the zone use no daily fuel."
       }
     }
   }

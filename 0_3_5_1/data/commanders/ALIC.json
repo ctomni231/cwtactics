@@ -203,7 +203,7 @@
         ],
         "valueOwner": "O",
         "targetType": "unit",
-        "condition": "{tgt:#@DIR} * (1 - {tgt:#RECN})",
+        "condition": "{tgt:#@DIR} * (1 - {tgt:#@RCN})",
         "valueEffect": "%ATK",
         "operation": "add",
         "amount": -10,
@@ -534,14 +534,16 @@
         "name": "Alice",
         "hit": "Gossip, Rabbits",
         "miss": "Snitches",
-        "d2d": "Owned CITY hide owned ground units in fog -10% attack (owned non-RECN direct units) +30% attack (owned soldier units)",
+        "d2d": "Owned CITY hide owned ground units in fog -10% attack (owned non-@RCN direct units) +30% attack (owned soldier units)",
         "ALIC_cop": "Disruption",
         "ALIC_cop_desc": "+25% defense (owned foot-soldier units) +1 movement (owned foot-soldier units) -1 ammo (enemy vehicle units vs. owned soldier units)",
         "ALIC_scop": "Sabotage",
         "ALIC_scop_desc": "+50% defense (owned foot-soldier units) +2 movement (owned foot-soldier units) Ammo set to 0 (enemy vehicle units vs. owned soldier units)",
         "bio": "A secret agent working for the Green Earth forces. She specializes in sabotage operations.",
         "elite": "Marksmen",
+        "elite_desc": "A Mech that fires as an indirect unit at range 1-2, deals Flame Tank damage with its primary weapon, and counterattacks first against enemy soldier units.",
         "medallion": "Infiltrate",
+        "medallion_desc": "Any property an owned unit stands on counts as a hidden tile for ground units.",
         "pair_VELI": "Covert Ops",
         "quotes": {
           "power": [
@@ -570,7 +572,8 @@
         "ALIC_medallion_1": "@GRD Hidden Tile (owned units on any property)",
         "ALIC_elite_range": "@IND unit with [1~2] range (this unit)",
         "ALIC_elite_ammo": "Primary ammo uses FTNK damage (this unit)",
-        "ALIC_elite_counter": "First-strike counterattack (this unit vs. enemy @SLR units)"
+        "ALIC_elite_counter": "First-strike counterattack (this unit vs. enemy @SLR units)",
+        "coz": "+20% attack (owned veteran+ units on hidden tiles in the zone)"
       }
     }
   }

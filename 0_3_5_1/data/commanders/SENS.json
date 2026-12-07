@@ -245,7 +245,7 @@
         "condition": "{tgt:#@SLR}",
         "valueEffect": "%ATK",
         "operation": "add",
-        "amount": 20,
+        "amount": 25,
         "duration": -1,
         "priority": 50
       },
@@ -351,7 +351,7 @@
     ],
     "coz": [
       {
-        "id": "SENS_coz_copter_atk",
+        "id": "SENS_coz_atk",
         "bucket": "stat",
         "tags": [
           "co",
@@ -360,27 +360,10 @@
         ],
         "valueOwner": "O",
         "targetType": "unit",
-        "condition": "({tgt:_RANK} >= 3) * {tgt:#@CTR}",
+        "condition": "({tgt:#@CTR} + {tgt:#@SLR} > 0) * ({tgt:_RANK} >= 3)",
         "valueEffect": "%ATK",
         "operation": "add",
         "amount": 15,
-        "duration": -1,
-        "priority": 50
-      },
-      {
-        "id": "SENS_coz_soldier_atk",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "coz",
-          "attack"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "condition": "({tgt:_RANK} >= 3) * {tgt:#@SLR}",
-        "valueEffect": "%ATK",
-        "operation": "add",
-        "amount": 20,
         "duration": -1,
         "priority": 50
       }
@@ -668,7 +651,7 @@
         "bio": "A former paratrooper rumored to have been quite the commander in his day.",
         "hit": "Lazy, Rainy Days",
         "miss": "Busy Malls",
-        "d2d": "Copters +50% firepower, soldiers +20% firepower, other non-air units -10% firepower. Transports +1 movement.",
+        "d2d": "Copters +50% firepower, soldiers +25% firepower, other non-air units -10% firepower. Transports +1 movement.",
         "SENS_cop": "Copter Command",
         "SENS_cop_desc": "Copters +25% firepower. Inactive 7 HP infantry appear on every empty city he owns.",
         "SENS_scop": "Airborne Assault",
@@ -722,7 +705,9 @@
         "pair_GRIM": "Rolling Thunder",
         "pair_PETE": "Senior Strike",
         "pair_JOEY": "Deliver Squad",
-        "medallion": "Tokushusakusengun"
+        "medallion": "Tokushusakusengun",
+        "medallion_desc": "When he uses a power, units it spawns on cities can act right away and get +2 HP. Loaded transports drop their first cargo when destroyed.",
+        "coz": "Veteran+ copters and soldiers in his zone +15% firepower."
       }
     }
   }

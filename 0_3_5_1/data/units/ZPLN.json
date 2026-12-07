@@ -3,15 +3,15 @@
     "type": "unit",
     "mod": [],
     "core": "BMBR",
-    "tags": ["ZPLN", "@SKY", "@IND", "@ARM", "@FLT", "@SAM"],
+    "tags": ["ZPLN", "@SKY", "@IND", "@ARM", "@FLT", "@SAM", "@LOB"],
     "HP": 100,
     "STAR_VALUE": 60,
     "MATERIAL": 0,
     "build": {
       "COST": 10000,
       "at": "@SKY",
-      "condition": "{count:O:#BASE} + {count:O:#FORT}",
-      "needs": ["BASE"]
+      "condition": "{count:O:#APRT} * {count:O:#TAPT} * {count:O:#BASE} * {count:O:#FORT}",
+      "needs": ["APRT", "TAPT", "BASE", "FORT"]
     },
     "MOVE": 5,
     "VISION": [-1, 2],

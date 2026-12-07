@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -2,
+    "icon": "slamguard.png",
+    "left": "shield.png",
+    "right": "minus.png",
+    "order": 134,
+    "actions": [
+      {
+        "id": "GJW1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-10% defense (owned units vs. enemy @DIR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Glass Jaw",
+        "description": "-10% Direct Defense"
+      }
+    }
+  }
+}

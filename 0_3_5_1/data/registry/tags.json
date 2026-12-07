@@ -172,6 +172,10 @@
     "category": "unitType"
   },
   {
+    "id": "@LOB",
+    "category": "unitType"
+  },
+  {
     "id": "@NATURE",
     "category": "terrainGroup"
   },
@@ -596,6 +600,14 @@
     "category": "action"
   },
   {
+    "id": "cease_fire",
+    "category": "action"
+  },
+  {
+    "id": "no_delete",
+    "category": "action"
+  },
+  {
     "id": "defense",
     "category": "action"
   },
@@ -665,6 +677,10 @@
   },
   {
     "id": "pocket",
+    "category": "action"
+  },
+  {
+    "id": "charm",
     "category": "action"
   },
   {

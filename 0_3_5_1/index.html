@@ -2,12 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Safari (cwt-safari-screen): home-screen full screen and icon. Pinch zoom stays on (menus
+         are zoomable, user 2026-11-29); the map and battle block it themselves (viewport.ts) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon-BZ_AEZtq.png" />
     <title>Custom Wars Tactics</title>
-    <script type="module" crossorigin src="./assets/index-_a-2F5-T.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B4m30vIp.css">
+    <script type="module" crossorigin src="./assets/index-CvJunZPb.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D2Qgt4X6.css">
   </head>
   <body>
+    <!-- Shown by browsers that can't run the game: no modules (the nomodule script runs there),
+         or older than Safari 15.4 (src/ui/too-old.ts). Plain old HTML and script on purpose -->
+    <div id="too-old" style="display: none; padding: 2em; font: 18px sans-serif; color: #fff; background: #000">
+      This browser is too old to run Custom Wars Tactics. Please use Safari 15.4 or newer, or a
+      current Chrome, Edge or Firefox.
+    </div>
+    <script nomodule>document.getElementById('too-old').style.display = 'block'</script>
     <div id="app"></div>
   </body>
 </html>

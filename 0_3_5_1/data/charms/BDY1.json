@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 3,
+    "icon": "teamwork.png",
+    "left": "shield.png",
+    "right": "",
+    "order": 29,
+    "actions": [],
+    "pairCo": 1,
+    "lines": [
+      "+10% defense (owned units while this CO inactive)"
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Bodyguard",
+        "description": "+10% Tag CO's Defense"
+      }
+    }
+  }
+}

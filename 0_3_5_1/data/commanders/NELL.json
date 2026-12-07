@@ -313,7 +313,9 @@
           }
         },
         "pair_RACH": "Windfall",
-        "medallion": "Shamrock"
+        "medallion": "Shamrock",
+        "medallion_desc": "Owned units standing in an enemy CO zone get their own CO zone on the tile they stand on.",
+        "coz": "Veteran+ units in the zone have a 50% chance to survive a hit that would destroy them."
       }
     }
   }

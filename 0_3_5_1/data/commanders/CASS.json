@@ -247,7 +247,7 @@
             ],
             "valueOwner": "E",
             "targetType": "unit",
-            "condition": "{vs:owner}",
+            "condition": "{vs:owner} * ({plr:_ID} = {ACTIVE})",
             "valueEffect": "_AMMO[*]",
             "operation": "set",
             "amount": 0,
@@ -489,7 +489,7 @@
         "miss": "Probability",
         "d2d": "As Cassidy's units spend ammo, their effectiveness in battle increases. However, her resupplying skills are poor and cannot completely restore ammo. (0.25HP dmg per ammo under max, half resupply)",
         "CASS_cop": "Number Crunching",
-        "CASS_cop_desc": "Attacks with primary weapons deplete enemy ammunition stocks. (Atks deplete all enemy ammo and cannot resupply)",
+        "CASS_cop_desc": "During her turn, enemy units that fight her units lose all their ammunition. Enemy properties can't resupply. (Atks deplete all enemy ammo during her turn; enemy properties cannot resupply)",
         "CASS_scop": "Spreadsheet Scramble",
         "CASS_scop_desc": "As ammo is spent, HP is restored and they receive firepower boosts. Instead of taking damage, units lose ammo instead. No ammo is spent when attacking. (+5 atk +1HP used ammo, 1.5HP = 1 ammo, no ammo use)",
         "quotes": {
@@ -590,11 +590,14 @@
           }
         },
         "elite": "Abacus Transport",
+        "elite_desc": "A T-Copter that can carry one extra foot soldier and has one extra movement, but loses one movement per loaded unit. (+1 foot load, +1M, -1M per load)",
         "medallion": "Arts and Crafts",
+        "medallion_desc": "Allied units' primary weapons use no ammo. (No primary ammo use, allies)",
         "pair_ALXS": "Diamond and Sapphire",
         "pair_XAVI": "Hidden Agendas",
         "pair_VARL": "Strictly Business",
-        "pair_THAN": "Decisive Ambush"
+        "pair_THAN": "Decisive Ambush",
+        "coz": "Enemy units fighting Cassidy's veteran+ units in the zone use twice as much primary ammo. (2x enemy ammo use vs. veteran+ in zone)"
       }
     }
   }

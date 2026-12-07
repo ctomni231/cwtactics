@@ -280,7 +280,8 @@
         "operation": "add",
         "amount": -20,
         "duration": -1,
-        "priority": 50
+        "priority": 50,
+        "condition": "{plr:_POWER_ON}"
       },
       {
         "id": "HACH_coz_service_repair",
@@ -370,7 +371,7 @@
     "CWT": {
       "en": {
         "elite": "Smuggler",
-        "elite_desc": "Gains the Capture ability at +100% capture rate.",
+        "elite_desc": "Gains the Capture ability.",
         "name": "Hachi",
         "army": "Orange Star Army",
         "bio": "Rumored to be Orange Star's former commander-in-chief, he's closing up shop to hit the battlefield.",
@@ -380,7 +381,7 @@
         "HACH_cop": "Barter",
         "HACH_cop_desc": "Deployment costs -20%.",
         "HACH_scop": "Merchant Union",
-        "HACH_scop_desc": "Deployment costs -20%. Enemy deployment costs rise by her discount, and enemies can't repair.",
+        "HACH_scop_desc": "Deployment costs -20%. Enemies can't repair or resupply (properties and units).",
         "quotes": {
           "power": [
             "This brings back memories!",
@@ -419,7 +420,9 @@
         "pair_SENS": "Grizzled Vets",
         "pair_NANA": "Loving Granddaddy",
         "pair_SANJ": "Risky Business",
-        "medallion": "Art of the Deal"
+        "medallion": "Art of the Deal",
+        "medallion_desc": "Enemy deployment costs are raised by Hachi's discount. While a power is active, ground units can be deployed from owned Cities.",
+        "coz": "Deployment costs -20% in the zone while a power is on. Veteran+ units in the zone are repaired and resupplied."
       }
     }
   }

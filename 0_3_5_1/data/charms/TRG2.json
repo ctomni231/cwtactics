@@ -1,0 +1,36 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 4,
+    "icon": "loading.png",
+    "left": "lightning.png",
+    "right": "plus.png",
+    "order": 24,
+    "actions": [
+      {
+        "id": "TRG2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% defense (owned units)"
+      },
+      {
+        "id": "TRG2_2",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-20% morale charge rate (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "True Grit+",
+        "description": "+16% defense, -20% power charge speed"
+      }
+    }
+  }
+}

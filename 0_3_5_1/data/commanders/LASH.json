@@ -489,7 +489,9 @@
         "pair_FLAK": "Bruise Cruise",
         "pair_HAWK": "Rebel Yell",
         "pair_MELA": "Earthly Delight",
-        "medallion": "Peak Optics"
+        "medallion": "Peak Optics",
+        "medallion_desc": "Terrain stars can't be reduced, and perfect movement (owned units).",
+        "coz": "+1 terrain star (owned veteran+ units in zone)."
       }
     }
   }

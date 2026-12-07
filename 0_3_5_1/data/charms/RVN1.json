@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 3,
+    "icon": "point.png",
+    "left": "",
+    "right": "",
+    "order": 35,
+    "actions": [
+      {
+        "id": "RVN1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+25% counterattack (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Revenge",
+        "description": "+25% counterattack"
+      }
+    }
+  }
+}

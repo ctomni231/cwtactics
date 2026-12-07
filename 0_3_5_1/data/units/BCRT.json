@@ -10,8 +10,8 @@
     "build": {
       "COST": 10000,
       "at": "@GRD",
-      "condition": "{count:O:#PORT} + {count:O:#TSPT}",
-      "needs": ["PORT"]
+      "condition": "{count:O:#BASE} * {count:O:#FORT} * {count:O:#PORT} * {count:O:#TSPT}",
+      "needs": ["BASE", "FORT", "PORT", "TSPT"]
     },
     "MOVE": 5,
     "VISION": [-1, 3],

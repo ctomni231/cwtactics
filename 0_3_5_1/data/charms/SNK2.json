@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "dive.png",
+    "left": "fuel.png",
+    "right": "2.png",
+    "order": 74,
+    "actions": [
+      {
+        "id": "SNK2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+2 daily fuel (owned hidden units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sneaky+",
+        "description": "-2 hidden fuel cost"
+      }
+    }
+  }
+}

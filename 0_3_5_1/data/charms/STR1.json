@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 3,
+    "icon": "starpower.png",
+    "left": "lightning.png",
+    "right": "",
+    "order": 33,
+    "actions": [
+      {
+        "id": "STR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% morale charge rate (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Star Power",
+        "description": "+20% power charge speed"
+      }
+    }
+  }
+}

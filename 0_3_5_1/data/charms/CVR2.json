@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "heart.png",
+    "left": "question.png",
+    "right": "plus.png",
+    "order": 100,
+    "actions": [
+      {
+        "id": "CVR2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "hidden HP (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cover Identity+",
+        "description": "Hidden HP"
+      }
+    }
+  }
+}

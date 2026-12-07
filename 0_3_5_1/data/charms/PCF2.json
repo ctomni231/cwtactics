@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -9,
+    "icon": "invader.png",
+    "left": "pickaxe.png",
+    "right": "paralyze.png",
+    "order": 174,
+    "actions": [
+      {
+        "id": "PCF2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-50% capture (owned @SLR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Pacifist-",
+        "description": "-50% capture rate"
+      }
+    }
+  }
+}

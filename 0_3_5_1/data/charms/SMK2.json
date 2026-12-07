@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "rckt.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 90,
+    "actions": [
+      {
+        "id": "SMK2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+5 base attack (owned @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Smokescreen+",
+        "description": "+5 indirect class base damage"
+      }
+    }
+  }
+}

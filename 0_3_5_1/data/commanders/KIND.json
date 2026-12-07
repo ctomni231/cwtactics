@@ -498,7 +498,7 @@
     "CWT": {
       "en": {
         "elite": "Onyx Copter",
-        "elite_desc": "Piperunner attack (ground, sea, air); mid-air movement 5; enemies it attacks get no terrain stars.",
+        "elite_desc": "Piperunner attack (ground, sea, air); mid-air movement 5; enemies it fights get no terrain stars.",
         "name": "Kindle",
         "army": "Bolt Guard",
         "bio": "Jugger and Koal's commanding officer. Has a blunt, queen-like personality.",
@@ -558,7 +558,9 @@
         "pair_KOAL": "Flashpoint",
         "pair_EMBE": "Fire Starters",
         "pair_VONB": "Eternal Flame",
-        "medallion": "Riot Elegance"
+        "medallion": "Riot Elegance",
+        "medallion_desc": "Owned properties have 25 max capture points; enemy properties have 15.",
+        "coz": "+2% attack per owned property (owned veteran+ units in zone). Owned veteran+ capturing units on owned Cities in the zone are repaired and resupplied."
       }
     }
   }

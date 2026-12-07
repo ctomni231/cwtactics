@@ -642,11 +642,11 @@
         "bio": "The owner of a large transportation company in Green Earth. Joined the army to forge more contracts for his business.",
         "hit": "Contracts",
         "miss": "Strikes",
-        "d2d": "Transport units have reduced prices. Infantries can also capture at a slower rate while still inside an APC. (90% transport costs, APC capture at 0.7x)",
+        "d2d": "Transports cost 10% less and carry one more unit. Soldiers can capture from inside any transport at 0.7x rate.",
         "JOEY_cop": "Risky Investments",
-        "JOEY_cop_desc": "APCs appear on every city. Transport defense increase and APC capture rate is doubled. Empty spawned APCs are removed next day, but the rest have HP halved. (APC city spawn, 1.4x APC capt, 100/120 trans, remove new APCs)",
+        "JOEY_cop_desc": "APCs can be built at owned Cities. Soldiers capture at 1.4x from inside transports. Transports +20% defense.",
         "JOEY_scop": "Hermes Spear",
-        "JOEY_scop_desc": "7 HP APCs appear on every allied city, ready to move. Supply and repair actions grant firepower boosts. Spawned APCs are removed the next day. (7HP APC city spawn until end of day, resupplies give +20 atk)",
+        "JOEY_scop_desc": "APCs can be built at Cities, T-Copters at Temporary Airports, Black Boats at Temporary Ports. Resupplied or repaired units +20% firepower. +50% capture rate per soldier in the same transport.",
         "quotes": {
           "power": [
             "Cars, trucks, bikes, skateboards! Anything will do!",
@@ -711,8 +711,11 @@
         "pair_SENS": "Deliver Squad",
         "pair_JESS": "Endless Strike",
         "medallion": "Special Delivery",
+        "medallion_desc": "When a power is activated, ready-to-act 7 HP APCs spawn on owned empty Cities, T-Copters on owned empty Temporary Airports and Black Boats on owned empty Temporary Ports.",
         "elite": "Air Carrier",
-        "pair_LILY": "Hat Trick"
+        "elite_desc": "A T-Copter that can supply and build temporary buildings, gains 1 material, and resupplies surrounding units at the start of each turn.",
+        "pair_LILY": "Hat Trick",
+        "coz": "Veteran+ transports in the zone carry one more unit and can Eject."
       }
     }
   }

@@ -742,11 +742,13 @@
         },
         "pair_LEVE": "Budget Concerns",
         "medallion": "Metropolis",
+        "medallion_desc": "All properties +5 capture points. His capturing units capture 50% faster.",
         "elite": "Safe Deposit",
         "elite_desc": "An APC Rig that can capture.",
         "pair_KIND": "Supply and Demand",
         "pair_CASS": "Strictly Business",
-        "pair_EDWA": "Shadow Monopoly"
+        "pair_EDWA": "Shadow Monopoly",
+        "coz": "Veteran+ units in his zone capture and build 1 point faster."
       }
     }
   }

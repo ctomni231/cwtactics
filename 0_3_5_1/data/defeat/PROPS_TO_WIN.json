@@ -3,7 +3,7 @@
     "type": "defeat",
     "tags": ["PROPS_TO_WIN"],
     "applies": "{PROPS_TO_WIN} > 0",
-    "condition": "{MOST_PROPS} >= {PROPS_TO_WIN}",
+    "condition": "{ENEMY_REACHED_PROPS}",
     "check": ["propertyCaptured", "endTurn"],
     "outcome": {
       "units": "destroyed",

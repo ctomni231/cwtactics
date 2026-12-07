@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 8,
+    "icon": "tank.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 87,
+    "actions": [
+      {
+        "id": "TNK1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+3 base attack (owned @TNK units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Tank Ops",
+        "description": "+3 tank class base damage"
+      }
+    }
+  }
+}

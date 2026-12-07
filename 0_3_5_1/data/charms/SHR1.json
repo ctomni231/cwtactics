@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 1,
+    "icon": "sharpshooter.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 5,
+    "actions": [
+      {
+        "id": "SHR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+5% attack (owned @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sharpshooter",
+        "description": "+5% Indirect Attack"
+      }
+    }
+  }
+}

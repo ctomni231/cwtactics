@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "cosuper.png",
+    "left": "bow.png",
+    "right": "",
+    "order": 107,
+    "actions": [
+      {
+        "id": "SLV1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 range during SCOP (owned @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Silver Bullet",
+        "description": "+1 indirect range during SCOP"
+      }
+    }
+  }
+}

@@ -8,12 +8,12 @@
         "en": {
           "name": "VERSUS",
           "marquee": "Play a game against your friends or the AI",
-          "help": "VERSUS - Start a local game"
+          "help": "VERSUS - Start a new local game or load a saved one"
         },
         "de": {
           "name": "GEFECHT",
           "marquee": "Spiele gegen deine Freunde oder die KI",
-          "help": "GEFECHT - Ein lokales Spiel starten"
+          "help": "GEFECHT - Ein neues lokales Spiel starten oder ein gespeichertes laden"
         }
       }
     },
@@ -30,6 +30,22 @@
           "name": "WAR ROOM",
           "marquee": "Besiege berühmte Karten gegen die KI deiner Wahl, so schnell und so gut du kannst",
           "help": "WAR ROOM - Klassische War-Room- und Prüfungskarten, bewertet und mit Rangliste"
+        }
+      }
+    },
+    {
+      "id": "MAPEDITOR",
+      "opens": "mapeditor",
+      "text": {
+        "en": {
+          "name": "MAP EDITOR",
+          "marquee": "Draw your own maps, keep them as drafts, download them or play them right away",
+          "help": "MAP EDITOR - Make a map, edit a copy of one, or open your drafts"
+        },
+        "de": {
+          "name": "KARTENEDITOR",
+          "marquee": "Zeichne eigene Karten, behalte sie als Entwürfe, lade sie herunter oder spiele sie sofort",
+          "help": "KARTENEDITOR - Eine Karte machen, eine Kopie bearbeiten oder Entwürfe öffnen"
         }
       }
     },

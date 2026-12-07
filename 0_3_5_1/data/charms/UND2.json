@@ -1,0 +1,36 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "loading.png",
+    "left": "axe.png",
+    "right": "downarrow.png",
+    "order": 129,
+    "actions": [
+      {
+        "id": "UND2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% attack (owned units)"
+      },
+      {
+        "id": "UND2_2",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% morale charge rate (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Underpowered-",
+        "description": "-16% attack, +20% morale charge speed"
+      }
+    }
+  }
+}

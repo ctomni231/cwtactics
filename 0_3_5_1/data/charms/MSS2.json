@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "missileguard.png",
+    "left": "shield.png",
+    "right": "plus.png",
+    "order": 120,
+    "actions": [
+      {
+        "id": "MSS2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 HP projectile damage (enemy players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Missile Guard+",
+        "description": "-2 HP missile damage"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "mechanic.png",
+    "left": "hp.png",
+    "right": "",
+    "order": 69,
+    "actions": [
+      {
+        "id": "MCH1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 HP repair heal (owned properties)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Mechanic",
+        "description": "+1 HP repair heal"
+      }
+    }
+  }
+}

@@ -541,7 +541,10 @@
         "pair_KANB": "Samurai Steel",
         "pair_JAVI": "Knights Errant",
         "medallion": "Midas Touch",
-        "elite": "Honor Guard"
+        "medallion_desc": "Owned units refund an extra 25% of the value of damage they take.",
+        "elite": "Honor Guard",
+        "elite_desc": "A Medium Tank that refunds an extra 25% of the value of damage it takes.",
+        "coz": "Veteran+ units in the zone get +5% attack for each unit he has built."
       }
     }
   }

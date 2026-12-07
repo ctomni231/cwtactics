@@ -334,9 +334,9 @@
         "miss": "Mackerel",
         "d2d": "Adept in mountainous regions, Minimoto's troops have increased firepower when nearby mountains. (+15 atk if within 2 spaces of a mountain)",
         "MINM_cop": "Wind Blade",
-        "MINM_cop_desc": "Units that inflict heavy damage the forces the enemy two spaces away and suffer any additional damage from collisions. (Knockback 2 if >40% dmg, 1HP dmg collisions)",
+        "MINM_cop_desc": "Units that inflict heavy damage the forces the enemy two spaces away and suffer any additional damage from collisions. (Knockback 1 if >40% dmg, 1HP dmg collisions)",
         "MINM_scop": "Storm Blades",
-        "MINM_scop_desc": "Units that inflict heavy damage the forces the enemy four spaces away and suffer any additional damage from collisions. Movement is increased by two. (Knockback 4 if >35% dmg, 1HP dmg collisions, +2M)",
+        "MINM_scop_desc": "Units that inflict heavy damage the forces the enemy four spaces away and suffer any additional damage from collisions. Movement is increased by two. (Knockback 2 if >35% dmg, 1HP dmg collisions, +2M)",
         "quotes": {
           "power": [
             "Clear a path! We shall not stop for any man!",
@@ -366,7 +366,10 @@
         "pair_JAVI": "Sword and Shield",
         "pair_SABA": "Dual Strike",
         "medallion": "Tornado",
-        "elite": "Bulldozer"
+        "medallion_desc": "Knockback from owned units is doubled.",
+        "elite": "Bulldozer",
+        "elite_desc": "An APC that can push units.",
+        "coz": "+50% attack for veteran+ units in the zone standing on mountains."
       }
     }
   }

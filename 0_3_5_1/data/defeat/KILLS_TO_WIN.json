@@ -1,0 +1,13 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["KILLS_TO_WIN"],
+    "applies": "{KILLS_TO_WIN} > 0",
+    "condition": "{ENEMY_REACHED_KILLS}",
+    "check": ["unitDestroyed", "endTurn"],
+    "outcome": {
+      "units": "destroyed",
+      "properties": "toWinner"
+    }
+  }
+}

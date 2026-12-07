@@ -40,15 +40,19 @@
     },
 	{
       "kind": "header",
-      "text": "AI LLM MODELS"
+      "text": "AI MODELS"
     },
     {
       "kind": "name",
-      "text": "Anthopic Claude Opus"
+      "text": "Anthropic Claude Opus"
     },
     {
       "kind": "name",
       "text": "OpenAI ChatGPT Codex"
+    },
+    {
+      "kind": "name",
+      "text": "Suno"
     },
     {
       "kind": "gap"
@@ -95,6 +99,489 @@
     {
       "kind": "name",
       "text": "Lord Spyro"
+    },
+    {
+      "kind": "gap"
+    },
+    {
+      "kind": "header",
+      "text": "MUSIC"
+    },
+    {
+      "kind": "name",
+      "text": "Sargon the Grape - Not In Vain"
+    },
+    {
+      "kind": "name",
+      "text": "Sargon the Grape - Not In Vain, final version"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown - Intro (Custom Wars Beta 27)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Unitary (Adam)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Egyptian Flame (Adam)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Egyptian Flame, Remastered (Adam, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - AinSoph (Ain)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Borealis (Aira)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Breath (Aira)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Breath, Remastered (Aira, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Arma Tuentur Pacem (Alexander)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Arma Tuentur Pacem (Alexander, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Crystal Meth (Alexis)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Crystal Meth (Alexis)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Crystal Meth, Remastered (Alexis, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Alice's Theme (Alice)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Alice's Theme, Fast 80s Synth Remix (Alice, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - It's Funkin Rock (Amy)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Sea of Artemis (Artemis)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Morning Dew, Remastered (Artemis)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - El Hombre De La Estrella Roja (Artemis)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - El Hombre De La Estrella Roja (Artemis, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - El Hombre De La Estrella Roja (Artemis, power)"
+    },
+    {
+      "kind": "name",
+      "text": "JakeSamiRulz - StepOne, Chiptune Remix (Bug)"
+    },
+    {
+      "kind": "name",
+      "text": "JakeSamiRulz - StepOne, Turbo Techno Chiptune Remix (Bug, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Urban Jungle (Carmen)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Raven (Carmen, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Game Over (Carrie)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Game Over, Turbo Arcade Remix (Carrie, power)"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules, Retsej - Cassidy's Theme (Cassidy)"
+    },
+    {
+      "kind": "name",
+      "text": "ChessRules, Retsej - Cassidy's Theme, Victorian Chamber Pop Remix (Cassidy, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Coldsteel's Theme (Coldstl)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Coldsteel's Theme, Rain and Deep Bell Remix (Coldstl, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Deejus's Theme (Deejus)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Eccentricity (Edge)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Eccentricity, Electric Guitar and Synth Remix (Edge, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Black Market (Edward)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Black Market (Edward)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Mass Destruction, Beta 27 version (Ember)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, MaraSargon - Mass Destruction (Ember, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Mass Destruction, Remastered (Ember, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - Manic Microcosm (Eniac Green)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - Manic Microcosm, 2nd version (Eniac Green)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Robot Funk (Epoch)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Touchdown (Eric)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Plague (Falcone)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - Falcone's Theme (Falcone)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Folter's Theme (Folter)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Folter's Theme, Dark Heavy Metal Remix (Folter, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - Graves's Theme (Graves)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Gustav's Theme (Gustav)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Gustav's Theme, Violin and Guitar Remix (Gustav, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Itlog's Theme (Itlog)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Blazing (Jared)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Blazing (Jared)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - 30 Minuti O Gratuito (Joey)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Jo'on's Theme (Joon)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Star Dust (Julia)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Nothing Important Happened Today (Julia)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Brainwave (Koshi)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Brainwave, Remastered (Koshi, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Unstoppable Progress (Levenworth)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Street Sweeper (Levenworth)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Circadian Rhythm (Levenworth)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Liberty's Theme (Liberty)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Liberty's Theme, Grand Military March Remix (Liberty, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Lily's Theme (Lily)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Assault (Mary)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Black Orchid, Remastered (Melanthe)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Black Orchid (Melanthe)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000, Retsej - Black Orchid (Melanthe, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - MLord's Theme (Milord)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Pale Moon (Mina)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Wrath of the Wind God (Minamoto)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Misairu's Theme (Misairu)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - One Way Street (Nana)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Theory Of Evolution (Napoleon)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Theory Of Evolution, Remastered (Napoleon, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Natalie's Theme (Natalie)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Orwell's Theme (Orwell)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Orwell's Theme, Old Time Country Remix (Orwell, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Rock Star (Ozzy)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Rock Star, Remastered (Ozzy, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Understand This (Peter)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Pyre's Theme (Pyre)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Ricard's Theme (Ricard)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Airport Infinitum (Robo-Andy)"
+    },
+    {
+      "kind": "name",
+      "text": "SilvaGunner - Robosturm's Theme (Robosturm)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - Sabaki's Theme (Sabaki)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Heart of Gold (Sanjuro)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Sisu's Theme (Sisu)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Skye's Theme (Skye)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Shuffle Groove (Sophie)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Spec's Theme (Spec)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Spec's Theme, Punk Rock Remix (Spec, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Tabby's Theme (Tabby)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Taka's Theme (Taka)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Earth Dynamics (Talyx)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Earth Dynamics, Remastered (Talyx, power)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Force Of Nature (Tempest)"
+    },
+    {
+      "kind": "name",
+      "text": "Retsej - Reaper (Thanatos)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Withering Heights (Thanatos)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Tondra's Theme (Tondra)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Twins's Theme (Twins, odd days)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Twins's Theme, Playful Mallets Remix (Twins, even days)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Twins's Theme x Playful Mallets Remix, Mashup 1 (Twins, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Twins's Theme x Playful Mallets Remix, Mashup 2 (Twins, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Analog Sequence (Varlot)"
+    },
+    {
+      "kind": "name",
+      "text": "JakeSamiRulz, HombreRandom - El Cielo Azul (Velia)"
+    },
+    {
+      "kind": "name",
+      "text": "JakeSamiRulz, MaraSargon - Fallen Sky (Velia, power)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Mr. E (Walter)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - King of the Cosmos (Walter)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Walther's Theme (Walther)"
+    },
+    {
+      "kind": "name",
+      "text": "Unknown (Mangsvance Wars) - Wurm's Theme (Wurm)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - RGB (Xavier)"
+    },
+    {
+      "kind": "name",
+      "text": "Freelance_FoX - Inhale (Yukio)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Jazzy Dunes (Zandra)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Jazzy Dunes (Zandra)"
+    },
+    {
+      "kind": "name",
+      "text": "x0_000 - Jazzy Dunes power remix (Zandra, power)"
     },
     {
       "kind": "gap"

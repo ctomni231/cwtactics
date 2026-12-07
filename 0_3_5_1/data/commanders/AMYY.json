@@ -620,9 +620,9 @@
         "miss": "Hawke",
         "d2d": "Particularly adept with Jade Sun' signature units, she can command hovercraft units at optimal level. Reefs pose no problem for Amy's units. (120/100 hov, 1M cost reefs in clear weather)",
         "AMYY_cop": "EMP Surge",
-        "AMYY_cop_desc": "Enemy non-infantry units become unreliable. Hovercraft units are strengthened, and they gain one extra movement and extended one range. (125/125 +1M +1R hov, +10%L, -5% enemy L)",
+        "AMYY_cop_desc": "Enemy non-infantry units become unreliable. Hovercraft get one extra movement; hovercraft and vehicles are strengthened, and indirect ones gain one range. (125/125 +1M hov, +25% def vehicles, +1R indirect hov/vehicles, +10%L, -5% enemy non-inf L)",
         "AMYY_scop": "Photon Discharge",
-        "AMYY_scop_desc": "Enemy non-infantry units are weakened and cannot counterattack. Hovercraft units receive a firepower boost. (Enemy non-infs cannot counter and 0.7x atk)",
+        "AMYY_scop_desc": "Enemy non-infantry units are weakened and cannot counterattack. Hovercraft receive a firepower and movement boost; hovercraft and vehicles are strengthened, and indirect ones gain two range. (150/150 +2M hov, +50% def vehicles, +2R indirect hov/vehicles; enemy non-infs cannot counter and 0.7x atk)",
         "quotes": {
           "power": [
             "EMP? Why, it stands for Electromagnetic Pulse. You'll soon understand.",
@@ -685,10 +685,13 @@
           }
         },
         "elite": "Heavycraft",
+        "elite_desc": "A Medium Tank that moves and is treated as a hovercraft (floating unit) instead of a treaded tank.",
         "medallion": "Quantum Alignment",
+        "medallion_desc": "In clear weather, Amy's units have perfect movement on hidden tiles.",
         "pair_DRAK": "Hydration Agents",
         "pair_WALT": "Cosmology",
-        "pair_JARE": "Atomisation"
+        "pair_JARE": "Atomisation",
+        "coz": "Enemy non-infantry units fighting Amy's veteran+ units in the zone become less reliable. (-10% enemy non-inf min luck vs. veteran+ in zone)"
       }
     }
   }

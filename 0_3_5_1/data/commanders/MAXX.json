@@ -501,7 +501,9 @@
         "pair_GRIT": "Big Country",
         "pair_ERIC": "Old Rivals",
         "pair_SOPH": "Show of Strength",
-        "medallion": "Max Impact"
+        "medallion": "Max Impact",
+        "medallion_desc": "Enemy units get no terrain stars when fighting his non-soldier direct units.",
+        "coz": "+30% attack (owned veteran+ non-soldier direct units in the zone)."
       }
     }
   }

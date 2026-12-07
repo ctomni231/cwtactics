@@ -426,8 +426,11 @@
           ]
         },
         "elite": "Alexandria",
+        "elite_desc": "A Carrier that can also carry two ground units. (+2 ground load)",
         "medallion": "Architecture",
-        "pair_YUKI": "Perceivable Opaque"
+        "medallion_desc": "Carmen's infantry units capture faster. (+50% capture soldiers)",
+        "pair_YUKI": "Perceivable Opaque",
+        "coz": "Carmen's veteran+ units in the zone are tougher when on a property. (100/120 veteran+ on-prop in zone)"
       }
     }
   }

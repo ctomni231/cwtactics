@@ -430,7 +430,9 @@
           }
         },
         "elite": "Ace Tornado",
+        "elite_desc": "A Duster that gains one extra movement in windy weather.",
         "medallion": "Dust Devil",
+        "medallion_desc": "Windstorms last one extra day.",
         "pair_OLAF": "Endless Storm",
         "pair_ANDY": "A is for Average",
         "AIRA_cop_fuel": "5x daily fuel for 2 days (enemy units)",
@@ -441,7 +443,8 @@
         "AIRA_scop_wind": "Heavy Windstorm (2 days)",
         "AIRA_coz_1": "Windstorm Immunity (owned veteran+ units)",
         "AIRA_medallion_1": "Windstorms +1 duration",
-        "AIRA_elite_1": "+1 movement (this unit in windy weather)"
+        "AIRA_elite_1": "+1 movement (this unit in windy weather)",
+        "coz": "Aira's veteran+ units in the zone are immune to windstorms."
       }
     }
   }

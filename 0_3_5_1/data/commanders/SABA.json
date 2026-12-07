@@ -456,7 +456,10 @@
         "pair_SONJ": "Perception Patch",
         "pair_AINN": "Visionary",
         "medallion": "Rejuvenation Aura",
-        "elite": "Rattler"
+        "medallion_desc": "Owned units heal 2 HP whenever an enemy power is activated.",
+        "elite": "Rattler",
+        "elite_desc": "An Anti-Air that can attack twice during the owner's turn and heals 0.3 HP when it destroys an enemy unit.",
+        "coz": "Veteran+ units in the zone heal 0.3 HP and gain +3% defense for every 3 HP of damage they deal."
       }
     }
   }

@@ -436,7 +436,9 @@
         },
         "pair_KOAL": "Power Surge",
         "pair_KIND": "Fireworks",
-        "medallion": "Encryption Singularity"
+        "medallion": "Encryption Singularity",
+        "medallion_desc": "HP is hidden (owned units). Negative luck becomes positive luck while a power is active (owned units).",
+        "coz": "Maximum bad luck is added to defense (owned veteran+ units in zone)."
       }
     }
   }

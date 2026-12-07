@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -7,
+    "icon": "invader.png",
+    "left": "pickaxe.png",
+    "right": "downarrow.png",
+    "order": 172,
+    "actions": [
+      {
+        "id": "HPP2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-20% capture (owned @SLR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Hippy-",
+        "description": "-20% capture rate"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 4,
+    "icon": "apcboost.png",
+    "left": "shield.png",
+    "right": "plus.png",
+    "order": 22,
+    "actions": [
+      {
+        "id": "AGR2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+32% defense (owned @TRN units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "APC Guard+",
+        "description": "+32% Transport Defense"
+      }
+    }
+  }
+}

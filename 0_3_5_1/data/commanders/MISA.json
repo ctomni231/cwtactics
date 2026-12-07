@@ -372,11 +372,11 @@
         "bio": "Eager girl at the military academy who looks up to Sonja as her senpai.",
         "hit": "Math",
         "miss": "Hornets",
-        "d2d": "(+10/+25) (owned AAIR, MISS and CRUS units) +1 outer range (owned MISS units) -1 movement (owned air units)",
+        "d2d": "(+10/+25) (owned Anti-Air, Missiles, Cruiser, Fighter, Zeppelin and Carrier units) +1 outer range (owned MISS units) -1 movement (owned air units)",
         "MISA_cop": "Geo Defense",
         "MISA_cop_desc": "+50% defense (owned indirect units) +2 movement (owned MISS units)",
         "MISA_scop": "Inverse Geometry",
-        "MISA_scop_desc": "+40% defense (owned units within 2x2 range of owned indirect unit)",
+        "MISA_scop_desc": "+40% defense (owned units within 2 tiles of an owned indirect unit)",
         "quotes": {
           "power": [
             "Targets acquired. Locking on.",
@@ -399,8 +399,11 @@
           ]
         },
         "medallion": "Derivative",
+        "medallion_desc": "+1 movement (owned surface-to-air units).",
         "elite": "Calculus Ray",
-        "pair_SONJ": "Classical Mates"
+        "elite_desc": "A Missiles that can attack twice during the owner's turn.",
+        "pair_SONJ": "Classical Mates",
+        "coz": "+1 movement (owned veteran+ surface-to-air units in the zone)."
       }
     }
   }

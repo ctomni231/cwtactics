@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "luck.png",
+    "left": "redcross.png",
+    "right": "minus.png",
+    "order": 142,
+    "actions": [
+      {
+        "id": "CRS1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+10% bad luck (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cursed",
+        "description": "+10% bad luck"
+      }
+    }
+  }
+}

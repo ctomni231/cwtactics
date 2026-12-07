@@ -311,8 +311,10 @@
           ]
         },
         "medallion": "Fox One",
+        "medallion_desc": "Enemy units can't counterattack air units. Units +15% firepower against enemy units that can't counterattack.",
         "pair_WILL": "New Era",
-        "pair_GAGE": "Old Soldiers"
+        "pair_GAGE": "Old Soldiers",
+        "coz": "Air units in the zone +10% firepower and +6% defense, plus the same again per rank."
       }
     }
   }

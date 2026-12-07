@@ -70,7 +70,7 @@
         ],
         "valueOwner": "O",
         "targetType": "property",
-        "condition": "{tgt:#CITY}",
+        "condition": "{tgt:#CITY} * {plr:_POWER_ON}",
         "operation": "add_tag",
         "tag": "BUILD_GRD",
         "duration": -1,
@@ -107,6 +107,21 @@
         "tag": "BUILD_WTR",
         "duration": -1,
         "priority": 50
+      },
+      {
+        "id": "ZHAO_coz_build_land",
+        "tags": [
+          "co",
+          "coz"
+        ],
+        "valueOwner": "O",
+        "targetType": "property",
+        "condition": "{tgt:#FORT}",
+        "operation": "add_tag",
+        "tag": "BUILD_GRD",
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
       }
     ],
     "elite": [
@@ -282,7 +297,7 @@
         "bio": "Girlfriend of Grat. Obsessed with libraries and universities. Being an influencer, he gains money whenever he graces the battlefield and is able to use his expertise to conceal production.",
         "hit": "Reading",
         "miss": "Sleeping",
-        "d2d": "Loading his CO Unit costs half, and pays 90% of that unit's deployment cost into funds. The owned property under his CO Unit can build more: a City ground units, a Temporary Airport air units, a Temporary Seaport naval units.",
+        "d2d": "Loading his CO Unit is free, and gains 90% of that unit's deployment cost into funds.",
         "ZHAO_cop": "Five Page Essay",
         "ZHAO_cop_desc": "Units +20% defense; 25% of the damage his units take comes back as funds.",
         "ZHAO_scop": "Dissertation",
@@ -311,8 +326,10 @@
           ]
         },
         "medallion": "Page Turner",
+        "medallion_desc": "Enemy CO units cost 50% more to board.",
         "elite": "Engineer",
-        "elite_desc": "An Infantry with the temporary-building command (1 Material, never resupplied) and the Black Boat's repair command."
+        "elite_desc": "An Infantry with the temporary-building command (1 Material, never resupplied) and the Black Boat's repair command.",
+        "coz": "Owned properties in his CO Zone can build more: a City ground units, a Temporary Airport air units, a Temporary Seaport naval units."
       }
     }
   }

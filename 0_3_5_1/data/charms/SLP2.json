@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "saleprice.png",
+    "left": "yellowstar.png",
+    "right": "plus.png",
+    "order": 80,
+    "actions": [
+      {
+        "id": "SLP2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-20% deployment costs (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sale Price+",
+        "description": "-20% deployment costs"
+      }
+    }
+  }
+}

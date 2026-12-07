@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "luck.png",
+    "left": "",
+    "right": "minus.png",
+    "order": 140,
+    "actions": [
+      {
+        "id": "NLL1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-10% luck (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Null Luck",
+        "description": "-10% luck"
+      }
+    }
+  }
+}

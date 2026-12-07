@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "prairiedog.png",
+    "left": "bluedown.png",
+    "right": "plus.png",
+    "order": 96,
+    "actions": [
+      {
+        "id": "ESP2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 terrain stars (enemy units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Espionage+",
+        "description": "-2 enemy terrain stars"
+      }
+    }
+  }
+}

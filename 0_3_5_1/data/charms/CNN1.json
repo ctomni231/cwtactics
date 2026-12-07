@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 5,
+    "icon": "cannonguard.png",
+    "left": "shield.png",
+    "right": "",
+    "order": 121,
+    "actions": [
+      {
+        "id": "CNN1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 HP damage (enemy inventions)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cannon Guard",
+        "description": "-2 HP invention damage"
+      }
+    }
+  }
+}

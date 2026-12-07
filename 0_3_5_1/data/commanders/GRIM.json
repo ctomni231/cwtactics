@@ -236,6 +236,7 @@
       "en": {
         "elite": "AT Cycle",
         "medallion": "Wallop",
+        "medallion_desc": "Enemy units can't counterattack Grimm's units.",
         "elite_desc": "Gains a Mech bazooka primary weapon with 5 ammo.",
         "name": "Grimm",
         "army": "Yellow Comet Army",
@@ -275,7 +276,8 @@
         },
         "pair_SENS": "Rolling Thunder",
         "pair_EDGE": "Daredevil Business",
-        "pair_RATT": "Cleaning House"
+        "pair_RATT": "Cleaning House",
+        "coz": "Veteran+ units in the zone +20% defense, but -50% counterattack damage."
       }
     }
   }

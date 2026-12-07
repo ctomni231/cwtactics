@@ -1,0 +1,23 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 5,
+    "icon": "teamwork.png",
+    "left": "dagger.png",
+    "right": "2.png",
+    "order": 26,
+    "actions": [],
+    "pairCo": 1,
+    "lines": [
+      "+8% attack (owned units while this CO inactive)"
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Teamwork+",
+        "description": "+8% Tag CO's Attack"
+      }
+    }
+  }
+}

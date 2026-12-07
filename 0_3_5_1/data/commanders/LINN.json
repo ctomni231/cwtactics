@@ -309,11 +309,11 @@
         "bio": "The calm, clear-headed second-in-command of the 12th Battalion. She often argues with Brenner but trusts him completely.",
         "hit": "Teasing",
         "miss": "Flying",
-        "d2d": "{ +15 / +15 }% (owned ground units). { +1 / +0 }% per vision range (owned units).",
+        "d2d": "No daily abilities.",
         "LINN_cop": "Night Vision",
-        "LINN_cop_desc": "+1 piercing vision (owned units). { +10 / +10 }% (owned ground units). { +2 / +0 }% per vision range (owned units).",
+        "LINN_cop_desc": "+1 piercing vision (owned units). { +1 / +1 }% per vision range (owned ground units).",
         "LINN_scop": "Espionage",
-        "LINN_scop_desc": "+2 piercing vision (owned units). { +10 / +10 }% (owned ground units). { +4 / +0 }% per vision range (owned units).",
+        "LINN_scop_desc": "+2 piercing vision (owned units). { +2 / +2 }% per vision range (owned ground units).",
         "quotes": {
           "power": [
             "Scout out the area. Double time!",
@@ -338,7 +338,9 @@
           ]
         },
         "medallion": "Stakeout",
-        "pair_BREN": "Heartbreak"
+        "medallion_desc": "Owned units' vision can't be reduced, and they get +5% attack per tile of vision range.",
+        "pair_BREN": "Heartbreak",
+        "coz": "Owned ground units in the zone get +6% attack and +6% defense, plus another 6% of each per rank."
       }
     }
   }

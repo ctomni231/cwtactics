@@ -454,7 +454,7 @@
         "bio": "A quiet Lazurian soldier who rarely speaks. A thorough professional who never lets feelings get in the way of the mission.",
         "hit": "Results",
         "miss": "Mistakes",
-        "d2d": "{ +15 / +10 }% (owned indirect or sea units). Vision can't be reduced (owned units).",
+        "d2d": "Vision can't be reduced (owned units).",
         "GAGE_cop": "Longshot",
         "GAGE_cop_desc": "{ +10 / +10 }% (owned indirect or sea units). +1 indirect outer range. +1 movement (owned sea units). First-strike counterattacks (owned units vs. higher ranked enemy units).",
         "GAGE_scop": "Dead to Rights",
@@ -483,8 +483,10 @@
           ]
         },
         "medallion": "Insurgency",
+        "medallion_desc": "Owned units are hidden on forests, ruins, reefs and owned cities.",
         "pair_FORS": "Stronghold",
-        "pair_TASH": "Old Soldiers"
+        "pair_TASH": "Old Soldiers",
+        "coz": "+6% attack and +4% defense, plus the same again per rank (owned indirect or sea units in zone). Owned indirect veteran+ units can counterattack within their attack range."
       }
     }
   }

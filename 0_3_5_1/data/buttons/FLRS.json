@@ -1,0 +1,30 @@
+{
+  "CWT": {
+    "type": "button",
+    "tags": [
+      "FLRS"
+    ],
+    "scope": "unit",
+    "order": 22,
+    "enabled": "(1 - {src:_ACTED}) * {src:_STATIONARY}",
+    "target": {
+      "kind": "tile",
+      "area": "in_range(src)"
+    },
+    "buckets": [
+      "healmist",
+      "missileLob",
+      "stunLob",
+      "iceLob",
+      "slowLob"
+    ],
+    "endsAction": true
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Lob ★"
+      }
+    }
+  }
+}

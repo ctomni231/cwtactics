@@ -380,7 +380,10 @@
           ]
         },
         "medallion": "Spend Thrift",
-        "elite": "Joons Locker"
+        "medallion_desc": "Funds can go into debt down to -5000G (owned player).",
+        "elite": "Joons Locker",
+        "elite_desc": "A Lander that gives its owner funds equal to its cargo's cost when destroyed.",
+        "coz": "+1% attack per 200G of funds (owned veteran+ units in zone)."
       }
     }
   }

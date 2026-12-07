@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 5,
+    "icon": "sandscorpion.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 55,
+    "actions": [
+      {
+        "id": "SND1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% attack (owned units in sandy weather)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sand Scorpion",
+        "description": "+20% sandstorm attack"
+      }
+    }
+  }
+}

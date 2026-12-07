@@ -322,7 +322,10 @@
           ]
         },
         "medallion": "Flash Flood",
-        "elite": "Silencer"
+        "medallion_desc": "Enemy units take 1 HP damage when Skye uses a power.",
+        "elite": "Silencer",
+        "elite_desc": "A Striker that strikes twice on its owner's turn.",
+        "coz": "Veteran+ units in the zone recover 1 HP at the start of the turn in Acid Rain."
       }
     }
   }

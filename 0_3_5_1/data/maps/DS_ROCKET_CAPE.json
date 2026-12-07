@@ -100,16 +100,14 @@
     "type": "BCTR",
     "x": 0,
     "y": 9,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 4,
     "type": "BCTR",
     "x": 1,
     "y": 9,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 5,
@@ -153,6 +151,22 @@
     "y": 3,
     "owner": 1
    }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 4,
+    "values": {
+     "HP": 40
+    }
+   }
   ]
  },
  "meta": {
@@ -169,7 +183,7 @@
  "text": {
   "CWT": {
    "en": {
-    "name": "Rocket Cape",
+    "name": "Rocket Cape (Intelligent Systems)",
     "description": "Dual Strike map (mode 9). Opponents: Rachel (Blue Moon). S-rank: 13 days."
    }
   }

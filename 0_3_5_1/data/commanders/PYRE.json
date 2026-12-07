@@ -790,8 +790,11 @@
           ]
         },
         "medallion": "Arsonist Dream",
+        "medallion_desc": "Owned units fire incendiary rounds.",
         "elite": "Flamethrower Angel",
-        "pair_LASH": "Insane Membrane"
+        "elite_desc": "An Anti-Tank with +25% attack while standing on fire tiles.",
+        "pair_LASH": "Insane Membrane",
+        "coz": "Veteran+ units in the zone are resupplied at the start of each turn."
       }
     }
   }

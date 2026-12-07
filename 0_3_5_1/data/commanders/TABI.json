@@ -243,7 +243,7 @@
         "bio": "One of Dr. Caulder's daughters, serving in his private army, Intelligent Defense Systems. Cruel and vengeful, she treats war as a game.",
         "hit": "Breakfast in Bed",
         "miss": "Weak People",
-        "d2d": "No daily abilities. Firestarter: during her powers her targeted missiles deal double damage and set the tiles they hit on fire.",
+        "d2d": "No daily abilities.",
         "TABI_cop": "Firestorm",
         "TABI_cop_desc": "A [0~2] range missile deals 2 HP damage to all units, aimed at random at the highest combined HP, unit value, or double indirect value.",
         "TABI_scop": "Apocalypse",
@@ -272,7 +272,9 @@
           ]
         },
         "medallion": "Firestarter",
-        "pair_PENY": "Weathervane"
+        "medallion_desc": "While one of her powers is on, her targeted missiles deal double damage and set the tiles they hit on fire.",
+        "pair_PENY": "Weathervane",
+        "coz": "Units in the zone +10% firepower and +10% defense, plus 10% more of each per rank."
       }
     }
   }

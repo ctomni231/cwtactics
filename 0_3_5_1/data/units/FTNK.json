@@ -3,7 +3,7 @@
     "type": "unit",
     "mod": [],
     "core": "TANK",
-    "tags": ["FTNK", "@GRD", "@DIR", "@THR", "@VEH", "@RCN", "@TNK"],
+    "tags": ["FTNK", "@GRD", "@DIR", "@THR", "@VEH", "@RCN", "@TNK", "@LOB"],
     "HP": 100,
     "STAR_VALUE": 50,
     "MATERIAL": 0,

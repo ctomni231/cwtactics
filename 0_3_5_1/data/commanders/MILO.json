@@ -482,7 +482,7 @@
         "bio": "A mercenary lord whose army keeps on the move. Known for his ability to repair anything.",
         "hit": "Junkyards",
         "miss": "Breakdowns",
-        "d2d": "TIRE A Movement (owned tread units) +2 movement (owned tires and tread units) +10% attack (owned tires and tread units)",
+        "d2d": "Tread units move as Tire A. +2 movement and +10% attack (owned tire, bike and tread units). Free boarding cost.",
         "MILO_cop": "Mud Riders",
         "MILO_cop_desc": "+1 movement (owned units) +0.2 HP per movement (owned attacking units)",
         "MILO_scop": "Mud Kings",
@@ -507,8 +507,11 @@
           ]
         },
         "medallion": "Dirtbag Heaven",
+        "medallion_desc": "-2 movement cost (owned tire, bike and tread units).",
         "elite": "Painbringer",
-        "pair_DRKV": "Roadhogs"
+        "elite_desc": "A Bike that attacks like an Anti-Air and can act and move again whenever his power is activated.",
+        "pair_DRKV": "Roadhogs",
+        "coz": "+3% attack per tile moved (owned veteran+ units in the zone)."
       }
     }
   }

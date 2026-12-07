@@ -391,7 +391,10 @@
         "pair_SENS": "Senior Strike",
         "pair_EAGL": "Sky Tactics",
         "medallion": "Reckless Abandon",
-        "elite": "Annihilator"
+        "medallion_desc": "-1 terrain star (enemy units).",
+        "elite": "Annihilator",
+        "elite_desc": "A Bomber that can attack twice during the owner's turn.",
+        "coz": "+25% attack for veteran+ units in the zone against enemy direct units."
       }
     }
   }

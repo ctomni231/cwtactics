@@ -1,0 +1,36 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "luck.png",
+    "left": "problem.png",
+    "right": "minus.png",
+    "order": 146,
+    "actions": [
+      {
+        "id": "HXD1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+15% luck (owned units during powers)"
+      },
+      {
+        "id": "HXD1_2",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+10% bad luck (owned units during powers)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Hexed",
+        "description": "+15% luck & +10% bad luck during powers"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -9,
+    "icon": "saleprice.png",
+    "left": "",
+    "right": "downarrow.png",
+    "order": 180,
+    "actions": [
+      {
+        "id": "TXH2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% deployment costs (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Tax Hike-",
+        "description": "+16% deployment costs"
+      }
+    }
+  }
+}

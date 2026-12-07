@@ -386,8 +386,10 @@
           }
         },
         "medallion": "Screw the Rules",
+        "medallion_desc": "Deployment funds +25% when Colin activates a power.",
         "pair_SASH": "Trust Fund",
-        "pair_EDWA": "Business School"
+        "pair_EDWA": "Business School",
+        "coz": "Veteran+ units in the zone ignore Colin's negative day-to-day effects."
       }
     }
   }

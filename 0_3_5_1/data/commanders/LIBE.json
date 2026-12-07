@@ -411,7 +411,8 @@
       "2026-11-23 user review: Healmist is a lob, like a launched healing attack: the player picks a tile in the Medic Tank's lob (mortar) range, and her units within [0~2] of that tile heal 2 HP ('1 [0~2] range 2 HP healing aura (player targeted owned units on healmist)'). Like the mortar it is fired before moving; it needs no ammo.",
       "2026-11-23 user review: Healmist is the Medic Tank's Lob (one Lob command for all Flame Tanks): it costs 1 mortar ammo like any lob (3 ammo).",
       "2026-11-24 user review (Rachel/Liberty Leader swap): Liberty's Leader is now the Strike Tank from Rachel's paste (from FTNK): '+1 material' as 'gains +1 material (this unit)', and a 3 HP [0~2] player-targeted missile lob that replaces the Flare and costs 1 Material, built like Marne's Mobile Silo (tag MSLE: 'lob becomes missile with material'; '1 [0~2] range 3 HP damage missile (player targeted on missile lob)'). '(affects owned units)' is read as the missile being hers and hitting every unit in the blast, her own included, as Marne's does. Her Medic Tank (Flare off, Healmist lob) went to Rachel.",
-      "2026-11-25 cleanup: CWT COP descriptions rewritten to match the actions."
+      "2026-11-25 cleanup: CWT COP descriptions rewritten to match the actions.",
+      "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ]
   },
   "text": {
@@ -448,11 +449,13 @@
           ]
         },
         "medallion": "Last Initiation",
+        "medallion_desc": "+1 movement (owned units within 5 tiles of an owned veteran+ tank unit).",
         "elite": "Strike Tank",
         "pair_MAXX": "Breakthrough",
         "pair_JESS": "Offroad Assault",
         "pair_VELI": "Hidden Figures",
-        "elite_desc": "+1 Material as a leader; with Material its Lob fires a 3 HP missile at range 0-2 of a chosen tile instead of the Flare (costs 1 Material)."
+        "elite_desc": "+1 Material as a leader. Lob ★ spends it (or the medallion) to fire a 3 HP missile at range 0-2 of a chosen tile; Lob still sets the tile burning.",
+        "coz": "+1 terrain star (owned veteran+ units in zone), +1 more (owned veteran+ tank units in zone)."
       }
     }
   }

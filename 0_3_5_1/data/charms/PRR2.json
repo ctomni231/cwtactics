@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 7,
+    "icon": "prairiedog.png",
+    "left": "goldboot.png",
+    "right": "plus.png",
+    "order": 58,
+    "actions": [
+      {
+        "id": "PRR2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "Perfect Movement on PLIN (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Prairie Dog+",
+        "description": "1 plain movement cost"
+      }
+    }
+  }
+}

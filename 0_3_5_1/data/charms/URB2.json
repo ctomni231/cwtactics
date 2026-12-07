@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "invader.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 42,
+    "actions": [
+      {
+        "id": "URB2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% attack (owned units on CITY)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Urban Fighter+",
+        "description": "+16% city attack"
+      }
+    }
+  }
+}

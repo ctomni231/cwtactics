@@ -3,7 +3,7 @@
     "type": "unit",
     "mod": [],
     "core": "BSHP",
-    "tags": ["ACAR", "@WTR", "@IND", "@SEA", "@SHP", "@CAR", "@TRN", "@SAM"],
+    "tags": ["ACAR", "@WTR", "@IND", "@SEA", "@SHP", "@CAR", "@TRN", "@SAM", "@LOB"],
     "HP": 100,
     "STAR_VALUE": 110,
     "MATERIAL": 4,

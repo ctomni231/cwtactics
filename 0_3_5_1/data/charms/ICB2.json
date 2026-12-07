@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 7,
+    "icon": "icebreaker.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 54,
+    "actions": [
+      {
+        "id": "ICB2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+32% attack (owned units in snowy weather)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Icebreaker+",
+        "description": "+32% snow attack"
+      }
+    }
+  }
+}

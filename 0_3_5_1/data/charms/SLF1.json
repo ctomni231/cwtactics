@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 20,
+    "icon": "hachisoul.png",
+    "left": "pickaxe.png",
+    "right": "",
+    "order": 118,
+    "actions": [
+      {
+        "id": "SLF1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "can deploy @GRD units (owned CITY properties during owned powers)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Soul of Hachi",
+        "description": "Build ground units from owned cities during powers"
+      }
+    }
+  }
+}

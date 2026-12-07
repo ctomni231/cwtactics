@@ -345,7 +345,10 @@
         "pair_FLAK": "Steroids",
         "pair_MARY": "Paths of the Underworld",
         "medallion": "Blockade",
-        "elite": "Glorymaker"
+        "medallion_desc": "Units gain defense for each enemy whose range covers them. (+10 def per enemy range)",
+        "elite": "Glorymaker",
+        "elite_desc": "A Carrier that can build any air unit for 1 material.",
+        "coz": "Veteran+ units in the zone gain attack for each enemy whose range covers them. (+10 atk per enemy range, veteran+ in zone)"
       }
     }
   }

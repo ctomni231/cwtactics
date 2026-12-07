@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "highanddry.png",
+    "left": "",
+    "right": "",
+    "order": 109,
+    "actions": [
+      {
+        "id": "RND1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "{During owned powers} Light Rain (1 day)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Rain Dance",
+        "description": "Light Rain (1 day)"
+      }
+    }
+  }
+}

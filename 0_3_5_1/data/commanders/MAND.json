@@ -532,8 +532,11 @@
         "hit": "Toolboxes",
         "miss": "Broken Nails",
         "medallion": "Phillip Head",
+        "medallion_desc": "Repairs cost half as much (owned units).",
         "elite": "Repair Dinghy",
-        "pair_ANDY": "Nuts and Bolts"
+        "elite_desc": "A Gunboat that heals owned units on adjacent tiles by 1 HP at the start of each turn (paid for like a normal repair).",
+        "pair_ANDY": "Nuts and Bolts",
+        "coz": "Veteran+ units in the zone heal 1 HP at the start of each turn (paid for like a normal repair)."
       }
     }
   }

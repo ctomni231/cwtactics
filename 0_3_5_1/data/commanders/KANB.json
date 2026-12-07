@@ -507,13 +507,13 @@
     "CWT": {
       "en": {
         "elite": "Royal Guard",
-        "elite_desc": "Immune to weather effects.",
+        "elite_desc": "Steals the terrain stars of the unit it attacks: the defender gets none, and the Royal Guard adds them to its own for the counterattack.",
         "name": "Kanbei",
         "army": "Yellow Comet Commander",
         "bio": "The emperor of Yellow Comet. A skilled commander who has a soft spot for his daughter. Fashions himself a modern samurai.",
         "hit": "Sonja",
         "miss": "Computers",
-        "d2d": "All units +20% firepower and defense, but deployment costs +20%.",
+        "d2d": "All units +20% firepower and +10% defense, but deployment costs +20%.",
         "KANB_cop": "Morale Boost",
         "KANB_cop_desc": "All units +20% firepower.",
         "KANB_scop": "Samurai Spirit",
@@ -568,7 +568,9 @@
         "pair_RATT": "Former Glory",
         "pair_SOPH": "Call of Duty",
         "pair_SANJ": "Samurai Steel",
-        "medallion": "Way of the Warrior"
+        "medallion": "Way of the Warrior",
+        "medallion_desc": "All units +10% firepower and +20% defense, and are immune to weather.",
+        "coz": "Veteran+ units in the zone +10% firepower and defense, and counterattacks are 50% stronger."
       }
     }
   }

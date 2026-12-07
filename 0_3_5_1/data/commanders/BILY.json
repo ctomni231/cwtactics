@@ -292,7 +292,7 @@
         "condition": "({plr:_FUNDS} < 0)",
         "valueEffect": "%INCOME",
         "operation": "add",
-        "amount": -50,
+        "amount": -75,
         "duration": -1,
         "priority": 50
       },
@@ -420,12 +420,12 @@
             "targetType": "player",
             "valueEffect": "_FUNDS",
             "operation": "add",
-            "amount": "0 - (((0 - {plr:_FUNDS}) ^^ 0) / ({ENEMIES} ^^ 1) |_)",
+            "amount": "0 - ((((0 - {plr:_FUNDS}) ^^ 0) / 2) / ({ENEMIES} ^^ 1) |_)",
             "duration": 1,
             "priority": 50
           },
           {
-            "id": "BILY_cop_clear_debt",
+            "id": "BILY_cop_halve_debt",
             "bucket": "endTurn",
             "tags": [
               "co",
@@ -436,7 +436,7 @@
             "targetType": "player",
             "valueEffect": "_FUNDS",
             "operation": "set",
-            "amount": "{tgt:_FUNDS} ^^ 0",
+            "amount": "({tgt:_FUNDS} ^^ 0) - (((0 - {tgt:_FUNDS}) ^^ 0) / 2 |_)",
             "duration": 1,
             "priority": 50
           }
@@ -525,7 +525,7 @@
             "targetType": "player",
             "valueEffect": "_FUNDS",
             "operation": "set",
-            "amount": "{tgt:_FUNDS} ^^ 0",
+            "amount": 0,
             "duration": 1,
             "priority": 50
           }
@@ -565,16 +565,17 @@
   "meta": {
     "notes": [
       "CWT intake 2026-11-18 (reports/intake/BILY.md): debt limits are 'owned player'. The D2D attack is +5% per whole 5000G. Billy's funds are above the enemies' average (living enemies), debt included on both sides, so it goes negative (-10000G. vs 0G.: -10%); steps of 5000G. count toward zero (-7000G.: -5%).",
-      "The powers' attack lines stack on the D2D (no longer replace it); their own-funds and enemy-funds lines count debt as 0. At the end of Billy's turn under a power his debt is split evenly among living enemies, then only the debt is cleared (positive funds stay)."
+      "The powers' attack lines stack on the D2D (no longer replace it); their own-funds and enemy-funds lines count debt as 0. At the end of Billy's turn under a power his debt is split evenly among living enemies, then only the debt is cleared (positive funds stay).",
+      "2026-11-29 (user): Foreclosure hands only half of his debt to the enemies at the end of his turn (each share rounded down) and halves his own debt (toward zero); positive funds stay. Bankrupt still hands over and clears the whole debt."
     ]
   },
   "text": {
     "CWT": {
       "en": {
         "name": "Billy",
-        "d2d": "Can go up to 10000G into debt, but can't build while in debt; repairs and builds can take him there. +5% attack per 5000G of his funds, -5% per 5000G of enemy funds.",
+        "d2d": "Can go up to 10000G into debt, but can't build while in debt; income -75% while in debt; repairs and builds can take him there. +5% attack per 5000G of his funds, -5% per 5000G of enemy funds.",
         "BILY_cop": "Foreclosure",
-        "BILY_cop_desc": "+5% attack per 5000G of funds. Debt limit 20000G. At the end of the turn, his debt is split evenly among his enemies and his funds return to 0G.",
+        "BILY_cop_desc": "+5% attack per 5000G of funds. Debt limit 20000G. At the end of the turn, half of his debt is split evenly among his enemies and the other half stays with him.",
         "BILY_scop": "Bankrupt",
         "BILY_scop_desc": "+5% attack per 5000G of funds and per 5000G of enemy funds. Debt limit 30000G. At the end of the turn, his debt is split evenly among his enemies and his funds return to 0G.",
         "quotes": {
@@ -603,10 +604,13 @@
         "hit": "Yachts",
         "miss": "Shacks",
         "elite": "Contraband",
+        "elite_desc": "A Lander that can carry one extra ground unit.",
         "medallion": "Credit Line",
+        "medallion_desc": "+50% income from his properties.",
         "pair_COLI": "Lost Boy",
         "pair_SASH": "Lost Girl",
-        "bio": "Billy was a great commander turned gambler. After 20 years just playing at the slots, he never lost his addiction for the game. Being a long time friend of Colin's father, he was given a second chance. Many wonder if it was a good idea to let him back to the battlefield."
+        "bio": "Billy was a great commander turned gambler. After 20 years just playing at the slots, he never lost his addiction for the game. Being a long time friend of Colin's father, he was given a second chance. Many wonder if it was a good idea to let him back to the battlefield.",
+        "coz": "+5% defense per 10000G of funds for his veteran+ units in the zone."
       }
     }
   }

@@ -465,8 +465,10 @@
         "pair_JULI": "Thought Police",
         "pair_CASS": "Decisive Ambush",
         "medallion": "Spy Network",
+        "medallion_desc": "All units on the map +2 vision.",
         "elite": "Proximity Engine",
-        "elite_desc": "A Stealth with +3 vision while hidden."
+        "elite_desc": "A Stealth with +3 vision while hidden.",
+        "coz": "Veteran+ units in the zone +2 vision."
       }
     }
   }

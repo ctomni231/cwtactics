@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "seamanship.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 46,
+    "actions": [
+      {
+        "id": "SMN2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% attack (owned units on SEAS)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Seamanship+",
+        "description": "+16% sea attack"
+      }
+    }
+  }
+}

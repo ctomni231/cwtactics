@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 1,
+    "icon": "apcboost.png",
+    "left": "whiteboot.png",
+    "right": "",
+    "order": 9,
+    "actions": [
+      {
+        "id": "APC1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 movement (owned @TRN units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "APC Boost",
+        "description": "+1 transport Movement"
+      }
+    }
+  }
+}

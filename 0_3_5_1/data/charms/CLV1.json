@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 3,
+    "icon": "luck.png",
+    "left": "problem.png",
+    "right": "",
+    "order": 31,
+    "actions": [
+      {
+        "id": "CLV1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+10% luck (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Clover",
+        "description": "+10% luck"
+      }
+    }
+  }
+}

@@ -123,32 +123,28 @@
     "type": "BSHP",
     "x": 0,
     "y": 7,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 2,
     "type": "BSHP",
     "x": 6,
     "y": 8,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 3,
     "type": "BSHP",
     "x": 12,
     "y": 6,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 4,
     "type": "BSHP",
     "x": 14,
     "y": 6,
-    "owner": 0,
-    "HP": 40
+    "owner": 0
    },
    {
     "id": 5,
@@ -234,6 +230,36 @@
     "y": 3,
     "owner": 1
    }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 1,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 2,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 4,
+    "values": {
+     "HP": 40
+    }
+   }
   ]
  },
  "meta": {
@@ -251,7 +277,7 @@
  "text": {
   "CWT": {
    "en": {
-    "name": "Poem Cape",
+    "name": "Poem Cape (Intelligent Systems) [DS / OTHER]",
     "description": "Dual Strike map (mode 9). Opponents: Max (Blue Moon). S-rank: 10 days."
    }
   }

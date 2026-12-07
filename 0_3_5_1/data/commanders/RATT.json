@@ -257,7 +257,9 @@
         "hit": "Gold Comet",
         "miss": "Infestations",
         "medallion": "Great Extermination",
+        "medallion_desc": "When an enemy power is activated, enemy units lose 0.2 HP per adjacent enemy unit during his turn.",
         "elite": "Battalion Recon",
+        "elite_desc": "A Recon that can move through enemy units.",
         "d2d": "Units +10% firepower against enemies next to other enemies, -10% against lone enemies.",
         "RATT_cop": "Great Raid",
         "RATT_cop_desc": "+5% firepower against grouped enemies. +1 movement.",
@@ -270,7 +272,8 @@
           "swap": ["You won’t make a fool out of me!", "H-huh? Oh, all right."]
         },
         "pair_GRIM": "Cleaning House",
-        "pair_KANB": "Former Glory"
+        "pair_KANB": "Former Glory",
+        "coz": "Veteran+ units in the zone get +3% attack during his turn for each enemy next to the unit they attack."
       }
     }
   }

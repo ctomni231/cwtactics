@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 4,
+    "icon": "slamguard.png",
+    "left": "shield.png",
+    "right": "2.png",
+    "order": 14,
+    "actions": [
+      {
+        "id": "SLM2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+8% defense (owned units vs. enemy @DIR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Slam Guard+",
+        "description": "+8% Direct Defense"
+      }
+    }
+  }
+}

@@ -721,9 +721,9 @@
         "bio": "A ruthless commander recruited into the Amber Blaze Mercenaries by Eric.",
         "hit": "Cocktails",
         "miss": "Excuses",
-        "d2d": "Units attacked by Mary cannot be repaired. She also captures properties faster after destroying a enemy on that property. (No repairs, +5 capture on said properties)",
+        "d2d": "An enemy unit that fights one of her units can't be repaired until her next turn. When an enemy unit is destroyed on an enemy property, that property loses 5 capture points, and needs 5 fewer capture points to take until her next turn.",
         "MARY_cop": "Highway of Pain",
-        "MARY_cop_desc": "Units negates enemy terrain effects and cannot deploy or repair units. Her offensive tactics increase her offensive, however her defense is reduced. (110/90, enemy cannot deploy)",
+        "MARY_cop_desc": "Enemy terrain stars count negative and cannot deploy or repair units. Her offensive tactics increase her offensive, however her defense is reduced. (110/90, enemy cannot deploy)",
         "MARY_scop": "Bloody Mary",
         "MARY_scop_desc": "Enemy terrain effects decrease defense instead of increasing. Firepower rises, but defense is reduced. (Def star effect reversed 1.5x capturing. +10 D2D capture, 130/90)",
         "quotes": {
@@ -772,7 +772,10 @@
         "pair_KOAL": "Paths of Blood",
         "pair_ERIC": "Hands of the Underworld",
         "medallion": "Shirley Temple",
-        "elite": "Arnold Palmer"
+        "medallion_desc": "+25% counterattack damage per rank (owned units).",
+        "elite": "Arnold Palmer",
+        "elite_desc": "An Anti-Air that can attack twice during her turn.",
+        "coz": "Owned units in the zone gain +5 luck per rank."
       }
     }
   }

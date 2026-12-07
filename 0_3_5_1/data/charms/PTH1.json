@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 5,
+    "icon": "ranger.png",
+    "left": "goldboot.png",
+    "right": "",
+    "order": 59,
+    "actions": [
+      {
+        "id": "PTH1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "Perfect Movement on FRST (owned units in clear weather)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Pathfinder",
+        "description": "1 forest movement cost in clear weather"
+      }
+    }
+  }
+}

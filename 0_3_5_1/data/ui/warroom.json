@@ -13,7 +13,12 @@
         "h": 85
       },
       "trophy16": "warroom/trophy16_normal.webp",
-      "trophy32": "warroom/trophy32_normal.webp"
+      "trophy32": "warroom/trophy32_normal.webp",
+      "text": [
+        "#7f8484",
+        "#3c3e40",
+        "#0f1112"
+      ]
     },
     "BRONZE": {
       "plaque": "warroom/plaque_bronze.webp",
@@ -26,7 +31,12 @@
         "h": 73
       },
       "trophy16": "warroom/trophy16_bronze.webp",
-      "trophy32": "warroom/trophy32_bronze.webp"
+      "trophy32": "warroom/trophy32_bronze.webp",
+      "text": [
+        "#ecb678",
+        "#834723",
+        "#290800"
+      ]
     },
     "SILVER": {
       "plaque": "warroom/plaque_silver.webp",
@@ -39,7 +49,12 @@
         "h": 64
       },
       "trophy16": "warroom/trophy16_silver.webp",
-      "trophy32": "warroom/trophy32_silver.webp"
+      "trophy32": "warroom/trophy32_silver.webp",
+      "text": [
+        "#f1f7fa",
+        "#bdc2cb",
+        "#3b414a"
+      ]
     },
     "GOLD": {
       "plaque": "warroom/plaque_gold.webp",
@@ -52,7 +67,12 @@
         "h": 63
       },
       "trophy16": "warroom/trophy16_gold.webp",
-      "trophy32": "warroom/trophy32_gold.webp"
+      "trophy32": "warroom/trophy32_gold.webp",
+      "text": [
+        "#fff091",
+        "#d5a123",
+        "#481c00"
+      ]
     },
     "PLATINUM": {
       "plaque": "warroom/plaque_platinum.webp",
@@ -65,7 +85,12 @@
         "h": 55
       },
       "trophy16": "warroom/trophy16_platinum.webp",
-      "trophy32": "warroom/trophy32_platinum.webp"
+      "trophy32": "warroom/trophy32_platinum.webp",
+      "text": [
+        "#f4fdff",
+        "#bfcde8",
+        "#53647c"
+      ]
     },
     "DIAMOND": {
       "plaque": "warroom/plaque_diamond.webp",
@@ -78,7 +103,12 @@
         "h": 42
       },
       "trophy16": "warroom/trophy16_diamond.webp",
-      "trophy32": "warroom/trophy32_diamond.webp"
+      "trophy32": "warroom/trophy32_diamond.webp",
+      "text": [
+        "#f7fcff",
+        "#d2d9e9",
+        "#517788"
+      ]
     }
   }
 }

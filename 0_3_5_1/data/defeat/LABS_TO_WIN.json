@@ -1,0 +1,13 @@
+{
+  "CWT": {
+    "type": "defeat",
+    "tags": ["LABS_TO_WIN"],
+    "applies": "{LABS_TO_WIN} > 0",
+    "condition": "({MOST_LABS} >= {LABS_TO_WIN}) * ({plr:_LABS_OWNED} < {MOST_LABS})",
+    "check": ["propertyCaptured", "endTurn"],
+    "outcome": {
+      "units": "destroyed",
+      "properties": "toWinner"
+    }
+  }
+}

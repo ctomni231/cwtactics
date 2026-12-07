@@ -630,9 +630,9 @@
         "bio": "Known for being the feisty one, Carla has always been obsessed with her fuel draining vehicle modifications. When it comes to repairing, her skills are second-to-none.",
         "d2d": "Land units use 1 extra fuel per day and are destroyed if their fuel drops below 0. Repaired units gain +20% attack.",
         "CARL_cop": "Horsepower",
-        "CARL_cop_desc": "Units next to vehicle or air units are fully resupplied. +1 move for tread and air units. Repaired units gain +20% attack.",
+        "CARL_cop_desc": "Units next to tread or air units are fully resupplied. +1 move for tread and air units. Repaired units gain +20% attack.",
         "CARL_scop": "Hybrid Eccentric",
-        "CARL_scop_desc": "Units next to vehicle or air units are fully resupplied. +2 move for tread and air units. Repaired units gain +20% attack and +20% defense.",
+        "CARL_scop_desc": "Units next to tread or air units are fully resupplied. +2 move for tread and air units. Repaired units gain +20% attack and +20% defense.",
         "quotes": {
           "power": [
             "Pop the hood, boys! We're going full throttle!",
@@ -659,8 +659,11 @@
         "hit": "Skydiving",
         "miss": "Energy Drinks",
         "elite": "Hot Rod",
+        "elite_desc": "An Anti-Air with incendiary rounds and +1 movement.",
         "medallion": "Pit Stop",
-        "pair_ANDY": "Hybrid Synergy"
+        "medallion_desc": "When she activates a power, units within 3 tiles of her air or tread units are resupplied and restore 2 HP, paid.",
+        "pair_ANDY": "Hybrid Synergy",
+        "coz": "Veteran+ units in the zone gain 2 fuel per day and repair 1 extra HP on owned properties."
       }
     }
   }

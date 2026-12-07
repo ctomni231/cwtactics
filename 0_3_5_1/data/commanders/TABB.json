@@ -443,10 +443,12 @@
           ]
         },
         "medallion": "Deadly Pounce",
+        "medallion_desc": "Units on hiding tiles strike first when attacked.",
         "elite": "Yarnball",
         "elite_desc": "A Neotank that strikes twice on its own turn against lone enemy units.",
         "pair_ANDY": "Scratching Post",
-        "army": "Orange Star Army"
+        "army": "Orange Star Army",
+        "coz": "Veteran+ units in the zone +25% firepower on hiding tiles."
       }
     }
   }

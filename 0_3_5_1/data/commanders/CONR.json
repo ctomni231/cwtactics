@@ -292,9 +292,9 @@
         "miss": "Blackouts",
         "d2d": "Damage estimations show exact damage to be dealt. Firepower increases as more units are within vision range. Weak counters. (HP/2 extra dmg, +0.1 dmg per unit within vision)",
         "CONR_cop": "Calculated Strike",
-        "CONR_cop_desc": "Unit vision is extended. Firepower rises even higher as more units are within vision range. (+1V, additional .5 dmg per unit in vision)",
+        "CONR_cop_desc": "Unit vision is extended. Firepower rises even higher as more units are within vision range. (+1V, +0.4 dmg per unit in vision on top of the daily 0.1: 0.5 in all)",
         "CONR_scop": "Precision Assault",
-        "CONR_scop_desc": "Firepower is greatly increased, however effectiveness drops as more orders are issued. (+8%L per enemy unit, excess L is used for next attack, +0.3 dmg per unit in vision)",
+        "CONR_scop_desc": "Firepower is greatly increased, however effectiveness drops as more orders are issued. (+8%L per enemy unit, excess L is used for next attack, +0.2 dmg per unit in vision on top of the daily 0.1: 0.3 in all)",
         "quotes": {
           "power": ["You might be more experienced, but that doesn't mean I can't teach you a thing or two!", "I won't go down that easily! This battle isn't even close to finished!", "The chances of you pulling through are pretty slim. Believe me, I would know!", "My attack plan is perfect! Even I can't mess it up!", "Your strategy doesn't add up. Mine practically multiplies!", "Don't make me angry! ...It makes me screw up my numbers."],
           "victory": ["Solid tactics get solid results!", "That was easier than I expected. Were my numbers off?", "Either I'm getting better, or you guys are getting worse!"],
@@ -302,9 +302,12 @@
           "swap": ["Hey, hold on! I still need to make some calculations!", "The real test starts now!"]
         },
         "elite": "Sightline",
+        "elite_desc": "A Missiles with double vision. (2x V)",
         "medallion": "Overflow Assault",
+        "medallion_desc": "Unit vision is extended. (+2V)",
         "pair_PETE": "Show of Skill",
-        "pair_SONJ": "Master Plan"
+        "pair_SONJ": "Master Plan",
+        "coz": "Conrad's veteran+ units in the zone deal 5 HP of thorns damage. (5HP thorns veteran+ in zone)"
       }
     }
   }

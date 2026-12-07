@@ -1,0 +1,36 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 3,
+    "icon": "loading.png",
+    "left": "axe.png",
+    "right": "plus.png",
+    "order": 12,
+    "actions": [
+      {
+        "id": "PRP2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% attack (owned units)"
+      },
+      {
+        "id": "PRP2_2",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-20% morale charge rate (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Pure Power+",
+        "description": "+16% attack, -20% morale charge speed"
+      }
+    }
+  }
+}

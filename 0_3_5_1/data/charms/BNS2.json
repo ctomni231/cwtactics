@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -9,
+    "icon": "dive.png",
+    "left": "fuel.png",
+    "right": "downarrow.png",
+    "order": 178,
+    "actions": [
+      {
+        "id": "BNS2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-3 daily fuel (owned hidden units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Banshee-",
+        "description": "+3 hidden fuel cost"
+      }
+    }
+  }
+}

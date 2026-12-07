@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "combatpay.png",
+    "left": "",
+    "right": "plus.png",
+    "order": 82,
+    "actions": [
+      {
+        "id": "CMB2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+3% conversion of enemy unit damage to funds (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Combat Pay+",
+        "description": "3% of Damage converted to Funds"
+      }
+    }
+  }
+}

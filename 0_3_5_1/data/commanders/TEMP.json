@@ -232,16 +232,15 @@
     ],
     "elite": [
       {
-        "id": "TEMP_elite_weapon_off",
+        "id": "TEMP_elite_material",
         "bucket": "stat",
         "tags": [
           "co",
-          "leader",
-          "attack"
+          "leader"
         ],
         "valueOwner": "S",
         "targetType": "unit",
-        "valueEffect": "_WEAPON_OFF[1]",
+        "valueEffect": "_MATERIAL_BONUS",
         "operation": "set",
         "amount": 1,
         "duration": -1,
@@ -446,7 +445,8 @@
       "SCOP '-1M per def star' read as: enemy units lose move equal to the defense stars of the tile they stand on ('rough terrain' = any tile with stars).",
       "SCOP refuel covers own units only ('all units' read as Tempest's units).",
       "2026-11-25 user review (reports/intake/TEMP.md): faction Beige Quantum (BQ, army text too), zone [0~3]. Medallion Brave the Elements: when an enemy uses a power, heavy Thunderstorm weather for 1 day (bucket enemyPowerUsed). COZ: +20% attack for veteran+ units in any weather but Clear. Katabatic Storm: resupply (fuel and ammo) for his units (TEMP_scop_resupply_fuel / _ammo, replacing TEMP_scop_refuel, fuel only); TEMP_scop_rough now '-1 movement per every 2 terrain stars (enemy units on @NATURE terrain)': -floor(stars / 2) movement on natural terrain (was -1 per star on any tile with stars). Frost Tank (elite from FTNK): primary weapon disabled; '1 1x1 ICE bolt (player targeted enemy units on lob)' is the ice Lob (tag ICEL): no damage, the chosen tile becomes ICE; an ice Lob now costs no ammo (nor Material). New rule for everyone: ICE and FIRE cancel each other on a tile, the one set last stays (docs/15-terrain.md#tile-states). Synergy Von Bolt -10 and Sturm -20 added; Olaf, Drake and Lash stay.",
-      "2026-11-25 user fix: the Frost Tank's ICE bolt takes the Lob slot (the mortar, 3 ammo) and costs 1 ammo per Lob like any lob; still no damage and no Material."
+      "2026-11-25 user fix: the Frost Tank's ICE bolt takes the Lob slot (the mortar, 3 ammo) and costs 1 ammo per Lob like any lob; still no damage and no Material.",
+      "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ]
   },
   "text": {
@@ -489,8 +489,10 @@
         "pair_OLAF": "Snowball Effect",
         "pair_DRAK": "Hailstorm",
         "medallion": "Brave the Elements",
+        "medallion_desc": "A Heavy Thunderstorm strikes for 1 day whenever an enemy uses a power.",
         "elite": "Frost Tank",
-        "elite_desc": "A Flame Tank whose primary weapon is off; its Lob turns the tile to ice, at no ammo or Material cost."
+        "elite_desc": "A Flame Tank that gains 1 Material. Lob ★ spends it (or the medallion) to turn the tile to ice instead of dealing damage; Lob still sets the tile burning. Each lob costs 1 of its 3 ammo.",
+        "coz": "Tempest's veteran+ units in the zone +20% firepower in any weather other than Clear."
       }
     }
   }

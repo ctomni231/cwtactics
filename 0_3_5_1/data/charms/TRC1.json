@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "copower.png",
+    "left": "bow.png",
+    "right": "",
+    "order": 105,
+    "actions": [
+      {
+        "id": "TRC1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 range during COP (owned @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Trick Shot",
+        "description": "+1 indirect range during COP"
+      }
+    }
+  }
+}

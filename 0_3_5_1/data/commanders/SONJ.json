@@ -630,7 +630,9 @@
         "pair_LASH": "Brainstorm",
         "pair_CONR": "Master Plan",
         "pair_SABA": "Perception Patch",
-        "medallion": "Field Intelligence"
+        "medallion": "Field Intelligence",
+        "medallion_desc": "Enemy units lose 2 terrain stars.",
+        "coz": "Veteran+ units in her zone deal 50% more counterattack damage and have bad luck up to 5%."
       }
     }
   }

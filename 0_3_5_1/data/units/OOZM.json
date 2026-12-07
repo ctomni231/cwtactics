@@ -9,7 +9,9 @@
     "MATERIAL": 0,
     "build": {
       "COST": 11000,
-      "at": "@GRD"
+      "at": "@GRD",
+      "condition": "{count:O:#BASE} * {count:O:#FORT} * {count:O:#LABS} * {count:O:#ORIG}",
+      "needs": ["BASE", "FORT", "LABS", "ORIG"]
     },
     "MOVE": 1,
     "VISION": [-1, 1],

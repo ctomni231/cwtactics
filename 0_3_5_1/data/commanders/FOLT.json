@@ -246,7 +246,7 @@
       {
         "id": "FOLT_cop",
         "kind": "cop",
-        "STARS": 4,
+        "STARS": 2,
         "actions": [
           {
             "id": "FOLT_cop_self_damage",
@@ -286,7 +286,7 @@
       {
         "id": "FOLT_scop",
         "kind": "scop",
-        "STARS": 8,
+        "STARS": 5,
         "actions": [
           {
             "id": "FOLT_scop_self_damage",
@@ -380,6 +380,22 @@
         "amount": 1,
         "duration": -1,
         "priority": 50
+      },
+      {
+        "id": "FOLT_coz_no_del",
+        "tags": [
+          "co",
+          "coz",
+          "no_delete"
+        ],
+        "valueOwner": "O",
+        "targetType": "unit",
+        "valueEffect": "_NO_DELETE",
+        "operation": "set",
+        "amount": 1,
+        "bucket": "stat",
+        "priority": 50,
+        "duration": -1
       }
     ],
     "elite": [
@@ -455,7 +471,7 @@
         "bio": "A brutal commander that pushes units to their limit. Hated by everyone but Sturm.",
         "hit": "His cat",
         "miss": "Humans",
-        "d2d": "(+30%/+30%) (owned units) (-10%/-10%) (owned units while COP is selectable) (-20%/-20%) (owned units while SCOP is selectable)",
+        "d2d": "(+30%/+30%) (owned units). (-20%/-20%) per ready power (owned units).",
         "FOLT_cop": "Shock Therapy",
         "FOLT_cop_desc": "-1 HP damage (owned units) -50% remaining fuel (owned units)",
         "FOLT_scop": "Warning Shot",
@@ -482,7 +498,10 @@
           ]
         },
         "medallion": "Executioner",
-        "elite": "Guillotine"
+        "medallion_desc": "Folter can't use powers. -20% attack and -20% defense (owned units).",
+        "elite": "Guillotine",
+        "elite_desc": "A Destroyer with +1 range and -1 minimum range.",
+        "coz": "Repairs disabled (owned veteran+ units in zone). Also can't delete units."
       }
     }
   }

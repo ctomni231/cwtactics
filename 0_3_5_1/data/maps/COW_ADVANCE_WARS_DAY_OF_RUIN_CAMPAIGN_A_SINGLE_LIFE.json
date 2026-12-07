@@ -63,16 +63,14 @@
     "type": "RECN",
     "x": 9,
     "y": 4,
-    "owner": 1,
-    "HP": 60
+    "owner": 1
    },
    {
     "id": 2,
     "type": "RECN",
     "x": 12,
     "y": 4,
-    "owner": 1,
-    "HP": 80
+    "owner": 1
    },
    {
     "id": 3,
@@ -100,8 +98,7 @@
     "type": "TANK",
     "x": 15,
     "y": 5,
-    "owner": 1,
-    "HP": 70
+    "owner": 1
    },
    {
     "id": 7,
@@ -109,6 +106,29 @@
     "x": 8,
     "y": 7,
     "owner": 0
+   }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 1,
+    "values": {
+     "HP": 60
+    }
+   },
+   {
+    "on": "unit",
+    "id": 2,
+    "values": {
+     "HP": 80
+    }
+   },
+   {
+    "on": "unit",
+    "id": 6,
+    "values": {
+     "HP": 70
+    }
    }
   ]
  },

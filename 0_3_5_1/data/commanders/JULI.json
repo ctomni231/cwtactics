@@ -490,9 +490,9 @@
         "miss": "The Comics Section",
         "d2d": "Firepower is unaffected by loss of HP. However, units have reduced offensive power and weak counterattacks. (80/100, 50/100 counters, atk unaffected by HP loss)",
         "JULI_cop": "Rallying Cry",
-        "JULI_cop_desc": "Units that have been destroyed last turn are temporarily revived with one HP. Defense is reduced. (1HP temporary revival, 50/90 counters)",
+        "JULI_cop_desc": "Units destroyed last turn are revived with one HP. Defense is reduced. (1HP revival, 50/80 counters)",
         "JULI_scop": "Media Mayhem",
-        "JULI_scop_desc": "Enemy units with Julia's units in range must immediately attack. These units skip their next turn. Defense is reduced. (Provoke, affected units skip next turn, 50/90 counters)",
+        "JULI_scop_desc": "All enemy units are provoked and must attack if they can. Units that attack skip their next turn. Defense is reduced. (Provoke, affected units skip next turn, 50/80 counters)",
         "quotes": {
           "power": [
             "Your defeat is tomorrow's headline.",
@@ -521,7 +521,10 @@
         "pair_THAN": "Thought Police",
         "pair_ARTE": "Doublethink",
         "medallion": "Extra Extra",
-        "elite": "Headline"
+        "medallion_desc": "Pocket zones of CO and ace units reach two tiles further. (+2 pocket zone range)",
+        "elite": "Headline",
+        "elite_desc": "A B-Copter with piercing vision and +2 vision.",
+        "coz": "Veteran units in the zone hit harder and counter harder. (+20% atk, +50% counters, veteran+ in zone)"
       }
     }
   }

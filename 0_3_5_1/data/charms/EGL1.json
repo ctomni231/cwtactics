@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "eagleeye.png",
+    "left": "vision.png",
+    "right": "3.png",
+    "order": 63,
+    "actions": [
+      {
+        "id": "EGL1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+3 vision (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Eagle Eye",
+        "description": "+3 vision"
+      }
+    }
+  }
+}

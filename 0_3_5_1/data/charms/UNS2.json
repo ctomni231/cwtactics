@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -4,
+    "icon": "snipeguard.png",
+    "left": "shield.png",
+    "right": "downarrow.png",
+    "order": 137,
+    "actions": [
+      {
+        "id": "UNS2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% defense (owned units vs. enemy @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Unusual Hat-",
+        "description": "-16% Indirect Defense"
+      }
+    }
+  }
+}

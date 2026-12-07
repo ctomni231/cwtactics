@@ -608,7 +608,9 @@
         "pair_JAKE": "Heavy Metal",
         "pair_JAVI": "Green Flash",
         "pair_JOEY": "Endless Strike",
-        "medallion": "Sixth Gear"
+        "medallion": "Sixth Gear",
+        "medallion_desc": "Vehicles get perfect movement.",
+        "coz": "Vehicles +1 movement (veteran+ units in zone)."
       }
     }
   }

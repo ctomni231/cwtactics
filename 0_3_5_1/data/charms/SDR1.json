@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "starpower.png",
+    "left": "lightning.png",
+    "right": "minus.png",
+    "order": 144,
+    "actions": [
+      {
+        "id": "SDR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-20% morale charge rate (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Star Drain",
+        "description": "-20% power charge speed"
+      }
+    }
+  }
+}

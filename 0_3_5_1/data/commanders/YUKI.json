@@ -561,8 +561,10 @@
         "pair_EDWA": "Shadow Merchants",
         "pair_CARM": "Perceivable Opaque",
         "medallion": "Godfather",
+        "medallion_desc": "Enemy units spawned by an enemy power are stunned.",
         "elite": "Criminal Enterprise",
-        "elite_desc": "A Carrier that flies: an air unit with high-air movement and the Fighter's defense, keeping its carrier abilities."
+        "elite_desc": "A Carrier that flies: an air unit with high-air movement and the Fighter's defense, keeping its carrier abilities.",
+        "coz": "His veteran+ units in the zone +5% firepower per terrain star of the enemy's tile."
       }
     }
   }

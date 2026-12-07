@@ -251,7 +251,10 @@
         },
         "bio": "An obscure hyena passing time with inconsequential strategy games. Seldom entertained.",
         "medallion": "Rabid Frenzy",
-        "elite": "Twilight Moon"
+        "medallion_desc": "Enemy units get +20% attack.",
+        "elite": "Twilight Moon",
+        "elite_desc": "A Cruiser that can carry one more unit.",
+        "coz": "+30% attack for veteran+ units in the zone against lower-ranked enemy units."
       }
     }
   }

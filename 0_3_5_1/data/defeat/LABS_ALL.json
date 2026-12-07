@@ -3,7 +3,7 @@
     "type": "defeat",
     "tags": ["LABS_ALL"],
     "applies": "{count:A:#LABS} > 0",
-    "condition": "{plr:_LABS_OWNED} = 0",
+    "condition": "{plr:_HAD_LABS} * ({plr:_LABS_OWNED} = 0)",
     "check": ["propertyCaptured"],
     "outcome": {
       "units": "destroyed",

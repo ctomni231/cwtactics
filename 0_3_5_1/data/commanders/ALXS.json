@@ -228,6 +228,23 @@
         "STARS": 5,
         "actions": [
           {
+            "id": "ALXS_scop2_atk",
+            "bucket": "stat",
+            "tags": [
+              "co",
+              "scop",
+              "attack"
+            ],
+            "valueOwner": "O",
+            "targetType": "unit",
+            "condition": "({dist:T:#@PROP} <= 3)",
+            "valueEffect": "%ATK",
+            "operation": "add",
+            "amount": "10",
+            "duration": 1,
+            "priority": 50
+          },
+          {
             "id": "ALXS_scop2_def",
             "bucket": "stat",
             "tags": [
@@ -368,6 +385,7 @@
           "-1 HP damage (enemy units within [0~3] range from allied property)"
         ],
         "ALXS_scop2": [
+          "+10% attack (owned units within [0~3] range from allied property)",
           "+30% defense (owned units within [0~3] range from allied property)",
           "+40% counterattack (owned units within [0~3] range from allied property)",
           "+3 HP heal (owned units within [0~3] range from allied property)"
@@ -449,11 +467,11 @@
         "bio": "Talyx's crystal-obsessed older sister. Blindly follows orders to please her brother.",
         "hit": "Crystals",
         "miss": "Experiments",
-        "d2d": "Units adjacent to an allied property restore one HP of health. Possesses two super CO powers. (+1HP adjacent allied prop)",
+        "d2d": "Units adjacent to an allied property restore one HP of health. Possesses two super CO powers. Her commander's boarding cost +25%. (+1HP adjacent allied prop)",
         "ALXS_scop1": "Crystal Edge",
         "ALXS_scop1_desc": "Units nearby an allied property receive firepower bonuses. Enemies nearby their own properties suffer one HP of damage. (140/100 1HP dmg 3 spaces near prop)",
         "ALXS_scop2": "Crystal Brace",
-        "ALXS_scop2_desc": "Units nearby an allied property receive offensive and defensive bonuses, and restore three HP of health. Affected units have stronger counterattacks. (100/130 +3HP 140/100 counters 3 spaces near prop)",
+        "ALXS_scop2_desc": "Units nearby an allied property receive offensive and defensive bonuses, and restore three HP of health. Affected units have stronger counterattacks. (110/130 +3HP 140/100 counters 3 spaces near prop)",
         "quotes": {
           "power": [
             "You'll regret angering me!",
@@ -516,7 +534,9 @@
           }
         },
         "elite": "Tigers Eye",
+        "elite_desc": "A Neotank that counterattacks first while within 2 tiles of an allied property.",
         "medallion": "Amethyst",
+        "medallion_desc": "Units within 2 tiles of an allied property gain luck. (+15% luck within 2 of allied prop)",
         "pair_TALY": "Earthen Fusion",
         "pair_OZZY": "Whole Lotta Love",
         "pair_CASS": "Diamond and Sapphire",
@@ -526,10 +546,12 @@
         "ALXS_scop1_atk": "+40% attack (owned units within [0~3] range from allied property)",
         "ALXS_scop1_mapdmg": "-1 HP damage (enemy units within [0~3] range from enemy property)",
         "ALXS_scop2_def": "+30% defense (owned units within [0~3] range from allied property)",
+        "ALXS_scop2_atk": "+10% attack (owned units within [0~3] range from allied property)",
         "ALXS_scop2_heal": "+3 HP heal (owned units within [0~3] range from allied property)",
         "ALXS_scop2_counter": "+40% counterattack damage (owned units within [0~3] range from allied property)",
         "ALXS_elite_atk": "First-strike counterattack (this unit within [0~2] range from allied property)",
-        "ALXS_medallion_luck": "+15% luck (owned units within [0~2] range from allied property)"
+        "ALXS_medallion_luck": "+15% luck (owned units within [0~2] range from allied property)",
+        "coz": "Veteran+ units in the zone act as if they were occupying an owned property."
       }
     }
   }

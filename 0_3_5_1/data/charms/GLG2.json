@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "prairiedog.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 48,
+    "actions": [
+      {
+        "id": "GLG2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+8% attack per terrain star (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Geologist+",
+        "description": "+8% attack per terrain star"
+      }
+    }
+  }
+}

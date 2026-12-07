@@ -10,8 +10,8 @@
     "build": {
       "COST": 28000,
       "at": "@GRD",
-      "condition": "{count:O:#CO_UNIT}",
-      "needs": ["CO_UNIT"],
+      "condition": "{count:O:#BASE} * {count:O:#FORT} * {count:O:#CO_UNIT}",
+      "needs": ["BASE", "FORT", "CO_UNIT"],
       "coUnit": 1
     },
     "MOVE": 4,

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -6,
+    "icon": "seamanship.png",
+    "left": "dagger.png",
+    "right": "downarrow.png",
+    "order": 160,
+    "actions": [
+      {
+        "id": "SSC2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% attack (owned units on SEAS)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Seasick-",
+        "description": "-16% sea attack"
+      }
+    }
+  }
+}

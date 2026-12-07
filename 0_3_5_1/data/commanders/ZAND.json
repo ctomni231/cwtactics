@@ -486,11 +486,13 @@
           ]
         },
         "medallion": "Desert Oasis",
+        "medallion_desc": "Weather she causes lasts 1 day longer.",
         "elite": "Dune Tank",
         "elite_desc": "A Tank with +20% luck in Sandstorm that adds 7% to Sandstorm's chance in random weather.",
         "pair_HACH": "Trade Partners",
         "pair_CARR": "Rust and Dust",
-        "pair_AINN": "Winds of War"
+        "pair_AINN": "Winds of War",
+        "coz": "Her veteran+ units in the zone +30% firepower in Sandstorm."
       }
     }
   }

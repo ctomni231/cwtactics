@@ -452,7 +452,10 @@
         "pair_RACH": "Eruption",
         "pair_KOSH": "Ramble On",
         "medallion": "Opening Act",
-        "elite": "Backstage Pass"
+        "medallion_desc": "Enemy counterattacks deal 60% less damage during his turn.",
+        "elite": "Backstage Pass",
+        "elite_desc": "A Carrier with +2 terrain stars that gives adjacent owned units extra terrain stars equal to half of its own.",
+        "coz": "+20% defense for veteran+ units in the zone during his turn."
       }
     }
   }

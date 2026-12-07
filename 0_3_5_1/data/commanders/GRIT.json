@@ -471,7 +471,7 @@
         "bio": "A laid-back style masks his dependability. A peerless marksman. Works well with Olaf.",
         "hit": "Cats",
         "miss": "Rats",
-        "d2d": "Indirect units +20% firepower and +1 range. Non-soldier direct units -20% firepower and defense.",
+        "d2d": "Indirect units +20% firepower, -20% defense and +1 range. Non-soldier direct units -20% firepower and defense.",
         "GRIT_cop": "Snipe Attack",
         "GRIT_cop_desc": "Indirect units +30% firepower and +1 range.",
         "GRIT_scop": "Super Snipe",
@@ -523,7 +523,9 @@
         },
         "pair_MAXX": "Big Country",
         "pair_OLAF": "Snow Patrol",
-        "medallion": "No-Scope"
+        "medallion": "No-Scope",
+        "medallion_desc": "Indirect units -1 minimum range.",
+        "coz": "Indirect veteran+ units in the zone +1 range."
       }
     }
   }

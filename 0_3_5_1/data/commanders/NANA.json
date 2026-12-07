@@ -499,9 +499,9 @@
         "miss": "Ozzy",
         "d2d": "Strong indirect attacks deal one HP of collateral damage to all nearby units.",
         "NANA_cop": "Chain Reaction",
-        "NANA_cop_desc": "Strong direct attacks deal two HP of damage to the nearest enemy unit. Indirect collateral damage is doubled and no longer damages Nana's units.",
+        "NANA_cop_desc": "Strong direct attacks deal 2 HP to the enemy unit nearest the target. Indirect collateral damage is doubled (2 HP, all nearby units).",
         "NANA_scop": "Explosive Tantrum",
-        "NANA_scop_desc": "Strong direct attacks deal two HP of damage to all units within a large blast radius. Nana's units remain unharmed by any collateral damage.",
+        "NANA_scop_desc": "Strong direct attacks deal 2 HP to all units 1-2 tiles around the target.",
         "quotes": {
           "power": [
             "Let's go, boys!",
@@ -528,8 +528,11 @@
         "pair_HACH": "Loving Granddaddy",
         "pair_JAKE": "Pretty Power",
         "medallion": "Sly Merchant",
+        "medallion_desc": "-10% deployment costs (owned units).",
         "elite": "Incendiary Missile",
-        "pair_ARTE": "Rainbow Butterflies"
+        "elite_desc": "A Black Bomb whose explosion sets fire.",
+        "pair_ARTE": "Rainbow Butterflies",
+        "coz": "Veteran+ units in the zone are immune to missiles."
       }
     }
   }

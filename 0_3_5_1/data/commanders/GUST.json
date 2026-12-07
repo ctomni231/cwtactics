@@ -451,9 +451,9 @@
         "miss": "Recklessness",
         "d2d": "-5% deployment costs (owned units) +33% deployment costs (owned mech units) +1 vision (owned tank units) -30% attack (owned air and naval units)",
         "GUST_cop": "Field Restructure",
-        "GUST_cop_desc": "Transform to INFT and +6 HP heal (owned MECH units with 4 HP or less) Transform to ARTY and +6 HP heal (owned RCKT units with 4 HP or less) Transform to TANK and +6 HP heal (owned MDTK units with 4 HP or less)",
+        "GUST_cop_desc": "Downgrade one step and +6 HP heal (owned units with 4 HP or less that can be downgraded, e.g. MECH to INFT, RCKT to ATNK, MDTK to TANK).",
         "GUST_scop": "Grand Promotion",
-        "GUST_scop_desc": "Transform to MECH (owned INFT units) Transform to RCKT (owned ARTY units) Transform to MDTK (owned TANK units)",
+        "GUST_scop_desc": "Upgrade one step (owned units that can be upgraded, e.g. INFT to MECH, ARTY to ATNK, TANK to MDTK).",
         "quotes": {
           "power": [
             "I am old for a reason.",
@@ -476,8 +476,11 @@
           ]
         },
         "medallion": "Ichibanya",
+        "medallion_desc": "+40% primary weapon damage (owned units).",
         "elite": "Constructor",
-        "pair_SENS": "Retirement Home"
+        "elite_desc": "An APC that gains 1 material and a Promote action.",
+        "pair_SENS": "Retirement Home",
+        "coz": "+40% attack with secondary weapons (owned veteran+ units in zone)."
       }
     }
   }

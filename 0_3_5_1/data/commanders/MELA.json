@@ -157,7 +157,7 @@
     "ELITE_BASE": "FTNK",
     "zone": [
       0,
-      0
+      3
     ],
     "d2d": [
       {
@@ -232,6 +232,21 @@
       }
     ],
     "elite": [
+      {
+        "id": "MELA_elite_material",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "valueEffect": "_MATERIAL_BONUS",
+        "operation": "set",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
+      },
       {
         "id": "MELA_elite_slow_lob",
         "bucket": "stat",
@@ -438,7 +453,8 @@
       "COP end-of-turn heal uses bucket endTurn with duration 1; if endTurn also fires on enemy turns it would heal again then, so it may need an active-player test.",
       "SCOP '+2 M cost' is on enemy units (_COST[*] add 2), on all terrain, not only natural; impassable (-1) keys must stay impassable.",
       "SCOP 'allied units' heal = owned and teammate units (two actions).",
-      "2026-11-23 user review: the paste replaces the old lines. Natural terrain is the @NATURE group (Plain, Forest, Reef, Mountain, Wasteland, Swamp, Marsh); 'on @NATURE terrain' reads as 'on @NATURE'. Her properties repair half ('0.5x HP repair heal'). The power heals happen when the power is used. Thornbush (medallion): enemy units pay +1 to enter @NATURE tiles (those tiles show green to both players). Sprinkler Tank from FTNK: its Lob slows (tag SPRL, bucket slowLob): the enemy unit on the lobbed tile, and any enemy unit it attacks, is marked MELA_SLOW: +1 movement cost until her next turn starts. Synergy: Lash keeps +20 and gets 2*; Falcone stays."
+      "2026-11-23 user review: the paste replaces the old lines. Natural terrain is the @NATURE group (Plain, Forest, Reef, Mountain, Wasteland, Swamp, Marsh); 'on @NATURE terrain' reads as 'on @NATURE'. Her properties repair half ('0.5x HP repair heal'). The power heals happen when the power is used. Thornbush (medallion): enemy units pay +1 to enter @NATURE tiles (those tiles show green to both players). Sprinkler Tank from FTNK: its Lob slows (tag SPRL, bucket slowLob): the enemy unit on the lobbed tile, and any enemy unit it attacks, is marked MELA_SLOW: +1 movement cost until her next turn starts. Synergy: Lash keeps +20 and gets 2*; Falcone stays.",
+      "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ]
   },
   "text": {
@@ -452,7 +468,7 @@
         "miss": "Bovines",
         "d2d": "Effects of natural terrain are increased by one star. However, repairs on properties are halved. (+1 def star on plain/wood/reef/mountain, -1 repair)",
         "MELA_cop": "Synthetic Seedlings",
-        "MELA_cop_desc": "Effects of natural terrain are increased by two stars. Units on natural terrain restore three HP of health at the end of her turn. (+3HP +1 def star on P/W/R/M end of turn)",
+        "MELA_cop_desc": "Effects of natural terrain are increased by two stars. Units on natural terrain restore three HP of health when the power is used. (+3HP +1 def star on P/W/R/M end of turn)",
         "MELA_scop": "Agent Dreadroot",
         "MELA_scop_desc": "Enemies on natural terrain suffer two HP of damage. In addition, allied units on natural terrain restore one HP of health. Enemy movement costs are increased by two. (2HP dmg enemies +1HP on P/W/R/M, +2 M cost)",
         "quotes": {
@@ -481,8 +497,11 @@
         "pair_LASH": "Earthly Delight",
         "pair_FALC": "Omnivore",
         "medallion": "Thornbush",
+        "medallion_desc": "Natural terrain costs enemy units +1 movement.",
         "elite": "Sprinkler Tank",
-        "pair_TAKA": "Invasive Species"
+        "elite_desc": "A Flame Tank that gains 1 Material. Enemy units it attacks pay +1 movement cost until their next turn starts; Lob ★ spends the Material (or the medallion) to slow the enemy unit on the chosen tile the same way. Lob still sets the tile burning.",
+        "pair_TAKA": "Invasive Species",
+        "coz": "Veteran+ units in the zone get +2 terrain stars on natural terrain."
       }
     }
   }

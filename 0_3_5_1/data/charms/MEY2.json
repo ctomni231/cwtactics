@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -7,
+    "icon": "eagleeye.png",
+    "left": "vision.png",
+    "right": "downarrow.png",
+    "order": 170,
+    "actions": [
+      {
+        "id": "MEY2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 vision (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Misty Eyes-",
+        "description": "-2 vision"
+      }
+    }
+  }
+}

@@ -411,7 +411,10 @@
           ]
         },
         "medallion": "Sentry Mode",
-        "elite": "Pipeseeker"
+        "medallion_desc": "+10% deployment costs (enemy units).",
+        "elite": "Pipeseeker",
+        "elite_desc": "A Piperunner that gets +3 vision if it waited last turn.",
+        "coz": "+1 vision (owned veteran+ units in the zone)."
       }
     }
   }

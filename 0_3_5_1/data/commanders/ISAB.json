@@ -35,6 +35,21 @@
         "priority": 50
       },
       {
+        "id": "ISAB_elite_indirect",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "range"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@IND",
+        "duration": -1,
+        "priority": 50
+      },
+      {
         "id": "ISAB_elite_move",
         "bucket": "stat",
         "tags": [
@@ -177,7 +192,8 @@
         "operation": "set",
         "amount": 1,
         "duration": -1,
-        "priority": 50
+        "priority": 50,
+        "condition": "1 - {tile:#HQTR}"
       }
     ],
     "powers": [
@@ -319,12 +335,12 @@
     "CWT": {
       "en": {
         "elite": "Sniper",
-        "elite_desc": "Anti-Air attack (ground, low air); 2 movement; indirect range 1-2; first strike against soldiers.",
+        "elite_desc": "Anti-Air attack (ground, low air); 2 movement; indirect range 1-2 (moves or fires, not both); first strike against soldiers.",
         "name": "Isabella",
         "army": "12th Battalion [IDS]",
         "hit": "Knowledge",
         "miss": "Stupidity",
-        "d2d": "{ +5 / +5 }% (owned units).",
+        "d2d": "HP loss doesn't lower build or capture rate (owned units; not when capturing an HQ).",
         "ISAB_cop": "Deep Strike",
         "ISAB_cop_desc": "+1 movement (owned units). +1 indirect outer range (owned indirect units).",
         "ISAB_scop": "Utopia Strike",
@@ -354,7 +370,9 @@
         },
         "bio": "Has no memory of her past. Rescued by Will, she has joined the 12th Battalion – where she dreams of living in peace.",
         "medallion": "Overlord Domination",
-        "pair_WILL": "Morning Bloom"
+        "medallion_desc": "+20% attack and +20% defense (owned units). Terrain stars halved, rounded down (enemy units).",
+        "pair_WILL": "Morning Bloom",
+        "coz": "+4% attack and +4% defense, plus 4% more per rank (owned units in zone)."
       }
     }
   }

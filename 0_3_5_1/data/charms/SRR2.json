@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -5,
+    "icon": "point.png",
+    "left": "",
+    "right": "downarrow.png",
+    "order": 150,
+    "actions": [
+      {
+        "id": "SRR2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-40% counterattack (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Surrender-",
+        "description": "-40% counterattack"
+      }
+    }
+  }
+}

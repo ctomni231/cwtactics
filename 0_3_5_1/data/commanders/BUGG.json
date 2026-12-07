@@ -262,7 +262,9 @@
         "BUGG_scop": "Circuit Breaker",
         "BUGG_scop_desc": "Can use any property as his own; all properties count as neutral for calculations. Enemy properties other than HQs with under 20 capture points turn neutral.",
         "elite": "Trojan Horse",
+        "elite_desc": "A Submarine that works as a transport and can carry two ground units.",
         "medallion": "DDOS",
+        "medallion_desc": "Earns 10% of the income of enemy properties at the start of each turn.",
         "quotes": {
           "power": [
             "Y0u'r3 m1n3!",
@@ -281,7 +283,8 @@
             "4cc355 9r4n73d!"
           ]
         },
-        "bio": "A grand computer hacker who has spent most of his life in darkness. He hacked his way into Black Hole's secret documents and threatened to spread them to the Allied Nations if they didn't follow his demands. Black Hole was impressed, and his demand of becoming a CO was granted."
+        "bio": "A grand computer hacker who has spent most of his life in darkness. He hacked his way into Black Hole's secret documents and threatened to spread them to the Allied Nations if they didn't follow his demands. Black Hole was impressed, and his demand of becoming a CO was granted.",
+        "coz": "His veteran+ units in the zone are repaired on neutral and enemy properties."
       }
     }
   }

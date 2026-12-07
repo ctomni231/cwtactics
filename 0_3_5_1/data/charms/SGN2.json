@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -10,
+    "icon": "towerpower.png",
+    "left": "dagger.png",
+    "right": "downarrow.png",
+    "order": 188,
+    "actions": [
+      {
+        "id": "SGN2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-8% attack per CMTR (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Signal Loss-",
+        "description": "-8% attack per com tower"
+      }
+    }
+  }
+}

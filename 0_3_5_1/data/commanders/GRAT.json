@@ -255,8 +255,11 @@
           ]
         },
         "medallion": "Tulip",
+        "medallion_desc": "-1 minimum range (owned direct and indirect units).",
         "elite": "Cropduster",
-        "pair_ZHAO": "Flowering Idea"
+        "elite_desc": "A Duster that also carries the Seaplane's weapon as its primary, tried before its own machine gun.",
+        "pair_ZHAO": "Flowering Idea",
+        "coz": "+1 range and +1 minimum range (owned direct and indirect veteran+ units in zone)."
       }
     }
   }

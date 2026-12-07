@@ -496,8 +496,10 @@
         "pair_JULI": "Dystopia",
         "pair_THAN": "Mindquake",
         "medallion": "Twenty Twelve",
+        "medallion_desc": "Heavy Earthquake for 1 day when she uses a power.",
         "elite": "Boulder Blaster",
-        "elite_desc": "A Rocket that moves on foot with 2 less movement, +20% firepower on mountains and +20% defense in earthquakes."
+        "elite_desc": "A Rocket that moves on foot with 2 less movement, +20% firepower on mountains and +20% defense in earthquakes.",
+        "coz": "Veteran+ anti-air units in her zone get perfect movement."
       }
     }
   }

@@ -302,7 +302,7 @@
         "MEIY_cop": "Teikou",
         "MEIY_cop_desc": "Increases range of indirect units by one space. (+1R indirects)",
         "MEIY_scop": "Supreme Blockade",
-        "MEIY_scop_desc": "Enemies can no longer move into spaces in range of her indirect units. (Enemies cannot enter indirect range)",
+        "MEIY_scop_desc": "-1 minimum and +1 maximum range (owned indirect units). Tiles her indirect units cover cost +20 movement for all units.",
         "quotes": {
           "power": [
             "Your meager assault attempts have failed.",
@@ -327,7 +327,10 @@
           ]
         },
         "medallion": "Entrench",
-        "elite": "SAM Truck"
+        "medallion_desc": "Tiles inside her indirect units' firing range cost +2 movement for all units.",
+        "elite": "SAM Truck",
+        "elite_desc": "A Missiles that gets +3 range if it waited last turn.",
+        "coz": "-1 minimum range (owned veteran+ indirect units in the zone)."
       }
     }
   }

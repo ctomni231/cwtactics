@@ -242,7 +242,7 @@
         "bio": "A computer hardware genius that was rescued by Jared from Black Hole. He now fights for the army that saved him.",
         "hit": "Promotions, Programming",
         "miss": "Viruses, Potato Peeling",
-        "d2d": "If Eniac attacks an enemy unit from a terrain that has less stars than the one he is attacking, the enemy loses half of their terrain defence.",
+        "d2d": "When fighting an enemy unit that stands on fewer terrain stars than his unit, the enemy loses half of its terrain defence.",
         "ENIA_cop": "Reverse Surge",
         "ENIA_cop_desc": "Eniac can pierce through terrain defence. Defense stars for enemy units are disabled.",
         "ENIA_scop": "Server Crash",
@@ -270,7 +270,10 @@
         "pair_JARE": "Fire and Thunder",
         "pair_KOSH": "Hard Drive",
         "medallion": "Current",
-        "elite": "Enterprise"
+        "medallion_desc": "Non-air units gain one terrain star.",
+        "elite": "Enterprise",
+        "elite_desc": "A Battleship with incendiary rounds.",
+        "coz": "When fighting an enemy on fewer terrain stars, his veteran+ units in the zone gain +2% attack per terrain star per HP."
       }
     }
   }

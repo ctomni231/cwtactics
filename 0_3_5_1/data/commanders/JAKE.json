@@ -543,7 +543,7 @@
         "bio": "A young, energetic Orange Star CO in charge of field communications. Never caught without his headphones.",
         "hit": "Clubbin'",
         "miss": "Easy Listening",
-        "d2d": "Units on plains or wasteland +10% firepower.",
+        "d2d": "Units on plains or wasteland +10% firepower. Perfect movement on plains and wasteland.",
         "JAKE_cop": "Beat Down",
         "JAKE_cop_desc": "Units on plains or wasteland +20% firepower. Vehicles +1 movement; indirect vehicles +1 range.",
         "JAKE_scop": "Block Rock",
@@ -596,7 +596,9 @@
         "pair_RACH": "Orange Crush",
         "pair_JESS": "Heavy Metal",
         "pair_NANA": "Pretty Power",
-        "medallion": "Dubstep"
+        "medallion": "Dubstep",
+        "medallion_desc": "Units on plains or wasteland +1 terrain star. Enemy vehicles pay +1 movement cost on plains and wasteland.",
+        "coz": "Veteran+ units in the zone on plains or wasteland +10% firepower. Veteran+ indirect vehicles in the zone +1 range."
       }
     }
   }

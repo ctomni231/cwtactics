@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -6,
+    "icon": "ranger.png",
+    "left": "dagger.png",
+    "right": "downarrow.png",
+    "order": 154,
+    "actions": [
+      {
+        "id": "SCK2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% attack (owned units on FRST)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sickly-",
+        "description": "-16% forest attack"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "mechanic.png",
+    "left": "hp.png",
+    "right": "3.png",
+    "order": 71,
+    "actions": [
+      {
+        "id": "GRH1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+3 HP repair heal (owned properties)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Gear Head",
+        "description": "+3 HP repair heal"
+      }
+    }
+  }
+}

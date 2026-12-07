@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "copower.png",
+    "left": "whiteboot.png",
+    "right": "",
+    "order": 101,
+    "actions": [
+      {
+        "id": "SPD1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+1 movement during COP (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Speed Demon",
+        "description": "+1 movement during COP"
+      }
+    }
+  }
+}

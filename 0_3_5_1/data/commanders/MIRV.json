@@ -326,7 +326,10 @@
         },
         "bio": "A woman who despises perfection. She is a skilled tactican, but went completely insane looking for utopia where all people can get along. Now, her only goal is defeating the enemy as quickly as possible.",
         "medallion": "Ameliorate",
-        "elite": "Pinnacle"
+        "medallion_desc": "Enemy units heal 1 HP at the start of their turn (paid for like a normal repair).",
+        "elite": "Pinnacle",
+        "elite_desc": "A War Tank with +1 movement whose firepower doesn't drop as it loses HP.",
+        "coz": "+30% attack for veteran+ units in the zone against enemy units at more than 9 HP."
       }
     }
   }

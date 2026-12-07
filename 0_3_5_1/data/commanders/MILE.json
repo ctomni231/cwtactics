@@ -255,7 +255,7 @@
         "MILE_cop": "Hologram Tactics",
         "MILE_cop_desc": "Pick two of your units: they swap places.",
         "MILE_scop": "Amped up",
-        "MILE_scop_desc": "+30 attack (owned non-foot units). Max HP rises to 130 and units heal +3 HP.",
+        "MILE_scop_desc": "+20% attack (owned non-foot units). Max HP rises to 130 and units heal +3 HP.",
         "quotes": {
           "power": [
             "Now you see them... now you don't!",
@@ -280,8 +280,11 @@
           ]
         },
         "medallion": "Mirror Image",
+        "medallion_desc": "Owned decoys move twice as far.",
         "elite": "Duplicator",
-        "pair_XAVI": "Quark System"
+        "elite_desc": "A Striker that can keep up 2 decoys, and placing its first decoy doesn't end its action.",
+        "pair_XAVI": "Quark System",
+        "coz": "+20% attack for owned veteran+ non-foot units in the zone, and veteran+ units' decoys are hidden."
       }
     }
   }

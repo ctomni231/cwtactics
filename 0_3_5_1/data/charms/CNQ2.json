@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "invader.png",
+    "left": "pickaxe.png",
+    "right": "4.png",
+    "order": 68,
+    "actions": [
+      {
+        "id": "CNQ2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+5 capture rate (owned @SLR units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Conqueror+",
+        "description": "+5 capture rate"
+      }
+    }
+  }
+}

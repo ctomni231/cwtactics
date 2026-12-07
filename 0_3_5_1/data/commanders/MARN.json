@@ -353,7 +353,8 @@
       "2026-11-23 user review: Hit 'Jetpacks', zone [0~3]. Clusterbomb (medallion): +2 outer range for indirect units. COZ: +2 movement for veteran+ air units. COP: the same 2x2 3 HP missile, aimed by the player (the paste's '1 2x2 player targeted 3 HP damage missile (all units)' reads). Unbridled Fury: each time an enemy unit is destroyed (bucket 'ko', the unit still on its tile), flip a coin for it: heads, a 2x2 2 HP missile on its tile; tails, 1 HP; hits all units; the old one-missile-on-use is gone. Mobile Silo from FTNK: +1 Material as a leader; with Material its lob (mortar) fires a 2x2 3 HP missile at a tile in lob range instead of the Flare (button Missile, costs 1 Material and 1 mortar ammo; hits own units too); with no Material, the normal Flare. Synergy: Andy 1* +5 (Supply Drop), Von Bolt -10, Sturm -20.",
       "2026-11-24: the Unbridled Fury KO missiles (MARN_scop_heads, MARN_scop_tails) are tagged missile, so missile immunity blocks them like his other missiles (the COP missile and the Mobile Silo lob already counted as missiles: aimed at a chosen tile, and a lob). They stay centred on the destroyed unit's tile.",
       "2026-11-24: the Elite Leader is the Flame Silo (was Mobile Silo: a Mobile Silo unit exists), from the Flame Tank (FTNK). 'Gains +1 material' is MARN_elite_material. '1 2x2 3 HP damage FIRE missile (costs 1 material and 1 ammo)' is read as the Lob's missile (MSLE: each lob costs 1 Flame Tank ammo and, for the missile, 1 Material; out of Material the player's medallion pays, as before) whose 2x2 tiles also burn like the Flare (MARN_elite_missile_fire: BURNING set on the same 2x2, in missileLob, after the 3 HP damage). Without Material or medallion the Lob stays the plain Flare (its one tile burns).",
-      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: MARN_d2d_tank -> MARN_d2d_tank_atk; CWT SCOP descriptions rewritten to match the actions."
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: MARN_d2d_tank -> MARN_d2d_tank_atk; CWT SCOP descriptions rewritten to match the actions.",
+      "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ]
   },
   "text": {
@@ -392,8 +393,11 @@
           ]
         },
         "medallion": "Clusterbomb",
+        "medallion_desc": "+2 range (owned indirect units).",
         "elite": "Flame Silo",
-        "pair_ANDY": "Supply Drop"
+        "elite_desc": "A Flame Tank that carries one extra Material. Lob ★ lobs it as a missile: a 2x2 strike at a tile you pick that deals 3 HP damage and sets all terrain there on fire; Lob still sets the tile burning.",
+        "pair_ANDY": "Supply Drop",
+        "coz": "+2 movement (owned veteran+ air units in the zone)."
       }
     }
   }

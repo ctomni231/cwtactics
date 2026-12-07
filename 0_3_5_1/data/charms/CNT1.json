@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -4,
+    "icon": "invader.png",
+    "left": "dagger.png",
+    "right": "minus.png",
+    "order": 155,
+    "actions": [
+      {
+        "id": "CNT1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-10% attack (owned units on CITY)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Country Hick",
+        "description": "-10% city attack"
+      }
+    }
+  }
+}

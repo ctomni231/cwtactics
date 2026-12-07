@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -7,
+    "icon": "combatpay.png",
+    "left": "",
+    "right": "minus.png",
+    "order": 181,
+    "actions": [
+      {
+        "id": "RPR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+2% conversion of enemy unit damage funds loss (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Reparations",
+        "description": "2% of Damage Lost from Funds"
+      }
+    }
+  }
+}

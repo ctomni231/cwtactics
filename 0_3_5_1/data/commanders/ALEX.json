@@ -383,7 +383,9 @@
           ]
         },
         "elite": "Flagbearer",
+        "elite_desc": "A Bike with +3 capture rate.",
         "medallion": "Filibuster",
+        "medallion_desc": "Enemy repair costs are doubled.",
         "pair_OLAF": "Iron Fist",
         "pair_SASH": "Perestroika",
         "ALEX_medallion_1": "2x repair costs (enemy units)",
@@ -392,7 +394,8 @@
         "ALEX_scop_noincome": "No income (enemy properties)",
         "ALEX_scop_steal": "Lose 1/2 funds (enemy players)",
         "ALEX_scop_gain": "Gain 1/2 enemy funds (this player)",
-        "ALEX_elite_1": "+3 capture rate (this unit)"
+        "ALEX_elite_1": "+3 capture rate (this unit)",
+        "coz": "Alexander's veteran+ units in the zone repair one extra HP when on a property."
       }
     }
   }

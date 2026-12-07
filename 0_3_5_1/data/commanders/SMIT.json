@@ -539,8 +539,10 @@
         },
         "pair_EAGL": "Overkill",
         "medallion": "Unseen Rage",
+        "medallion_desc": "Direct units +10% firepower on their own turn for each allied indirect unit with the target in range. Enemy CO units cost 50% more to board.",
         "elite": "Annabelle",
-        "elite_desc": "A Destroyer with +3 range if it waited last turn."
+        "elite_desc": "A Destroyer with +3 range if it waited last turn.",
+        "coz": "On their own turn, veteran+ direct units in his zone +10% firepower for each allied indirect unit with the target in range."
       }
     }
   }

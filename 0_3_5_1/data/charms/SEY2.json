@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -7,
+    "icon": "sandscorpion.png",
+    "left": "dagger.png",
+    "right": "downarrow.png",
+    "order": 168,
+    "actions": [
+      {
+        "id": "SEY2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-32% attack (owned units in sandy weather)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sandy Eyes-",
+        "description": "-32% sandstorm attack"
+      }
+    }
+  }
+}

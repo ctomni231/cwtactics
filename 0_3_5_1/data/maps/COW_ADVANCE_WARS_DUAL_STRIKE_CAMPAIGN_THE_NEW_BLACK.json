@@ -112,8 +112,7 @@
     "type": "INFT",
     "x": 3,
     "y": 3,
-    "owner": 0,
-    "HP": 10
+    "owner": 0
    },
    {
     "id": 4,
@@ -143,6 +142,15 @@
     "y": 9,
     "owner": 0
    }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 10
+    }
+   }
   ]
  },
  "meta": {
@@ -158,7 +166,7 @@
  "text": {
   "CWT": {
    "en": {
-    "name": "The New Black"
+    "name": "The New Black (Robosturm)"
    }
   }
  }

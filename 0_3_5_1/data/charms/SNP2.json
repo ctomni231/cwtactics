@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "sharpshooter.png",
+    "left": "dagger.png",
+    "right": "4.png",
+    "order": 8,
+    "actions": [
+      {
+        "id": "SNP2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+20% attack (owned @IND units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Sniper+",
+        "description": "+20% Indirect Attack"
+      }
+    }
+  }
+}

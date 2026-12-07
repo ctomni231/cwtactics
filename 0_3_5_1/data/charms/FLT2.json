@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -3,
+    "icon": "apcboost.png",
+    "left": "whiteboot.png",
+    "right": "downarrow.png",
+    "order": 131,
+    "actions": [
+      {
+        "id": "FLT2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-2 movement (owned @TRN units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Flat Tires-",
+        "description": "-2 transport Movement"
+      }
+    }
+  }
+}

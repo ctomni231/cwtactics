@@ -403,8 +403,10 @@
         "pair_MAXX": "Show of Strength",
         "pair_KANB": "Call of Duty",
         "medallion": "War Torn",
+        "medallion_desc": "Soldiers +1 movement and capture 25% faster.",
         "elite": "Dreadnaught",
-        "elite_desc": "A Battleship with +3 range if it waited last turn."
+        "elite_desc": "A Battleship with +3 range if it waited last turn.",
+        "coz": "Veteran+ soldiers in her zone +25% firepower and capture 25% faster."
       }
     }
   }

@@ -347,7 +347,7 @@
         "miss": "Dogs",
         "d2d": "Unit firepower rises as his power gauge fills up. The more stars charged, the stronger his units. (+2 atk per charged power star)",
         "LEVE_cop": "Dark Miracle",
-        "LEVE_cop_desc": "Units that have not carried out orders fully restore all HP at the end of his turn. Those that have moved only restore five HP. (+5HP moved units, +10HP unmoved units)",
+        "LEVE_cop_desc": "+5 HP heal now (owned units). +5 HP more at end of turn for owned units that waited without moving or did nothing.",
         "LEVE_scop": "Malediction",
         "LEVE_scop_desc": "Enemies with seven or less HP become paralyzed. Those unaffected have their HP reduced to seven. (Paralyze 7HP or less, others reduced to 7HP)",
         "quotes": {
@@ -394,7 +394,10 @@
           }
         },
         "medallion": "X Factor",
-        "elite": "Storm Fighter"
+        "medallion_desc": "Units gain firepower as enemy gauges fill and defense as charged stars fill. (+2% atk per enemy charged star, +2% def per charged star)",
+        "elite": "Storm Fighter",
+        "elite_desc": "A Stealth that can double-strike during its owner's turn.",
+        "coz": "Veteran units in the zone gain defense as enemy power gauges fill. (+2% def per enemy charged star, veteran+ in zone)"
       }
     }
   }

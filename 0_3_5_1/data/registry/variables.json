@@ -2,17 +2,20 @@
   {
     "id": "HP",
     "kind": "state",
-    "on": ["unit", "invention"]
+    "on": ["unit", "invention"],
+    "map": { "min": 1, "max": "{d_HP}" }
   },
   {
     "id": "FUEL",
     "kind": "state",
-    "on": ["unit"]
+    "on": ["unit"],
+    "map": { "min": 0, "max": "{d_FUEL}" }
   },
   {
     "id": "MATERIAL",
     "kind": "state",
-    "on": ["unit"]
+    "on": ["unit"],
+    "map": { "min": 0, "max": "{d_MATERIAL}" }
   },
   {
     "id": "LOAD",
@@ -22,7 +25,8 @@
   {
     "id": "ACTED",
     "kind": "state",
-    "on": ["unit"]
+    "on": ["unit"],
+    "map": { "min": 0, "max": 1 }
   },
   {
     "id": "MOVED",
@@ -32,7 +36,8 @@
   {
     "id": "HIDDEN",
     "kind": "state",
-    "on": ["unit"]
+    "on": ["unit"],
+    "map": { "min": 0, "max": "{#HIDE} + {#DIVE} > 0" }
   },
   {
     "id": "FORCED",
@@ -73,7 +78,8 @@
     "id": "AMMO",
     "kind": "state",
     "on": ["unit"],
-    "keyed": true
+    "keyed": true,
+    "map": { "min": 0, "max": "{d_AMMO}" }
   },
   {
     "id": "STAR_VALUE",
@@ -196,6 +202,11 @@
   },
   {
     "id": "STUNNED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "STUN_WAIT",
     "kind": "state",
     "on": ["unit"]
   },
@@ -645,6 +656,11 @@
     "on": ["unit"]
   },
   {
+    "id": "NO_DELETE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
     "id": "HIDE_HP",
     "kind": "stat",
     "on": ["unit"]
@@ -762,6 +778,11 @@
     "on": ["player"]
   },
   {
+    "id": "MEDALLION_EARNED",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
     "id": "HQ_LOST",
     "kind": "state",
     "on": ["player"]
@@ -807,6 +828,31 @@
     "on": ["unit", "player", "property"]
   },
   {
+    "id": "KILLS_TO_WIN",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
+    "id": "KILLS",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "HAD_LABS",
+    "kind": "state",
+    "on": ["player"]
+  },
+  {
+    "id": "ENEMY_REACHED_PROPS",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
+    "id": "ENEMY_REACHED_KILLS",
+    "kind": "state",
+    "on": ["unit", "player", "property"]
+  },
+  {
     "id": "HIT_NONLETHAL",
     "kind": "state",
     "on": ["unit", "player", "property"]
@@ -820,7 +866,8 @@
   {
     "id": "BURNING",
     "kind": "state",
-    "on": ["terrain"]
+    "on": ["terrain"],
+    "map": { "min": 0, "max": 1 }
   },
   {
     "id": "FROZEN",
@@ -835,7 +882,8 @@
   {
     "id": "CAPTURE",
     "kind": "state",
-    "on": ["property"]
+    "on": ["property"],
+    "map": { "min": 1, "max": "{d_CAPTURE}" }
   },
   {
     "id": "CAPTURER",
@@ -940,7 +988,8 @@
   {
     "id": "RANK",
     "kind": "state",
-    "on": ["unit"]
+    "on": ["unit"],
+    "map": { "min": 0, "max": 4 }
   },
   {
     "id": "RANK_TEMP",
@@ -992,6 +1041,11 @@
     "id": "VS_STARS",
     "kind": "state",
     "on": ["unit"]
+  },
+  {
+    "id": "TGT_BAR",
+    "kind": "state",
+    "on": ["player"]
   },
   {
     "id": "DOUBLE_STRIKE",
@@ -1175,5 +1229,45 @@
     "id": "SECONDARY_FIRST",
     "kind": "stat",
     "on": ["unit"]
+  },
+  {
+    "id": "BASE_DMG_PLUS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "COUNTER_DOUBLE",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "MISSILE_DMG_TAKEN",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "INVENTION_DMG_TAKEN",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "FUNDS_LOSS_FROM_DMG_DEALT",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
+    "id": "CHARM_MULT",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "RANDOM_CHARM_MIN",
+    "kind": "stat",
+    "on": ["player"]
+  },
+  {
+    "id": "RANDOM_CHARM_MAX",
+    "kind": "stat",
+    "on": ["player"]
   }
 ]

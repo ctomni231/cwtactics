@@ -634,7 +634,10 @@
           ]
         },
         "medallion": "Over-easy",
-        "elite": "Scrambler"
+        "medallion_desc": "Heads: +10% defense. Tails: +10% attack. (Owned units with more than 5 HP)",
+        "elite": "Scrambler",
+        "elite_desc": "A Missiles unit that enemies can only see from next to it; elsewhere in their vision it is only detected and can't be attacked.",
+        "coz": "Owned veteran+ units in zone get the opposite coin result, plus +10% defense on heads or +10% attack on tails."
       }
     }
   }

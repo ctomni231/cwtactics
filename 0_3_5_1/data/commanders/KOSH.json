@@ -557,7 +557,7 @@
         "KOSH_cop": "Quirky Berzerky",
         "KOSH_cop_desc": "Scrambles enemy readouts. Opponents cannot view damage estimations and misreads Koshi's unit types. Damage fluctuates and enemies cannot activate powers. (SFW swap, no powers, +30%/-15%L, +15%/-30% enemy L)",
         "KOSH_scop": "Chicken Kick",
-        "KOSH_scop_desc": "Enemies are faced with Fog of War and their vision is reduced to one. In addition, their power gauge does not charge. (Enemy FOW, enemy V reduced to 1, no gauge charge)",
+        "KOSH_scop_desc": "Fog of War covers the map for all players and enemy vision is reduced to one. In addition, their power gauge does not charge. (FOW for all, enemy V reduced to 1, no gauge charge)",
         "quotes": {
           "power": [
             "Anonymous does not forgive, and neither will I!",
@@ -623,7 +623,10 @@
         "pair_CARR": "Otaku Attack",
         "pair_ENIA": "Hard Drive",
         "medallion": "Fowl Play",
-        "elite": "Cluck Norris"
+        "medallion_desc": "Enemy pocket CO zones shrink to their own tile, and enemy luck can fall lower. (0 enemy pocket zone range, -25% enemy min luck)",
+        "elite": "Cluck Norris",
+        "elite_desc": "A Neotank that gets luckier against enemy leader and CO units. (+25% max luck)",
+        "coz": "Veteran units in the zone get luckier against enemy leader and CO units. (+25% max luck, veteran+ in zone)"
       }
     }
   }

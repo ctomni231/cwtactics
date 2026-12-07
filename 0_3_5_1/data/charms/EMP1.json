@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "unit.png",
+    "left": "",
+    "right": "yellowup.png",
+    "order": 194,
+    "actions": [
+      {
+        "id": "EMP1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "2x charm effects (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Empowerer",
+        "description": "2x equipped skills"
+      }
+    }
+  }
+}

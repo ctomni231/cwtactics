@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -6,
+    "icon": "roadrage.png",
+    "left": "dagger.png",
+    "right": "downarrow.png",
+    "order": 152,
+    "actions": [
+      {
+        "id": "DRN2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "-16% attack (owned units on ROAD)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Drunk Driver-",
+        "description": "-16% road attack"
+      }
+    }
+  }
+}

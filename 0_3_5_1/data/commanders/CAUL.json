@@ -228,10 +228,11 @@
         "bio": "Head of Intelligent Defense Systems, a private military company. He wants a world where nothing limits his experiments.",
         "hit": "Experiments",
         "miss": "Ethics",
-        "d2d": "{ +20 / +20 }% (owned units). +1 HP heal at the start of each turn (owned units). His morale bar doesn't grow his zone.",
+        "d2d": "+1 HP heal at the start of each turn, paid (owned units). His morale bar doesn't grow his zone.",
         "CAUL_scop": "Doomed Experiment",
-        "CAUL_scop_desc": "+3 HP heal (owned units). -3 HP damage (enemy units).",
+        "CAUL_scop_desc": "Heavy Acid Rain (1 day). +3 HP heal, paid (owned units). -3 HP damage (enemy units).",
         "medallion": "Eureka Spores",
+        "medallion_desc": "+2 HP heal at the start of each turn, paid (owned units).",
         "quotes": {
           "power": [
             "This new weapon... how does it work in battle?",
@@ -254,7 +255,8 @@
             "You fear to use those weapons. I don't...",
             "Now I can do more research."
           ]
-        }
+        },
+        "coz": "{ +10 / +10 }% (owned units in the zone), plus the same again per rank. +2 HP heal at the start of each turn, paid (owned veteran+ units in the zone)."
       }
     }
   }

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": -10,
+    "icon": "helplarge.png",
+    "left": "",
+    "right": "minus.png",
+    "order": 193,
+    "actions": [
+      {
+        "id": "RPN2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "Random charm rank -9 -> 0 (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Random Penalty-",
+        "description": "Random -9 point or more charm each day"
+      }
+    }
+  }
+}

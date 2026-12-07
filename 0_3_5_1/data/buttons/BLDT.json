@@ -4,7 +4,7 @@
     "tags": ["BLDT"],
     "scope": "unit",
     "order": 46,
-    "enabled": "(1 - {src:_ACTED}) * {src:#BLDT} * ({src:_MATERIAL} > 0)",
+    "enabled": "(1 - {src:_ACTED}) * {src:#BLDT} * (({src:_MATERIAL} > 0) + ({plr:_MEDALLION} > 0) > 0)",
     "target": {
       "kind": "none"
     },

@@ -236,16 +236,15 @@
     ],
     "elite": [
       {
-        "id": "RACH_elite_no_flare",
+        "id": "RACH_elite_material",
         "bucket": "stat",
         "tags": [
           "co",
-          "leader",
-          "attack"
+          "leader"
         ],
         "valueOwner": "S",
         "targetType": "unit",
-        "valueEffect": "_WEAPON_OFF[1]",
+        "valueEffect": "_MATERIAL_BONUS",
         "operation": "set",
         "amount": 1,
         "duration": -1,
@@ -444,7 +443,8 @@
       "CWT: Missile radius 2 = '[0~2] range'. SCOP missiles written as attrtext (user ruling): the most enemy HP, the highest enemy unit cost ({d_COST}, summed over the area) and the most enemy soldiers (@SLR count).",
       "CWT: Missiles counting as launched from the HQ/Lab/CO unit (Notes) are not encoded; the missiles come from no tile.",
       "2026-11-24 user review: zone [0~3]. D2D stays '+1 HP repair heal (owned properties)' (RACH_d2d_repair; the paste's '+1 HP repair rate (owned units)'). Rabbit's Foot (medallion): '+1 missile outer range (this player)' (player variable MISSILE_RANGE: while she holds the medallion every projectile of hers aimed by score or by the player, power missiles and her Leader's Healmist lob, reaches 1 tile further, [0~2] -> [0~3]); 'missile immunity (owned units during owned powers)' (the user: protection from all missiles; the paste's 'targeting immunity from non-lethal targeted damage projectiles' is an alias). COZ: +20% maximum luck for veteran+ units. Lucky Lass: one 3 HP [0~2] missile whose aim is drawn at random from highest HP, highest cost and highest @SLR ('randomly targeted between' now takes a list of aims), replacing the highest-HP-only missile (same key RACH_cop_missile). Covering Fire keeps the game's three missiles (the paste's '(' in the third is a typo for '{'). Leader swap with Liberty: Rachel now has the Medic Tank (FTNK, Flare off, Healmist lob, 2 HP heal [0~2]; RACH_elite_no_flare / _healmist / _heal, were Liberty's LIBE_ keys); the paste's Strike Tank went to Liberty. Synergy: Nell Windfall 3* +30, Jake Orange Crush 2* +20; Sasha +5, Von Bolt -10, Sturm -20, Koal -35 added; Artemis and Ozzy stay.",
-      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: RACH_cop_missile1 -> RACH_cop_missile, RACH_scop_missile1 -> RACH_scop_missile_hp, RACH_scop_missile2 -> RACH_scop_missile_cost, RACH_scop_missile3 -> RACH_scop_missile_soldier."
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: RACH_cop_missile1 -> RACH_cop_missile, RACH_scop_missile1 -> RACH_scop_missile_hp, RACH_scop_missile2 -> RACH_scop_missile_cost, RACH_scop_missile3 -> RACH_scop_missile_soldier.",
+      "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ],
     "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
   },
@@ -467,7 +467,7 @@
     "CWT": {
       "en": {
         "elite": "Medic Tank",
-        "elite_desc": "Liberty's old Medic Tank: no Flare; its Lob is Healmist, healing her units within 0-2 of the chosen tile by 2 HP.",
+        "elite_desc": "Liberty's old Medic Tank, with 1 Material. Lob ★ spends it (or the medallion) on Healmist, healing her units within 0-2 of the chosen tile by 2 HP; Lob still sets the tile burning.",
         "name": "Rachel",
         "army": "Orange Star Army",
         "bio": "Brings a breath of fresh air to her troops. Strives to follow in the footsteps of her older sister, Nell. Led the Allied Nations during the Omega war.",
@@ -527,7 +527,9 @@
         "pair_JAKE": "Orange Crush",
         "pair_ARTE": "Ray of Hope",
         "pair_OZZY": "Eruption",
-        "medallion": "Rabbit’s Foot"
+        "medallion": "Rabbit’s Foot",
+        "medallion_desc": "Her missiles get +1 outer range, and her units are immune to missiles during her powers.",
+        "coz": "+20% maximum luck (owned veteran+ units in the zone)."
       }
     }
   }

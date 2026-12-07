@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "heart.png",
+    "left": "question.png",
+    "right": "",
+    "order": 99,
+    "actions": [
+      {
+        "id": "CVR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "hidden HP (owned units during owned powers)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Cover Identity",
+        "description": "Hidden HP during powers"
+      }
+    }
+  }
+}

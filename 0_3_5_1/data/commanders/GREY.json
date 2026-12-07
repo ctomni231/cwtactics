@@ -489,13 +489,13 @@
     "CWT": {
       "en": {
         "elite": "Dreadnaught",
-        "elite_desc": "War Tank ground attack and defense; Anti-Air air attack; range 2-10.",
+        "elite_desc": "War Tank ground attack and defense; Anti-Air attack vs low and mid air; range 2-10; carries 2 sea units and builds sea units.",
         "name": "Greyfield",
         "army": "New Rubinelle Army",
         "bio": "Leader of the New Rubinelle Army. Ambitious and hungry for power, he means to crush Lazuria and crown himself king.",
         "hit": "Power",
         "miss": "Insubordinates",
-        "d2d": "{ +10 / +25 }% (owned sea, low-air and mid-air units). +1 movement (owned transport units). CO unit boarding costs 20% less.",
+        "d2d": "+2 movement (owned transport units). CO unit boarding costs 20% less.",
         "GREY_cop": "Surge Protocol",
         "GREY_cop_desc": "{ +10 / +10 }% (owned sea, air and transport units). Full resupply (owned units).",
         "GREY_scop": "High Command",
@@ -524,7 +524,9 @@
           ]
         },
         "medallion": "Supply Chain",
-        "pair_WAYL": "Wingmen"
+        "medallion_desc": "While a power is active, owned Temporary Airports can deploy air units and Seaplanes, owned Temporary Ports can deploy sea units and Seaplanes, and owned Forts can deploy ground units.",
+        "pair_WAYL": "Wingmen",
+        "coz": "+4% attack and +10% defense, plus the same again per rank (owned sea, low-air and mid-air units in zone)."
       }
     }
   }

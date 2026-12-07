@@ -481,10 +481,12 @@
           ]
         },
         "medallion": "Swallow Strike",
+        "medallion_desc": "Air units are repaired for free and get +15% firepower.",
         "elite": "Blue Jay",
         "elite_desc": "A Duster that strikes twice.",
         "pair_OZZY": "Biggest Fan",
-        "pair_EAGL": "Thunderbird"
+        "pair_EAGL": "Thunderbird",
+        "coz": "Veteran+ units in her zone +10% firepower while hidden, and +10% on hiding tiles."
       }
     }
   }

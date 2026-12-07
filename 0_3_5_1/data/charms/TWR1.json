@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 9,
+    "icon": "towerpower.png",
+    "left": "dagger.png",
+    "right": "",
+    "order": 97,
+    "actions": [
+      {
+        "id": "TWR1_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+5% attack per CMTR (owned units)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Tower Power",
+        "description": "+5% attack per com tower"
+      }
+    }
+  }
+}

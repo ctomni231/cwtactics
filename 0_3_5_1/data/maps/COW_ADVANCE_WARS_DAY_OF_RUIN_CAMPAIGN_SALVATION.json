@@ -152,176 +152,154 @@
     "type": "MECH",
     "x": 6,
     "y": 0,
-    "owner": 1,
-    "HP": 40
+    "owner": 1
    },
    {
     "id": 1,
     "type": "MECH",
     "x": 8,
     "y": 0,
-    "owner": 1,
-    "HP": 40
+    "owner": 1
    },
    {
     "id": 2,
     "type": "MECH",
     "x": 1,
     "y": 1,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 3,
     "type": "MECH",
     "x": 3,
     "y": 1,
-    "owner": 1,
-    "HP": 60
+    "owner": 1
    },
    {
     "id": 4,
     "type": "INFT",
     "x": 5,
     "y": 1,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 5,
     "type": "INFT",
     "x": 9,
     "y": 1,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 6,
     "type": "MECH",
     "x": 11,
     "y": 1,
-    "owner": 1,
-    "HP": 80
+    "owner": 1
    },
    {
     "id": 7,
     "type": "MECH",
     "x": 13,
     "y": 1,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 8,
     "type": "INFT",
     "x": 0,
     "y": 2,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 9,
     "type": "TANK",
     "x": 2,
     "y": 2,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 10,
     "type": "TANK",
     "x": 13,
     "y": 2,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 11,
     "type": "INFT",
     "x": 15,
     "y": 2,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 12,
     "type": "MECH",
     "x": 5,
     "y": 3,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 13,
     "type": "INFT",
     "x": 6,
     "y": 3,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 14,
     "type": "INFT",
     "x": 8,
     "y": 3,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 15,
     "type": "MECH",
     "x": 9,
     "y": 3,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 16,
     "type": "INFT",
     "x": 11,
     "y": 3,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 17,
     "type": "INFT",
     "x": 12,
     "y": 3,
-    "owner": 1,
-    "HP": 50
+    "owner": 1
    },
    {
     "id": 18,
     "type": "MECH",
     "x": 14,
     "y": 3,
-    "owner": 1,
-    "HP": 40
+    "owner": 1
    },
    {
     "id": 19,
     "type": "MECH",
     "x": 1,
     "y": 4,
-    "owner": 1,
-    "HP": 40
+    "owner": 1
    },
    {
     "id": 20,
     "type": "INFT",
     "x": 6,
     "y": 4,
-    "owner": 1,
-    "HP": 60
+    "owner": 1
    },
    {
     "id": 21,
     "type": "INFT",
     "x": 8,
     "y": 4,
-    "owner": 1,
-    "HP": 70
+    "owner": 1
    },
    {
     "id": 22,
@@ -399,6 +377,162 @@
     "x": 7,
     "y": 11,
     "owner": 0
+   }
+  ],
+  "targets": [
+   {
+    "on": "unit",
+    "id": 0,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 1,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 2,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 3,
+    "values": {
+     "HP": 60
+    }
+   },
+   {
+    "on": "unit",
+    "id": 4,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 5,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 6,
+    "values": {
+     "HP": 80
+    }
+   },
+   {
+    "on": "unit",
+    "id": 7,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 8,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 9,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 10,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 11,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 12,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 13,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 14,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 15,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 16,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 17,
+    "values": {
+     "HP": 50
+    }
+   },
+   {
+    "on": "unit",
+    "id": 18,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 19,
+    "values": {
+     "HP": 40
+    }
+   },
+   {
+    "on": "unit",
+    "id": 20,
+    "values": {
+     "HP": 60
+    }
+   },
+   {
+    "on": "unit",
+    "id": 21,
+    "values": {
+     "HP": 70
+    }
    }
   ]
  },

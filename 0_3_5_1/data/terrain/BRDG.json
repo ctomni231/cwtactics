@@ -11,6 +11,7 @@
     "COLOR": "#d0d0b0",
     "LINE_HEX_COLOR": "black",
     "hide": [],
+    "needs": ["@H2O"],
     "COST": {
       "@INF": 1,
       "@MEC": 1,

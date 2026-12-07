@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 6,
+    "icon": "roadrage.png",
+    "left": "dagger.png",
+    "right": "plus.png",
+    "order": 38,
+    "actions": [
+      {
+        "id": "RDR2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "+16% attack (owned units on ROAD)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Road Rage+",
+        "description": "+16% road attack"
+      }
+    }
+  }
+}

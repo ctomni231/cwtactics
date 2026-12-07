@@ -379,7 +379,7 @@
     "CWT": {
       "en": {
         "elite": "Scavenger",
-        "elite_desc": "A Bike that fires the Duster's machine gun at low-air and mid-air units; resupplied at the start of turn and +100% capture rate on neutral properties.",
+        "elite_desc": "A Bike that fires the Duster's machine gun at low-air and mid-air units; on a neutral property it is resupplied at the start of turn and gets +100% capture rate.",
         "name": "Will",
         "army": "12th Battalion",
         "bio": "A former Rubinelle cadet who survived the meteor strikes and joined the 12th Battalion after Brenner saved him. He looks up to Brenner and fights to protect the people left behind.",
@@ -414,9 +414,11 @@
           ]
         },
         "medallion": "Sunrise",
+        "medallion_desc": "Enemy veteran+ and Elite Leader units use their secondary weapons first.",
         "pair_BREN": "Mentorship",
         "pair_ISAB": "Morning Bloom",
-        "pair_TASH": "New Era"
+        "pair_TASH": "New Era",
+        "coz": "Veteran+ units strike first when attacked by enemy veteran+ or Elite Leader units. { +6 / +8 }% plus the same per rank (owned direct ground units)."
       }
     }
   }

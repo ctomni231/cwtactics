@@ -503,7 +503,9 @@
         "pair_EPOC": "High Voltage",
         "pair_NAPO": "Brain and Brawn",
         "pair_ERIC": "Steroids",
-        "medallion": "Savage Beating"
+        "medallion": "Savage Beating",
+        "medallion_desc": "Enemy units fighting owned units have their luck mirrored from the unit they fight.",
+        "coz": "Positive luck is added to firepower (owned veteran+ units in zone)."
       }
     }
   }

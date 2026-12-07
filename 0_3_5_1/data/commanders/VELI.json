@@ -2,7 +2,7 @@
   "CWT": {
     "type": "commander",
     "faction": "GE",
-    "ELITE_BASE": "STLH",
+    "ELITE_BASE": "BCTR",
     "d2d": [
       {
         "id": "VELI_d2d_hidden_atk",
@@ -110,7 +110,83 @@
     ],
     "elite": [
       {
-        "id": "VELI_elite_bomber_offense",
+        "id": "VELI_elite_mid_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "@ARM",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_not_low_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "movement"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "remove_tag",
+        "tag": "@ARL",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_hide",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "HIDE",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_hide_fuel",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "valueEffect": "_FUEL_DAILY",
+        "operation": "add",
+        "amount": 3,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_hide_level",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "condition": "{tgt:_HIDDEN}",
+        "valueEffect": "_LEVEL",
+        "operation": "add",
+        "amount": 5,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_seap_ground",
         "bucket": "stat",
         "tags": [
           "co",
@@ -120,12 +196,12 @@
         "valueOwner": "S",
         "targetType": "unit",
         "operation": "add_tag",
-        "tag": "OFFENSE_AS_BMBR",
+        "tag": "PRIMARY_AS_SEAP_VS_@GRD",
         "duration": -1,
         "priority": 50
       },
       {
-        "id": "VELI_elite_double_strike",
+        "id": "VELI_elite_seap_sea",
         "bucket": "stat",
         "tags": [
           "co",
@@ -134,9 +210,53 @@
         ],
         "valueOwner": "S",
         "targetType": "unit",
-        "valueEffect": "_DOUBLE_STRIKE",
-        "operation": "set",
-        "amount": 1,
+        "operation": "add_tag",
+        "tag": "PRIMARY_AS_SEAP_VS_@WTR",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_dust",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "SECONDARY_AS_DUST",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_dust_air",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "attack"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "SECONDARY_AS_DUST_VS_@SKY",
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "VELI_elite_zpln_defense",
+        "bucket": "stat",
+        "tags": [
+          "co",
+          "leader",
+          "defense"
+        ],
+        "valueOwner": "S",
+        "targetType": "unit",
+        "operation": "add_tag",
+        "tag": "DEFENSE_AS_ZPLN",
         "duration": -1,
         "priority": 50
       }
@@ -284,7 +404,11 @@
       ],
       "lines": {
         "elite": [
-          "Loses [STLH] offensive (this unit): no line of its own, the Bomber’s weapon (OFFENSE_AS_BMBR) replaces the Stealth’s"
+          "Mid-air movement (this unit)",
+          "Hide/Show command (this unit): the Stealth's hiding, with its +3 daily fuel and +5 level while hidden",
+          "[SEAP] primary ground and sea weapon (same ammo as BCTR)",
+          "[DUST] secondary weapon (infinite ammo)",
+          "[ZPLN] defense values"
         ]
       }
     }
@@ -296,7 +420,9 @@
       "COP 'owned units outside enemy vision range are hidden' and SCOP 'owned units are hidden' not encoded: the engine can't hide units that have no hide/dive ability. Only the first-strike line of each power is in.",
       "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, Elite Leader Unit, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
-      "2026-11-25 user review (reports/intake/VELI.md): the whole paste applied; the old \"not encoded\" hiding note no longer holds. \"While hidden\" (and \"hidden\" in brackets) is now any hiding: dived, a hidden Stealth, or hidden by an action (IS_HIDDEN, CLOAK included), so her +20% attack and -2 daily fuel drain (an alias of the +2 daily fuel reading) work on units her powers hide; \"while dived\" is the unit's own dive / hide. Spawn hidden: her @STL units (Sniper, Stealth, Sub: the group as defined) are built hidden. Medallion Underground Railroad: +4% defense per unused movement (movement after its changes minus tiles moved this turn; on the enemy turn it is what she left unused). COZ: +20% attack for hidden veteran+ units. Night Sky: \"Hidden (owned units outside enemy vision range)\" is decided when the power is used: units then outside every enemy player's vision ranges are marked UNSEEN (until her next turn) and the marked ones are hidden (CLOAK). Night Sky / Midnight Hour \"First-strike counterattack (owned units vs. enemy trapped units)\" (TRAP_STRIKE, replaces the COUNTER_FIRST lines): when an enemy unit's move is trapped by one of her units and both can strike each other (hers as a counterattack, the enemy as an attack from where it stopped), they fight at once: her unit strikes first, then the trapped unit hits back; the trapped unit still may only Wait. Otherwise it is a normal trap. Midnight Hour: all her units hidden, and Shadow (\"passes through enemy units\"). B-2 Bomber (elite from STLH): attacks with the Bomber's weapon (OFFENSE_AS_BMBR: its damage and firing levels, so the Stealth's own air attacks are gone: \"Loses [STLH] offensive\" needs no line of its own) and double-strikes. Synergy Von Bolt -10, Sturm -30 added; Eagle, Javier, Lash kept."
+      "2026-11-25 user review (reports/intake/VELI.md): the whole paste applied; the old \"not encoded\" hiding note no longer holds. \"While hidden\" (and \"hidden\" in brackets) is now any hiding: dived, a hidden Stealth, or hidden by an action (IS_HIDDEN, CLOAK included), so her +20% attack and -2 daily fuel drain (an alias of the +2 daily fuel reading) work on units her powers hide; \"while dived\" is the unit's own dive / hide. Spawn hidden: her @STL units (Sniper, Stealth, Sub: the group as defined) are built hidden. Medallion Underground Railroad: +4% defense per unused movement (movement after its changes minus tiles moved this turn; on the enemy turn it is what she left unused). COZ: +20% attack for hidden veteran+ units. Night Sky: \"Hidden (owned units outside enemy vision range)\" is decided when the power is used: units then outside every enemy player's vision ranges are marked UNSEEN (until her next turn) and the marked ones are hidden (CLOAK). Night Sky / Midnight Hour \"First-strike counterattack (owned units vs. enemy trapped units)\" (TRAP_STRIKE, replaces the COUNTER_FIRST lines): when an enemy unit's move is trapped by one of her units and both can strike each other (hers as a counterattack, the enemy as an attack from where it stopped), they fight at once: her unit strikes first, then the trapped unit hits back; the trapped unit still may only Wait. Otherwise it is a normal trap. Midnight Hour: all her units hidden, and Shadow (\"passes through enemy units\"). B-2 Bomber (elite from STLH): attacks with the Bomber's weapon (OFFENSE_AS_BMBR: its damage and firing levels, so the Stealth's own air attacks are gone: \"Loses [STLH] offensive\" needs no line of its own) and double-strikes. Synergy Von Bolt -10, Sturm -30 added; Eagle, Javier, Lash kept.",
+      "2026-11-30 user: the Elite Leader Unit is now the Stealth Copter (from BCTR), replacing the B-2 Bomber: mid-air movement (@ARM instead of @ARL) and the Hide/Show command (HIDE tag), with the hide ability's +3 daily fuel and +5 level while hidden copied as elite lines.",
+      "2026-11-30 user: mid-air changes its defence, so the Stealth Copter takes damage as a Zeppelin (DEFENSE_AS_ZPLN); its primary deals the Seaplane's damage against @GRD and @WTR (its own 6 ammo), its secondary the Duster's (unlimited ammo; against @SKY with the Duster's firing levels too)."
     ]
   },
   "text": {
@@ -376,8 +502,10 @@
         "pair_JAVI": "Flying Fortress",
         "bio": "Daughter of a Air Force hero and part of her father's air force squadron. After realizing the immense casualties of war, she joined a top-secret research group called S.T.E.A.L.T.H. It was her father's wish that after his death, she become commander of the air force squadron. With her knowledge from the research group, she rises to fill her new role.",
         "medallion": "Underground Railroad",
-        "elite": "B-2 Bomber",
-        "elite_desc": "A Stealth that fires a Bomber's weapon instead of its own, and strikes twice."
+        "medallion_desc": "Units +4% defense for each point of movement they didn't use.",
+        "elite": "Stealth Copter",
+        "elite_desc": "A Battle Copter that moves at mid-air and can Hide and Show like a Stealth (+3 daily fuel while hidden). Its missiles hit ground and sea units as a Seaplane's (Battle Copter ammo), its machine gun hits as a Duster's (unlimited ammo), and it takes damage as a Zeppelin.",
+        "coz": "Veteran+ units in her zone +20% firepower while hidden."
       }
     }
   }

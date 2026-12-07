@@ -515,7 +515,9 @@
         "pair_ADDE": "Creepy Crawly",
         "pair_EMBE": "Road Rage",
         "pair_MARY": "Paths of Blood",
-        "medallion": "Deadly Path"
+        "medallion": "Deadly Path",
+        "medallion_desc": "Counterattacks first (owned units vs. enemy units with no defense stars). While a power is active, defense also matches offense against those units.",
+        "coz": "+30% attack (owned veteran+ units in zone vs. enemy units with no defense stars)."
       }
     }
   }

@@ -1,0 +1,28 @@
+{
+  "CWT": {
+    "type": "charm",
+    "rank": 10,
+    "icon": "helplarge.png",
+    "left": "",
+    "right": "plus.png",
+    "order": 123,
+    "actions": [
+      {
+        "id": "RBN2_1",
+        "tags": [
+          "co",
+          "charm"
+        ],
+        "attrtext": "Random charm rank 0 -> 9 (owned players)"
+      }
+    ]
+  },
+  "text": {
+    "CWT": {
+      "en": {
+        "name": "Random Bonus+",
+        "description": "Random 9 point or less charm each day"
+      }
+    }
+  }
+}
