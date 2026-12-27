@@ -513,7 +513,7 @@
         "d2d": "Units +10% defense on odd days and +10% firepower on even days.",
         "ZEKE_cop": "Rock and Roll",
         "ZEKE_cop_desc": "Units { +20 / +20 }%, then each unit's whole firepower and defense trade places.",
-        "ZEKE_scop": "Pain and Suffering",
+        "ZEKE_scop": "Wheel and Deal",
         "ZEKE_scop_desc": "Units { +40 / +40 }%. Units that already waited this turn recover 4 HP; units next to another of his units +2 movement.",
         "quotes": {
           "power": [
@@ -538,7 +538,7 @@
         },
         "medallion": "Split Personality",
         "medallion_desc": "Units +1 range on odd days and +1 movement on even days.",
-        "elite": "Bicycle",
+        "elite": "Assault Bicycle",
         "elite_desc": "A Bike that strikes twice on his turn on even days and doubles its terrain stars on his turn on odd days.",
         "coz": "His veteran+ units in the zone +15% defense on odd days and +15% firepower on even days."
       }
