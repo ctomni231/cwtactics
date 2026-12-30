@@ -1277,5 +1277,9 @@
                 "mp3"
             ]
         }
-    }
+    },
+    "menuPower": {},
+    "menuMerge": {},
+    "menuTag": {},
+    "menuSpecial": {}
 }
