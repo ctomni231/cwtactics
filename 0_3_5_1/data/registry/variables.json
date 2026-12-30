@@ -186,6 +186,11 @@
     "on": ["terrain", "property", "invention"]
   },
   {
+    "id": "SWEEP",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
     "id": "WAITED_NOW",
     "kind": "state",
     "on": ["unit"]
@@ -1085,6 +1090,11 @@
   },
   {
     "id": "MINE",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "MINE_SEEN",
     "kind": "state",
     "on": ["terrain"]
   },

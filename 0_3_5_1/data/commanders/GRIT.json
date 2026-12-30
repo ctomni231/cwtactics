@@ -257,7 +257,7 @@
         "condition": "{tgt:#@IND}",
         "valueEffect": "%DEF",
         "operation": "add",
-        "amount": -20,
+        "amount": -30,
         "duration": -1,
         "priority": 50
       },
@@ -273,23 +273,6 @@
         "targetType": "unit",
         "condition": "{tgt:#@DIR} * (1 - {tgt:#@SLR})",
         "valueEffect": "%ATK",
-        "operation": "add",
-        "amount": -20,
-        "duration": -1,
-        "priority": 50
-      },
-      {
-        "id": "GRIT_d2d_direct_def",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "d2d",
-          "defense"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "condition": "{tgt:#@DIR} * (1 - {tgt:#@SLR})",
-        "valueEffect": "%DEF",
         "operation": "add",
         "amount": -20,
         "duration": -1,
@@ -471,7 +454,7 @@
         "bio": "A laid-back style masks his dependability. A peerless marksman. Works well with Olaf.",
         "hit": "Cats",
         "miss": "Rats",
-        "d2d": "Indirect units +20% firepower, -20% defense and +1 range. Non-soldier direct units -20% firepower and defense.",
+        "d2d": "Indirect units +20% firepower, -30% defense and +1 range. Non-soldier direct units -20% firepower.",
         "GRIT_cop": "Snipe Attack",
         "GRIT_cop_desc": "Indirect units +30% firepower and +1 range.",
         "GRIT_scop": "Super Snipe",

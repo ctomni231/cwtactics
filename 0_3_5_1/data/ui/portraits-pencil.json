@@ -1,10 +1,7 @@
 {
   "type": "portraits-pencil",
   "note": "CO ID -> pencil portrait (docs/12-assets.md#pencil-portraits). Written by scripts/portraits-pencil.py; edit by hand to fix matches. main/alt/alt2/alt3/alt4 (the outfits) are source files (relative to the source folder, \"FINAL/...\" to the cleaned-up set); the game reads data/image/portraits/pencil/<ID>-<outfit>.webp. Set \"manual\": true to keep your outfits/source on the next run; set an ID to null to give it no pencil portrait. \"head\" overrides { \"main\": [x, y, w, h], \"alt\": [...] } (in the 512x768 image) stay while their source file does; so do \"eyes\" overrides (the War Room ranks eye strip, [x, y, w, h], drawn 4:1; else a guess from the head box) and \"days\" ({ \"even\": { \"main\": [...] }, \"odd\": ... }: head boxes a match uses by its day, over \"head\"; \"swap\": [\"cop\"] trades them while that power is on); \"auto\" holds the estimated head boxes and is rewritten.",
-  "size": [
-    512,
-    768
-  ],
+  "size": [512, 768],
   "portraits": {
     "ADAM": {
       "main": "FINAL/normal/coadam.png",
@@ -103,6 +100,11 @@
       },
       "eyes": {
         "main": [194, 95, 121, 30]
+      },
+      "battle": {
+        "alt": {
+          "box": [110, 6, 280, 280]
+        }
       }
     },
     "ANDY": {
@@ -322,6 +324,11 @@
       },
       "eyes": {
         "main": [211, 54, 123, 31]
+      },
+      "battle": {
+        "alt3": {
+          "faces": "right"
+        }
       }
     },
     "EDGE": {
@@ -362,6 +369,11 @@
       },
       "eyes": {
         "main": [168, 64, 107, 27]
+      },
+      "battle": {
+        "alt3": {
+          "faces": "right"
+        }
       }
     },
     "ENIA": {
@@ -928,14 +940,22 @@
       "main": "FINAL/normal/comina.png",
       "alt": "FINAL/alt/comina.png",
       "alt2": "FINAL/alt2/comina.png",
+      "alt3": "FINAL/alt3/comina.png",
       "source": "FINAL",
       "auto": {
         "main": [228, 16, 110, 110],
         "alt": [196, 6, 112, 112],
-        "alt2": [221, 27, 140, 140]
+        "alt2": [221, 27, 140, 140],
+        "alt3": [179, 12, 112, 112]
       },
       "eyes": {
-        "main": [212, 80, 121, 30]
+        "main": [212, 80, 121, 30],
+        "alt3": [172, 62, 112, 28]
+      },
+      "battle": {
+        "alt3": {
+          "box": [85, 8, 250, 250]
+        }
       }
     },
     "MINM": {
@@ -1077,6 +1097,11 @@
       },
       "head": {
         "main": [177, 49, 113, 113]
+      },
+      "battle": {
+        "alt": {
+          "box": [95, 6, 290, 290]
+        }
       }
     },
     "PETE": {
@@ -1170,6 +1195,11 @@
       },
       "eyes": {
         "main": [143, 55, 107, 27]
+      },
+      "battle": {
+        "alt": {
+          "faces": "right"
+        }
       }
     },
     "SALL": {
@@ -1310,6 +1340,11 @@
       "auto": {
         "main": [197, 16, 110, 110],
         "alt": [206, 16, 110, 110]
+      },
+      "battle": {
+        "alt": {
+          "faces": "right"
+        }
       }
     },
     "TABB": {
@@ -1435,6 +1470,11 @@
       },
       "eyes": {
         "main": [195, 54, 121, 30]
+      },
+      "battle": {
+        "alt": {
+          "faces": "right"
+        }
       }
     },
     "VONB": {
@@ -1577,6 +1617,21 @@
           },
           "odd": {
             "main": [282, 70, 76, 19]
+          }
+        },
+        "battle": {
+          "even": {
+            "main": {
+              "cut": true,
+              "box": [85, 0, 262, 262]
+            }
+          },
+          "odd": {
+            "main": {
+              "cut": true,
+              "faces": "right",
+              "box": [195, 0, 250, 250]
+            }
           }
         }
       },

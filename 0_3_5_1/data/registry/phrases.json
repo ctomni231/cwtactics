@@ -155,6 +155,8 @@
     { "text": "+{n} max HP", "aliases": ["+{n} maximum HP"], "valueEffect": "+HP", "operation": "add", "scale": 10 },
     { "text": "free boarding cost", "aliases": ["free boarding", "no boarding cost"], "valueEffect": "_BOARDING", "operation": "set", "amount": 0 },
     { "text": "{unit} offensive capabilities", "aliases": ["[{unit}] offensive capabilities", "gains [{unit}] offensive capabilities", "gains {unit} offensive capabilities", "[{unit}] primary weapon", "{unit} primary weapon", "{unit} offense", "[{unit}] offense", "attacks as {unit}"], "operation": "add_tag", "tag": "OFFENSE_AS_{unit}" },
+    { "text": "lob becomes mine with material", "aliases": ["lob lays a mine with material", "mine lob with material"], "operation": "add_tag", "tag": "MINL" },
+    { "text": "mine", "valueEffect": "_MINE", "operation": "set", "amount": "{plr:_ID} + 1" },
     { "text": "lob sets ice", "aliases": ["ice lob", "lob becomes ice", "lob makes ice"], "operation": "add_tag", "tag": "ICEL" },
     { "text": "-1x terrain stars", "aliases": ["-1x terrain star", "negative terrain stars"], "valueEffect": "_NEG_STARS", "operation": "set", "amount": 1 },
     { "text": "+{n}% counterattack per rank", "aliases": ["+{n}% counterattack damage per rank", "+{n}% counterattacks per rank"], "valueEffect": "_COUNTER_PCT", "operation": "add", "template": "{tgt:_RANK} * {n}" },
@@ -411,12 +413,13 @@
     "action": { "valueEffect": "_WEATHER", "operation": "set", "valueOwner": "A", "targetType": "terrain" }
   },
   "projectiles": {
-    "nouns": ["missile", "missiles", "bolt", "bolts", "aura", "auras", "meteor", "meteors", "explosion", "explosions"],
+    "nouns": ["missile", "missiles", "bolt", "bolts", "aura", "auras", "meteor", "meteors", "explosion", "explosions", "mine", "mines"],
     "effects": [
       { "text": "{n} HP damage", "noun": "missile" },
       { "text": "{n} HP healing", "noun": "aura" },
       { "text": "stun", "noun": "bolt" },
-      { "text": "{n} HP damage crippling stun", "noun": "bolt" }
+      { "text": "{n} HP damage crippling stun", "noun": "bolt" },
+      { "text": "mine", "noun": "mine", "on": "terrain" }
     ],
     "chosen": "player",
     "level": "perfect",
@@ -443,6 +446,7 @@
     { "bucket": "missileLob", "after": ["on missile lob", "when lobbing a missile"], "before": ["missile lob"] },
     { "bucket": "stunLob", "after": ["on stun lob", "when lobbing a stun"], "before": ["stun lob"] },
     { "bucket": "iceLob", "after": ["on ice lob", "when lobbing ice"], "before": [] },
+    { "bucket": "mineLob", "after": ["on mine lob", "when lobbing a mine"], "before": ["mine lob"] },
     { "bucket": "slowLob", "after": ["on slow lob", "when lobbing a slow"], "before": ["slow lob"] },
     { "bucket": "decoy", "after": ["on decoy", "when placing a decoy"], "before": [] },
     { "bucket": "preCombat", "after": ["before attacking"], "before": ["pre-combat"], "write": "pre-combat", "target": { "center": "att", "expansion": "circle", "radius": 0, "level": "perfect" } },

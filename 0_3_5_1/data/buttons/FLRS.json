@@ -16,7 +16,8 @@
       "missileLob",
       "stunLob",
       "iceLob",
-      "slowLob"
+      "slowLob",
+      "mineLob"
     ],
     "endsAction": true
   },

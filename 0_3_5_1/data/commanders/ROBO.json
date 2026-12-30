@@ -244,7 +244,7 @@
         ],
         "valueOwner": "S",
         "targetType": "player",
-        "condition": "(({plr:_MORALE} > 2 * {plr:_STAR_SIZE}) * ({plr:_MORALE} < 6 * {plr:_STAR_SIZE}))",
+        "condition": "(({plr:_MORALE} > 3 * {plr:_STAR_SIZE}) * ({plr:_MORALE} < 6 * {plr:_STAR_SIZE}))",
         "valueEffect": "_POWER_LOCK",
         "operation": "set",
         "amount": 1,
@@ -478,7 +478,8 @@
       "COP '110/110' is a total including the D2D: after pressing, the meter is under 1 star so the D2D's 110/110 is active, and the COP adds no attack/defense of its own.",
       "SCOP: unitDestroyed assumes the 'att' role is the enemy unit that destroyed Robo-Andy's unit. No synergy partners are listed.",
       "2026-11-24 user review (reports/intake/ROBO.md): zone [0~1]. D2D { +10 / +10 }% always and { -20 / -10 }% 'when morale bar stars >= 2' (MORALE >= 2 x STAR_SIZE; drawback), replacing ROBO_d2d_charged's -20 only. 'Can't use powers (this player when morale bar stars > 2 and < 6)': POWER_LOCK while his meter is past 2 stars and under 6, so the COP can be used at exactly 2 stars, then nothing until the SCOP at 6 (the CO Power button's enabled formula reads POWER_LOCK); the power-level 'condition' (< 3 stars), which the engine never read, was removed. Overheat (medallion): free repairs at 2+ stars. COZ: +1 HP heal at start of turn on veteran+ units under 2 stars. COP { +10 / +10 }% plus +2 HP. SCOP: +1 HP heal before his attacks (pre-combat) and, kept, before combat when his unit is attacked (ROBO_scop_heal_def); '-2 HP damage (enemy units if KO owned unit)' hits the unit that destroyed his (bucket ko, the same effect as the old unitDestroyed + att target). Repair Copter (TCTR): +1 HP paid heal for owned units next to it at start of turn. Synergy merged: Orwell 'Inferior Calculation' 1* +10, Von Bolt -10; Lash and Andy kept.",
-      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: ROBO_d2d_can_t_use -> ROBO_d2d_power_lock, ROBO_coz_1_hp_heal -> ROBO_coz_heal; CWT d2d, COP and SCOP descriptions rewritten to match the actions."
+      "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: ROBO_d2d_can_t_use -> ROBO_d2d_power_lock, ROBO_coz_1_hp_heal -> ROBO_coz_heal; CWT d2d, COP and SCOP descriptions rewritten to match the actions.",
+      "2026-12-27 user change: the power lock starts past 3 stars instead of 2 (MORALE > 3 x STAR_SIZE and < 6), so the COP can be used from 2 to 3 stars."
     ]
   },
   "text": {
@@ -495,7 +496,7 @@
         "elite": "Repair Copter",
         "elite_desc": "A T-Copter that heals owned units on adjacent tiles by 1 HP at the start of each turn (paid for like a normal repair).",
         "pair_ORWE": "Inferior Calculation",
-        "d2d": "+10% firepower and defense, but -20% firepower and -10% defense with 2 or more stars charged. Can't use powers while his meter holds more than 2 and fewer than 6 stars.",
+        "d2d": "+10% firepower and defense, but -20% firepower and -10% defense with 2 or more stars charged. Can't use powers while his meter holds more than 3 and fewer than 6 stars.",
         "ROBO_cop": "Cooldown",
         "ROBO_cop_desc": "Units heal 2 HP. +10% firepower and defense.",
         "ROBO_scop": "Critical Mass",

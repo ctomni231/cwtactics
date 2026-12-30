@@ -109,6 +109,9 @@
       "iceLob": {
         "roles": ["src", "tgt", "tile", "plr"]
       },
+      "mineLob": {
+        "roles": ["src", "tgt", "tile", "plr"]
+      },
       "slowLob": {
         "roles": ["src", "tgt", "tile", "plr"]
       },

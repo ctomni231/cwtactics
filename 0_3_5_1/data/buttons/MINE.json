@@ -16,7 +16,7 @@
     "CWT": {
       "en": {
         "name": "Mine",
-        "description": "Lays a hidden mine on an empty tile next to this unit. An enemy unit that runs over it takes 3 HP of damage and carries on; air units pass safely. Enemy Recons and Gunboats moving next to it destroy it."
+        "description": "Lays a hidden mine on an empty tile next to this unit. An enemy unit that runs over it takes 3 HP of damage and carries on; air units pass safely. Laid on an enemy mine, it defuses that mine instead. An enemy Recon or Gunboat that waits reveals the mines in its vision range at the start of its next turn, for that turn, and defuses those next to it."
       }
     }
   }
