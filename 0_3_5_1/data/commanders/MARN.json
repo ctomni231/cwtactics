@@ -356,7 +356,8 @@
       "2026-11-24: the Elite Leader is the Flame Silo (was Mobile Silo: a Mobile Silo unit exists), from the Flame Tank (FTNK). 'Gains +1 material' is MARN_elite_material. '1 2x2 3 HP damage FIRE missile (costs 1 material and 1 ammo)' is read as the Lob's missile (MSLE: each lob costs 1 Flame Tank ammo and, for the missile, 1 Material; out of Material the player's medallion pays, as before) whose 2x2 tiles also burn like the Flare (MARN_elite_missile_fire: BURNING set on the same 2x2, in missileLob, after the 3 HP damage). Without Material or medallion the Lob stays the plain Flare (its one tile burns).",
       "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: MARN_d2d_tank -> MARN_d2d_tank_atk; CWT SCOP descriptions rewritten to match the actions.",
       "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

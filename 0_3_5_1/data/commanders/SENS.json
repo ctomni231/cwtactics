@@ -625,7 +625,8 @@
       "CWT: Spawned units can't act on their first turn (SPAWN default), matching 'inactive'; only on his own empty cities. The spawns are permanent.",
       "2026-11-25 user review (reports/intake/SENS.md): zone [0~3]; D2D copters +50% attack (was 25). Medallion Tokushusakusengun: when he uses a power, units spawned on his cities are reanimated and get +2 HP (7 HP spawns become 9 HP and can act; bucket powerUsed, 60 priority, after the spawns); his loaded transports carry DROP_CARGO: when one is destroyed its first cargo (lowest instance ID) is left on the tile, inactive, if it can stand there; any other cargo is lost. COZ: veteran+ copters +15% and soldiers +20% attack. COP/SCOP spawns written 'spawns inactive 7 HP INFT / MECH (owned CITY properties)' (can't act on the turn they appear). Chinook: 5 mid-air movement (set movement 5 + @ARM, now a stat tag like Hawke's, was added at start of turn), the Duster's machine gun added as primary (WEAPON_FIRST_DUST, 9 ammo; hits what the Duster hits), no T-Copter cargo but 1 of any ground unit (CAPACITY 0, LOAD_CAP[@GRD] +1), and the Eject command (EJCT; the paste's 'if this unit didn't move' isn't part of Eject: it is pressed after the transport's move). Synergy: Hachi Grizzled Vets 2* +20 (was 1* +10); Kanbei, Sonja, Javier +5, Von Bolt -10, Sturm -20 added; Grimm, Peter, Joey kept."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW2"
   },
   "text": {
     "CW": {

@@ -9,7 +9,8 @@
       "kind": "unitType"
     },
     "buckets": ["unitBuilt"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "mechanic.png"
   },
   "text": {
     "CWT": {

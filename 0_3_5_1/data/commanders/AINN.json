@@ -358,7 +358,8 @@
       "COP -1 vision has a minimum of 1 (set minimum vision); SCOP -2 vision has none (user ruling 2026-11).",
       "SCOP 'no ally pass' = NO_ALLY_PASS 1 on enemy units: they can't move through their own or their teammates' units (they may still end on one to Load or Join).",
       "CWT terrain stars (user ruling 2026-11): TERRAIN_STARS per unit, by default its tile's DEF; the damage formula and the battle view read it. COZ +1 for owned veteran+ units; Medallion halves enemy units' stars, rounded up."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

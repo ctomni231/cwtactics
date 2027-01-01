@@ -515,7 +515,8 @@
       "City hiding: owned CITY properties gain HIDE for @GRD (encoded as add_tag 'HIDE:@GRD'; HIDE is an array field, not a tag). HIDE cannot be limited to owned units, so an enemy on Alice's city would also hide.",
       "Additive reading: soldiers get -10 (non-RECN direct) +30 = +20 attack; plausible but worth confirming.",
       "COP '-1 ammo vs. owned soldiers' read as: an enemy vehicle loses 1 extra ammo after each fight with an owned soldier. SCOP 'ammo set to 0' read as zeroing the enemy vehicle's ammo when such a fight starts (permanent, not just for that fight). Both need a decision."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CW": {

@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["explode"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "attack.png"
   },
   "text": {
     "CWT": {

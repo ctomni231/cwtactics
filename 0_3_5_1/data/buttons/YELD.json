@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["yield"],
-    "endsAction": false
+    "endsAction": false,
+    "icon": "yield.png"
   },
   "text": {
     "CWT": {

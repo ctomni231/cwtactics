@@ -246,7 +246,8 @@
       "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
       "2026-11-24 user review: Shamrock (medallion): her units standing in an enemy CO zone give off a [0~0] pocket zone of hers (IN_ENEMY_ZONE). COZ: 50% Cheat Death for veteran+ units: a combat hit that would destroy one above 0.1 HP leaves it at 0.1 HP on a 50% roll (CHEAT_DEATH_CHANCE; combat damage only). Jinx Tank: an enemy unit fighting it gets bad luck equal to the tank's luck, when it attacks and when it counters. Synergy: Rachel's Windfall rises to 3* +30; Andy, Sami, Max +5; Von Bolt -10; Sturm -20."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

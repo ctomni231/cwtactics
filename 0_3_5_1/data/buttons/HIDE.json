@@ -9,7 +9,9 @@
       "kind": "none"
     },
     "buckets": ["hide"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "sneaky.png",
+    "icons": { "dive": "dive.png", "rise": "surface.png", "unhide": "surface.png" }
   },
   "text": {
     "CWT": {

@@ -441,7 +441,8 @@
       "TRANSFORM 'amount' holds the new unit ID as a plain string (the spec gives no field name).",
       "2026-11-22 user review: faction JA; zone [0~0]; Elite Leader Constructor from APCR. Deployment costs are on his properties (DEPLOY_COST), not the unit cost. COP and SCOP use the rules file upgrade paths: Downgrade keeps HP and rank, resets fuel and ammo; the 6 HP heal only reaches units that were downgraded. Promote costs 1 Material and the full price of the unit it becomes. Leader units are never up- or downgraded.",
       "2026-11-22 user ruling: deployment costs are the unit cost (%COST on his units), not the property price (DEPLOY_COST): -5% for all his units, +33% for his Mechs."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

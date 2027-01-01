@@ -500,7 +500,8 @@
       "SCOP adjacency: count of owned units within 1 tile includes the unit itself, so >= 2 means at least one owned neighbour.",
       "SCOP heal fires once on press, so it only reaches units that waited before the power was used (WAITED_NOW, waited this turn).",
       "2026-11-25 user review (reports/intake/ZEKE.md): the whole paste applied; the old COP swap note (disable the D2D lines, add the swapped ones) no longer holds. Faction Rose Crater (RC, was GD); Miss \"Separation\"; SCOP \"Pain and Suffering\" (was Dual Strike). \"on odd / even days\" = the clauses {DAY} % 2 == 1 / == 0. D2D +10% defense odd, +10% attack even (kept); COZ +15% for veteran+ units the same way (new). Medallion Split Personality: +1 outer range for ALL owned units on odd days (direct units too: a Tank then fires at 1-2, user wants this), +1 movement on even days. Rock and Roll: { +20 / +20 }% and \"Swap attack and defense (owned units)\" = each unit's whole total attack and total defense trade places (SWAP_ATK_DEF, read in the engine; replaces ZEKE_cop_swap_off / _odd_atk / _even_def). Pain and Suffering: { +40 / +40 }%; +4 HP to units that already chose Wait this turn when it is used (\"inactive waited\" = WAITED_NOW, as the old ZEKE_scop_waited_heal); +2 movement for \"partner\" units (an owned unit next to it, as the old ZEKE_scop_adjacent_move). Bicycle (elite from BIKE): double-strike on his turn on even days; 2x terrain stars on his turn on odd days (doubles terrain stars, %TERRAIN_STARS +100). Synergy Von Bolt -10, Sturm -20 (there was none)."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

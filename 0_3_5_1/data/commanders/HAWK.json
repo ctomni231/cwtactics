@@ -435,7 +435,8 @@
       "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "2026-11-22 user review: zone [0~1]. Medallion Black Night: enemy units fighting any of his units lose their terrain stars. Dark Zeppelin: T-Copter defense, mid-air movement (@ARM) with 5 move, [2~4] range, ZPLN sprite; it still fires only without moving. Andy synergy stays +10 (merge rule).",
       "2026-11-22 user review: the Dark Zeppelin counts as an air unit (@SKY, not @GRD), so air bonuses reach it; like other air units it gets no terrain stars."
-    ]
+    ],
+    "origin": "AW2"
   },
   "text": {
     "CW": {

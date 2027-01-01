@@ -599,7 +599,8 @@
       "SCOP meteor '3x3' is a 3x3 block (square, radius 1), centred to hit the most enemy HP. Hits enemy units only, non-lethal 5 HP.",
       "2026-11-22 user review: faction BQ, zone [0~3], Elite Leader Scrambler from MISS. One coin per owned unit per fight (CHANCE, preCombat). COP results add to the D2D results (the old replacing COP is removed). COZ veteran+ units have the opposite result for every coin line. Scrambler is Detectable: enemies see it only from a unit next to it (or Omniscient); in their vision elsewhere it shows as detected; in fog out of vision it is hidden."
     ],
-    "pronouns": "he"
+    "pronouns": "he",
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

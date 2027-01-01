@@ -312,7 +312,8 @@
       "SCOP 'cannot see HP' lasts 2 days per shorthand (duration 2). Encoded as SHOW_HP[S] on enemy players (only Walter's units hidden) per the hidden-information convention, although the text says enemies can't view any unit's HP.",
       "D2D exact HP for Walter covers every unit (SHOW_HP[*]).",
       "2026-11-25 user review (reports/intake/WALT.md): the whole paste applied. Zone [0~3]. D2D: exact HP for this player (SHOW_HP[*] 2, kept; \"shows exact HP\"). Medallion Weapons Free: when an enemy activates a power, enemy units -1 ammo (bucket enemyPowerUsed; unlimited weapons stay unlimited). COZ: his veteran+ units deal back 10% of the damage an enemy attack dealt them; Memento: 20% for all his units (REFLECT_PCT, read in the attack's roles, during enemies' turns). The reflected damage rides on his unit's counterattack (on top of its damage, rounded down; no counter, nothing reflected) and can destroy the attacker; it replaces the old postCombat reflect line. Magnum Opus: ammo 0 for enemy units (kept); \"combat damage rounds to whole HP (enemy units above 1 HP vs. this unit when struck)\" with the game's rounding DOWN (floor to whole displayed HP, at least 1 true HP) each time one of his units strikes an enemy unit above 1 HP until his next turn (bucket struck; replaces the one-off rounding at activation; written \"combat damage rounds down to whole HP (enemy units above 1 HP vs. owned units when struck)\", Adder's \"rounds to whole HP\" keeps its own rounding); enemy players don't see his units' HP for 2 days (kept; \"hides owned HP, for 2 days\"). Nostalgia Cannon (elite from ATNK): +2 outer range if it waited last turn. Synergy Jade Sun COs +5 (faction entry); Olaf and Amy kept."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

@@ -446,7 +446,8 @@
       "'Fighters can counter Anti-airs (enemy fighter units)' is unclear; read as owned fighters can counter-attack enemy Anti-Airs (invented tag COUNTERS_AAIR).",
       "'Hidden' is an invented unit tag HIDDEN (treated like a dived sub: shown only to adjacent enemies); assumes a duration-1 add_tag is removed when it expires.",
       "2026-11-25 user review (reports/intake/TOND.md): the whole paste applied. Faction Orange Star (OS, was GD), zone [0~1]. Plane units are the @PLN group (FGTR, STLH, BMBR, SEAP, DUST and SPYP; the paste wins over the game's FGTR/STLH/BMBR/SEAP/DUST list): D2D +30% defense, SCOP +40% attack (and +20% for @CTR, unchanged). \"Gains [STLH] non-air attack capabilities (all FGTR units)\": every Fighter on the map, enemies' too, uses the Stealth's primary weapon damage (and its firing levels) against ground and sea units (PRIMARY_AS_STLH_VS_@GRD, TOND_d2d_fgtr_ground, replacing HITS_GROUND_NONSLR, and PRIMARY_AS_STLH_VS_@WTR, TOND_d2d_fgtr_sea); TOND_d2d_fgtr_counter_aa (COUNTERS_AAIR) removed. +10% luck on hiding tiles. Medallion Swallow Strike: free repairs and +15% attack for her air units. COZ: +10% attack for hidden veteran+ units (\"hidden\" in brackets = \"while hidden\": dived, a hidden Stealth, or hidden by an action, IS_HIDDEN) and +10% for veteran+ units on hiding tiles. Countermeasures / Rolling Thunder: \"Hidden (owned @PLN units)\" is CLOAK 1 until her next turn (same keys; replaces the HIDDEN tag lines), plus +10% / +30% defense on hiding tiles. Blue Jay (elite from DUST): double-strike. Synergy Ozzy Biggest Fan 2* +15, Eagle Thunderbird 1* +10, Von Bolt -10, Sturm -20."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

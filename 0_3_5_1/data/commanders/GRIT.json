@@ -428,7 +428,8 @@
       "CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).",
       "CWT intake 2026-11-21 (user review): faction BM. D2D adds -20% defense for his indirect units. Medallion No-Scope: -1 inner range for indirect units (Artillery 1~3 counters adjacent attackers; Rockets 2~5 still can't: only units whose range reaches 1 counter next to them). The game's medallion line (+1 range, veteran+ indirects) is now the COZ. Siege Cannon: 4 movement, 3 primary max ammo (AMMO_PLUS -3, also when it becomes the leader), +3 range if its last action last turn was Wait (WAITED_LAST). Synergy: Max \"Big Country\" now 2*; \"[Grit] Snow Patrol\" read as Olaf, +15; Colin +5, Von Bolt -10, Sturm -20 added."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

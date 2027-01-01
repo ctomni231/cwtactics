@@ -10,7 +10,8 @@
       "area": "near(src,1)"
     },
     "buckets": ["decoy"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "join.png"
   },
   "text": {
     "CWT": {

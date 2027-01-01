@@ -1,0 +1,16 @@
+{
+  "type": "origins",
+  "note": "The games commanders come from, in menu order: the Mod Editor's Origin dropdown and Options > Visible Presets (docs/30-menus.md#visible-presets). A CO names one by id in meta.origin.",
+  "origins": [
+    { "id": "AW1", "name": "Advance Wars" },
+    { "id": "AW2", "name": "Advance Wars 2" },
+    { "id": "AWDS", "name": "Dual Strike" },
+    { "id": "AWDR", "name": "Days of Ruin" },
+    { "id": "SFW", "name": "Super Famicom Wars" },
+    { "id": "CW", "name": "Custom Wars" },
+    { "id": "COW", "name": "Commander Wars" },
+    { "id": "MGVN", "name": "Mangsvance Wars" },
+    { "id": "CWT", "name": "Custom Wars Tactics" },
+    { "id": "OTHER", "name": "Other" }
+  ]
+}

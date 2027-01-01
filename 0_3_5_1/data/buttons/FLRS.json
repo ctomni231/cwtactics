@@ -19,7 +19,8 @@
       "slowLob",
       "mineLob"
     ],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "loading.png"
   },
   "text": {
     "CWT": {

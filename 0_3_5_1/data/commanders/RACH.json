@@ -447,7 +447,8 @@
       "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: RACH_cop_missile1 -> RACH_cop_missile, RACH_scop_missile1 -> RACH_scop_missile_hp, RACH_scop_missile2 -> RACH_scop_missile_cost, RACH_scop_missile3 -> RACH_scop_missile_soldier.",
       "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AWDS"
   },
   "text": {
     "CW": {

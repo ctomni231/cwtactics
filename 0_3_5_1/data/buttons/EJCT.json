@@ -10,7 +10,8 @@
       "valueOwner": "O"
     },
     "buckets": [],
-    "endsAction": false
+    "endsAction": false,
+    "icon": "unload.png"
   },
   "text": {
     "CWT": {

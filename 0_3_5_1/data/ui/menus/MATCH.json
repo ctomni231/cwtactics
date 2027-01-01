@@ -1,0 +1,11 @@
+{
+  "type": "matchMenu",
+  "note": "Icons (data/image/icons/) of the in-match menu's rows that have no button file; docs/26-buttons.md#icons",
+  "rows": {
+    "SAVE": { "icon": "save.png" },
+    "SUSPEND": { "icon": "save.png" },
+    "QUIT": { "icon": "loading.png" },
+    "DOSSIERS": { "icon": "unit.png" },
+    "OPTIONS": { "icon": "mechanic.png" }
+  }
+}

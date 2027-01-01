@@ -307,7 +307,8 @@
       "'Hidden' uses invented unit tag HIDDEN (shown only to adjacent enemies).",
       "Source typo 'Assualt' kept in the power name.",
       "2026-11-25 user review (reports/intake/SPEC.md): faction Black Hole (BH), zone [0~3], COP named Team Assault (was the typo 'Team Assualt'). D2D: -1% boarding cost per owned unit, written '(this player)' (a player variable; the paste's '(owned units)' reads but targets units, where it does nothing); the other D2D lines stay. Medallion Team Tactics: +1% attack per allied unit on the map for every allied unit (allied = owned + teammate, literally). COZ: +20% defense for allied veteran+ units under 10 HP. COP: SPEC_cop_damaged (+50% for his units under 10 HP) is now +30% (owned units < 10 HP, same key) plus +20% (allied units < 10 HP, SPEC_cop_ally_damaged): his own damaged units get both, +50% as before (user: intended); teammates' get +20%. SCOP: 'Hidden (owned units)' (_CLOAK 1, until his next turn) replaces the HIDDEN tag line (same key; a power's stat lasts until his next turn, as the tag did). Battlehawk (elite from BCTR): double-strike during its own turn. Synergy Flak -20."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

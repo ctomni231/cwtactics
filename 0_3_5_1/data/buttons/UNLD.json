@@ -10,7 +10,9 @@
       "area": "near(src,1)"
     },
     "buckets": ["unload"],
-    "endsAction": true
+    "endsAction": true,
+    "perCargo": true,
+    "icon": "unload.png"
   },
   "text": {
     "CWT": {

@@ -455,7 +455,8 @@
       "CWT: 'Non-moved units' = STATIONARY; 'per movement used' = TILES_MOVED (both kept through the enemy's turn).",
       "2026-11-22 user review: D2D: his HQ counts as a Communication Tower (add_tag CMTR; the property runs CMTR's own actions, +5/+5 each, and counts for {count:O:#CMTR}). HAM Radio (medallion): his Labs and temporary properties count as towers; his Cities too during his powers. Powers: tower effects doubled / tripled (the existing +5/+5 and +10/+10 per tower), \"non-moved\" = hasn't moved or fired without moving; SCOP +5% attack per tile moved. Chaperon: a roll before each fight; under 50 the attacks of enemy indirect units deal it no base damage. Synergy: Sensei +5, Grimm +5, Von Bolt -10, Sturm -20 added; Sanjuro kept."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AWDS"
   },
   "text": {
     "CW": {

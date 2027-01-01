@@ -401,7 +401,8 @@
       "2026-11-22 user review: faction OS, Elite Leader Gloryseeker from DSYR. Battery Assault (medallion) carries the old D2D multi-shot: indirect units fire up to 4 times a turn, -1 HP for each shot after the first (read by the phrase \"4x attack, losing 1 HP for each attack after the first\", user 2026-11-22). Full reach -1 HP kept, now read by the word \"full reach\". COP/SCOP take the paste: the old +10% defense and +1 indirect range removed; SCOP +2 movement; paid heals +1 / +3 HP. Synergy: Von Bolt -10, Sturm -20 added; Eagle, Javier, Jess, Pete kept.",
       "2026-12-29 user review (reports/intake/IVAN-2026-12-29.txt): zone [0~1], COP Glorybound Rally, SCOP Glory Onslaught, Elite Leader Beartrap from FTNK. D2D: +15% deployment and +10% boarding costs added. Battery Assault is now reanimate for indirect units when a power is used (once, as Sensei's), +2 indirect range, and the -1 HP at full reach that was a D2D line (each strike of a double-strike pays it); the 4x attack and its HP cost are gone. COZ: double-strike replaces +10% defense. SCOP: +1 indirect range. Beartrap: 1 Material, Lob ★ lays a mine (tag MINL, bucket mineLob); Gloryseeker and its heal are gone. Synergy kept.",
       "2026-12-31 user: deployment +10% (was +15%)."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

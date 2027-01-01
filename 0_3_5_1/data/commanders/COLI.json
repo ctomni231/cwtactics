@@ -319,7 +319,8 @@
       "CWT intake 2026-11-20 (reports/intake/COLI.md): '-20% deployment costs' is unit cost; his -10%/-10% D2D lines are tagged 'drawback' and his veterans in the [0~2] zone skip them ('Disables negative D2D effects', NO_DRAWBACK); the cost discount still applies to them. '+25% deployment funds' = gain 25% of current funds (debt counts as 0) when the power is used (COP), and with the medallion again on every power use ('when owned power is activated').",
       "SCOP: +1% attack per whole 300G of current funds (debt counts as 0), read live. Partisan: infantry has one weapon, so 'secondary weapon incendiary ammo' is Incendiary Rounds; +20% income only on the property it stands on ('under this unit'). Synergy: the game-only Edward +10 is kept. Supersedes the older notes on incendiary and COZ."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW2"
   },
   "text": {
     "CW": {

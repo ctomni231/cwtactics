@@ -543,7 +543,8 @@
       "COP 'no powers' uses invented player variable POWER_LOCK (1 = power buttons disabled).",
       "SCOP 'Enemy FOW' set to Light Fog of War (4) or higher.",
       "2026-11-23 user review: zone [0~3], Elite Leader Cluck Norris from NTNK. The hiding effects are now shown in the match screen: his unit names read ??? to enemies (COP), damage previews with his units read ??? (COP), and his star bar shows every star plain gold with no progress (D2D). Fowl Play (medallion): enemy units' pocket zone range set to 0, +25% bad luck for enemy units. COZ and Cluck Norris: +25% luck against enemy Elite Leader and CO units. SCOP fog on all players (paste). Synergy: Von Bolt -10, Sturm -20 added."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

@@ -11,7 +11,8 @@
       "area": "near(src,1)"
     },
     "buckets": ["push"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "brawler.png"
   },
   "text": {
     "CWT": {

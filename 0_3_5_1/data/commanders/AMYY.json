@@ -608,7 +608,8 @@
       "SCOP text says hovercraft get a firepower boost but gives no number; only the D2D +20 applies (no extra boost encoded).",
       "CWT intake 2026-11-17 (reports/intake/AMYY.md): hover lines now read @FLT; COP/SCOP defense on @FLT or @VEH; range on indirect @VEH or @FLT units. '-5% luck (enemy units)' kept as the game's +5 bad luck on enemy non-@SLR units (her COP description: enemy non-infantry become unreliable). Hawke -30 synergy kept.",
       "Medallion 'Perfect Movement on Hidden Tiles': _COST[HIDDEN] set 1, a tile whose terrain hides the unit's group (Forest for ground, Reef for sea). Elite Leader Heavycraft: standing tags +@HVR +@FLT, -@THR -@TNK (moves as hover); 'BCRT movement' (user ruling 2026-11-17) is only the movement type: the Battlecraft's @HVR, which the tag swap gives; no movement point change."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

@@ -321,7 +321,8 @@
       "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "CWT intake 2026-11-21 (user review): faction CS, zone [0~5]. The old D2D +10/+10 and veteran counter moved to the medallion (Braveheart); its +100% counter now covers all his units vs. more expensive enemies. \"More expensive\" = higher deployment cost (CALC_COST, Edge's clause); \"higher ranked\" = {vs:_RANK} > {tgt:_RANK}. SCOP \"+1 rank\": adds 1, kept between 0 and 4 by the engine. Juggernaut: primary weapon off (WEAPON_OFF[1]); the machine gun uses the Anti-Air's damage and firing levels against ground, low-air and mid-air units (not high air); HP loss doesn't reduce firepower. Synergy: Gage \"Stronghold\" 1* +10."
-    ]
+    ],
+    "origin": "AWDR"
   },
   "text": {
     "CWT": {

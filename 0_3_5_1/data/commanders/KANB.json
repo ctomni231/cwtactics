@@ -487,7 +487,8 @@
       "CWT: '+50% counterattacks' = COUNTER_PCT +50.",
       "2026-11-22 user review: zone [0~1]. D2D {+20/+10} (paste); '+20% deployment costs (owned properties and units)' is the unit cost only (KANB_d2d_cost, +20%; deployment costs are the unit cost for every CO). Way of the Warrior (medallion): weather immunity for all his units, {+10/+20}; the Royal Guard's own weather immunity is removed. COZ {+10/+10} and +50% counterattacks for veteran+ units. Royal Guard steals the stars of the unit it attacks: the defender's terrain stars count as 0, and the Royal Guard adds them to its own for the counterattack. Synergy: Sonja 3* +30 (paste), Sensei +5, Von Bolt -10, Sturm -20 added."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

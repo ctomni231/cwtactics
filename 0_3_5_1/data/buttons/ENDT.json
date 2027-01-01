@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["endTurn"],
-    "endsAction": false
+    "endsAction": false,
+    "icon": "endturn.png"
   },
   "text": {
     "CWT": {

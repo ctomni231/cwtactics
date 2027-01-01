@@ -289,7 +289,8 @@
       "'10HP units' read as displayed 10 HP (true HP above 90), and as the enemy unit being hit.",
       "COP strike picks one random enemy unit anywhere (fog ignored), non-lethal 9 HP.",
       "2026-11-23 user review: faction Silver Climate (was GD). 'vs. enemy units > 9 HP' reads the enemy's HP ({def:_HP}), whether her unit attacks or counters (reader fix). Ameliorate (medallion): enemy units heal 1 HP at the start of her turn, paid by their owner, so they are at full HP when she attacks. Dead Perfect: -2 HP to enemy units under 10 HP (the paste's wording). Pinnacle from WTNK (the paste wrote WRTK): full firepower at any HP, +1 movement. Synergy: Von Bolt -10, Sturm -20."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

@@ -217,7 +217,8 @@
     "pronouns": "he",
     "source": "OtherCCO.txt lines 881-909",
     "notes": ["CWT: Power numbers read as additions on top of the D2D (Medallion style), not totals; the CWT rules add the power boost (+0/+10, +10/+10 in zone).", "CWT intake 2026-11-21 (user review): zone [0~3]. Medallion Wallop: enemy units fighting his units can't counterattack. COZ: +20% defense and -50% counterattack damage for his veteran+ units (a drawback on his own units, tagged drawback). AT Cycle: gains the Mech's bazooka as an extra weapon tried first (WEAPON_FIRST_MECH) with 5 ammo (ADDED_AMMO). Synergy: Sasha +5, Javier +15, Von Bolt -10, Sturm -30 added; Sensei, Edge and Rattigan kept."],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AWDS"
   },
   "text": {
     "CW": { "en": {

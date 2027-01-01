@@ -402,7 +402,8 @@
       "'Hidden HP' = SHOW_HP[S] 0 on enemy players: per viewer, it hides only Epoch's units' HP.",
       "CWT intake 2026-11-21 (reports/intake/EPOC.md): zone [0~3], SCOP 'Byte Shocker', Junkyard from PRNR. The medallion's -20% defense and the COZ's -20% attack are intended penalties. Hidden HP (both powers): other teams see '?' for his units' HP everywhere but battle animations (HIDE_HP; the AI is not affected). Junkyard: incendiary rounds that also set the tiles next to the hit unit on fire (INCENDIARY 2). Synergy merged, the stronger on a conflict: Jugger and Koal +5; Von Bolt -10, Sturm -20."
     ],
-    "pronouns": "it"
+    "pronouns": "it",
+    "origin": "CW"
   },
   "text": {
     "CWT": {

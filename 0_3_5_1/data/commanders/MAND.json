@@ -495,7 +495,8 @@
       "'Damaged' for the resupply is checked before the power's heal (priority 40), so units the heal brings to full still get resupplied.",
       "SCOP doubles current HP (set {_HP} * 2, clamped to max 100).",
       "2026-11-23 user review: faction RC. Word 'full HP' = at maximum HP (D2D +10%, powers +30%). Phillip Head (medallion): 0.5x repair costs, which also halves paid heals (cost heals). COZ: +1 HP cost heal for veteran+ units at the start of her turn. Powers: 'Full resupply (owned units with HP < 10)' (displayed HP under 10, checked before the heal: listed first) replaces the old refuel/rearm lines; SCOP '2x HP heal'. Repair Dinghy from GNBT: +1 HP cost heal to her units next to it at the start of her turn. Synergy: Andy 2* +15 (Nuts and Bolts), Von Bolt -10, Sturm -20."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

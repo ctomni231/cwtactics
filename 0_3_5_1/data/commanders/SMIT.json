@@ -500,7 +500,8 @@
       "Range and move-after-fire apply to all indirects, including naval and air indirects in @IND.",
       "2026-11-25 user review (reports/intake/SMIT.md): 'allied' = owned and teammate units (the reader's owner word 'allied', T, already existed). D2D: '+10% attack per allied @IND with the defender in firing range (owned units during owner's turn)' replaces SMIT_d2d_support_fire (all his units on their own attacks, not only direct ones; same key; the paste's 'that has enemy unit in firing range' is an alias, the enemy unit being the defender); +25% boarding cost on himself (this player, tagged drawback). Medallion Unseen Rage: enemy players +50% boarding cost, and the same attack line. COZ: the attack line for veteran+ units. COP/SCOP: 'Movement Reanimation (owned non-moved @IND post-combat units)' replaces the move-after-fire lines (SMIT_cop/scop_move_after_fire -> SMIT_cop/scop_move_reanimation_move_only/_moved/_acted: an indirect that fired without moving may move again, then only Wait); +1/+2 range kept; SCOP 'Double-strike (owned @IND units)' replaces SMIT_scop_fire_twice (now SMIT_scop_double_strike). Annabelle (elite from DSYR): +3 range if it waited last turn. Synergy Von Bolt -10, Sturm -20 added; Eagle, Grimm, Flak, Peter kept; [Belle] Beauty and the Beast skipped (no such CO yet).",
       "2026-11-25 user ruling: the support fire (D2D, medallion, COZ) helps only his direct units again (owned @DIR units during owner's turn), as before the previous round widened it to all his units. The count of indirects now reads covers(def) (allied indirects whose firing range reaches the defender, {count:T:#@IND:covers(def)}): the old in_range(def) counted indirects standing inside the defender's own range, so an Artillery 3 tiles from a Tank never counted."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

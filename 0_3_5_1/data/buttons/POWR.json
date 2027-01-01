@@ -9,7 +9,9 @@
       "kind": "none"
     },
     "buckets": ["power"],
-    "endsAction": false
+    "endsAction": false,
+    "icon": "copower.png",
+    "icons": { "cop": "copower.png", "scop": "cosuper.png" }
   },
   "text": {
     "CWT": {

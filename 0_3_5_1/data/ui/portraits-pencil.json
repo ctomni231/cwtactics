@@ -1601,22 +1601,22 @@
       "main": "FINAL/normal/cozeke-kaina.png",
       "source": "FINAL",
       "auto": {
-        "main": [249, 14, 121, 121]
+        "main": [250, 14, 121, 121]
       },
       "days": {
         "even": {
-          "main": [170, 113, 61, 61]
+          "main": [198, 35, 70, 70]
         },
         "swap": ["cop"],
         "odd": {
-          "main": [279, 36, 53, 53]
+          "main": [247, 26, 54, 54]
         },
         "eyes": {
           "even": {
-            "main": [155, 163, 76, 19]
+            "main": [181, 92, 88, 22]
           },
           "odd": {
-            "main": [282, 70, 76, 19]
+            "main": [250, 60, 80, 20]
           }
         },
         "battle": {

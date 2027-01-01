@@ -408,7 +408,8 @@
       "2026-11-23 user review: faction CG; Miss stays 'Accidents'; SCOP stays 8*. Eject is a button of its own beside Unload (Joey too): her transports may eject soldiers (EJCT_@SLR; the COZ: any cargo of veteran+ transports). Ace of Spades (medallion): +1 rank to 1 random transport at the start of her turn (she must hold the medallion then). COP: her ground transports build Infantry and Mechs inside themselves (CARGO_BUILD[@FOT], no Material), and a Mech built that way costs 66% less (the cost is read on a unit already inside). Royal Flash: her foot soldiers that aren't loaded go into her transports with room; +50% capture rate (paste). The old LAUNCH tags are gone. Elite Leader Rabbit Foot from ATNK: +2 foot-soldier load capacity. Synergy as the paste (same list as Liberty's).",
       "2026-11-23 user review: synergy is only Von Bolt -10 and Sturm -20 (not Liberty's list)."
     ],
-    "pronouns": "she"
+    "pronouns": "she",
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

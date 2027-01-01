@@ -362,7 +362,8 @@
       "SCOP double strike uses a new unit variable STRIKES (strikes per attack order); the spec mentions 'a fire counter' without naming it.",
       "SCOP: does the second strike also draw a counterattack? Not stated.",
       "2026-11-25 user review (reports/intake/SOPH.md): Medallion War Torn: soldiers +1 movement and +25% capture rate. D2D: +20% defense during her own turn ('during owner's turn', replaces the IS_COUNTER condition: in effect the same, the defense on counterattacks against her attacks; key kept). COZ: veteran+ soldiers +25% attack and +25% capture rate. COP Sudden Strike: 'Counterattack disabled (enemy units)' replaces SOPH_cop_invincible (renamed SOPH_cop_no_counter): the old line set the counterattack's damage to 0 on her units (enemies still countered, for 0, and on-counter effects still ran); now enemy units don't counterattack at all. SCOP: 'Double-strike (owned units)' (DOUBLE_STRIKE) replaces _STRIKES 2, which the engine never read (the SCOP's double strike did nothing before); -15%/-25% kept. Dreadnaught (elite from BSHP): +3 range if it waited last turn. Synergy Von Bolt -10, Sturm -20 added; the rest kept."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

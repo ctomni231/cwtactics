@@ -10,7 +10,8 @@
       "area": "near(src,1)"
     },
     "buckets": ["mine"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "loading.png"
   },
   "text": {
     "CWT": {

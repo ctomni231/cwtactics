@@ -376,7 +376,8 @@
       "Enemy income -10% encoded as %INCOME on enemy properties.",
       "Additive reading: COP enemy vision is -2 in total (D2D -1 plus COP -1).",
       "2026-11-24 user review: Faction Orange Star; zone [0~3]. Piercing vision in both powers is now VISION_TYPE 1 ('piercing vision (owned units)', ORWE_cop_vision_type / ORWE_scop_vision_type), replacing the PIERCE_VISION tag lines (same effect). Interception's enemy vision is 'set vision to 1 (enemy units)' (ORWE_scop_enemy_vision, a set, not a force): the base becomes 1 and every add still applies, so bonuses can raise it (and his D2D -1 still counts); replaces the old force-1 ORWE_scop_vision. Sentry Mode (medallion): +10% deployment costs for enemy units. COZ: +1 vision for veteran+ units. Pipeseeker (from PRNR): +3 vision if it waited last turn. Synergy: Von Bolt -10, Sturm -20 added."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

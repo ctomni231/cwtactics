@@ -416,7 +416,8 @@
       "SCOP: 3 HP at distance 1 from the nearest owned or teammate unit, 2 HP at 2, 1 HP at 3 (counted with near(tgt,r)).",
       "'Spaces nearby any property' read as within 2 tiles (circle radius 2) per shorthand.",
       "2026-11-25 user review (reports/intake/TALY.md): Medallion Twenty Twelve: heavy Earthquake weather for 1 day when she uses a power (bucket powerUsed). D2D: Earthquake immunity; { +20 / +20 }% on owned @SAM units (TALY_d2d_aa_atk / _def: @SAM is AAIR, ACAR, CRUS, FGTR, MISS and ZPLN - the old list was AAIR, MISS, FGTR, CRUS, so the Carrier and the Zeppelin now get it too); +50% boarding cost for her own CO unit (owned player, tagged drawback). COZ: perfect movement for owned @SAM veteran+ units. Terraform: the game's effect kept (entering tiles within 2 of any property costs enemy units 3; the engine's 'step' role, the tile entered, is now set while a movement cost is worked out - before, it was never set and the line raised every enemy cost to 3 everywhere); the paste's '3 movement cost across all passable terrain (enemy units within [0~2] range from any property)' now reads as it. Magnitude Nine: three lines, -1 HP damage per allied unit (owned + teammate) within [1~3], [1~2] and [1~1] of the enemy unit, uncapped (two allies next to it: -6); replaces TALY_scop_mapdmg (which gave at most 1 per ring). Boulder Blaster (elite from RCKT): '@FOT movement' read as foot-soldier movement, the Infantry's @INF movement type (@FOT is a unit type, not a movement type; 'moves as @INF'), -2 movement, +20% attack on Mountains, +20% defense in Earthquake weather. Synergy Von Bolt -10 and Sturm -20 added; the game's entries stay."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

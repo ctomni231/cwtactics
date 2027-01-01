@@ -487,7 +487,8 @@
       "COP 'nearest enemy unit' uses the computed readable DIST_DEF ({tgt:_DIST_DEF}: distance from tgt to this hit's defender) in the auto-target score 1000 - distance (an empty tile scores 0, so the nearest enemy wins; ties: lowest y, then x); the defender itself is excluded.",
       "SCOP 'all units' encoded as enemy units only, because Nana's units are unharmed; teammates are also spared.",
       "2026-11-23 user review: (her original name: Hiniko.) Splash missile: after her indirect unit deals >= 80% to an enemy, 1 HP to all units 1 tile around that enemy (hers too; was 'enemy units' only in the old power versions). Chain Reaction adds a second 1 HP splash that stacks (2 HP during the power; no longer replaces the D2D one) and 2 HP to the enemy unit closest to the defender after her direct unit deals >= 80%. Explosive Tantrum: 2 HP to all units 1-2 tiles around the defender after her direct unit deals >= 80% (the old indirect splash of the power is gone; the D2D one keeps working). COZ: missile immunity (IMMUNE_MISSILE): CO missiles, meteors and bolts, Silo missiles, every Lob effect but the heal, and her own splashes (tag missile). Sly Merchant (medallion): -10% deployment costs. Incendiary Missile from BKBM: its explosion sets every land tile of the blast on fire (EXPL_FIRE). Synergy: Artemis rises to Rainbow Butterflies 2* +20; Ozzy -5, Koal -10, Adder -10, Rachel -20, Von Bolt -10, Sturm -20 added."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

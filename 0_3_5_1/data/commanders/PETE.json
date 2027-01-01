@@ -294,7 +294,8 @@
       "Terrain penalty reads {tile:=DEF} as the defender's tile, as in the damage formula (22-damage); applies to every attack, not only vs directs.",
       "2026-11-24 user review: D2D: '-5% attack per enemy terrain star (owned units)' replaces PETE_d2d_terrain_penalty (same key): the defender's terrain stars ({def:_TERRAIN_STARS}, so his medallion's -1 star lowers the penalty; the old line read the tile's DEF). New phrases: '+{n}% attack per enemy terrain star' (the defender's stars) and '+{n}% attack per owned terrain star' (the attacker's own, an alias of '+{n}% attack per terrain star'). Reckless Abandon (medallion): -1 terrain star for enemy units. COZ: +25% attack for veteran+ units vs. enemy direct units. Annihilator (from BMBR): double-strike on his own turn. Synergy: Von Bolt -10 and Sturm -20 added; Sensei, Eagle, Jess, Adder, Conrad stay.",
       "2026-11-25 cleanup: CWT COP descriptions rewritten to match the actions."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

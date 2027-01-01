@@ -217,7 +217,8 @@
       "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "CWT intake 2026-11-20 (reports/intake/CAUL.md): the old D2D +20%/+20% and free heals are removed. His heals are '+N HP cost heal' (paid like property repair) at start of turn; 'CO bar zone expansion disabled' stops his CO unit's pocket growing with ready powers (ZONE_GROWTH_OFF, read by the rules file's CWT_pocket_ready / CWT_pocket_single). COZ: +10% attack and defense base and per rank (an Ace: +50%). No COP. SCOP: Heavy Acid Rain (1 day), +3 HP cost heal, -3 HP damage to enemies. Creeper: when destroyed or deleted, +5 HP heal (free) to his units within 2 (the 'destroyed' bucket)."
-    ]
+    ],
+    "origin": "AWDR"
   },
   "text": {
     "CWT": {

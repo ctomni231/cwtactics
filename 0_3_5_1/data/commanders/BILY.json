@@ -568,7 +568,8 @@
       "CWT intake 2026-11-18 (reports/intake/BILY.md): debt limits are 'owned player'. The D2D attack is +5% per whole 5000G. Billy's funds are above the enemies' average (living enemies), debt included on both sides, so it goes negative (-10000G. vs 0G.: -10%); steps of 5000G. count toward zero (-7000G.: -5%).",
       "The powers' attack lines stack on the D2D (no longer replace it); their own-funds and enemy-funds lines count debt as 0. At the end of Billy's turn under a power his debt is split evenly among living enemies, then only the debt is cleared (positive funds stay).",
       "2026-11-29 (user): Foreclosure hands only half of his debt to the enemies at the end of his turn (each share rounded down) and halves his own debt (toward zero); positive funds stay. Bankrupt still hands over and clears the whole debt."
-    ]
+    ],
+    "origin": "SFW"
   },
   "text": {
     "CWT": {

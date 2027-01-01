@@ -243,7 +243,8 @@
       "SCOP: max HP 130 while it lasts, then +30 HP to his units (so a full unit reaches 130).",
       "Faction UW as given. The CWT rules file adds the power boost, so it is not repeated here.",
       "2026-11-23 user review: Decoys copy the unit's rank too. COZ: a decoy placed by a veteran+ unit in his zone gets MILE_HIDE (bucket decoy) and is hidden like a dived unit (D2D 'hidden (owned MILE_HIDE units)'): enemies see it only next to it. Mirror Image (medallion): decoys move 2x. Hologram Tactics: 'swap places' (two picked units trade tiles). Amped up: +20% (was +30); +3 HP overheal is written as two lines (+3 max HP, +3 HP heal). Duplicator from SEAP: its first decoy each turn doesn't end its turn, and it can place 2 decoys per turn. Synergy: Xavier, Quark System 2* +15."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

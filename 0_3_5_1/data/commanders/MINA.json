@@ -294,7 +294,8 @@
     "notes": [
       "SCOP target uses share-of-targets selection (21 ag). Ties and rounding of 20% (e.g. fewer than 5 enemy units) need a decision.",
       "2026-11-23 user review: the paste replaces the old lines. Schizophrenia (medallion) is two lines: Thunderstorm immunity and Rain immunity (owned units). -25% boarding cost is on owned commanders. COZ +25% luck = +25 maximum luck. Dark Lightning: Heavy Thunderstorm for 1 day, and -5 HP to the top 20% enemy units by cost (replaces the old map damage, same hit). Plasma Ball from NTNK: +3 HP in Thunderstorm at start of turn; stun immunity (tag IMMUNE_STUN: the engine skips stuns on it). Synergy: Von Bolt -10, Sturm -20 added; Artemis, Julia, Xavier stay."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

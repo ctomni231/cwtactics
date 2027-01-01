@@ -367,7 +367,8 @@
       "SCOP paralysis sets the STUNNED unit state on a random half of the enemy units.",
       "CWT intake 2026-11-19 (reports/intake/CARR.md): 'of the same type' = attacker and defender share one of @GRD, @WTR, @SKY (a unit in two matches either); 'of the exact same type' = the same unit type (SAME_TYPE). Attack lines count on attacks and counterattacks (user: 'attack' covers both). Engine Restart: the top 20% of her units by cost \u00d7 HP / 100 (rounded up) act again; Critical Malfunction: a random 50% of enemy units (rounded up) are stunned. Firebull: when destroyed (shot down or by its own explosion), every tile within 3 catches fire (DEATH_FIRE), any tile. Synergy: the game's extra partners are kept for now (user will review).",
       "2026-11-20: Firebull's fire uses the general 'when destroyed' bucket: 'Set on fire (all tiles within [0~3] range from this unit when destroyed)' (DEATH_FIRE removed)."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

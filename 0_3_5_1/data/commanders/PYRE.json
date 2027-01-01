@@ -755,7 +755,8 @@
       "'Attacking' read as starting the fight: the burn runs in preCombat on the attacker of the first strike (IS_COUNTER 0); it needs at least that much fuel and is automatic, not a choice.",
       "COP 'per enemy defense star' reads {tile:=DEF}, the defender's tile in combat (22-damage).",
       "2026-11-24 user review: Faction Black Hole; zone [0~0]. The burn lines (D2D, COP, SCOP) are now one text each, '+30% attack and -10 fuel (owned attacking @GRD or @SKY units with fuel >= 10)' (-20 / >= 20 in the COP, -30 / >= 30 in the SCOP): the reader writes the same four actions as before (mark PYRE_BURN before attacking, 40 priority; -fuel before combat; +30% attack on marked units; unmark after combat), with the same IDs; the powers' replace-the-D2D-burn disables stay, so costs don't stack. Termite: '+10% attack per enemy terrain star' (the defender's stars) replaces PYRE_cop_def_stars (same key; it read his own tile's DEF). Arsonist Dream (medallion): incendiary rounds. COZ: resupply (fuel and ammo) for veteran+ units at start of turn. Flamethrower Angel (from ATNK): +25% attack while standing on a burning tile ('on FIRE tiles' = {tile:_BURNING} > 0; hard to use, as intended). Synergy: Lash, Insane Membrane 2* +15."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

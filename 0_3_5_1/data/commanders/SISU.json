@@ -602,7 +602,8 @@
       "SCOP +1 range on @SLR makes infantry, mechs and bikes fire at range 1-2 (user change 2026-12-27; was MECH only).",
       "2026-11-25 user review (reports/intake/SISU.md): faction Rose Crater (RC), zone [0~3]. Medallion Hideaway: her units on forests and mountains are hidden (_CLOAK). COZ: veteran+ soldiers (@SLR; user change 2026-12-27, was Mechs) on mountains +30% attack, veteran+ indirect units on forests +30% defense. Deadshot (elite from MECH): the Flame Tank's damage against @GRD and @ARL units, +1 movement, and 'firing range equal to vision range' (tag RANGE_IS_VISION): every weapon's range is [1~its current vision, bonuses included] and it fires as indirect (not after moving) but counterattacks adjacent attackers, like the Anti-Tank. It keeps its own group tags (@DIR, not @IND), so her indirect bonuses don't apply and the -20% direct defense does. Synergy Von Bolt -10, Sturm -20."
     ],
-    "pronouns": "he"
+    "pronouns": "he",
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

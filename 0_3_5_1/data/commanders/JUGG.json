@@ -358,7 +358,8 @@
       "CWT: Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
       "CWT: Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "2026-11-22 user review: faction BH, SCOP 7*. Encryption Singularity (medallion): during his powers the bad-luck roll is added to damage instead of taken away (LUCK_FLIP); his units' HP is hidden. COZ: veteran+ units add their maximum bad luck to their defense. Auto Tank heals 1 HP at the start of his turn ('start of day'). Synergy: Koal 2* (paste); Kindle stays +10 (higher than the paste's +5)."
-    ]
+    ],
+    "origin": "AWDS"
   },
   "text": {
     "CW": {

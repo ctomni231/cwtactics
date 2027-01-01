@@ -469,7 +469,8 @@
       "Tread units move as Tire-A: add_tag @TIR then remove_tag @THR (the +2 move/+10 attack test also accepts @THR in case tags are rebuilt). 'Tires' read as both Tire-A and Tire-B.",
       "'+0.2 HP per movement (owned attacking units)' read as a heal of 2 true HP per tile moved, after combat, for the unit that started the fight (postCombat target att, assuming postCombat keeps the first strike's roles).",
       "2026-11-23 user review: faction Brown Desert. Free boarding cost (owned commanders: BOARDING 0%). Dirtbag Heaven (medallion): -2 movement cost for tire, bike and tread units. COZ: +3% attack per tile moved this turn (veteran+). Powers: +0.2 / +0.4 HP per tile moved, healed before his unit attacks (bucket preCombat, 'before attacking'; was after combat). Painbringer from BIKE: attacks as an Anti-Air (its damage and firing levels: OFFENSE_AS_AAIR), and can move and act again when he uses a power. Synergy: Drakov, Roadhogs 2* +15."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CW": {

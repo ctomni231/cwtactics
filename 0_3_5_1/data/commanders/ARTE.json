@@ -555,7 +555,8 @@
       "CWT intake 2026-11-18 (reports/intake/ARTE.md): both powers set heavy Thunderstorm for 1 day; Rain, Acid Rain and Thunderstorm immunity (IMMUNE_<weather> tags) and the attack and COZ defense bonuses work in any of the three; the SCOP's hidden captures were dropped (the paste is the newer design); Nana and Ozzy synergy kept; Dreadnaught (-20) is no game CO yet, a design line.",
       "Great Deluge: +1 WEATHER_DAYS for Artemis (as Aira's medallion): his power weather, always Thunderstorm, lasts a day longer; natural weather isn't lengthened. '-1 vision [min 0]': vision can't go below 0 anyway, so it is '-1 vision'. Vision disabled (enemy properties): their properties see nothing while the power lasts (vision -1, its floor lowered to -1; vision 0 would still show their own tile). Whirlpool: -1 HP to enemy units next to it at his start of turn."
     ],
-    "pronouns": "he"
+    "pronouns": "he",
+    "origin": "CW"
   },
   "text": {
     "CWT": {

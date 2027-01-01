@@ -556,7 +556,8 @@
       "Power heals target only units already repaired this turn.",
       "2026-11-24 user review (reports/intake/SALL.md): faction Rose Crater (RC), Hit 'Reckless Driving', Miss 'Written Tests', COP name 'Fixer-upper', zone [0~3]. Every @TIR line now also covers @BIK (D2D defense and perfect movement, the D2D resupply next to them, the powers' movement and attack). The 'repaired' lines are reworded only ('({tgt:_REPAIRED} > 0)', same effect). The D2D resupply keeps its keys SALL_d2d_refuel / SALL_d2d_rearm ('within [1~1] range from owned @TIR or @BIK units': the unit itself never counts). Peak Performance (medallion): +1 movement for repaired units. COZ: 'Resupply (owned @TIR or @BIK veteran+ units at start of turn)' (SALL_coz_resupply_fuel / _ammo). Burnout Launcher (elite, from ATNK): double-strike during its owner's turn. Synergy: Andy 'Repair Shop' 2* +15, Von Bolt -10, Sturm -20. The earlier note that Tire-B is not covered is superseded.",
       "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: SALL_d2d_tire_movecost -> SALL_d2d_movecost, SALL_d2d_tire_def -> SALL_d2d_def; CWT d2d, COP and SCOP descriptions rewritten to match the actions."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

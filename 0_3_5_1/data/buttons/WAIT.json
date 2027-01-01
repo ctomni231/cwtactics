@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["wait"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "stop.png"
   },
   "text": {
     "CWT": {

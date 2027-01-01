@@ -311,7 +311,8 @@
       "CWT intake 2026-11-17 (reports/intake/ANDY.md): Tune-Up medallion = free repairs (_REPAIR_COST 0); COZ +1 HP heal for veteran+ units at start of turn; SCOP '{ +20 / +0 }%' = +20% attack (ANDY_scop_all_atk). Aira +10 synergy kept.",
       "Repair Tank (2026-11-17): '+1 HP heal (owned units within [1~1] range from this unit at start of turn)', the free adjacent heal; turn buckets now run a player's actions only on their turn, so the old {ACTIVE} check is gone."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

@@ -400,7 +400,8 @@
       "SCOP: invented THREAT_DMG = highest no-luck damage any of Jared's units could deal to tgt from where it stands; 'within attack range' read as without moving.",
       "SCOP damage tagged nonlethal (CO damage); cap 4 HP = 40.",
       "2026-11-22 user review: zone [0~1]; Elite Leader Explorer Bike from BIKE (Infantry movement, tag @INF). D2D -10/-10 on any tile whose normal (data) movement cost for the unit is over 1, before his -1. Medallion Smokescreen: -1 enemy vision. COZ: -1 movement cost for veteran+ units. SCOP Firewhirl replaces Firestorm's damage: units that already acted may act again, only to attack (ATTACK_ONLY: Fire or Wait, from where they stand), at 25% attack (force) while reanimated."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

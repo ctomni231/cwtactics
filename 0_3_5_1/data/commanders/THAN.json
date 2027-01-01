@@ -422,7 +422,8 @@
       "SCOP '3-4V = 3MD' read as the enemy unit's own vision; it could instead mean Thanatos's units' vision.",
       "2026-11-25 user review (reports/intake/THAN.md): zone [0~1]. The vision bands are replaced by the paste's formulas: D2D +10% defense per every 2 vision range (10 * floor(vision / 2), THAN_d2d_def_per_vision; replaces THAN_d2d_def_v34 / _v5) and 0.5x terrain stars (the unit's stars halved after their other changes, rounded down: %TERRAIN_STARS -50, 'halves terrain stars'; THAN_d2d_half_terrain, was -%DEF of half the star term). Medallion Spy Network: +2 vision for ALL units, enemies too (intended). COZ: +2 vision for veteran+ units. Lightning Scythe: 'Heavy Mist of War (1 day)' is plain Mist of War on every player for the power's day (THAN_cop_mist; 'heavy mist of war' is an alias); +10% attack base and per every 2 vision range (10 + 10 * floor(vision / 2), THAN_cop_atk_per_vision; replaces the three bands). THAN_cop_vision_guard (VISION_GUARD, never built in the engine) removed. Counterintelligence: -1 vision on enemy units first (THAN_scop_enemy_vision, a stat for the power's day, active when the damage runs), then -1 HP damage per point of the enemy unit's vision, non-lethal (THAN_scop_vision_damage; replaces the 3 HP / 2 HP bands). Proximity Engine (elite from STLH): +3 vision while hidden ('when hidden' is an alias of 'while hidden'). Synergy Ain -10 (now without the 0 stars); Grave, Talyx, Julia, Cassidy and Sonja stay.",
       "2026-11-25 (Tondra, Varlot, Velia round): \"while hidden\" now means any hiding (IS_HIDDEN: dived, a hidden Stealth, or hidden by an action such as CLOAK); this unit's line moved from {tgt:_HIDDEN} to {tgt:_IS_HIDDEN} (same in play unless an action hides it). \"while dived\" stays the unit's own dive / hide."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

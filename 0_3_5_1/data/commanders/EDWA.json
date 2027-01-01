@@ -422,7 +422,8 @@
       "CWT intake 2026-11-20 (reports/intake/EDWA.md): zone [0~3], Armored Launcher from RCKT. Deployment costs are the units' cost (user ruling). COP reanimates his ground units on his own production properties (Base, Airport, Port: @PROD). SCOP: -1 HP to enemy units on enemy properties, enemy properties give 50% less income and at each enemy's start of turn he gains 50% of that enemy's full property income (as Drakov).",
       "Armored Launcher: defends as an APC, carries 1 soldier, counts as a transport (@TRN). Synergy merged, the stronger on a conflict: Grimm 'Black Merchants' 1* +10, faction GE -5, Von Bolt -10, Sturm -20; Yuki +10 kept; its pair renamed 'Shadow Merchants' (user, 2026-11-21) so the names differ.",
       "2026-11-24 user ruling: Smuggled Goods reanimates only units created that turn: 'Reanimate (owned @GRD spawned units)' (EDWA_cop_reanimate_acted / _moved), was 'owned @GRD units on owned @PROD'. 'spawned' = built or spawned this turn (unit state SPAWNED, set by Build and SPAWN, cleared when the next turn starts); units built after the power is used aren't covered (the power's actions run once, when it is used)."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

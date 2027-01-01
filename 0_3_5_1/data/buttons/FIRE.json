@@ -12,7 +12,9 @@
       "level": "normal"
     },
     "buckets": ["preCombat", "combat", "applyDamage", "postCombat"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "attack.png",
+    "icondisabled": "attackdeny.png"
   },
   "text": {
     "CWT": {

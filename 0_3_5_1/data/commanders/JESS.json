@@ -529,7 +529,8 @@
       "CWT: 'Vehicle' = @VEH.",
       "2026-11-22 user review: zone [0~3]; Sixth Gear (medallion): perfect movement for her vehicles (cost 1 on every tile they can enter). The old medallion line (+1 movement for veteran+ vehicles) is the COZ line. Tank Hunter: the Tank's primary weapon uses Anti-Tank damage against ground and low-air units (the Tank's range stays); Fuel Drain halves the fuel of the enemy it fights, attacking or defending. Synergy: Eagle +5, Drake +5, Von Bolt -10, Sturm -20 added; Joey kept."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW2"
   },
   "text": {
     "CW": {

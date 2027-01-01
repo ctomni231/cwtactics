@@ -556,7 +556,8 @@
       "2026-11-25 user review (reports/intake/SONJ.md): zone [0~3]. Medallion Field Intelligence: enemy units -2 terrain stars. D2D: enemy units -1 terrain star (new); 'HP Hidden (owned units)' replaces the old SHOW_HP line (same key; now _HIDE_HP on her units); '-5% minimum luck' read as +5 bad luck (+NEG_LUCK, same key) - not the same as the old -POS_LUCK -5: the old line was one roll in [-5, 9], now a roll in [0, 9] minus a roll in [0, 5] (same lowest and highest luck, a lower average). COZ: veteran+ units +50% counterattack damage and the same bad luck. COP/SCOP: '+1/+2 piercing vision' (vision +1/+2 and VISION_TYPE 1, keys _vision and _piercing; the PIERCE_VISION tag lines SONJ_cop_piercing_vision / SONJ_scop_piercing_vision are now SONJ_cop_piercing / SONJ_scop_piercing); '-1/-2 terrain stars (enemy units)' replace the old _DEF terrain lines (same keys); first strike kept. Spyhawk (was Spyplane, from BMBR): all weapons disabled (_WEAPON_OFF[*]), 7 omniscient vision (VISION_TYPE 2: sees dived and hidden units in its vision without being next to them; the paste's braces are this note), drawn with the Spyplane's sprite (ELITE_VISUAL SPYP, the commander field leaders already use). Synergy: Kanbei Battle Standard 3* +30 (was 1* +10), Sensei +5, Von Bolt -10, Sturm -30; Sami, Lash, Conrad, Sabaki kept.",
       "2026-12-31 user: medallion Field Intelligence (was Counterintelligence): enemy units' terrain stars can go negative (the minimum of their TERRAIN_STARS is lowered, so her -1 / -2 / -3 stars count on tiles with fewer stars; not for air units, whose stars she can lower to 0 at most: 'enemy non-@SKY units', user), and +50% counterattacks (owned units)."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

@@ -339,7 +339,8 @@
       "Attack bonuses apply on counterattacks too (att = whoever deals the hit).",
       "First strike: Edge's defending unit counters first when the attacker costs more.",
       "CWT intake 2026-11-20 (reports/intake/EDGE.md): faction BM, zone [0~3], Bulldozer from WTNK (paste). 'higher / lower deployment cost enemy unit' compares CALC_COST (the base build cost) of the two units in the fight; the Bulldozer's CALC_COST is 0 ('deployment cost counts as 0 for calculations'; the paste's comma form can't be read), so every enemy costs more than it. 'Deployment costs (owned / enemy properties)' is read as the units' cost (user ruling), which also changes their repair costs. Synergy Von Bolt -10 and Sturm -20 added."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

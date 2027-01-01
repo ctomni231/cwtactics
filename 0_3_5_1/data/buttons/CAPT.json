@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["capture"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "capture.png"
   },
   "text": {
     "CWT": {

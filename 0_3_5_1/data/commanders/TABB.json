@@ -429,7 +429,8 @@
       "2026-11-25 user review (reports/intake/TABB.md): faction Orange Star (OS), zone [0~0], COP named Sneaky Prowl. D2D: -20% attack on @H2O tiles (the @H2O group is SEAS, RSEA, REEF, SHOA, RIVR, MIST and also SWMP: the old list had no Swamp); '+25% attack (owned units vs. enemy lone units)' replaces TABB_d2d_lone (same key): 'lone' is the reader's 'vs. enemy units with no adjacent enemy units' (only enemy units next to the defender count, the old line counted any unit next to it). Medallion Deadly Pounce: first-strike counterattacks on hiding tiles ('on hiding tiles' = 'on hidden tiles', ON_HIDDEN_TILE: a tile whose terrain hides the unit's group - Forest, Ruins, Swamp for ground units; Reef, Mist, Swamp for sea units - or a HIDE_<group> tag). COZ: veteran+ units on hiding tiles +25% attack. SCOP: +3 HP heal for 'waited' units (the reader's word: didn't move and waited or hasn't acted), reanimate @GRD and full resupply kept. Yarnball (elite from NTNK): double-strike against lone enemy units during its own turn. Synergy Andy Scratching Post 1* +5.",
       "2026-12-29 user: +5 bad luck (owned units) added to the D2D."
     ],
-    "pronouns": "she"
+    "pronouns": "she",
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

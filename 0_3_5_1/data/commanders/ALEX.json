@@ -344,7 +344,8 @@
       "COP capture reset: properties with capture progress and an enemy unit standing on them get CAPTURE set back to default.",
       "SCOP fund transfer uses {sum:E:_FUNDS} (21 ag). Gain runs first (priority 40), then each enemy loses half.",
       "SCOP no-income is a 'force' of enemy property INCOME to 0 for 1 day, which covers each enemy's next income step."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

@@ -387,7 +387,8 @@
       "On a property is {def.tile:#@PROP}; applies to any of Carmen's hits incl. counters.",
       "CWT intake 2026-11-19 (reports/intake/CARM.md): Metropolitan freezes the enemies' morale bars until her next turn (MORALE_FROZEN): no charge gained from combat and none lost to drains or actions; they can still use a charged power. Callous Conquer: 1 random enemy City with no unit on it becomes hers; properties may cost 0 movement (ZERO_COST) and cost her units 0 movement and so 0 fuel (_COST[@PROP] 0).",
       "Alexandria: +2 @GRD load capacity, so it carries 2 units in all, air or ground. Its cargo repair and resupply is the Carrier's own (CREP), so that line stays a design line."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

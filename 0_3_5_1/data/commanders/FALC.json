@@ -419,7 +419,8 @@
       "'3x enemy repair costs' uses a new unit stat REPAIR_COST (percent of the normal repair cost), +200%.",
       "CWT intake 2026-11-21 (reports/intake/FALC.md): COP max luck stays on his attacks only (user). Titan: Dive/Rise off shoals, moves as a sea unit while dived; 'can't build when dived' is a general rule (a hidden unit can't Build Temporary or build units), not an action. Medallion +10% enemy bad luck and -10% enemy luck; COZ +20% luck for veterans.",
       "Titan (2026-11-21, user ruling): dived, it follows the Sub's rules: 4 more fuel a day (FALC_elite_dive_fuel) and 5 firing levels lower (FALC_elite_dive_level), so only units that can hit a dived Sub can hit it."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

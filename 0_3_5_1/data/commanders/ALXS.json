@@ -457,7 +457,8 @@
       "Crystal Brace '140/100 counters' encoded as COUNTER_PCT +40 (counterattacks at 140%); '100/130' as +30 DEF. Whether the counter bonus stacks with or replaces normal attack needs a decision.",
       "CWT D2D '+25% boarding cost' (user ruling 2026-11-16): 25 points on the commander's BOARDING (default 50 -> 75).",
       "CWT COZ 'acts like occupying owned property' (user ruling 2026-11-16): her veteran+ units in her pocket zones get the AS_PROP tag, so {dist:...:#@PROP} counts them as a property where they stand (distance 0 for themselves; nearby units measure to them too)."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

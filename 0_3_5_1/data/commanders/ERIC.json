@@ -302,7 +302,8 @@
       "SCOP '+30/+20 per enemy adjacent to target': target = the combat opponent (def when Eric attacks, att when he is hit); whether near(...,1) counts the target itself must be confirmed (intended: exclude it).",
       "CWT intake 2026-11-21 (reports/intake/ERIC.md): 'Enemy range covering this unit' counts enemy units whose weapon range reaches the unit's tile from where they stand, ammo or not (new count area covers(tgt)); the D2D counts @IND units only, the medallion (defense) and COZ (attack, veterans) any enemy. COP missile hits all units, his own too (user: balance for a player-targeted missile). SCOP: on his own attacks, +30% attack per enemy unit next to the defender (the defender not counted); +20% defense when the defender counters, by the same count. Glorymaker builds any air unit inside itself for the normal price plus 1 Material (UNIT_BUILD[@SKY] 1, the carrier Build button); the base Carrier builds Seaplanes the same way. Synergy: Von Bolt -10, Sturm -20 added.",
       "Strategic Strike (2026-11-21, user rule: \"attack\" means attacks and counterattacks; \"during owner's turn\" means his own attacks): the lines now read \"(owned units during owner's turn)\" and the phrases no longer hide the turn check. Same behaviour as before."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

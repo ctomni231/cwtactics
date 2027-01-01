@@ -10,7 +10,8 @@
       "area": "reachable(src)"
     },
     "buckets": ["selectUnit", "move", "unitMoved"],
-    "endsAction": false
+    "endsAction": false,
+    "icon": "point.png"
   },
   "text": {
     "CWT": {

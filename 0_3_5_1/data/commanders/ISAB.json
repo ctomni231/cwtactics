@@ -330,7 +330,8 @@
       "CWT: The '[Veteran Medallion Ability - Overlord]' line is the `medallion` list (+20/+20 for RANK 3 or more while the Flash Medallion is held); '[Domination]' (during powers, enemy terrain stars halved) is not encoded.",
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "2026-11-22 user review: faction RF. D2D +5/+5 removed. Medallion +20/+20 for all units; enemy terrain stars halved (rounded down) while she holds it. HP loss doesn't change her units' capture or build rate. Sniper: Anti-Air damage against ground and low-air units, 2 movement, [1~2] range, first strike against soldiers."
-    ]
+    ],
+    "origin": "AWDR"
   },
   "text": {
     "CWT": {

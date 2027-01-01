@@ -711,7 +711,8 @@
       "COP 'cannot deploy' = disable of enemy actions tagged 'build' (as Earthquake does); 'cannot repair' read as enemy repair 0 (the description says repair, shorthand only deploy).",
       "SCOP '1.5x capturing' read as %CAPTURE_RATE +50; '+10 D2D capture' = +5 more on top of the D2D +5.",
       "2026-11-23 user review: the paste replaces the old lines (marks, kill property, +5 capture). D2D: an enemy unit that fought her units can't be repaired until her next turn (tag MARY_MARK, removed at her start of turn: a trigger's stat change only lasts while the trigger runs, so 'until next turn' is a mark). When an enemy unit is destroyed on an enemy property (bucket ko, words 'with enemy KO unit' = the property under the destroyed unit), that property loses 5 capture points (progress, stays) and is marked MARY_KO: -5 max capture points until her next turn; the SCOP does it again (MARY_KO2), so -10 / -10 during it. Shirley Temple (medallion): +25% counterattack per rank. COZ: +5 luck per rank. Powers: '-1x terrain stars' = enemy stars count negative (-10% defense each; skulls on the battle screen). SCOP capture +50% for soldiers only. Arnold Palmer from AAIR: double-strike on her turn. Synergy keeps Koal and Eric, adds Von Bolt -10, Sturm -20."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

@@ -248,7 +248,8 @@
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "CWT intake 2026-11-18 (reports/intake/BUGG.md): '+10% income from neutral properties': at his start of turn Bug gets 10% of the income setting per neutral property (the medallion: per enemy property). His SCOP marks enemy properties AS_NEUTRAL: they count as neutral for his income and resupply lines (other COs' counts don't change).",
       "SCOP build: Bug may build at enemy properties that build (BUILD_ENEMY), paying as usual. COZ Repair: veteran+ units on neutral or enemy properties get that property's repair (2 HP, paid by Bug). Trojan Horse: carries 2 ground units; a dived unit can't load or unload (a general rule)."
-    ]
+    ],
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

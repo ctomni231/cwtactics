@@ -305,7 +305,8 @@
   "meta": {
     "pronouns": "she",
     "source": "OtherCCO.txt lines 1683-1710",
-    "notes": ["'Less HP' compares true HP of the defender and attacker for this hit (counters included, since roles swap); could instead mean displayed HP.", "'Delete units at any time' has no action field: encoded as a player tag DELETE_ANYTIME (add_tag), which the Delete button rule must test.", "COP: 120/100 for all plus 150/100 vs less HP read as +20 all and +10 more vs less HP (D2D +20 included in the 150).", "CWT intake 2026-11-21 (reports/intake/EMBE.md): zone [0~0], Firecracker from ATNK. 'vs. less HP enemy units' compares displayed HP (user ruling). 'Delete command (owned acted units)': his units can be deleted after acting (DELETE_ACTED, read by the Delete button); replaces the unused DELETE_ANYTIME tag. Medallion +10% attack; COZ first-strike counters for veterans vs. enemies with less HP."]
+    "notes": ["'Less HP' compares true HP of the defender and attacker for this hit (counters included, since roles swap); could instead mean displayed HP.", "'Delete units at any time' has no action field: encoded as a player tag DELETE_ANYTIME (add_tag), which the Delete button rule must test.", "COP: 120/100 for all plus 150/100 vs less HP read as +20 all and +10 more vs less HP (D2D +20 included in the 150).", "CWT intake 2026-11-21 (reports/intake/EMBE.md): zone [0~0], Firecracker from ATNK. 'vs. less HP enemy units' compares displayed HP (user ruling). 'Delete command (owned acted units)': his units can be deleted after acting (DELETE_ACTED, read by the Delete button); replaces the unused DELETE_ANYTIME tag. Medallion +10% attack; COZ first-strike counters for veterans vs. enemies with less HP."],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

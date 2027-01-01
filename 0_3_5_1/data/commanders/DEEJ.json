@@ -412,7 +412,8 @@
     "notes": [
       "Additive reading: RECN gets +10/+20 (both D2D lines apply).",
       "CWT intake 2026-11-20 (reports/intake/DEEJ.md): faction JA (paste). Banger: +1 load capacity for each kind a transport already carries (LOAD_CAP[*]). COZ: +1 movement for his INFT, RECN and ARTY veterans. Oracle: detection vision: hidden enemy units inside its own vision are detected (shown as static) even when the match's detection setting is off (DETECTOR). Synergy Von Bolt -10 and Sturm -20 added."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

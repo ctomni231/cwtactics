@@ -462,7 +462,8 @@
       "2026-11-25 user review (reports/intake/SAMI.md): the paste everywhere. The attack lines use soldier units (@SLR, was @FOT): D2D +20%, Double Time +20%, Victory March +50% attack (the shorthand's +0 defense gives no action); the -10% attack is on non-soldier direct units; the movement lines stay @FOT. Guerilla Raid (medallion): 'Capture Points > 0 don't reset to max' (new phrase: property stat KEEP_CAPTURE) on all non-HQTR properties not owned by her ('non-owned' is written with the new clause 'not owned by this player'): a partly captured neutral or enemy property keeps its points when the capturing unit, anyone's, leaves or is destroyed, and the next capturer goes on from there; only while she holds the medallion. COZ: perfect movement for veteran+ soldier units. Commando: '[MECH] 4 movement' reads as SAMI_elite_move (set movement to 4; new phrase '{n} movement', alias '[MECH] {n} movement'). Synergy: Eagle 'Earth and Sky' 3* +20 (was 1* +10), Andy, Max, Nell +5, Von Bolt -10, Sturm -20; Sonja stays.",
       "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: SAMI_medallion_capture_points_0 -> SAMI_medallion_keep_capture, SAMI_coz_cost -> SAMI_coz_movecost; Commando: SAMI_elite_move is now '+2 movement (this unit)' (_MOVE add 2: Mech 2 -> 4) instead of '[MECH] 4 movement' (set 4); the '[MECH] {n} movement' phrase is removed."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

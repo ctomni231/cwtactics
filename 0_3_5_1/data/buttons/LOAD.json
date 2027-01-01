@@ -11,7 +11,8 @@
       "area": "near(src,0)"
     },
     "buckets": ["load"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "load.png"
   },
   "text": {
     "CWT": {

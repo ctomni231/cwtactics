@@ -347,7 +347,8 @@
       "CWT intake 2026-11-18 (reports/intake/BREN.md): the D2D +5% attack / +15% defense were removed. Repair and Resupply: on an owned temporary property (@TMP: Stronghold, Temp Airport, Temp Seaport) his units get the property's repair (2 HP, paid) and resupply at start of turn whatever their type; the Stronghold now has REPAIR 20 and the repair and resupply actions (it repairs no type by itself).",
       "Cheat Death (medallion): during his COP or SCOP, combat damage leaves a unit above 0.1 HP at 0.1 HP instead of destroying it (CHEAT_DEATH); other damage still destroys. The powers' first heal is for unloaded units, the second for cargo; 'loaded units' are transports carrying cargo. IFV: gains Capture (normal rate), carries 1 foot soldier, takes damage as an APC.",
       "CWT intake 2026-11-20: the COZ reads '+2% attack base and per rank' and '+6% defense base and per rank' (one line each, user request): (rank + 1) × n, the effective rank 0 to 4, so an Ace in his zone gets +10% attack / +30% defense from the COZ."
-    ]
+    ],
+    "origin": "AWDR"
   },
   "text": {
     "CWT": {

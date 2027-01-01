@@ -351,7 +351,8 @@
       "2026-11-22 user review: zone [0~0]. Deployment costs are on his properties (DEPLOY_COST). Medallion: enemy properties cost more by his largest current discount on his own properties (OWN_DISCOUNT). COZ resupply and repair from any property, any owner. SCOP: repair and resupply disabled on enemy properties and units (NO_SERVICE); the old +30% enemy unit cost removed. Sensei synergy keeps +10 (paste gives no value).",
       "2026-11-22 user ruling: deployment costs are the unit cost (%COST on his units), not the property price (DEPLOY_COST): -10% D2D, -20% COZ (units in the zone, read on the property's tile when building), -20% powers; the medallion raises enemy units' cost by his largest current discount on his own units (OWN_DISCOUNT)."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW2"
   },
   "text": {
     "CW": {

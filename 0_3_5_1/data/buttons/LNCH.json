@@ -10,7 +10,8 @@
       "area": "all"
     },
     "buckets": ["launch"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "unload.png"
   },
   "text": {
     "CWT": {

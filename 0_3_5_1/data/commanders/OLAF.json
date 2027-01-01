@@ -383,7 +383,8 @@
       "CWT: Weather SNOW as in the CW block and docs/21 'Setting weather'. Lasts WEATHER_DAYS (1 round, until Olaf's next turn), no +1.",
       "2026-11-24 user review: Snow penalty: in Rain his units get Snow's effects (tag PENALTY_SNOW): Light Rain gives Light Snow's, Heavy Rain Heavy Snow's; his Snow immunity doesn't block them. Replaces the old 2x fuel and -1 movement in Rain. Whiteout (medallion): +1 day to the heavy weather he sets (his powers' Snow lasts 2 days). Tundra Tank: +7 to Snow's weight in random weather; [0~1] pocket zone (one line, OUTER_POCKET set 1; was set 0 then +1); hidden on Forest or Reef in Snow. Synergy: Grit's Snow Patrol rises to +15; Colin +5, Von Bolt -10, Sturm -10, Lash -20 added; Temper, Aira, Walter, Alexis stay."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

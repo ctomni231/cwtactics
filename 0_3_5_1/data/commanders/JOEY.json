@@ -632,7 +632,8 @@
       "SCOP 'supply and repair actions grant firepower boosts (+20 atk)': read as the resupplied/repaired unit gaining +20 attack; it could instead mean the supplying unit.",
       "2026-11-22 user review: zone [0~3]; Elite Leader Air Carrier from TCTR. D2D: -10% deployment cost of transports at his properties (DEPLOY_COST[@TRN]); +1 cargo capacity (one more unit of its usual cargo) for his transports; every transport (APC, T-Copter, Lander, Black Boat...) can capture with a soldier it carries, at the soldier's rate (-30% inside). Special Delivery (medallion): when he uses a power, an active 7 HP APC on each empty City, T-Copter on each empty Temporary Airport, Black Boat on each empty Temporary Port; they stay as normal units. The old COP/SCOP spawns and the HP halving are gone. COZ: +1 cargo capacity; Eject (see design.notes): the transport may then only Unload, Eject or Wait, and can still Eject after moving. Powers: can build APCs at Cities (SCOP: T-Copters at Temporary Airports, Black Boats at Temporary Ports); SCOP +50% capture rate per soldier in the same transport. Air Carrier: resupplies the units next to it at start of turn, Supply and temporary-building buttons, 1 Material when it becomes the leader.",
       "2026-11-22 user ruling: deployment costs are the unit cost (%COST on his units), not the property price (DEPLOY_COST): -10% for his transports (@TRN)."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

@@ -164,7 +164,8 @@
       "Following the Medallion sheet convention, the power numbers add on top of the D2D: COP 0-40, SCOP 0-80 while active.",
       "The CWT rules file adds the power boost, so it is not repeated here.",
       "CWT intake 2026-11-20 (reports/intake/CROL.md): SCOP is 7 stars (the paste). COZ: '-5 base damage from attacks' on her veterans in the zone (BASE_DMG_TAKEN): enemy hits on them, attacks and counterattacks, lose 5 damage-chart points, never below 0. Medallion +20 bad luck on enemy units; Leprechaun: -20 luck for enemy units fighting it."
-    ]
+    ],
+    "origin": "SFW"
   },
   "text": {
     "CWT": {

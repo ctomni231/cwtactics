@@ -477,7 +477,8 @@
       "Medallion: allied units' primary weapons use no ammo (AMMO_USE 0%); COZ: enemy units fighting her veterans use 2 primary ammo per shot (read in the fight's roles). COP: enemy units in a fight with her units lose all ammo after it ('vs. owned units'), and enemy properties don't resupply (they still repair).",
       "SCOP: her units fire the primary weapon with 0 ammo, get +5% attack and heal 1 HP per used ammo, and their primary ammo is a shield: each 15 true HP of damage costs 1 ammo instead of HP until it runs out (AMMO_SHIELD; user ruling 2026-11-20). Abacus Transport: carries 1 more foot soldier, +1 movement, -1 movement per unit carried. Synergy: one Varlot entry, 'Strictly Business' (user will track the other name, 'Decisive Ambush'); Thanatos kept.",
       "2026-11-21: her COZ now sits on her veterans: enemy units fighting them use 2 primary ammo per shot (ENEMY_AMMO_USE, read from the other unit in the fight), so it works wherever the enemy stands (user ruling, as Eagle's COZ)."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

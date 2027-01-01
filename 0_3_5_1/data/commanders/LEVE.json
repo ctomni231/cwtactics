@@ -335,7 +335,8 @@
       "SCOP: paralysis (STUNNED) is checked before the HP reduction, so units reduced to 7 HP are not paralyzed.",
       "HP thresholds read as displayed HP (7 HP = true HP 70).",
       "2026-11-23 user review: Elite Leader Storm Fighter from STLH: double strike (a second whole fight right after the first while both live and it can still hit; the enemy counters each time and each fight uses ammo). D2D +2% attack per charged star; X Factor (medallion) +2% attack per enemy charged star (the stars of the player whose unit it fights) and +2% defense per charged star; COZ +2% defense per enemy charged star for veteran+ units. Dark Miracle: +5 HP heal now, +5 more at end of turn for units that used Wait without moving, and units nobody touched that turn (user ruling 2026-11-23). Malediction as the paste (displayed HP: same as before). Synergy: Varlot +15, Xavier +10; every CO not in NE -5 (new notFaction entry); Dreadnaught left out until there is a CO file."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

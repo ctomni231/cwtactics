@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["upgrade"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "StarOver.png"
   },
   "text": {
     "CWT": {

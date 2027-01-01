@@ -407,7 +407,8 @@
       "Additive SCOP: a moved direct gets +90 -5 per tile; an unmoved one +35.",
       "2026-11-25 user review (reports/intake/TAKA.md): faction Rose Crater (RC), zone [0~0], SCOP 6 stars (was 7). Medallion Patience Virtue: double-strike for his units that waited last turn. D2D, all on direct units during their own turn (was: not on counterattacks): +40% attack (TAKA_d2d_moved renamed TAKA_d2d_atk: now every direct unit, not only moved ones), -10% per tile moved (TAKA_d2d_per_tile, Ricard's 'movement used'), -70% when non-moved (TAKA_d2d_still, was -30: with the +40 it nets -30 as before). COZ: veteran+ units move through enemy units as though allied (SHADOW; 'can move through' is an alias of the Shadow phrase). COP Swift Strikes: kept as the game's forced 100% defense and forced attack 100% + 5% per attack his units made this turn (90 priority): a force wipes every add, so the paste's '+5% attack per owned post-combat unit' can't be a line of its own - it is written into the forced attack ('force attack to 100% +5% per owned post-combat unit'); the paste's 'Set { 100 / 100 }%' reads as the two forced lines (at 50 priority, without the +5%). TAKA_cop_reset_d2d removed: the forced percents already ignore the D2D lines. SCOP: +50% kept; +5% attack per tile moved and +15% when non-moved, on direct units during their own turn (replace the per-tile / still lines, same keys). Bazooka Ninja (elite from MECH): first-strike counterattacks. Synergy Von Bolt -10, Sturm -20.",
       "2026-11-25 user ruling: Killing Blow costs 7 stars (back from the paste's 6)."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

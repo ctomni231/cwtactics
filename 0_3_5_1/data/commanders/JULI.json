@@ -478,7 +478,8 @@
       "Provoke: 'in range' read as Julia's unit within the enemy's outer weapon range from where it stands; for direct units it may need to include movement.",
       "'Skip their next turn': the provoked units are STUNNED after their forced attack (postCombat), so they skip the following turn. Could instead mean the forced attack is their whole turn.",
       "2026-11-22 user review: zone [0~1], Elite Leader Headline from BCTR (piercing vision, +2 vision). Extra Extra (medallion): +2 pocket zone range for her CO unit and Ace units. COZ: +20% attack, +50% counterattack damage for veteran+ units. Powers: -20% defense (paste). Rallying Cry revives her units destroyed last turn at 1 HP as normal units (no lifetime). Media Mayhem provokes every enemy unit (no range condition: a provoked unit must attack if it has a target); a provoked unit that attacks is stunned after it. Synergy: Sturm -20 added."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

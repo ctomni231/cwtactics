@@ -214,7 +214,8 @@
       "Power numbers add on top of the D2D; the CWT rules file adds the power boost, so it is not repeated here.",
       "2026-11-23 user review: faction MO, zone [0~0]. Rabid Frenzy (medallion): +20% attack for enemy units. COZ: +30% attack for veteran+ units vs. lower ranked units ('enemy' may be left out). SCOP: -50% remaining fuel for enemy units replaces the old fuel line. Twilight Moon from CRUS: +1 load capacity. Synergy: Von Bolt -10, Sturm -20."
     ],
-    "pronouns": "he"
+    "pronouns": "he",
+    "origin": "CWT"
   },
   "text": {
     "CWT": {

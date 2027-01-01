@@ -410,7 +410,8 @@
       "COP '-40 enemy counter' read as enemy COUNTER_PCT -40.",
       "SCOP read as 100/120 always, +40 more def while attacking, and Ozzy's own counters at 2x (COUNTER_PCT +100); 'when atking' placement is ambiguous.",
       "2026-11-24 user review: 'during owned player turn' is the CO's own turn ({plr:_ID} = {ACTIVE}), whoever the targets are. D2D: +10% defense for all his units during his turn (OZZY_d2d_def); the OZZY_ATKD tag lines (OZZY_d2d_atk_tag, the old OZZY_d2d_def, OZZY_d2d_clear) are removed. Grand Finale: its +40% is now during his turn (OZZY_scop_atk_def, was on OZZY_ATKD units). Opening Act (medallion): enemy units -60% counterattack damage during his turn. COZ: +20% defense for veteran+ units during his turn. Backstage Pass (from ACAR): +2 terrain stars, and owned units next to it get half of its terrain stars on top of their own ('+0.5x this unit's terrain stars (owned units adjacent to this unit)': amount {src:_TERRAIN_STARS} * 0.5, the total rounded down). Synergy: Von Bolt -10, Sturm -20 added; Alexis, Rachel, Koshi, Sophie, Flak, Epoch stay."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

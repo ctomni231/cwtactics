@@ -1025,7 +1025,8 @@
       "SCOP: reanimated units' -30/-10 last until the power ends; which enemy takes the 2 HP is unspecified (random one).",
       "SCOP per-KO damage condition is {def:_HP} <= 0 (the hit destroyed the defender), because the random target makes {def:...} ambiguous; same meaning as {def:_HP} <= 0.",
       "Cartesian Cleanup '2dmg per KO' (2026-11-16): the random enemy hit needs the KO to be by Adam's own unit ({att:owner}); before, an enemy destroying one of his units during the power also hit one of the enemy's units."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

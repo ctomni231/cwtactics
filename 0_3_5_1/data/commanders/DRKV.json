@@ -346,7 +346,8 @@
       "D2D: +2 HP repair heal (replaces double repair), repair on any property, no income from enemy properties his units stand on. COZ: free repairs for veterans. Powers: enemies lose 50% of remaining fuel, -1/-2 movement (not @SLR), primary ammo -1 (COP) or capped at 1 (SCOP); the SCOP pays one day's income of enemy properties his units stand on (enemy properties only). Rough Rider: after a fight with an enemy, that enemy loses 25% of its remaining fuel and the Rough Rider resupplies.",
       "2026-12-31 user rework (reports/intake/DRKV-2026-12-31.txt), to snowball less in long matches; it replaces the abilities described above except the half-price repairs, repair on any property, the movement cuts and Rough Rider. Medallion \"Gain income (enemy property occupied by owned unit)\": paid to him at his Start of Turn at the default INCOME; the owner loses nothing by it. \"Gain 25% income (enemy properties during enemy powers)\": paid once when an enemy uses a power (bucket enemyPowerUsed). COZ fuel: after a fight with a veteran+ unit in the zone. Power ammo cuts reach every weapon with limited ammo."
     ],
-    "pronouns": "he"
+    "pronouns": "he",
+    "origin": "AWDR"
   },
   "text": {
     "CWT": {

@@ -11,7 +11,8 @@
       "area": "near(src,1)"
     },
     "buckets": ["promote"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "StarOver.png"
   },
   "text": {
     "CWT": {

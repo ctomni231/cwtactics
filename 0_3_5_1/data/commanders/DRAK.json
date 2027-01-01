@@ -543,7 +543,8 @@
       "CWT intake 2026-11-20 (reports/intake/DRAK.md): 'Veteran Medallion' is the old name of the medallion. Medallion: enemy units burn 2x fuel per movement point; +2 terrain stars and the COZ's +20% attack apply on water tiles (@H2O: Sea, Reef, Rough Sea, Mist, River, Swamp, Shoal) or in Rain ('or' joins the two); -10% air attack. D2D: Rain immunity, sea units +1 movement and +10% defense (the old +10% sea attack is dropped), air -20% attack. Powers: enemies lose 50% of their remaining fuel (loss rounded down).",
       "Frigate: primary weapon range up to 3 and ballistic (moves and fires), 3 primary ammo (AMMO_PLUS: it gets the extra ammo from its first resupply), artillery damage for every primary shot (counterattacks included); its targets stay the Gunboat's (the missile's levels). +7 to Rain's weight in random weather rolls while it lives. Synergy: merged, the higher value on a conflict (Eagle 2* +15); Sturm -20 added; Temp, Amy, Hawke kept."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

@@ -202,7 +202,8 @@
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "2026-11-24 user review: Faction Grey Sky (Intelligent Defense Systems); zone [0~3]. D2D: the game-only +5% attack and +5% defense are removed. Cursed Corridor (medallion): 2 HP damage to enemy units at the start of her turn while the weather isn't Clear ('during non-clear weather' = 'in non-Clear weather'). COZ: +2% attack and defense base and per rank. Stormfront / Enigma: 'Random heavy weather (1 day)' / '(3 days)' (weather RANDOM): one heavy weather with equal chances from Snow, Rain and Sandstorm always (tag RANDOM_WEATHER) plus Heatwave, Thunderstorm, Acid Rain, Earthquake and Windstorm (tag RANDOM_WEATHER_IF_ALLOWED; Windstorm added by the user) unless the match's weather settings ban them (weight 0); the coin-flip lines (CHANCE roll and the four weathers) are removed. Missile Battery: the Rocket hits air units with the Missiles' damage and firing levels (tag PRIMARY_AS_MISS_VS_@SKY), its own damage against everything else; when it destroys an enemy unit, a [0~2] 2 HP explosion on that tile hits all units (bucket ko, att = the unit that destroyed it; tag missile, so missile immunity blocks it). Earlier notes about the elite not being encoded, the GD placeholder and the coin-flip roll are superseded. Synergy: Tabitha's Weathervane (2* +20) unchanged.",
       "2026-11-25 cleanup: CWT COP and SCOP descriptions rewritten to match the actions."
-    ]
+    ],
+    "origin": "AWDR"
   },
   "text": {
     "CWT": {

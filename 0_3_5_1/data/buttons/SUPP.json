@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["supply"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "fuel.png"
   },
   "text": {
     "CWT": {

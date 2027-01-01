@@ -9,7 +9,8 @@
       "kind": "none"
     },
     "buckets": ["delete", "unitDestroyed"],
-    "endsAction": false
+    "endsAction": false,
+    "icon": "delete.png"
   },
   "text": {
     "CWT": {

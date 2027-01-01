@@ -345,7 +345,8 @@
       "COP build lock disables actions tagged 'build' on owned properties (as Earthquake does).",
       "SCOP 'spent since start of game' uses invented per-player total FUNDS_SPENT.",
       "2026-11-22 user review: faction JA (Java Antimatter), Elite Leader Joons Locker from LNDR. Spend Thrift (medallion): 5000G debt limit. COZ: +1% attack per 200G for veteran+ units. COP build lock is now NO_BUILD on his properties (was a disable of 'build' actions). Joons Locker: when it is destroyed, Joon gets the cost (with cost changes) of each unit it carried (CARGO_COST). Synergy: Von Bolt -10, Sturm -20."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

@@ -4,14 +4,29 @@
     "log": {
       "NEW": [
         "Alexis has two new power themes, and the remastered Crystal Meth now plays as one of her normal themes",
-        "Replays: a finished Versus or War Room match is kept under REPLAYS, to watch again, save as a file or open in the Java version"
+        "Replays: a finished Versus or War Room match is kept under REPLAYS, to watch again, save as a file or open in the Java version",
+        "Visible Presets in the main menu's Options: choose which commanders the menus show, by the game they come from or one by one",
+        "Mangsvance Wars is now in the list of mods: pick it under CO VERSIONS in Versus, or work on it in the Mod Editor",
+        "Pictures next to the options of the in-match menus; Unload and Eject show each unit inside with its HP, rank, CO and leader marks"
       ],
       "CHANGED": [
         "Sonja's medallion is now Field Intelligence: enemy non-air units' terrain stars can go negative, and counterattacks are 50% stronger",
+        "Animation Speed has four settings, Slow, Normal, Fast and Fastest, and now also sets how fast captures and the signs over units play",
+        "War Room: pick a map to scroll its records, and a commander to scroll the dossier, with the wheel or Up and Down; pick it again to go on",
+        "A tile on fire shows its name in glowing orange in the terrain panel, and an icy tile in glowing light blue",
+        "Battles on an icy tile have a light blue glow and white sparks",
+        "Key Configure, CO Dossiers, the commander grid and the War Room's map list: the highlighted option has a white outline that fades in and out until you choose it",
+        "Choosing a target with a ranged direct unit, or a Destroyer, outlines every tile it can hit beyond the ones next to it, not only the farthest",
         "Negative terrain stars in the battle view are white skulls instead of red ones",
-        "Ivan's units cost 10% more to deploy instead of 15% more"
+        "Ivan's units cost 10% more to deploy instead of 15% more",
+        "The Twins' power screen shows both twins; in matches and War Room records, each twin has a picture of their own"
       ],
-      "FIXED": []
+      "FIXED": [
+        "A Lander, or any transport with two units, can unload both in one turn: each unit inside has its own Unload, and the transport can Wait after the first",
+        "Leftover white spots removed from the portraits of Carmen, Drakov and Gustav, and the alternate portraits of Gage, Lin, Meiyo, Taka and Talyx",
+        "Smoother edges on the picture of both Twins",
+        "Kindle's zone description says copter units, which is what her zone repairs and resupplies"
+      ]
     }
   },
   "versions": [

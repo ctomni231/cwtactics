@@ -434,7 +434,8 @@
       "2026-11-24 user review (reports/intake/RICA.md): faction GE, Hit 'Honor', COP 'Honorable Charge', SCOP 'Cavalry Charge' (the paste's 'Calvary' fixed), zone [0~3]. D2D '+5% attack per fuel spent this turn' is a phrase now ({tgt:_FUEL_SPENT} * 5: the old formula's value). On-guard (medallion): +1 movement while an enemy power is on ('during enemy power activation': {sum:E:_POWER_ON} > 0, from the enemy's use until that enemy's next Start of Turn). COZ: -5% attack on veteran+ units; '+25% attack (owned veteran+ vehicle units attacking at max range)' is two actions on their own attacks (during owner's turn): direct vehicles 'at max movement range' (tiles moved this turn >= their movement) and indirect vehicles 'at max firing range' (the target at the primary weapon's outer range). SCOP Reanimate: only vehicles spawned this turn (as Edward's Smuggled Goods): it runs once when the power is used, so vehicles built after pressing are not covered (was bucket unitBuilt: vehicles built during the SCOP). Cavalier Tank (TANK): +5% attack per tile moved. Synergy: Von Bolt -10, Sturm -20, Eagle -30.",
       "2026-11-24 (user): RICA_d2d_atk (-10% attack) is tagged drawback, so 'disables negative D2D effects' can skip it.",
       "2026-11-25 cleanup: action keys renamed to <CO>_<section>_<effect> names: RICA_coz_25_attack_direct -> RICA_coz_atk_full_move, RICA_coz_25_attack_indirect -> RICA_coz_atk_full_range, RICA_elite_atk -> RICA_elite_atk_per_tile."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

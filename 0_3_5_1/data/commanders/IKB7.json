@@ -233,7 +233,8 @@
       "Power ranges add to the daily ones: COP +2 for non-moved direct units; SCOP +1 for every direct unit, +2 if it didn't move. Indirect units keep -1 during powers.",
       "The CWT rules file adds the power boost, so it is not repeated here.",
       "2026-11-22 user review: faction BQ, zone [0~3], Elite Leader Mobile Bunker from ATNK. Paste version taken: D2D -1 movement; COP and SCOP attack only for non-moved direct units; SCOP +1 range for all non-moved units (indirects too). Medallion +1 stacks with the D2D +1 (intended). \"Non-moved\" = hasn't moved, or fires without moving (STATIONARY)."
-    ]
+    ],
+    "origin": "COW"
   },
   "text": {
     "CWT": {

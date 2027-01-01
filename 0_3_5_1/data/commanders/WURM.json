@@ -301,7 +301,8 @@
     "notes": [
       "Perfect movement = every passable tile costs 1, only in Clear weather.",
       "2026-11-25 user review (reports/intake/WURM.md): the whole paste applied. Faction Ivory Nebula (IN, was GD). D2D: -1 vision and +30% defense against indirect attackers kept; \"+50% boarding costs (owned commander)\" = Talyx's +50% boarding cost on his own player (_BOARDING, a player stat; \"commander\" in the brackets now reads as the player). Medallion Earth Core: his veteran+ @GRD units are hidden (CLOAK) while an enemy power is active (\"{During Enemy Powers}\"). COZ: +25% defense for veteran+ units against indirect attackers. Tunnel Trouble (+2 movement, @GRD) and Down to Earth (-2 HP non-lethal damage to enemy units, perfect movement in Clear weather) kept. Tunneler (elite from BKBM): always hidden. Synergy Talyx Excavation 2* +15, Black Hole COs +5 (faction entry)."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {

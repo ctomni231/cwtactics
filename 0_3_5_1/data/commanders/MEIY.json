@@ -288,7 +288,8 @@
       "Supreme Blockade: tiles in range of her indirects (in_range(tgt)) get an invented terrain tag BLOCKADE; movement rules must treat BLOCKADE tiles as impassable for her enemies.",
       "Whether blockade range includes the COP's +1 range is not stated (powers don't overlap, so the SCOP uses base range).",
       "2026-11-23 user review: Hit 'Court Television'. Entrench (medallion): +2 movement cost on the tiles her indirect units could fire at, for all units (hers too: powers can be controlled); Supreme Blockade: +20 there (replaces the old blockade line). The tiles show dark green to both players. COZ: -1 inner range for veteran+ indirects; SCOP -1 inner / +1 outer range. SAM Truck from MISS: +3 outer range if it waited last turn. Synergy: Von Bolt -10, Sturm -20."
-    ]
+    ],
+    "origin": "CW"
   },
   "text": {
     "CWT": {

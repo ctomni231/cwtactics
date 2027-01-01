@@ -421,7 +421,8 @@
       "CWT: 'Non-soldier direct' = @DIR and not @SLR.",
       "2026-11-23 user review: zone [0~3]. Max Impact (medallion): enemy units fighting his non-soldier direct units have 0 terrain stars ('set enemy terrain stars to 0 (enemy units vs. owned non-soldier direct units)'). The old medallion +30% (veteran+ non-soldier direct) is the COZ now. Victory Copter from BCTR: flies at mid-air (@ARM instead of @ARL), 5 movement (6 - 1), Fighter defense, its weapons reach dived subs (lowest firing level 5). Synergy: Andy +20, Grit 2*, Sami +5, Nell +5, Von Bolt -10, Sturm -20; Eric and Sophie stay."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AW1"
   },
   "text": {
     "CW": {

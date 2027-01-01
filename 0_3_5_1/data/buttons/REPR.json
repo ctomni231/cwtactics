@@ -11,7 +11,8 @@
       "area": "near(src,1)"
     },
     "buckets": ["repair"],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "mechanic.png"
   },
   "text": {
     "CWT": {

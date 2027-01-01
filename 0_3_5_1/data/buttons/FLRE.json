@@ -14,7 +14,8 @@
     "buckets": [
       "flare"
     ],
-    "endsAction": true
+    "endsAction": true,
+    "icon": "loading.png"
   },
   "text": {
     "CWT": {

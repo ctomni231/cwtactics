@@ -517,7 +517,8 @@
       "CWT: '+1 indirect outer range (owned vehicle units)' = vehicles (@VEH) that are indirect (@IND).",
       "2026-11-22 user review: zone [0~3]; medallion Dubstep (+1 terrain star on PLIN/WTLD; enemy vehicles pay +1 movement to enter PLIN and WTLD). The sheet's [WSTD] is WTLD. D2D perfect movement = cost 1 on PLIN and WTLD. Hawkeye: minimum range 1 (Missiles reach 6), Duster primary damage against ground units, counterattacks within its attack range (COUNTER_FULL). Synergy: Rachel 2* +20 (paste); Kindle -10, Von Bolt -10, Sturm -20 added; Nana kept."
     ],
-    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)"
+    "sourceCWT": "docs/sources/medallion-edition.md (D2D, COP, SCOP only)",
+    "origin": "AWDS"
   },
   "text": {
     "CW": {

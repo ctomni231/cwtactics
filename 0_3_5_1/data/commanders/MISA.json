@@ -364,7 +364,8 @@
     "notes": [
       "SCOP '2x2 range' read as radius 2 (per 06-targeting wording); indirect units themselves (distance 0) also get it.",
       "2026-11-23 user review: faction Yellow Comet (was GD). D2D +10% attack / +25% defense now for all @SAM units (Anti-Air, Missiles, Cruiser, Zeppelin, Aircraft Carrier; was AAIR, MISS, CRUS). Derivative (medallion): +1 movement for @SAM; COZ: +1 movement for veteran+ @SAM. Calculus Ray from MISS: double-strike on her own turn only (not on counters). Synergy: Sonja, Classical Mates 1* +10; Von Bolt -10; Sturm -20."
-    ]
+    ],
+    "origin": "MGVN"
   },
   "text": {
     "CWT": {
