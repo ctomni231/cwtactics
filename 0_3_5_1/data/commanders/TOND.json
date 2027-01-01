@@ -438,6 +438,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2208-2225",
     "notes": [
       "Plane units are the listed FGTR, STLH, BMBR, SEAP, DUST (not SPYP).",

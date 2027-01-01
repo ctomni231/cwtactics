@@ -275,6 +275,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 443-469",
     "notes": [
       "CWT Elite Leader Unit (Snapper, user ruling): whatever morale its player gains from one of its attacks, the defender's player loses the same amount (MORALE_DRAIN 100%: charge() in combat.ts takes that share of the attacker's 'dealt' gain off the defender's meter, never below 0). Only its own attacks, not its counterattacks; nothing is drained while its player's power is on (no gain then).",

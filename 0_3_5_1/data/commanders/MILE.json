@@ -234,6 +234,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "user brief",
     "notes": [
       "Decoy: the D2D sets the player's DECOY to 10, which switches on the Decoy button (DECY) for his units: after moving, a unit places a copy of itself (type, HP, fuel, ammo) on an empty tile next to it that it could move onto, for DECOY% of its COST. That uses the unit's action; the decoy can't act until next turn.",

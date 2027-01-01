@@ -5,38 +5,20 @@
     "ELITE_BASE": "BIKE",
     "d2d": [
       {
-        "id": "WILL_d2d_dirgrd_atk",
-        "bucket": "stat",
+        "id": "WILL_d2d_first_strike",
         "tags": [
           "co",
-          "d2d",
-          "attack"
+          "d2d"
         ],
         "valueOwner": "O",
         "targetType": "unit",
-        "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
-        "valueEffect": "%ATK",
-        "operation": "add",
-        "amount": 15,
-        "duration": -1,
-        "priority": 50
-      },
-      {
-        "id": "WILL_d2d_dirgrd_def",
+        "condition": "(({att:_RANK} >= 3) + {att:#ELITE} > 0)",
+        "valueEffect": "_COUNTER_FIRST",
+        "operation": "set",
+        "amount": 1,
         "bucket": "stat",
-        "tags": [
-          "co",
-          "d2d",
-          "defense"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "condition": "{tgt:#@DIR} * {tgt:#@GRD}",
-        "valueEffect": "%DEF",
-        "operation": "add",
-        "amount": 5,
-        "duration": -1,
-        "priority": 50
+        "priority": 50,
+        "duration": -1
       }
     ],
     "medallion": [
@@ -59,23 +41,6 @@
       }
     ],
     "coz": [
-      {
-        "id": "WILL_coz_first_strike",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "coz",
-          "attack"
-        ],
-        "valueOwner": "O",
-        "targetType": "unit",
-        "condition": "({tgt:_RANK} >= 3) * (({att:_RANK} >= 3) + {att:#ELITE} > 0)",
-        "valueEffect": "_COUNTER_FIRST",
-        "operation": "set",
-        "amount": 1,
-        "duration": -1,
-        "priority": 50
-      },
       {
         "id": "WILL_coz_atk",
         "bucket": "stat",
@@ -365,6 +330,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: Duster low/mid-air damage (damage table), resupply on neutral properties and +100% capture rate on neutral properties (the property under a unit can't be read in a unit formula).",
@@ -385,7 +351,7 @@
         "bio": "A former Rubinelle cadet who survived the meteor strikes and joined the 12th Battalion after Brenner saved him. He looks up to Brenner and fights to protect the people left behind.",
         "hit": "Hope",
         "miss": "Giving Up",
-        "d2d": "{ +15 / +5 }% (owned direct ground units).",
+        "d2d": "Units strike first when attacked by enemy veteran+ or Elite Leader units.",
         "WILL_cop": "Rally Cry",
         "WILL_cop_desc": "Enemy veteran+ and Elite Leader units deal 25% less damage with their primary weapons. { +10 / +5 }% and +1 movement (owned direct ground units).",
         "WILL_scop": "Last Stand",
@@ -418,7 +384,7 @@
         "pair_BREN": "Mentorship",
         "pair_ISAB": "Morning Bloom",
         "pair_TASH": "New Era",
-        "coz": "Veteran+ units strike first when attacked by enemy veteran+ or Elite Leader units. { +6 / +8 }% plus the same per rank (owned direct ground units)."
+        "coz": "{ +6 / +8 }% plus the same per rank (owned direct ground units)."
       }
     }
   }

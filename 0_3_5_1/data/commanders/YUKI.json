@@ -511,6 +511,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1302-1327",
     "notes": [
       "D2D: SHOW_FUNDS[S] 0 on enemy players hides only Yukio's funds; SHOW_FUNDS[E] 2 for Yukio shows enemy funds (per viewer).",

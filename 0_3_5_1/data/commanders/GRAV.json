@@ -360,6 +360,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1967-1998",
     "notes": [
       "HP thresholds read as displayed HP (2 HP = true HP 20 or less).",

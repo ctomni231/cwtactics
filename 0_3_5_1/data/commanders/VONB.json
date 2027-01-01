@@ -316,6 +316,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1766-1790",
     "notes": [
       "CWT Elite Leader Unit: Encoded: absorbs the HP damage dealt when this unit attacks. Not encoded: absorbing counter damage (no per-fight counter damage readable) and losing the machine gun (weapons can't be removed).",

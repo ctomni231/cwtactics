@@ -332,6 +332,7 @@
     "ELITE_BASE": "WTNK"
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO2.txt lines 26-41",
     "notes": [
       "Deployment cost compared on default build cost (d_COST), so the SCOP's -20% doesn't change which enemies count as higher. Equal costs get neither bonus.",

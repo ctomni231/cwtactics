@@ -262,6 +262,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: Shadow (moving through enemy air units): no movement rule for passing enemies.",

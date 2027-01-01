@@ -359,6 +359,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2450-2465",
     "notes": [
       "SCOP '2x2 range' read as radius 2 (per 06-targeting wording); indirect units themselves (distance 0) also get it.",

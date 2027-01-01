@@ -34,6 +34,22 @@
       }
     },
     {
+      "id": "REPLAYS",
+      "opens": "replays",
+      "text": {
+        "en": {
+          "name": "REPLAYS",
+          "marquee": "Watch the matches you have finished, or a replay file from someone else",
+          "help": "REPLAYS - Watch finished matches, save them as files or open one"
+        },
+        "de": {
+          "name": "AUFZEICHNUNGEN",
+          "marquee": "Sieh dir beendete Spiele an oder die Aufzeichnung von jemand anderem",
+          "help": "AUFZEICHNUNGEN - Beendete Spiele ansehen, als Datei speichern oder eine öffnen"
+        }
+      }
+    },
+    {
       "id": "MAPEDITOR",
       "opens": "mapeditor",
       "text": {

@@ -302,6 +302,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 9-36",
     "notes": [
       "CWT Elite Leader Unit: Repair Heal read as a free +1 HP (10) at the owner's Start of Turn for owned units on the 4 adjacent tiles (not the Repair Tank itself).",

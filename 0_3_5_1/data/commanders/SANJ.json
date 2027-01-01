@@ -488,6 +488,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 967-995",
     "notes": [
       "New variables: TOTAL_INCOME (player's daily income), OWNED (1 if the unit belongs to the action owner's player). BUILT_TYPE is 1 if the owner built a unit of this unit's type during the SCOP.",

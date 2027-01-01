@@ -414,6 +414,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1652-1682",
     "notes": [
       "CWT Elite Leader Unit (Hot Tank, user ruling): if it had not moved, it may move once after attacking. postCombat (when it is the attacker, TILES_MOVED 0, first attack this turn) sets MOVED and ACTED back to 0 and TRAPPED to 1: it may Move again, and after that move only Wait is offered (TRAPPED leaves only Wait; Fire refuses a trapped unit), so it never attacks twice. Not encoded: Anti-Air damage against non-soldier ground units (would need its own damage table).",

@@ -157,6 +157,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "user brief",
     "notes": [
       "-10% / -30% / -70% negative luck on enemy units is read as negative luck of 0-10 / 0-30 / 0-70 rolled against each enemy hit (NEG_LUCK max +10 / +30 / +70, the way Flak's own +NEG_LUCK works).",

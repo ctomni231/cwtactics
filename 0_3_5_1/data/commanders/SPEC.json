@@ -300,6 +300,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2622-2636",
     "notes": [
       "'Less than 10 HP' read as displayed HP < 10 (true HP <= 90).",

@@ -236,6 +236,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 271-295",
     "notes": [
       "CWT Elite Leader Unit: Jinx read as: whenever an enemy unit hits the Jinx Tank (attack or counter), that enemy gets +maximum negative luck equal to the Jinx Tank's maximum positive luck (Nell's luck bonuses included). Luck is only rolled for the unit dealing a hit, so it does nothing to the enemy while the Jinx Tank is the one attacking.",

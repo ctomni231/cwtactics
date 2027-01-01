@@ -447,7 +447,8 @@
       "2026-11-25 user review (reports/intake/TEMP.md): faction Beige Quantum (BQ, army text too), zone [0~3]. Medallion Brave the Elements: when an enemy uses a power, heavy Thunderstorm weather for 1 day (bucket enemyPowerUsed). COZ: +20% attack for veteran+ units in any weather but Clear. Katabatic Storm: resupply (fuel and ammo) for his units (TEMP_scop_resupply_fuel / _ammo, replacing TEMP_scop_refuel, fuel only); TEMP_scop_rough now '-1 movement per every 2 terrain stars (enemy units on @NATURE terrain)': -floor(stars / 2) movement on natural terrain (was -1 per star on any tile with stars). Frost Tank (elite from FTNK): primary weapon disabled; '1 1x1 ICE bolt (player targeted enemy units on lob)' is the ice Lob (tag ICEL): no damage, the chosen tile becomes ICE; an ice Lob now costs no ammo (nor Material). New rule for everyone: ICE and FIRE cancel each other on a tile, the one set last stays (docs/15-terrain.md#tile-states). Synergy Von Bolt -10 and Sturm -20 added; Olaf, Drake and Lash stay.",
       "2026-11-25 user fix: the Frost Tank's ICE bolt takes the Lob slot (the mortar, 3 ammo) and costs 1 ammo per Lob like any lob; still no damage and no Material.",
       "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
-    ]
+    ],
+    "pronouns": "he"
   },
   "text": {
     "CWT": {

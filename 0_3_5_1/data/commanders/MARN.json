@@ -343,6 +343,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "user brief",
     "notes": [
       "Both missiles are 2x2 silo missiles: they hit every unit in the 2x2 block (his own too, like a silo), never below 1 HP. The block covers the aimed tile and the tiles right, below and below-right of it.",

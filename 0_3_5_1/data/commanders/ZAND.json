@@ -437,6 +437,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1244-1269",
     "notes": [
       "D2D terrain bonus skipped for air units; reads {tile:=DEF} (her own tile when she defends).",

@@ -468,6 +468,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1711-1740",
     "notes": [
       "CWT Elite Leader Unit: Encoded: enemy terrain stars count 0 when this unit attacks (only the defender's tile enters the damage formula). Not encoded: Piperunner attack capabilities (damage table) and mid-air movement 5 (movement group).",

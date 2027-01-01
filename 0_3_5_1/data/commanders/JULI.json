@@ -470,6 +470,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1878-1906",
     "notes": [
       "COP revival: SPAWN with a 'spawn' field {from: destroyedLastTurn, lifetime: 1} (extensions z and aa), targeting her player so it runs once. 'Destroyed last turn' = her units destroyed from the start of her previous turn up to the start of this one; each comes back on the tile where it was destroyed (if free) with 1 HP (10 true HP), fresh fuel and ammo, and can act at once; 'temporary' is read as lasting until her next turn.",

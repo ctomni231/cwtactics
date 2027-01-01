@@ -620,6 +620,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 705-732",
     "notes": [
       "New variables: CARGO (number of units a transport carries), SUPPLIED (unit was resupplied or repaired this turn). 'Loaded' is LOAD != -1.",

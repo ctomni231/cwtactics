@@ -429,6 +429,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 126-152",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: flame abilities disabled, the Recon machine gun replacing the Flame Tank's, and First Aid (a player-targeted [0~2] +2 HP heal replacing the Flare action): actions can't swap weapons or add a targeted unit button.",

@@ -361,6 +361,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1127-1152",
     "notes": [
       "SCOP paralysis sets the STUNNED unit state on a random half of the enemy units.",

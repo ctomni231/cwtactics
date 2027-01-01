@@ -610,6 +610,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 825-855",
     "notes": [
       "D2D penalty: text says tanks are weaker, shorthand says 90/100 naval; followed the shorthand (-10 attack on @WTR).",

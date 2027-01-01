@@ -423,6 +423,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1447-1476",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: Seaplane ground and sea damage (damage table) and [1~2] ballistic range (weapon kind).",

@@ -193,6 +193,7 @@
     }
   },
   "meta": {
+    "pronouns": "she",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "Faction GD is a placeholder: the Intelligent Defense Systems isn't in data/registry/factions.json; the army name is in text.",

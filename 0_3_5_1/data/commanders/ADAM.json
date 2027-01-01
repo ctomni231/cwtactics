@@ -1015,6 +1015,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1156-1179",
     "notes": [
       "D2D 'max luck OHKO': DMG_MAX (computed readable: the damage formula with max luck against this hit's defender); if it would kill, LUCK is forced to its maximum (combat bucket, priority 10, before the formula).",

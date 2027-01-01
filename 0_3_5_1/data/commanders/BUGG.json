@@ -242,6 +242,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "docs/sources/new-cos.md",
     "notes": [
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",

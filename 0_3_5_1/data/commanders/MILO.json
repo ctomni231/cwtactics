@@ -463,6 +463,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2602-2619",
     "notes": [
       "Tread units move as Tire-A: add_tag @TIR then remove_tag @THR (the +2 move/+10 attack test also accepts @THR in case tags are rebuilt). 'Tires' read as both Tire-A and Tire-B.",

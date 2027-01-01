@@ -348,6 +348,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1273-1298",
     "notes": [
       "D2D 'Counter %' = SHOW_PREVIEW[E] 2 for Ain (his previews against enemy units also show the counter damage).",

@@ -422,6 +422,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1535-1564",
     "notes": [
       "CWT Elite Leader Unit: Encoded: [2~4] indirect range. Not encoded: Transport Copter defense (damage table) and mid-air movement 4 (movement group).",

@@ -321,7 +321,8 @@
       "MOVE_UNIT distance is in 'amount'; 'collisionDamage' (10 = 1 HP) is treated as non-lethal CO damage.",
       "Mountain proximity uses {dist:A:#MNTN} measured from the unit itself.",
       "2026-11-23 user review: the paste replaces the old lines. Knockback is 1 tile (Wind Blade) and 2 tiles (Storm Blades), was 2 and 4; a blocked push deals 1 HP per tile it couldn't move (collisionDamage 10 times the tiles left). '> 40% dmg' = the attacker dealt more than 40% to that unit this combat. Tornado (medallion): 2x knockback (KNOCKBACK percent on the pusher). D2D: within [0~2] of a Mountain (unchanged). COZ: +50% attack for veteran+ units on Mountains. Bulldozer from APCR: Push button (tag PUSH): an adjacent enemy unit is pushed 1 tile away (2 with Tornado); ends its action. Synergy: Von Bolt -10, Sturm -20 added; the rest stays."
-    ]
+    ],
+    "pronouns": "he"
   },
   "text": {
     "CWT": {

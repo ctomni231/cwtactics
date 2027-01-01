@@ -409,6 +409,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 68-94",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: \"[MAIR] 5 mid-air movement\" (a different movement group), \"[FGTR] defensive capabilities\" (another unit's damage table) and \"can fire on dived subs\": actions can't change a unit's movement group, damage tables or what it may target.",

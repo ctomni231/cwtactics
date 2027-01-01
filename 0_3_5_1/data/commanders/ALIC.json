@@ -509,6 +509,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2389-2407",
     "notes": [
       "City hiding: owned CITY properties gain HIDE for @GRD (encoded as add_tag 'HIDE:@GRD'; HIDE is an array field, not a tag). HIDE cannot be limited to owned units, so an enemy on Alice's city would also hide.",

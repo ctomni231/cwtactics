@@ -438,6 +438,7 @@
     "synergy": []
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1741-1765",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: the explosion when destroyed (3/4/5 HP by cargo, [0~2], all units): a leader's actions end with it, and cargo-dependent damage on death has no pattern yet.",

@@ -702,6 +702,7 @@
     }
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1417-1441",
     "notes": [
       "D2D 'cannot be repaired': units Mary hits are tagged MARY_MARK until the enemy's next start of turn (covers one repair); real duration unstated.",

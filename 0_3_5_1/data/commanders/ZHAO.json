@@ -280,6 +280,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "user brief",
     "notes": [
       "Faction: none given; GD (no faction, like the CCOs) is a placeholder.",
@@ -294,7 +295,7 @@
     "CWT": {
       "en": {
         "name": "Zhoatiantong",
-        "bio": "Girlfriend of Grat. Obsessed with libraries and universities. Being an influencer, he gains money whenever he graces the battlefield and is able to use his expertise to conceal production.",
+        "bio": "Boyfriend of Grat. Obsessed with libraries and universities. Being an influencer, he gains money whenever he graces the battlefield and is able to use his expertise to conceal production.",
         "hit": "Reading",
         "miss": "Sleeping",
         "d2d": "Loading his CO Unit is free, and gains 90% of that unit's deployment cost into funds.",

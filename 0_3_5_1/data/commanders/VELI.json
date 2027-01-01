@@ -414,6 +414,7 @@
     }
   },
   "meta": {
+    "pronouns": "she",
     "source": "docs/sources/new-cos.md",
     "notes": [
       "Units with a hide/dive command = STLH and SUBM. 'Deploy hidden' sets HIDDEN 1 when they are built.",

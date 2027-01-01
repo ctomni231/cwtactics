@@ -663,6 +663,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2365-2386",
     "notes": [
       "'All water tiles' read as SEAS, RSEA, REEF, SHOA, RIVR, MIST; 'beach' read as SHOA.",

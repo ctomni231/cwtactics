@@ -447,6 +447,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1849-1877",
     "notes": [
       "Both SCOPs cost 5 stars (all big stars, no COP).",

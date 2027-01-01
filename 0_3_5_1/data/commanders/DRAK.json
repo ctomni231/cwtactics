@@ -528,6 +528,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 590-618",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: ballistic [0~3] primary, 3 primary ammo, Artillery damage replacing the Gunboat's, and +7% Light Rain chance (weapon kind, ammo fill, damage tables and weather chances are not action effects).",

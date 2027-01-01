@@ -599,6 +599,7 @@
     }
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1008-1032",
     "notes": [
       "Reef cost 1 applied only to naval and hover units (ground units can't enter reefs; air already cost 1).",

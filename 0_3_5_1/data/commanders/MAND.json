@@ -487,6 +487,7 @@
     }
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO2.txt lines 64-82",
     "notes": [
       "Full health = HP at max ({_HP} >= {+HP}).",

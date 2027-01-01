@@ -206,6 +206,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Encoded: free repairs. Not encoded: the 5 HP [0~2] heal when deleted or destroyed (a leader's actions end with it).",

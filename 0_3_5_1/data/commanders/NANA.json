@@ -476,6 +476,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 214-239",
     "notes": [
       "'Strong' attack (user ruling) = one that dealt 8 HP or more: {att:_DMG_DEALT} >= 80 (true HP the defender really lost, so finishing off a unit with less than 8 HP left is not strong).",

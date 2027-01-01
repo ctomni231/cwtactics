@@ -355,6 +355,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 185-210",
     "notes": [
       "'Enemy counterattacks' use IS_COUNTER: the D2D defense and the COP immunity apply to the counter hit Sophie's attacking unit receives (IS_COUNTER 1).",

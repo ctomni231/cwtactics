@@ -295,6 +295,7 @@
     "ELITE_BASE": "ACAR"
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1331-1357",
     "notes": [
       "COP missile: standard missile (3 HP non-lethal, radius 2, any tile chosen by the player, source = HQ), enemy units only; targeting method not stated.",

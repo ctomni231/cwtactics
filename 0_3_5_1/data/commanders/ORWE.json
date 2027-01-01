@@ -369,6 +369,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2166-2183",
     "notes": [
       "'Piercing Vision' is a unit capability tag PIERCE_VISION (sees hidden units, e.g. in forests/reefs, inside its vision), as for Sonja.",

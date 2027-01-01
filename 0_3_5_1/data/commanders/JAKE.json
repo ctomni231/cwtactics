@@ -501,6 +501,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 39-64",
     "notes": [
       "CWT Elite Leader Unit: Encoded: \"[MISS] [1~6] range\" as primary minimum range 1 (Missiles already reach 6). Not encoded: Duster ground damage (another unit's damage table) and counterattacking as an indirect unit (indirect units never counter in the engine).",

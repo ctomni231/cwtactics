@@ -288,6 +288,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 530-558",
     "notes": [
       "Terrain penalty reads {tile:=DEF} as the defender's tile, as in the damage formula (22-damage); applies to every attack, not only vs directs.",

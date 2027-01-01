@@ -491,6 +491,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 733-762",
     "notes": [
       "D2D counts owned and teammate indirects that have the defender within their firing range (in_range(def)).",

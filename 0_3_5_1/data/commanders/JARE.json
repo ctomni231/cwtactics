@@ -393,6 +393,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1065-1091",
     "notes": [
       "D2D (user ruling): -1 movement cost on Reef and Forest for his own units, never below 1 (unit-side _COST[REEF]/_COST[FRST], move.ts tileCost). '90/90 if M cost over 1' is read with the description ('doing so makes them more vulnerable'): -10/-10 on a Forest or Reef whose data cost for the unit is over 1, i.e. where the D2D eased the way; other tiles (Mountains...) carry no penalty.",

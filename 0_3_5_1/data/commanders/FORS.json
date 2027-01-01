@@ -310,6 +310,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Encoded: HP loss doesn't reduce firepower (FIRE_HP set to max HP). Not encoded: primary weapon disabled and an Anti-Air secondary weapon (weapons).",

@@ -306,6 +306,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 415-439",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: \"[INFT] Infinite Incendiary ammo\": no incendiary weapon exists.",

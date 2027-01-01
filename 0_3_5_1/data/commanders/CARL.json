@@ -616,6 +616,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO2.txt lines 86-104",
     "notes": [
       "CWT intake 2026-11-19 (reports/intake/CARL.md): tread units are @THR (the paste's @TRD). Her @GRD units use 1 more fuel a day (FUEL_DAILY +1) and, like air and sea units, are destroyed at 0 fuel after the daily drain (FUEL_CRASH). 'Repaired' = REPAIRED: healed this turn by a property, cargo care or any heal. COZ '+10% HP repair heal' is +1 HP of the unit's own repair on owned properties (REPAIR_PLUS); '+2 daily fuel' lowers the drain by 2.",

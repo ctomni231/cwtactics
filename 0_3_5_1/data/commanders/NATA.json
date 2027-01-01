@@ -521,7 +521,8 @@
       "'Units which waited this turn' uses unit state WAITED_NOW (ended its action with Wait this turn, kept after reanimation); WAITED_LAST means last turn.",
       "COP reads as: naval/air units are reanimated, but units that had already waited get -2 move and -100% attack, so in effect only units that attacked get a free extra move. Please confirm the intent.",
       "2026-11-24 user review: faction Orange Star (was GD). Clear Skies (medallion): using a power sets Clear weather for 1 day ('when owned power triggered' in the weather brackets). 'waited' is the paste's word (didn't move, and waited or hasn't acted; was Wait pressed this turn). Warbird from DUST: attacks with the Bomber's firepower and targets (OFFENSE_AS_BMBR); its own ammo and range. Synergy: Nell, Amelia Earhart 2* +20; Von Bolt -10; Sturm -20."
-    ]
+    ],
+    "pronouns": "she"
   },
   "text": {
     "CWT": {

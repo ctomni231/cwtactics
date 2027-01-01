@@ -470,6 +470,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2029-2057",
     "notes": [
       "CWT intake 2026-11-20 (reports/intake/CASS.md): 'used ammo' is the primary weapon's missing ammo (d_AMMO[1] - AMMO[1]; 0 for unlimited weapons). D2D: +0.25 HP damage per used ammo on her units' hits (applyDamage); every resupply (properties, APCs, carriers) gives her units back only 50% of their missing ammo, rounded up (RESUPPLY, the intended drawback).",

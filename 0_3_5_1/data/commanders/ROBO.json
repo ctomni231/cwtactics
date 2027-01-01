@@ -470,6 +470,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 299-319",
     "notes": [
       "STAR_SIZE (charge points per star) is used to test 'no powers charged' (< 2 stars), 'COP charged' (>= 2 stars) and the COP lock (< 3 stars).",

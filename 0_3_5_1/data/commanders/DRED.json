@@ -328,6 +328,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "reports/intake/DRED.txt",
     "notes": [
       "2026-11-25 user review (reports/intake/Dreadnaught.md): Dreadnaught is an original design (no game file before; ID DRED, faction Grey Sky GS). No portrait yet. D2D: +5% defense per adjacent allied unit (each owned or friendly unit next to it counts on its own); +15% counterattack damage; -1 movement for vehicle units (tagged drawback). Medallion Iron Wake: while an enemy power is active, each hit on his vehicle units does 1 displayed HP (10 true HP) less, never under 1 HP when it would have done damage (DMG_TAKEN_LESS, read in the engine; \"minimum 1 HP\" is the effect's own). COZ [0~1]: first-strike counterattacks for veteran+ units. Broadside: { +10 / +20 }%; double-strike for units that have not moved, on his turn; +1 movement for vehicle units. Unsinkable: { +30 / +50 }%; his units can't be taken below 1 displayed HP by anything (HP_FLOOR 10 true HP: combat, mass damage, missiles) for the power's day; when one of his units counterattacks, the attacker takes 2 more HP of non-lethal damage after the counter (bucket struck, IS_COUNTER). Leviathan (elite from BSHP): counterattacks indirect attacks when the attacker is inside its own weapon range (COUNTER_FULL); +1 HP heal at the start of his turn; -1 movement. Synergy Varlot +15, Von Bolt -10, Sturm -20.",

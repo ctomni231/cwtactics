@@ -226,6 +226,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "D2D has only a Veteran Medallion Ability, so it is empty.",

@@ -338,6 +338,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2529-2545",
     "notes": [
       "'Per 5000G' / 'per 200G' read as per full step of current funds (floored).",

@@ -296,6 +296,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2512-2526",
     "notes": [
       "Perfect movement = every passable tile costs 1, only in Clear weather.",

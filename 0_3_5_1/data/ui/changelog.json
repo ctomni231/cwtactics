@@ -1,0 +1,66 @@
+{
+  "type": "changelog",
+  "next": {
+    "log": {
+      "NEW": [
+        "Alexis has two new power themes, and the remastered Crystal Meth now plays as one of her normal themes",
+        "Replays: a finished Versus or War Room match is kept under REPLAYS, to watch again, save as a file or open in the Java version"
+      ],
+      "CHANGED": [
+        "Sonja's medallion is now Field Intelligence: enemy non-air units' terrain stars can go negative, and counterattacks are 50% stronger",
+        "Negative terrain stars in the battle view are white skulls instead of red ones",
+        "Ivan's units cost 10% more to deploy instead of 15% more"
+      ],
+      "FIXED": []
+    }
+  },
+  "versions": [
+    {
+      "header": "Version",
+      "version": "0.351",
+      "subHeaderT": "Mine-Sweeper",
+      "subHeaderB": "Commanders, Touch, Battle View, Music",
+      "date": "2026-12-31",
+      "text": [
+        "The first version with a change log. It lists the main changes of December 2026; earlier ones are not listed."
+      ],
+      "log": {
+        "NEW": [
+          "Animation Speed option: units walk and battles play at 0.5x to 3x; above 1x, any button ends a battle scene",
+          "The version number on the title screen",
+          "Touch controls: tap to highlight, tap again to choose, drag to scroll, and back and check buttons on touch screens",
+          "A \"Match loading...\" window while a match is set up",
+          "The CO unit's commander appears in the stacked battle view",
+          "Fire in the battle view when a unit stands on a burning tile",
+          "Ivan rebuilt, with a mine lob; units that wait can sweep mines, and a mine on an enemy mine defuses it",
+          "Lob and Lob star for the Flame Tank leaders, with a gold and a silver Flash Medallion",
+          "Train button, and temporary buildings that a damaged unit can start",
+          "CO face grid in Versus and the War Room; icon view for the build menu; action menu next to the unit",
+          "Mina has a fourth outfit; the Twins show Zeke or Kaina by day",
+          "Many new CO themes and power themes, and music for armies and for players without a CO"
+        ],
+        "CHANGED": [
+          "Drakov reworked: no daily income block or extra repair, no fuel loss from his powers; new zone, medallion and power effects",
+          "Sonja's medallion is now Counterintelligence (counterattacks 50% stronger)",
+          "Will's units strike first against veteran and leader units everywhere, not only in the zone",
+          "Grit: indirect defense -30%, and no defense penalty for direct units that are not soldiers",
+          "Robo-Andy's powers lock past 3 stars; stars have a gray outline while powers are locked",
+          "Balance changes for Alice, Artemis, Folter, Forsythe, Melanthe, Sami, Sensei, Sisu, Walther and Zeke",
+          "Only an Ace gives off its own pocket",
+          "Range view comes first for every unit, and an enemy unit's range shows its move",
+          "Versus setup keeps its choices until the title screen; a click outside a menu goes back",
+          "After a first strike, the defender fires first in the battle view",
+          "New pencil portraits for Zeke, Kaina and Sonja"
+        ],
+        "FIXED": [
+          "Army colours match in every browser",
+          "Units are never invisible while their picture loads",
+          "Artemis's flood only hits the unit that moved",
+          "Music loops again",
+          "The text of the loading windows shows",
+          "Commander descriptions use the right pronouns (Taka, Talyx, the Twins, Grat, Zhoatiantong)"
+        ]
+      }
+    }
+  ]
+}

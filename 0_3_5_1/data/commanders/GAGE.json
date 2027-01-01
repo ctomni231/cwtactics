@@ -442,7 +442,8 @@
       "Medallion Edition pass uses only D2D, COP and SCOP: COZ, zone range, synergy and Veteran Medallion Abilities (Flash Medallion not built) are left out.",
       "Medallion power numbers are read as additions on top of the D2D (unlike the CW shorthand); the CWT rules file adds the power boost (+0/+10 outside the zone, +10/+10 inside), so it is not repeated here.",
       "CWT intake 2026-11-21 (user review): faction CS. The old D2D { +15 / +10 }% (indirect or sea) is removed; the COZ gives +6% attack and +4% defense base and per rank instead. Medallion Insurgency: his units on Forest, Ruins, Reef and his own Cities are hidden like a dived unit (CLOAK): only enemies next to them (or with perfect vision there) see them; they can't load or unload while hidden, but may build. COZ: his veteran+ indirects counter anything inside their attack range (COUNTER_FULL). First strike reads \"vs. higher ranked enemy units\" ({vs:_RANK} > {tgt:_RANK}). SCOP reanimation: an indirect unit that attacks can move and act once more that turn at full strength (once: not when already reanimated). Missile Sub: Medium Tank damage against ground units, [3~6] ballistic range, rises after firing. Synergy: Forsythe \"Stronghold\" and Tasha \"Old Soldiers\", 1* +10."
-    ]
+    ],
+    "pronouns": "he"
   },
   "text": {
     "CWT": {

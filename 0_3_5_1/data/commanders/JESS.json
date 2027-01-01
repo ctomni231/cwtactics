@@ -518,6 +518,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 619-647",
     "notes": [
       "CWT Elite Leader Unit: Encoded: Fuel Drain halves the enemy's fuel after any fight it is in (attacking or attacked). Not encoded: the Anti-Tank primary weapon replacing the Tank's (weapons can't be swapped).",

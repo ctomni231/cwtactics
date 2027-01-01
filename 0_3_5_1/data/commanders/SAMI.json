@@ -450,6 +450,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 98-122",
     "notes": [
       "SCOP instant capture encoded as %CAPTURE_RATE +2000 on foot soldiers (enough for a 1 HP unit to finish any 20-point capture); a dedicated 'instant capture' flag may be cleaner.",

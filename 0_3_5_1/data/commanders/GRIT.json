@@ -420,6 +420,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 387-411",
     "notes": [
       "'Directs' penalty read as non-infantry directs, per the text.",

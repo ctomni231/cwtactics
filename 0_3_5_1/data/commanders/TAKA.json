@@ -398,6 +398,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2468-2485",
     "notes": [
       "'Offensive attacking direct units' = owned direct units dealing the first strike (IS_COUNTER 0), not countering.",
@@ -417,7 +418,7 @@
         "miss": "Ambiguity",
         "d2d": "On their own turn direct units +40% firepower, -10% for each tile moved, and -70% when they attack without moving.",
         "TAKA_cop": "Swift Strikes",
-        "TAKA_cop_desc": "Units are set to 100% firepower and defense, +5% firepower for each attack his units made this turn.",
+        "TAKA_cop_desc": "Units are set to 100% firepower and defense, +5% firepower for each attack her units made this turn.",
         "TAKA_scop": "Killing Blow",
         "TAKA_scop_desc": "Units +50% firepower. On their own turn direct units +5% firepower per tile moved, +15% when they attack without moving.",
         "quotes": {
@@ -442,10 +443,10 @@
           ]
         },
         "medallion": "Patience Virtue",
-        "medallion_desc": "His units that waited last turn strike twice.",
+        "medallion_desc": "Her units that waited last turn strike twice.",
         "elite": "Bazooka Ninja",
         "elite_desc": "A Mech that strikes first when attacked.",
-        "coz": "Veteran+ units in his zone can move through enemy units."
+        "coz": "Veteran+ units in her zone can move through enemy units."
       }
     }
   }

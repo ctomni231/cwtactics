@@ -350,6 +350,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2548-2563",
     "notes": [
       "CWT intake 2026-11-20 (reports/intake/COLD.md): his +10% (D2D, COP) and +40% (SCOP) are for non-foot units costing 10000G. or less; with the D2D's -10% for all non-transport units, those net 0 on the D2D. Blitzrieg: -1 inner range (1~3) and can counterattack (adjacent direct attackers)."

@@ -348,6 +348,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1624-1651",
     "notes": [
       "CWT Elite Leader Unit: First strike is written as COUNTER_FIRST 1 (like Sonja's powers); the engine doesn't act on COUNTER_FIRST yet.",

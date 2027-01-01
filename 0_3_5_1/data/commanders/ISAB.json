@@ -321,6 +321,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Encoded: 2 movement. Not encoded: Anti-Air damage (damage table), [1~2] indirect range (weapon kind) and first-strike counters against soldiers (COUNTER_FIRST isn't acted on yet).",

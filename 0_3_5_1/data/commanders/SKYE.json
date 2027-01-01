@@ -286,7 +286,8 @@
       "'Rainy weather' uses {WEATHER:#RAIN}; whether Thunderstorm and Acid Rain count as rain is left to the weather tags.",
       "2026-11-25 user review (reports/intake/SKYE.md): faction Blue Moon (BM), Hit 'Rainy Nights'. The paste's Acid Rain everywhere: Acid Rain immunity and +20% attack in Acid Rain (were Rain; same keys), Monsoon and Supercell set heavy Acid Rain. Flash Flood (medallion): -1 HP damage (non-lethal) to enemy units once each time she activates a power (bucket powerUsed). COZ: +1 HP heal for veteran+ units in Acid Rain at start of turn. Silencer (elite from SEAP): double-strike during its owner's turn. Synergy: Hawke -10, Von Bolt -10, Sturm -20.",
       "2026-11-25 cleanup: CWT d2d, COP and SCOP descriptions rewritten to match the actions."
-    ]
+    ],
+    "pronouns": "she"
   },
   "text": {
     "CWT": {

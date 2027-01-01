@@ -325,7 +325,8 @@
       "SCOP '+4HP' is overheal: max HP +40 (up to 140) while the power lasts, plus a 40 HP heal on press, so units fight and defend as four HP stronger through HP itself (FIRE_HP and DEF_HP follow HP). When the power ends max HP returns to 100 and HP is clamped.",
       "SCOP '0.5HP dmg per def star when atk': +5 DMG per star of the tile under tgt in applyDamage; this assumes tgt is Napoleon's attacking unit for the hit (the bucket's roles must be checked) and that it applies only when his unit deals the hit.",
       "2026-11-23 user review: the paste replaces the old lines, but Last Stand stays 8* and Miss stays 'Horror movies'. 'Loss of HP doesn't reduce defense' moves from his D2D (all units) to his COZ (veteran+). Bunker Tactics (medallion): +2 terrain stars for waited units. Survival Tactics: +1.5 HP per terrain star, the unit's own stars with bonuses (was the tile's base stars). Last Stand: +4 HP overheal (two lines, as before) and +5% attack per terrain star (was +5 damage per tile star). Cyclops Terra from APCR: builds temporary buildings twice as fast (+100% BUILD_RATE). Synergy unchanged."
-    ]
+    ],
+    "pronouns": "he"
   },
   "text": {
     "CWT": {

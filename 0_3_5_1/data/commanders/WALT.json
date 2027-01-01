@@ -303,6 +303,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1036-1061",
     "notes": [
       "COP reflect: applied in postCombat to the enemy attacker after it hits one of Walter's units (Walter's unit as defender); whether it also triggers when Walter's unit takes counter damage is unclear.",

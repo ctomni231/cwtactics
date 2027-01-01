@@ -535,6 +535,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1095-1123",
     "notes": [
       "D2D: SHOW_MORALE[S] 0 on enemy players hides only Koshi's meter (per viewer); the COP's SHOW_TYPE[S] and SHOW_PREVIEW[S] likewise cover only his units.",

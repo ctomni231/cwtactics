@@ -326,6 +326,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2058-2085",
     "notes": [
       "D2D reads charged stars as floor(MORALE / STAR_SIZE). Whether a partly filled star counts needs a decision.",

@@ -476,6 +476,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 763-793",
     "notes": [
       "CWT Elite Leader Unit: Weather Statistic Immunity encoded as a disable of every weather-tagged action on this unit.",

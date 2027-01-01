@@ -462,7 +462,8 @@
       "Additive reading: when the SCOP is selectable the COP is too, so both penalties apply (-30/-30, net 0/0). If -20 was meant as the total, the COP penalty should be switched off then. Needs a decision.",
       "Self-damage is non-lethal. The SCOP only damages Folter's own units; its use is emptying the meter (and the default power boost).",
       "CWT intake 2026-11-21 (user review): faction BH, zone [0~3]. \"-20% attack / defense per ready power\": READY_POWERS counts the powers his meter can pay for (-40 with both ready); the medallion locks the power buttons (POWER_LOCK, listed crossed out) but the meter still fills, so the penalty still counts. COZ \"Repairs are set to 0 HP\": NO_REPAIR on his veteran+ units (no property, Black Boat or Carrier repair; CO heals still work). COP fuel: -50% of remaining fuel, rounded down (the paste's version under the old key). Guillotine: Destroyer base, +1 range, -1 inner range. Synergy \"Everyone except [Sturm] -5\": an everyone entry (-5) and Sturm 0; named > faction > everyone."
-    ]
+    ],
+    "pronouns": "he"
   },
   "text": {
     "CWT": {

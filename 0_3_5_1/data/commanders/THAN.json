@@ -413,6 +413,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1937-1966",
     "notes": [
       "Vision bands read on the unit's outer vision after modifiers; 'terrain effects halved' encoded as -%DEF of half the star term (stars x HP / 20) on his own units.",

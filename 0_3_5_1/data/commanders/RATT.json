@@ -236,6 +236,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 910-937",
     "notes": [
       "'Groups' read as the defender having at least one other enemy unit within 2 tiles ({count:E:*:near(def,2)} counts the defender itself, hence > 1).",

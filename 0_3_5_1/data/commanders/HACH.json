@@ -336,6 +336,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 243-267",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: \"Gains +100% capture rate ability\": a Recon has no Capture ability and actions can't give a unit an ability (button). A CAPTURE_RATE bonus alone would do nothing.",

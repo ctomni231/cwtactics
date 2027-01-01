@@ -748,6 +748,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 2584-2599",
     "notes": [
       "ADDITIVE READING LOOKS WRONG for the fuel burn: COP 'spend 20 fuel for +30%' and SCOP 'spend 30' restate the D2D burn, so they are read as replacing it (the powers disable the D2D burn). Additive would burn 30/40 fuel for +60%.",

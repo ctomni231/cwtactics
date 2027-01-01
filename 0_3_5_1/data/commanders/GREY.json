@@ -474,6 +474,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Encoded: [2~10] indirect range. Not encoded: War Tank and Anti-Air damage and War Tank defense (damage tables).",

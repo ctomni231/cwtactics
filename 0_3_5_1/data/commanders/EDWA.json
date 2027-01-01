@@ -412,6 +412,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1388-1413",
     "notes": [
       "COP reanimation uses the new 'unitBuilt' bucket, so only ground units built after pressing are covered; 'deployed this turn' before pressing would need a built-this-turn variable.",

@@ -369,6 +369,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 328-356",
     "notes": [
       "CWT Elite Leader Unit: Encoded: \"[0~0] Pocket CO Zone\" plus \"+1 Pocket CO Zone Range\" as an own pocket of [0~1]. Not encoded: +7% chance of Light Snow (weather chances are match settings, not actions) and the hidden-in-snow stat (no per-unit hiding rule tied to weather).",

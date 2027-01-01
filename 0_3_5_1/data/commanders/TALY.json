@@ -409,6 +409,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1999-2028",
     "notes": [
       "'Anti-aerial units' read as AAIR, MISS, FGTR, CRUS; other units that can hit air (e.g. infantry vs copters) are left out.",
@@ -426,7 +427,7 @@
         "bio": "An aspiring commander who led a great revolution in Black Hole. The creator of Beige Quantum.",
         "hit": "Geology",
         "miss": "The Sky",
-        "d2d": "Anti-air units (@SAM) +20% firepower and defense. Her units are immune to earthquakes. Her CO unit costs 50% more to board.",
+        "d2d": "Anti-air units (@SAM) +20% firepower and defense. His units are immune to earthquakes. His CO unit costs 50% more to board.",
         "TALY_cop": "Terraform",
         "TALY_cop_desc": "Tiles within 2 spaces of any property cost enemy units 3 movement to enter.",
         "TALY_scop": "Magnitude Nine",
@@ -496,10 +497,10 @@
         "pair_JULI": "Dystopia",
         "pair_THAN": "Mindquake",
         "medallion": "Twenty Twelve",
-        "medallion_desc": "Heavy Earthquake for 1 day when she uses a power.",
+        "medallion_desc": "Heavy Earthquake for 1 day when he uses a power.",
         "elite": "Boulder Blaster",
         "elite_desc": "A Rocket that moves on foot with 2 less movement, +20% firepower on mountains and +20% defense in earthquakes.",
-        "coz": "Veteran+ anti-air units in her zone get perfect movement."
+        "coz": "Veteran+ anti-air units in his zone get perfect movement."
       }
     }
   }

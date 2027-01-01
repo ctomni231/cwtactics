@@ -442,6 +442,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 648-676",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: \"50% chance of enemy indirect fire immunity\": needs a per-hit chance roll that cancels the hit; there is no roll action pattern for that yet.",

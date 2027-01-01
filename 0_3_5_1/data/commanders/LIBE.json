@@ -413,7 +413,8 @@
       "2026-11-24 user review (Rachel/Liberty Leader swap): Liberty's Leader is now the Strike Tank from Rachel's paste (from FTNK): '+1 material' as 'gains +1 material (this unit)', and a 3 HP [0~2] player-targeted missile lob that replaces the Flare and costs 1 Material, built like Marne's Mobile Silo (tag MSLE: 'lob becomes missile with material'; '1 [0~2] range 3 HP damage missile (player targeted on missile lob)'). '(affects owned units)' is read as the missile being hers and hitting every unit in the blast, her own included, as Marne's does. Her Medic Tank (Flare off, Healmist lob) went to Rachel.",
       "2026-11-25 cleanup: CWT COP descriptions rewritten to match the actions.",
       "2026-12-04 user review (docs/prompts/medallion.md): the Flame Tank leaders all keep Lob (fire, ammo only) and get Lob ★, their special lob, which costs 1 Material (or the Flash Medallion) and 1 ammo; each leader with a special lob gains 1 Material. The Medic Tank's \"no Flare\" and the Frost Tank's primary weapon off are gone."
-    ]
+    ],
+    "pronouns": "she"
   },
   "text": {
     "CWT": {

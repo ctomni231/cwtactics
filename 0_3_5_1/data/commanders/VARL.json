@@ -654,6 +654,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2086-2115",
     "notes": [
       "D2D 'reduces income from prop = CP': read as an enemy property paying income in proportion to its remaining capture points (income x current CP / max CP: each lost CP of 20 = -5% income).",

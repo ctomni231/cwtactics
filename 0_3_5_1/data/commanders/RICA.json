@@ -424,6 +424,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 2346-2362",
     "notes": [
       "'Per fuel spent' read as fuel the unit spent this turn (invented unit state FUEL_SPENT); could instead mean tiles moved or fuel spent all match.",

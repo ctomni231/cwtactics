@@ -318,6 +318,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "docs/sources/medallion-edition.md",
     "notes": [
       "CWT Elite Leader Unit: Not encoded: first-strike counters against ground units (COUNTER_FIRST isn't acted on yet, and it can't depend on the attacker as a stat).",

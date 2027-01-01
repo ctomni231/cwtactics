@@ -211,6 +211,7 @@
     }
   },
   "meta": {
+    "pronouns": "she",
     "source": "user brief",
     "notes": [
       "No D2D abilities.",
@@ -223,7 +224,7 @@
     "CWT": {
       "en": {
         "name": "Grat",
-        "bio": "Boyfriend of Zhoatiantong. Obsessed with flowers and fractals. Her units are known to fire in intricate patterns, but doing so might mess with their ability to counterattack.",
+        "bio": "Girlfriend of Zhoatiantong. Obsessed with flowers and fractals. Her units are known to fire in intricate patterns, but doing so might mess with their ability to counterattack.",
         "hit": "Tiger Lilies",
         "miss": "Boring Afternoons",
         "d2d": "No daily abilities.",

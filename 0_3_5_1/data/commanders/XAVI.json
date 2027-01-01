@@ -418,6 +418,7 @@
     }
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1907-1936",
     "notes": [
       "D2D: -2.5 DMG per terrain star of the tile under the hit unit, in applyDamage; this assumes tgt is Xavier's defending unit (valueOwner O).",

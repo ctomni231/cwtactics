@@ -403,6 +403,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1214-1240",
     "notes": [
       "D2D: a unit that starts an attack gets +10 def (tag OZZY_ATKD set in preCombat, so it covers the counter) until Ozzy's end of turn.",

@@ -546,6 +546,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO2.txt lines 108-127",
     "notes": [
       "'Repaired units' use a new unit state variable REPAIRED (engine-set: 1 if the unit was healed by property repair or a heal effect this turn, reset each turn).",

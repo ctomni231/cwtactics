@@ -51,7 +51,7 @@
         "targetType": "unit",
         "valueEffect": "%COST",
         "operation": "add",
-        "amount": 15,
+        "amount": 10,
         "duration": -1,
         "priority": 50
       },
@@ -390,6 +390,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "user brief (Beta 27 Ivan was a placeholder)",
     "notes": [
       "Faction YC follows Beta 27's Ivan (Yellow Comet); no faction was given.",
@@ -398,7 +399,8 @@
       "The second power is written 'COP Glorybound [8*]' in the brief; it is the SCOP. Power numbers add on top of the D2D (COP: -10% defence in total).",
       "The CWT rules file adds the power boost, so it is not repeated here.",
       "2026-11-22 user review: faction OS, Elite Leader Gloryseeker from DSYR. Battery Assault (medallion) carries the old D2D multi-shot: indirect units fire up to 4 times a turn, -1 HP for each shot after the first (read by the phrase \"4x attack, losing 1 HP for each attack after the first\", user 2026-11-22). Full reach -1 HP kept, now read by the word \"full reach\". COP/SCOP take the paste: the old +10% defense and +1 indirect range removed; SCOP +2 movement; paid heals +1 / +3 HP. Synergy: Von Bolt -10, Sturm -20 added; Eagle, Javier, Jess, Pete kept.",
-      "2026-12-29 user review (reports/intake/IVAN-2026-12-29.txt): zone [0~1], COP Glorybound Rally, SCOP Glory Onslaught, Elite Leader Beartrap from FTNK. D2D: +15% deployment and +10% boarding costs added. Battery Assault is now reanimate for indirect units when a power is used (once, as Sensei's), +2 indirect range, and the -1 HP at full reach that was a D2D line (each strike of a double-strike pays it); the 4x attack and its HP cost are gone. COZ: double-strike replaces +10% defense. SCOP: +1 indirect range. Beartrap: 1 Material, Lob ★ lays a mine (tag MINL, bucket mineLob); Gloryseeker and its heal are gone. Synergy kept."
+      "2026-12-29 user review (reports/intake/IVAN-2026-12-29.txt): zone [0~1], COP Glorybound Rally, SCOP Glory Onslaught, Elite Leader Beartrap from FTNK. D2D: +15% deployment and +10% boarding costs added. Battery Assault is now reanimate for indirect units when a power is used (once, as Sensei's), +2 indirect range, and the -1 HP at full reach that was a D2D line (each strike of a double-strike pays it); the 4x attack and its HP cost are gone. COZ: double-strike replaces +10% defense. SCOP: +1 indirect range. Beartrap: 1 Material, Lob ★ lays a mine (tag MINL, bucket mineLob); Gloryseeker and its heal are gone. Synergy kept.",
+      "2026-12-31 user: deployment +10% (was +15%)."
     ]
   },
   "text": {
@@ -408,7 +410,7 @@
         "bio": "An old relative of Olaf, but with a bumbling goofy personality. He gave up being a mayor and went wilderness hunting for many years to help save the forests. Was really good at rallying support, and looks to bring his experiences to the battlefield.",
         "hit": "Marches",
         "miss": "Marathons",
-        "d2d": "+1 movement and -20% defense (owned units). Units cost 15% more to deploy, and boarding costs 10% more.",
+        "d2d": "+1 movement and -20% defense (owned units). Units cost 10% more to deploy, and boarding costs 10% more.",
         "IVAN_cop": "Glorybound Rally",
         "IVAN_cop_desc": "Owned units heal 1 HP (at a cost), gain +10% attack and +1 movement.",
         "IVAN_scop": "Glory Onslaught",

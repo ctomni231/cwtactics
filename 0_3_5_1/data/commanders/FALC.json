@@ -411,6 +411,7 @@
     "ELITE_BASE": "BKBT"
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1595-1623",
     "notes": [
       "'Max luck' (user ruling: the luck roll always gives its maximum): in the combat bucket, before the damage formula, LUCK of his hitting unit is set to its positive luck max minus its negative luck min, the same encoding as Adam's OHKO luck. Previews show that value at every luck level.",

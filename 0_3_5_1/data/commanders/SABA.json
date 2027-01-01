@@ -406,6 +406,7 @@
     ]
   },
   "meta": {
+    "pronouns": "she",
     "source": "OtherCCO.txt lines 1186-1210",
     "notes": [
       "D2D heal runs in applyDamage on each of Sabaki's hits (before the counter), capped at the defender's remaining HP; +0.2HP per kill = +2 true HP.",

@@ -200,6 +200,7 @@
     ]
   },
   "meta": {
+    "pronouns": "he",
     "source": "OtherCCO.txt lines 1507-1534",
     "notes": [
       "CWT Elite Leader Unit (Viper, user ruling 2026-11): a unit it hits (attacking or counterattacking) drops to the least HP that shows the same displayed HP: 53 -> 51, 60 -> 51 (_HP set {_HP} - (({_HP} - 1) % 10), struck bucket, the hitter being the leader). Only above 10 HP, so it never acts on a unit at 1 displayed HP or one it destroyed. Perfect Movement moved to the Medallion: ADDE_medallion_move, _COST[*] set 1 on owned units while Adder's player holds the medallion (every passable tile costs 1; impassable stays impassable, units still block).",
