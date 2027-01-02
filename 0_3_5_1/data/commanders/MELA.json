@@ -271,8 +271,9 @@
         "valueOwner": "E",
         "targetType": "unit",
         "condition": "(({tgt:_ID} = {def:_ID}) * ({count:S:*:near(att,0)} > 0) * (1 - {IS_COUNTER}))",
-        "operation": "add_tag",
-        "tag": "MELA_SLOW",
+        "valueEffect": "_SLOWED",
+        "operation": "set",
+        "amount": 1,
         "duration": -1,
         "priority": 50
       },
@@ -286,39 +287,25 @@
         "valueOwner": "E",
         "targetType": "unit",
         "condition": "(({tgt:_DIST_CHOSEN} == 0))",
-        "operation": "add_tag",
-        "tag": "MELA_SLOW",
-        "duration": -1,
-        "priority": 50
-      },
-      {
-        "id": "MELA_elite_slow",
-        "bucket": "stat",
-        "tags": [
-          "co",
-          "leader",
-          "movement"
-        ],
-        "valueOwner": "E",
-        "targetType": "unit",
-        "condition": "{tgt:#MELA_SLOW}",
-        "valueEffect": "_COST[*]",
-        "operation": "add",
+        "valueEffect": "_SLOWED",
+        "operation": "set",
         "amount": 1,
         "duration": -1,
         "priority": 50
       },
       {
-        "id": "MELA_elite_unmark",
-        "bucket": "startOfTurn",
+        "id": "MELA_elite_acid",
+        "bucket": "slowLob",
         "tags": [
           "co",
           "leader"
         ],
         "valueOwner": "E",
         "targetType": "unit",
-        "operation": "remove_tag",
-        "tag": "MELA_SLOW",
+        "condition": "({tgt:_HP} > 10) * ({tgt:_DIST_CHOSEN} == 0)",
+        "valueEffect": "_HP",
+        "operation": "set",
+        "amount": "{_HP} - (({_HP} - 1) % 10)",
         "duration": -1,
         "priority": 50
       }
@@ -501,7 +488,7 @@
         "medallion": "Thornbush",
         "medallion_desc": "Natural terrain costs enemy units +1 movement.",
         "elite": "Sprinkler Tank",
-        "elite_desc": "A Flame Tank that gains 1 Material. Enemy units it attacks pay +1 movement cost until their next turn starts; Lob ★ spends the Material (or the medallion) to slow the enemy unit on the chosen tile the same way. Lob still sets the tile burning.",
+        "elite_desc": "A Flame Tank that gains 1 Material. Enemy units it attacks pay +1 movement cost until Melanthe's next turn, even if the tank is destroyed; Lob ★ spends the Material (or the medallion) to cover the chosen tile in acid, which slows the enemy unit there the same way. Acid drops enemy units it hits or that stop on it to the lowest HP that shows the same displayed HP (e.g. 5.3 to 5.1). Lob still sets the tile burning.",
         "pair_TAKA": "Invasive Species",
         "coz": "Veteran+ units in the zone get +2 terrain stars on natural terrain."
       }

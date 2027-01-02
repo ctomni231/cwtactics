@@ -211,6 +211,7 @@
       "materials": 0,
       "rankMaterials": 1
     },
+    "fundsStep": 10,
     "medallion": 1,
     "entrench": 1,
     "elite": {
@@ -341,6 +342,32 @@
         "amount": 0,
         "duration": -1,
         "priority": 90
+      },
+      {
+        "id": "CWT_ice_chill",
+        "bucket": "stat",
+        "tags": ["rules", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:_CHILLED} > 0",
+        "valueEffect": "_MOVE",
+        "operation": "add",
+        "amount": -1,
+        "duration": -1,
+        "priority": 50
+      },
+      {
+        "id": "CWT_slowed",
+        "bucket": "stat",
+        "tags": ["rules", "movement"],
+        "valueOwner": "A",
+        "targetType": "unit",
+        "condition": "{tgt:_SLOWED} > 0",
+        "valueEffect": "_COST[*]",
+        "operation": "add",
+        "amount": 1,
+        "duration": -1,
+        "priority": 50
       },
       {
         "id": "CWT_rank_atk",

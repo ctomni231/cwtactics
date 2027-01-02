@@ -362,6 +362,7 @@
       }
     },
     "starSize": "50",
+    "fundsStep": 10,
     "moraleCap": 10,
     "powerBoost": {
       "ATK": "10 * {tgt:_IN_ZONE}",

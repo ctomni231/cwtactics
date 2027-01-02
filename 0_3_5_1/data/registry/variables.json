@@ -216,6 +216,16 @@
     "on": ["unit"]
   },
   {
+    "id": "CHILLED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
+    "id": "SLOWED",
+    "kind": "state",
+    "on": ["unit"]
+  },
+  {
     "id": "TILES_MOVED",
     "kind": "state",
     "on": ["unit"]
@@ -596,6 +606,11 @@
     "on": ["unit"]
   },
   {
+    "id": "ACID_ROUNDS",
+    "kind": "stat",
+    "on": ["unit"]
+  },
+  {
     "id": "MORALE_FROZEN",
     "kind": "stat",
     "on": ["player"]
@@ -881,6 +896,21 @@
   },
   {
     "id": "ICE",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "ACID",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "ACID_BY",
+    "kind": "state",
+    "on": ["terrain"]
+  },
+  {
+    "id": "ICE_KEPT",
     "kind": "state",
     "on": ["terrain"]
   },

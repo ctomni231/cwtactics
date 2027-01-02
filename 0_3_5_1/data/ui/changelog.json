@@ -7,24 +7,36 @@
         "Replays: a finished Versus or War Room match is kept under REPLAYS, to watch again, save as a file or open in the Java version",
         "Visible Presets in the main menu's Options: choose which commanders the menus show, by the game they come from or one by one",
         "Mangsvance Wars is now in the list of mods: pick it under CO VERSIONS in Versus, or work on it in the Mod Editor",
+        "Menu Background in Options: a dark outline around the names and map details in the menus, or a dark panel behind them, to read them more easily over light pictures",
         "Pictures next to the options of the in-match menus; Unload and Eject show each unit inside with its HP, rank, CO and leader marks"
       ],
       "CHANGED": [
         "Sonja's medallion is now Field Intelligence: enemy non-air units' terrain stars can go negative, and counterattacks are 50% stronger",
         "Animation Speed has four settings, Slow, Normal, Fast and Fastest, and now also sets how fast captures and the signs over units play",
         "War Room: pick a map to scroll its records, and a commander to scroll the dossier, with the wheel or Up and Down; pick it again to go on",
+        "CO Dossiers work like the War Room's commander grid: pick a name or the page to scroll it with the wheel or Up and Down, and pick again for the unit statistics",
+        "Up and Down scroll a long results table and long messages in the map editor",
         "A tile on fire shows its name in glowing orange in the terrain panel, and an icy tile in glowing light blue",
         "Battles on an icy tile have a light blue glow and white sparks",
-        "Key Configure, CO Dossiers, the commander grid and the War Room's map list: the highlighted option has a white outline that fades in and out until you choose it",
+        "CO Dossiers, the commander grid and the War Room's map list: the one you choose has a white outline that fades in and out while you read its text",
+        "Tempest's Frost Tank: Lob ★ also takes 1 movement from the enemy unit it hits until Tempest's next turn, and in Snow weather it freezes a river so land units can cross it",
+        "Ice stays on the map while Heavy Snow lasts, and melts when it ends",
+        "A stunned unit glows yellow with electric sparks under it, on the map and in battle",
+        "A down arrow marks a slowed unit: ice blue for Tempest's Frost Tank, acid green for Melanthe's Sprinkler Tank; the unit's info says what it does, and what a stun does",
+        "Acid: Melanthe's Lob ★ and the shots of Adder's Viper cover the tile in acid for a day, which glows dark green, with bubbles in battle. Enemy units that stop on it are hurt too, and a green flask marks a unit standing in it. Acid drops a unit to the lowest HP that shows the same number",
+        "Melanthe's Sprinkler Tank: the units it slows stay slowed until her next turn even if the tank is destroyed",
+        "Units can no longer be unloaded onto an icy tile, and decoys can't be placed on one",
         "Choosing a target with a ranged direct unit, or a Destroyer, outlines every tile it can hit beyond the ones next to it, not only the farthest",
         "Negative terrain stars in the battle view are white skulls instead of red ones",
         "Ivan's units cost 10% more to deploy instead of 15% more",
+        "Funds and prices are always rounded to the nearest 10G",
         "The Twins' power screen shows both twins; in matches and War Room records, each twin has a picture of their own"
       ],
       "FIXED": [
         "A Lander, or any transport with two units, can unload both in one turn: each unit inside has its own Unload, and the transport can Wait after the first",
         "Leftover white spots removed from the portraits of Carmen, Drakov and Gustav, and the alternate portraits of Gage, Lin, Meiyo, Taka and Talyx",
         "Smoother edges on the picture of both Twins",
+        "No more see-through holes in the small faces of Hachi, Juggler, Miles and Walther, and the alternate faces of Koal and Nana",
         "Kindle's zone description says copter units, which is what her zone repairs and resupplies"
       ]
     }
